@@ -2,7 +2,7 @@ import argparse,json,math,subprocess,wave
 from pathlib import Path
 from PIL import Image,ImageDraw,ImageFont
 from director import active_scene,camera,reaction
-from character2d import character
+from articulated import draw_character
 from captions import draw_caption,safe_rect,validate_bounds
 p=argparse.ArgumentParser()
 for k in ('audio','font','storyboard','cues','output'): p.add_argument('--'+k,required=True)
@@ -45,10 +45,9 @@ try:
     pose=reaction(sec,s['reaction_at']) if 'reaction_at' in s else {'head_y':0,'body_scale_y':1,'eye_scale':1,'tail_angle':0}
     size=round(W*.28 if short else H*.28)
     # Freeze periodic jump phase; event track drives whole-sprite reaction.
-    sprite=character(0,size,tuple(s['gaze']),s['emotion'])
-    sprite=sprite.resize((size,round(size*pose['body_scale_y'])),Image.Resampling.LANCZOS)
+    sprite=draw_character(sec,size,tuple(s['gaze']),s['emotion'],s.get('reaction_at'))
     x=round(l+20); y=round(t+(b-t)*.50 if short else b-size-20)
-    y+=round(pose['head_y'])
+    
     if short: validate_bounds((x,y,x+sprite.width,y+sprite.height),W,H)
     im.paste(sprite,(x,y),sprite)
     cue=next((c for c in cues if c['start']<=sec<c['end']),{})
