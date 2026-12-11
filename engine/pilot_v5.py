@@ -1,5 +1,5 @@
-import argparse, json, wave, subprocess, sys, pathlib, os, math, struct
-from voice import generate, wav_info
+import argparse, hashlib, json, wave, subprocess, sys, pathlib, os, math, struct
+from voice import generate, wav_info, cache_hit, ROOT
 # Voice cache is persisted by the workflow, including script/config hashes.
 from soundscape import mix
 parser=argparse.ArgumentParser()
@@ -15,7 +15,10 @@ for i,phrase in enumerate(phrases):
         with wave.open(str(path),'wb') as w:
             w.setparams((1,2,24000,0,'NONE','not compressed'))
             w.writeframes(b''.join(struct.pack('<h', int(350*math.sin(2*math.pi*440*n/24000))) for n in range(48000)))
-    else: wav_info(path)
+    else:
+        cfg=json.loads((ROOT/'config/voice.json').read_text(encoding='utf-8'))
+        key=hashlib.sha256(json.dumps([cfg,phrase.strip()],sort_keys=True).encode()).hexdigest()
+        if not cache_hit(path,key): raise ValueError('Invalid or stale voice cache: '+str(path))
     with wave.open(str(path)) as f:
         params=f.getparams(); raw=f.readframes(f.getnframes()); dur=f.getnframes()/f.getframerate()
     if i==0: base=params
