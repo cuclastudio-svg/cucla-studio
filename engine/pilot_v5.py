@@ -1,5 +1,6 @@
 import json, wave, subprocess, sys, pathlib, os
 from voice import generate
+# Voice cache is persisted by the workflow, including script/config hashes.
 from soundscape import mix
 out=pathlib.Path('output'); out.mkdir(exist_ok=True)
 phrases=['Nếu Trái Đất có hai Mặt Trăng thì sao?', 'Bầu trời sẽ có thêm một người bạn.', 'Nhưng thủy triều có thể trở nên phức tạp hơn.']
