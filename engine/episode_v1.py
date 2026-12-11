@@ -21,6 +21,21 @@ def voice_key(ep):
 def tokenise(s):
     s=unicodedata.normalize("NFC",s.lower())
     return re.findall(r"[^\W_]+",s,flags=re.UNICODE)
+def validate_episode(ep):
+    allowed={"hook","orbit","light","eclipse","distance","aligned","cross","coast","stability","ending"}
+    moods={"curiosity","discovery","humor","explanation","danger","mystery","resolution"}
+    emotions={"excited","curious","surprised","happy","determined","thinking","skeptical","wow","tired","idea","panic","afraid","dizzy","cold","hot","exhausted","confused","thrilled","calm","satisfied"}
+    if not ep.get("title") or not ep.get("sources") or not ep.get("disclaimer"):
+        raise ValueError("Missing episode research metadata")
+    scenes=ep.get("scenes",[])
+    if len(scenes)<3 or scenes[0]["kind"]!="hook" or scenes[-1]["kind"]!="ending":
+        raise ValueError("Episode requires opening and ending")
+    for scene in scenes:
+        if scene["kind"] not in allowed or scene["music"] not in moods or scene["emotion"] not in emotions:
+            raise ValueError("Invalid scene metadata")
+        if not scene.get("title") or not scene.get("lines") or any(not isinstance(line,str) or not line.strip() for line in scene["lines"]):
+            raise ValueError("Invalid narration cues")
+
 def fixture_timing(ep):
     lines=flatten(ep); weights=[max(4,len(tokenise(line))) for _,line in lines]
     total=sum(weights); t=0.; out=[]
@@ -168,7 +183,8 @@ def chip(d,x,y,text,fp,fill=YELLOW,w=180):
 def diagram(kind,u,fp):
     # Dedicated 760 x 610 diagram; every element remains inside this image.
     im=Image.new("RGB",(760,610),CREAM); d=ImageDraw.Draw(im)
-    d.rounded_rectangle((5,5,754,604),radius=30,fill=CREAM,outline=INK,width=5)
+    # Contextual science illustration, not a permanent canvas border.
+    d.rounded_rectangle((5,5,754,604),radius=30,fill=CREAM)
     p=smooth(min(1,u*2.7)); phase=(u*2*math.pi)
     if kind in ("hook","light"):
         d.rounded_rectangle((22,22,738,486),radius=24,fill=BLUE,outline=INK,width=3)
@@ -291,9 +307,6 @@ def render(ep,cues,starts,audio,fp,out,fmt,preview):
                 panel_x,panel_y,panel_w,panel_h=660,235,1000,803
                 size=305; mx,my=110,690
             label(d,(left+10,top+22),"cucla.studio",fp,34,anchor="lm",maxw=330)
-            label(d,(right-10,top+22),f"{idx+1:02d} / {len(ep['scenes']):02d}",fp,26,anchor="rm")
-            d.rounded_rectangle((left+10,top+48,right-10,top+58),radius=5,fill="#C4C3BF")
-            d.rounded_rectangle((left+10,top+48,left+10+max(1,(right-left-20)*t/starts[-1]),top+58),radius=5,fill=YELLOW)
             label(d,(center,title_y),sc["title"],fp,46 if short else 62,maxw=title_w)
             panel=diagram(sc["kind"],u,fp).resize((panel_w,panel_h),Image.Resampling.BICUBIC)
             # Entry anticipation/action: short slide-in with a static grid.
@@ -307,7 +320,7 @@ def render(ep,cues,starts,audio,fp,out,fmt,preview):
             im.paste(sprite,(mx,my),sprite)
             d=ImageDraw.Draw(im)
             if preview:
-                label(d,(center,1392 if short else 1026),"BẢN THỬ • CHƯA CÓ GIỌNG",fp,24,fill=BLUE,maxw=710)
+                label(d,((center,1392) if short else (310,1040)),"BẢN THỬ • CHƯA CÓ GIỌNG",fp,24,fill=BLUE,maxw=710 if short else 540)
             cueidx=bisect.bisect_right(cue_starts,t)-1
             if cueidx>=0 and cues[cueidx]["start"]<=t<cues[cueidx]["end"]:
                 draw_caption(im,cues[cueidx]["text"],fp,fmt)
@@ -338,6 +351,7 @@ def main():
     p.add_argument("--output",default="output/v1")
     p.add_argument("--font",default="")
     a=p.parse_args(); ep=read(a.episode); out=Path(a.output); out.mkdir(parents=True,exist_ok=True)
+    validate_episode(ep)
     wav=out/"narration.wav"; preview=a.mode=="preview"
     if a.stage=="voice":
         if preview: raise ValueError("Preview does not call TTS")
