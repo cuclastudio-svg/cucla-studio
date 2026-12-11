@@ -1,1 +1,2 @@
 google-genai
+Pillow>=10.4,<13
