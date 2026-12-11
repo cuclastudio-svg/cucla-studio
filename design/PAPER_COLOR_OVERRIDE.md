@@ -1,0 +1,2 @@
+# Signature paper color override
+Replace paper background #FFF5E5 with #ECE9DF in both video formats. Sampled from the supplied STAGWARH screenshot (80th percentile RGB 236,233,223 in a background region). This is an approximate flat color match, not an exact recovery of original source design. Preserve two-level square grid, smooth surface, no fixed decorations, contextual environmental motion and persistent mascot animation. This override affects paper only, not the rest of the brand palette. Supersedes conflicting paper color specifications. Renderer integration pending.
