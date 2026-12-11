@@ -1,12 +1,5 @@
 name: Render CUCLA V0.5 pilot
 on:
-  push:
-    paths:
-      - '.github/workflows/render-v5.yml'
-      - 'engine/pilot_v5.py'
-      - 'requirements.txt'
-      - 'engine/render_v5.py'
-      - 'engine/captions.py'
   workflow_dispatch:
 jobs:
   render:
@@ -25,6 +18,13 @@ jobs:
           FONT=$(find . -iname '*v2*.ttf' -print -quit)
           if [ -z "$FONT" ]; then FONT=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf; fi
           echo "CUCLA_FONT=$FONT" >> "$GITHUB_ENV"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            output/phrase*.wav
+            output/phrase*.sha256
+          key: cucla-voice-${{ hashFiles('config/voice.json', 'engine/pilot_v5.py') }}
+          restore-keys: cucla-voice-
       - run: python engine/pilot_v5.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
