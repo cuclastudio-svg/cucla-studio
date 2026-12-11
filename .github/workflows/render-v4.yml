@@ -4,6 +4,9 @@ on:
     paths:
       - '.github/workflows/render-v4.yml'
       - 'engine/pilot_v4.py'
+      - 'requirements.txt'
+      - 'engine/render_v4.py'
+      - 'engine/captions.py'
   workflow_dispatch:
 jobs:
   render:
@@ -15,6 +18,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install -r requirements.txt
+      - run: python -c "from PIL import Image, ImageDraw, ImageFont"
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
       - name: Select font (fallback for technical preview only)
         run: |
