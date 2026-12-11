@@ -1,0 +1,91 @@
+{
+  "duration": 9.76,
+  "scenes": [
+    {
+      "start": 0,
+      "end": 2.8,
+      "kind": "hook",
+      "emotion": "curious",
+      "gaze": [
+        0,
+        -1
+      ],
+      "camera": [
+        [
+          0,
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          2.8,
+          [
+            1.12,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "start": 2.8,
+      "end": 6.2,
+      "kind": "reveal",
+      "emotion": "wow",
+      "reaction_at": 3.3,
+      "gaze": [
+        1,
+        -1
+      ],
+      "camera": [
+        [
+          2.8,
+          [
+            1.12,
+            0,
+            0
+          ]
+        ],
+        [
+          6.2,
+          [
+            1,
+            0,
+            0
+          ]
+        ]
+      ]
+    },
+    {
+      "start": 6.2,
+      "end": 9.76,
+      "kind": "explanation",
+      "emotion": "thinking",
+      "gaze": [
+        1,
+        0
+      ],
+      "camera": [
+        [
+          6.2,
+          [
+            1,
+            0,
+            0
+          ]
+        ],
+        [
+          9.76,
+          [
+            1.08,
+            0,
+            0
+          ]
+        ]
+      ]
+    }
+  ],
+  "note": "Provisional timing; align against actual narration before publishing."
+}
