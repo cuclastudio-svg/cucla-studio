@@ -8,4 +8,8 @@ Palette: #FFC700 #FFF5E5 #0B1220 #2D3A7A #4CC9FF #FF4D4D. Approved display font 
 ## Pipeline
 Research -> script -> storyboard -> voice -> alignment -> 2D render -> QC. Cache successful stages; resume failures. No paid services without approval. Shorts 1080x1920, long 1920x1080, proposed 30fps. No invented facts. No publishing before QC.
 ## Voice
-Elio, gemini-3.8-flash-tts, v1beta, temperature 1. Southern Vietnamese, curious playful warm. Style prompt experimental; API availability and free quota unverified. Do not enable billing. Timestamp alignment separate.
+Elio, gemini-3.8-flash-tts, v1beta, temperature 1. Southern Vietnamese, curious playful warm. Check current free quota before synthesis. Do not enable billing. Timestamp alignment separate.
+
+## Quy tắc giọng bắt buộc
+
+Đọc [VOICE_POLICY.md](VOICE_POLICY.md) trước mọi thao tác TTS. Một lần tạo giọng, nhiều lần sử dụng. Dùng kho voice-bank và chỉ dẫn trong approved-voice. Chỉ dùng Elio. Quy trình dựng không được có quyền gọi Gemini. Không tự bật thanh toán.

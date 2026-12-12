@@ -1,59 +1,10 @@
 name: CUCLA V0.5 isolated render checks
 on:
-  push:
-    paths:
-      - '.github/workflows/render-v5.yml'
   workflow_dispatch:
-    inputs:
-      mode:
-        type: choice
-        options: [offline, voice-preview]
-        default: offline
-      enable_fallback:
-        type: boolean
-        default: false
 permissions:
   contents: read
 jobs:
-  voice:
-    if: github.event_name == 'workflow_dispatch' && inputs.mode == 'voice-preview'
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-      - run: pip install -r requirements.txt
-      - uses: actions/cache/restore@v4
-        with:
-          path: |
-            output/phrase*.wav
-            output/phrase*.sha256
-          key: cucla-v5-voice-${{ hashFiles('config/voice.json','engine/voice.py','engine/pilot_v5.py') }}-${{ github.run_id }}-${{ github.run_attempt }}
-          restore-keys: cucla-v5-voice-${{ hashFiles('config/voice.json','engine/voice.py','engine/pilot_v5.py') }}-
-      - run: python engine/pilot_v5.py --stage voice
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-          CUCLA_ENABLE_FALLBACK: ${{ inputs.enable_fallback && '1' || '0' }}
-      - uses: actions/cache/save@v4
-        if: always()
-        with:
-          path: |
-            output/phrase*.wav
-            output/phrase*.sha256
-          key: cucla-v5-voice-${{ hashFiles('config/voice.json','engine/voice.py','engine/pilot_v5.py') }}-${{ github.run_id }}-${{ github.run_attempt }}
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: cucla-v5-voice-cache
-          path: |
-            output/phrase*.wav
-            output/phrase*.sha256
-          if-no-files-found: warn
   render:
-    needs: voice
-    if: always() && (needs.voice.result == 'success' || needs.voice.result == 'skipped')
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -69,18 +20,7 @@ jobs:
           FONT=$(find . -iname '*v2*.ttf' -print -quit)
           if [ -z "$FONT" ]; then FONT=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf; fi
           echo "CUCLA_FONT=$FONT" >> "$GITHUB_ENV"
-      - uses: actions/download-artifact@v4
-        if: needs.voice.result == 'success'
-        with:
-          name: cucla-v5-voice-cache
-          path: output
-      - name: Render without API access
-        run: |
-          if [ "${{ needs.voice.result }}" = "success" ]; then
-            python engine/pilot_v5.py --stage render
-          else
-            python engine/pilot_v5.py --stage offline
-          fi
+      - run: python engine/pilot_v5.py --stage offline
       - name: Validate video streams and decode
         run: |
           python - <<'PY'
@@ -102,3 +42,4 @@ jobs:
           name: cucla-v5-TECHNICAL-PREVIEW
           path: output/**/*.mp4
           if-no-files-found: error
+
