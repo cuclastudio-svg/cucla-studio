@@ -1,0 +1,38 @@
+name: CUCLA approved typography check
+on:
+  push:
+    paths: ['.github/workflows/typography-check.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install fonttools
+      - name: Resolve open source font dependencies
+        run: |
+          mkdir -p fonts
+          base=https://raw.githubusercontent.com/google/fonts/main/ofl
+          curl -fLsS --retry 2 "$base/nunito/Nunito%5Bwght%5D.ttf" -o /tmp/nunito.ttf
+          curl -fLsS --retry 2 "$base/baloo2/Baloo2%5Bwght%5D.ttf" -o /tmp/baloo.ttf
+          python - <<'PY'
+          from fontTools.ttLib import TTFont
+          from fontTools.varLib.instancer import instantiateVariableFont
+          for src,dst,w in [('nunito','Nunito-Bold',700),('nunito','Nunito-SemiBold',600),('baloo','Baloo2-Bold',700)]:
+              f=instantiateVariableFont(TTFont('/tmp/'+src+'.ttf'),{'wght':w},inplace=True)
+              assert all(ord(c) in f.getBestCmap() for c in 'BẦU TRỜI KHÔNG BIẾN MẤT Ắ Ặ Ễ Ộ Ự')
+              f.save('fonts/'+dst+'.ttf')
+          PY
+          curl -fLsS "$base/nunito/OFL.txt" -o fonts/Nunito-OFL.txt
+          curl -fLsS "$base/baloo2/OFL.txt" -o fonts/Baloo2-OFL.txt
+          sha256sum fonts/*
+      - uses: actions/upload-artifact@v4
+        with:
+          name: typography-dependency-check
+          path: fonts/
+          retention-days: 1
