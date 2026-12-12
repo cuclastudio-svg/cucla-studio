@@ -38,7 +38,7 @@ export async function archive(req,e){
 export default {
   async fetch(req,e){
     try{
-      if(!gate(req,e))return response({},403)
+      if(!gate(req,e))return response({error:'outer-gate'},403)
       if(req.method!=='PUT'&&Number(req.headers.get('Content-Length'))>65536)return response({},413)
       return await e.CATALOG.get(e.CATALOG.idFromName('cucla-v1')).fetch(req)
     }catch(ex){return err(ex)}
@@ -59,7 +59,8 @@ export class Catalog {
   async fetch(req){
     const url=new URL(req.url),p=url.pathname,e=this.e,db=this.db
     try{
-      if(!gate(req,e))return response({},403)
+      // The entry Worker already checked the public origin. Durable Object URLs can be internal.
+      if(!gate(new Request(e.BASE_URL+p,{method:req.method,headers:req.headers}),e))return response({error:'catalog-gate'},403)
       if(req.method==='PUT')return await archive(req,e)
       if(p.startsWith('/oauth/')){
         const a=await this.auth.callback(p.slice(7),url)

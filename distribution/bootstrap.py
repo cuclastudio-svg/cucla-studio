@@ -25,7 +25,15 @@ def call(url,body=None,token=None,allow404=False):
     except urllib.error.HTTPError as exc:
         if allow404 and exc.code==404:
             return {}
-        raise SystemExit("HOLD HTTP "+str(exc.code)) from None
+        hint=""
+        if exc.code==403 and url.startswith("https://cucla-review."):
+            try:
+                label=json.load(exc).get("error")
+                if label in ("outer-gate","catalog-gate"):
+                    hint=" "+label
+            except (ValueError,TypeError):
+                pass
+        raise SystemExit("HOLD HTTP "+str(exc.code)+hint) from None
     except Exception:
         raise SystemExit("HOLD connection, check status before retry") from None
 
