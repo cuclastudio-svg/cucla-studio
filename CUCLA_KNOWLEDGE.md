@@ -13,3 +13,8 @@ Elio, gemini-3.8-flash-tts, v1beta, temperature 1. Southern Vietnamese, curious 
 ## Quy tắc giọng bắt buộc
 
 Đọc [VOICE_POLICY.md](VOICE_POLICY.md) trước mọi thao tác TTS. Một lần tạo giọng, nhiều lần sử dụng. Dùng kho voice-bank và chỉ dẫn trong approved-voice. Chỉ dùng Elio. Quy trình dựng không được có quyền gọi Gemini. Không tự bật thanh toán.
+
+
+## Các tập tiếp theo
+
+Áp dụng [kiểm tra tiếp xúc và địa hình](design/MOTION_CONTACT.md) trước khi duyệt hình. Sau export, xem [quy trình phân phối](distribution/README.md). Lỗi chuyển duyệt và đăng chỉ xử lý ở bước bị lỗi.

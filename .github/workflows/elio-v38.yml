@@ -78,3 +78,11 @@ jobs:
             work39/Cucla-V38-Elio.srt
             work39/qc.json
           retention-days: 14
+  distribution:
+    needs: resume
+    if: success() && inputs.stage == 'export' && github.ref == 'refs/heads/main'
+    uses: ./.github/workflows/distribution-ingest.yml
+    with:
+      source_run: ${{ format('{0}', github.run_id) }}
+    secrets:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}

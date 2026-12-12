@@ -1,0 +1,74 @@
+name: Cục Lạ · Đóng gói và chuyển duyệt
+on:
+  workflow_call:
+    inputs:
+      source_run: {type: string, required: true}
+    secrets:
+      TELEGRAM_BOT_TOKEN: {required: true}
+  workflow_dispatch:
+    inputs:
+      source_run: {type: string, required: true, description: 'Run ID của export thành công trên main'}
+      version: {type: string, required: false, description: 'Bản mới nếu nội dung video thay đổi'}
+permissions:
+  actions: read
+  contents: read
+jobs:
+  prepare:
+    if: github.ref == 'refs/heads/main' && github.repository == 'cuclastudio-svg/cucla-studio'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      SOURCE_RUN: ${{ inputs.source_run }}
+      SOURCE_ARTIFACT: Cucla-V38-Elio
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: distribution
+      - name: Verify source and artifact before downloading
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [[ "$SOURCE_RUN" =~ ^[0-9]+$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$SOURCE_RUN" > "$RUNNER_TEMP/source.json"
+          jq -e --arg repo "$GITHUB_REPOSITORY" --arg current "$GITHUB_RUN_ID" '
+            .repository.full_name==$repo and .head_repository.full_name==$repo and
+            .head_branch=="main" and .event=="workflow_dispatch" and
+            .path==".github/workflows/elio-v38.yml" and
+            ((.id|tostring)==$current or .status=="completed")' "$RUNNER_TEMP/source.json"
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$SOURCE_RUN/jobs?filter=all" |
+            jq -e 'any(.jobs[]; .name=="resume" and .conclusion=="success")'
+          echo "SOURCE_SHA=$(jq -r .head_sha "$RUNNER_TEMP/source.json")" >> "$GITHUB_ENV"
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$SOURCE_RUN/artifacts" |
+            jq -e --arg name "$SOURCE_ARTIFACT" '[.artifacts[]|select(.name==$name and .expired==false)]|length==1'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.source_run }}
+          name: Cucla-V38-Elio
+          path: source
+      - name: Validate and package only
+        env:
+          VERSION: ${{ inputs.version }}
+        run: |
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg)
+          args=()
+          if [[ -n "$VERSION" ]]; then args=(--version "$VERSION"); fi
+          python3 distribution/export.py pack "${args[@]}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cucla-review-${{ github.run_attempt }}
+          path: bundle/
+          retention-days: 14
+          if-no-files-found: error
+      - name: Register only when configured
+        env:
+          CUCLA_BACKEND_URL: https://cucla-review.cucla-studio.workers.dev
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python3 distribution/export.py register
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: ingest-receipt-${{ github.run_attempt }}
+          path: bundle/ingest_receipt.json
+          retention-days: 30
