@@ -75,5 +75,6 @@ jobs:
           name: Cucla-V38-Elio
           path: |
             work39/Cucla-V38-Elio.mp4
+            work39/Cucla-V38-Elio.srt
             work39/qc.json
           retention-days: 14
