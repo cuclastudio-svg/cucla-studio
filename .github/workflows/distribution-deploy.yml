@@ -1,0 +1,60 @@
+name: Cục Lạ · Cài bot và Worker
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        type: choice
+        options: [review, private, live]
+        default: review
+      confirm:
+        type: string
+        description: 'Chỉ nhập CUCLA-LIVE khi đã duyệt bật công khai'
+permissions:
+  contents: read
+concurrency:
+  group: cucla-control-deploy
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.repository == 'cuclastudio-svg/cucla-studio'
+    runs-on: ubuntu-24.04
+    environment: cucla-control
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: distribution
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: |
+          node --test distribution/test.mjs
+          python3 -m unittest discover -s distribution -p 'test_*.py'
+      - run: npm install --no-save --no-audit --no-fund wrangler@4.173.1
+      - run: ../node_modules/.bin/wrangler deploy --dry-run --outdir "$RUNNER_TEMP/dist"
+        working-directory: distribution
+      - name: Configure dedicated private bot
+        working-directory: distribution
+        env:
+          MODE: ${{ inputs.mode }}
+          LIVE_CONFIRM: ${{ inputs.confirm }}
+          CUCLA_BACKEND_URL: ${{ vars.CUCLA_BACKEND_URL }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_OWNER_USER_ID: ${{ secrets.TELEGRAM_OWNER_USER_ID }}
+          PAIR_CODE: ${{ secrets.PAIR_CODE }}
+          CUCLA_INGEST_KEY: ${{ secrets.CUCLA_INGEST_KEY }}
+          CUCLA_JOB_KEY: ${{ secrets.CUCLA_JOB_KEY }}
+          VAULT_KEY: ${{ secrets.VAULT_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_CHANNEL_ID: ${{ secrets.YT_CHANNEL_ID }}
+          FB_APP_ID: ${{ secrets.FB_APP_ID }}
+          FB_APP_SECRET: ${{ secrets.FB_APP_SECRET }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          TT_CLIENT_KEY: ${{ secrets.TT_CLIENT_KEY }}
+          TT_CLIENT_SECRET: ${{ secrets.TT_CLIENT_SECRET }}
+          TT_OPEN_ID: ${{ secrets.TT_OPEN_ID }}
+        run: python3 bootstrap.py setup

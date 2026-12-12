@@ -18,3 +18,8 @@ Every scene declares mascot asset, emotion, action, idle profile, normalized pos
 Use user-approved Cục Lạ Display font and Nunito Bold. Actual files and license verification pending; do not silently substitute for final renders.
 ## Pilot
 Build a 30-second sample in both aspect ratios. Compare static vs ambient motion, inspect mascot identity and visibility, text legibility, timing and render speed. No paid dependencies or billing without approval.
+
+
+## Các tập tiếp theo
+
+Áp dụng [kiểm tra tiếp xúc và địa hình](MOTION_CONTACT.md) trước khi duyệt hình. Sau export, xem [quy trình phân phối](../distribution/README.md). Lỗi chuyển duyệt và đăng chỉ xử lý ở bước bị lỗi.
