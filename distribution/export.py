@@ -100,7 +100,10 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
 def register(out):
     m = json.loads((out/"media_manifest.json").read_bytes())
     url = os.environ["CUCLA_BACKEND_URL"].rstrip("/")
-    key = os.environ["CUCLA_INGEST_KEY"].strip()
+    bot = os.environ["TELEGRAM_BOT_TOKEN"]
+    require(re.fullmatch(r"\d+:[A-Za-z0-9_-]{24,}",bot), "bot token")
+    seed = __import__("hmac").new(bot.encode(),b"cucla-studio/distribution/v1",hashlib.sha256).digest()
+    key = __import__("hmac").new(seed,b"ingest",hashlib.sha256).hexdigest()
     require(re.fullmatch(r"https://[A-Za-z0-9.-]+", url) and len(key)>=32, "configuration")
     client = urllib.request.build_opener(NoRedirect)
     def call(route, method, data, **headers):

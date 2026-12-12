@@ -3,6 +3,13 @@ import base64, hashlib, hmac, json, os, re, subprocess, sys, tempfile, urllib.re
 from pathlib import Path
 
 env=os.environ
+def derived(label):
+    bot=env["TELEGRAM_BOT_TOKEN"]
+    require(re.fullmatch(r"\d+:[A-Za-z0-9_-]{24,}",bot),"Check Telegram bot")
+    seed=hmac.new(bot.encode(),b"cucla-studio/distribution/v1",hashlib.sha256).digest()
+    return hmac.new(seed,label.encode(),hashlib.sha256).digest()
+def internal(label):
+    return derived(label).hex()
 def require(flag,message):
     if not flag:
         raise SystemExit(message)
@@ -23,12 +30,12 @@ def call(url,body=None,token=None,allow404=False):
         raise SystemExit("HOLD connection, check status before retry") from None
 
 def main():
-    base=env["CUCLA_BACKEND_URL"].rstrip("/")
+    base=(env.get("CUCLA_BACKEND_URL") or "https://cucla-review.cucla-studio.workers.dev").rstrip("/")
     require(re.fullmatch(r"https://cucla-review\.[a-z0-9-]+\.workers\.dev",base),"Check Worker URL")
     if sys.argv[1]=="reconcile":
         job=env["JOB_ID"]
         require(re.fullmatch(r"[a-f0-9]{20}-(fb|yt|tt|review)",job),"Invalid job ID")
-        r=call(base+"/v1/reconcile",{"id":job},env["CUCLA_JOB_KEY"])
+        r=call(base+"/v1/reconcile",{"id":job},internal("job"))
         require(r.get("ok"),"Check job status")
         print("Checked",job,r["state"])
         return
@@ -57,10 +64,9 @@ def main():
     require(re.fullmatch(r"[1-9]\d{4,18}",uid),"Check owner ID")
     chat=call(tg+"getChat",{"chat_id":uid})["result"]
     require(chat["type"]=="private" and str(chat["id"])==uid,"Check /start")
-    secrets={k:env[k] for k in ("CUCLA_INGEST_KEY","CUCLA_JOB_KEY","VAULT_KEY","TELEGRAM_BOT_TOKEN")}
-    require(len(secrets["CUCLA_INGEST_KEY"])>=32 and len(secrets["CUCLA_JOB_KEY"])>=32 and
-            secrets["CUCLA_INGEST_KEY"]!=secrets["CUCLA_JOB_KEY"] and
-            len(base64.b64decode(secrets["VAULT_KEY"],validate=True))==32,"Check independent keys")
+    secrets={"CUCLA_INGEST_KEY":internal("ingest"),"CUCLA_JOB_KEY":internal("job"),
+             "VAULT_KEY":base64.b64encode(derived("vault")).decode(),
+             "TELEGRAM_BOT_TOKEN":bot}
     mode=env["MODE"]
     require(mode in ("review","private","live"),"Check mode")
     if mode=="live":

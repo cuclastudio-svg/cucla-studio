@@ -18,6 +18,6 @@ jobs:
           sparse-checkout: distribution
       - env:
           JOB_ID: ${{ inputs.job_id }}
-          CUCLA_BACKEND_URL: ${{ vars.CUCLA_BACKEND_URL }}
-          CUCLA_JOB_KEY: ${{ secrets.CUCLA_JOB_KEY }}
+          CUCLA_BACKEND_URL: https://cucla-review.cucla-studio.workers.dev
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: python3 distribution/bootstrap.py reconcile

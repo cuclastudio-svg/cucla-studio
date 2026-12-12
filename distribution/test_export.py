@@ -32,3 +32,23 @@ class Packaging(unittest.TestCase):
             (src/'qc.json').write_text(json.dumps({**qc,'publish':True}))
             with self.assertRaisesRegex(ValueError,'envelope'):
                 run()
+
+
+class Keys(unittest.TestCase):
+    def test_stable_separated_keys(self):
+        import bootstrap
+        original=bootstrap.env
+        try:
+            bootstrap.env={"TELEGRAM_BOT_TOKEN":"123456:"+"a"*35}
+            self.assertEqual(bootstrap.internal("ingest"),bootstrap.internal("ingest"))
+            self.assertNotEqual(bootstrap.internal("ingest"),bootstrap.internal("job"))
+            self.assertEqual(len(bootstrap.derived("vault")),32)
+            bootstrap.env={"TELEGRAM_BOT_TOKEN":"123456:"+"b"*35}
+            self.assertNotEqual(bootstrap.internal("ingest"),
+                                __import__("hmac").new(
+                                    __import__("hmac").new(("123456:"+"a"*35).encode(),
+                                       b"cucla-studio/distribution/v1",
+                                       __import__("hashlib").sha256).digest(),
+                                    b"ingest",__import__("hashlib").sha256).hexdigest())
+        finally:
+            bootstrap.env=original

@@ -4,7 +4,7 @@ on:
     inputs:
       source_run: {type: string, required: true}
     secrets:
-      CUCLA_INGEST_KEY: {required: false}
+      TELEGRAM_BOT_TOKEN: {required: true}
   workflow_dispatch:
     inputs:
       source_run: {type: string, required: true, description: 'Run ID của export thành công trên main'}
@@ -62,15 +62,12 @@ jobs:
           retention-days: 14
           if-no-files-found: error
       - name: Register only when configured
-        if: vars.CUCLA_BACKEND_URL != ''
         env:
-          CUCLA_BACKEND_URL: ${{ vars.CUCLA_BACKEND_URL }}
-          CUCLA_INGEST_KEY: ${{ secrets.CUCLA_INGEST_KEY }}
+          CUCLA_BACKEND_URL: https://cucla-review.cucla-studio.workers.dev
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: python3 distribution/export.py register
-      - if: vars.CUCLA_BACKEND_URL == ''
-        run: echo "::warning::Review bundle only. Telegram has not been configured."
       - uses: actions/upload-artifact@v4
-        if: success() && vars.CUCLA_BACKEND_URL != ''
+        if: success()
         with:
           name: ingest-receipt-${{ github.run_attempt }}
           path: bundle/ingest_receipt.json

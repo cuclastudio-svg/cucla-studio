@@ -85,4 +85,4 @@ jobs:
     with:
       source_run: ${{ format('{0}', github.run_id) }}
     secrets:
-      CUCLA_INGEST_KEY: ${{ secrets.CUCLA_INGEST_KEY }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
