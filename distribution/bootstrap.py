@@ -71,12 +71,6 @@ def main():
     for k in "YT_CLIENT_ID YT_CLIENT_SECRET YT_CHANNEL_ID FB_APP_ID FB_APP_SECRET FB_PAGE_ID TT_CLIENT_KEY TT_CLIENT_SECRET TT_OPEN_ID".split():
         if env.get(k):
             secrets[k]=env[k]
-    bucket="cucla-review-private"
-    r2=api+"/r2/buckets"
-    if not call(r2+"/"+bucket,token=cf,allow404=True):
-        require(call(r2,{"name":bucket},cf).get("success"),"Check R2")
-    require(call(r2+"/"+bucket+"/domains/managed",token=cf)["result"]["enabled"] is False,"Disable public R2")
-    require(not call(r2+"/"+bucket+"/domains/custom",token=cf)["result"]["domains"],"Remove public custom domains")
     with tempfile.TemporaryDirectory() as d:
         f=Path(d)/"env.json"
         f.write_text(json.dumps(secrets))

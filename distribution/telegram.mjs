@@ -105,6 +105,7 @@ export class Bot {
   }
   async setup(){
     const rows=[],lines=['Chế độ '+this.e.RELEASE_MODE]
+    if(this.e.MEDIA.used)lines.push('Kho đã dùng '+Math.ceil(this.e.MEDIA.used()/1000000)+' / 800 MB')
     for(const p of ['fb','yt','tt']){
       const a=JSON.parse(this.db.get('account:'+p))
       let msg=this.db.get('invalid:'+p)?'cần cấp lại quyền':a?a.name+' · '+a.id:'chưa kết nối'
@@ -132,6 +133,7 @@ export class Bot {
     }
     const d=db.draft(v.id,v.rev,opts),c=v.m.captions
     const lines=['Xác nhận đích đăng · v'+v.version+' · '+v.sha.slice(0,12)]
+    if(this.e.MEDIA.used)lines.push('Kho đã dùng '+Math.ceil(this.e.MEDIA.used()/1000000)+' / 800 MB')
     for(const p of ['fb','yt','tt']){
       const a=acc[p]
       lines.push('\n'+labels[p]+' · '+(!a?'bỏ qua':a==='manual'?'đăng tay':a.name+' ('+a.id+') · '+

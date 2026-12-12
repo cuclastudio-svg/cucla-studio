@@ -1,3 +1,4 @@
+import {LocalMedia,maxBytes} from './media.mjs'
 import {Store,check,validate,names,hex} from './state.mjs'
 import {Auth} from './oauth.mjs'
 import {Bot,telegram,owner} from './telegram.mjs'
@@ -21,14 +22,14 @@ export function gate(req,e){
     return authorized(req.headers.get('X-Telegram-Bot-Api-Secret-Token'),e.TELEGRAM_WEBHOOK_SECRET,'')
   if(req.method==='PUT'&&p.startsWith('/v1/assets/')||req.method==='POST'&&p==='/v1/videos')
     return authorized(req.headers.get('Authorization'),e.CUCLA_INGEST_KEY)
-  return req.method==='POST'&&['/v1/setup','/v1/reconcile'].includes(p)&&authorized(req.headers.get('Authorization'),e.CUCLA_JOB_KEY)
+  return req.method==='POST'&&['/v1/setup','/v1/reconcile','/v1/backup'].includes(p)&&authorized(req.headers.get('Authorization'),e.CUCLA_JOB_KEY)
 }
 export async function archive(req,e){
   const key=new URL(req.url).pathname.slice('/v1/assets/'.length)
   const [, ,sha,name,...rest]=key.split('/')
   const n=Number(req.headers.get('content-length'))
   check(/^[a-f0-9]{64}$/.test(sha)&&Object.values(names).includes(name)&&!rest.length&&
-    key==='cucla/media/'+sha+'/'+name && n>0 && n<=96000000 && req.body)
+    key==='cucla/media/'+sha+'/'+name && n>0 && n<=maxBytes && req.body)
   const obj=await e.MEDIA.head(key) ||
     await e.MEDIA.put(key,req.body,{sha256:sha,onlyIf:{etagDoesNotMatch:'*'}}) || await e.MEDIA.head(key)
   check(obj?.size===n && obj.checksums?.sha256 && hex(obj.checksums.sha256)===sha,'Sai checksum',409)
@@ -38,8 +39,7 @@ export default {
   async fetch(req,e){
     try{
       if(!gate(req,e))return response({},403)
-      if(req.method==='PUT')return await archive(req,e)
-      if(Number(req.headers.get('Content-Length'))>65536)return response({},413)
+      if(req.method!=='PUT'&&Number(req.headers.get('Content-Length'))>65536)return response({},413)
       return await e.CATALOG.get(e.CATALOG.idFromName('cucla-v1')).fetch(req)
     }catch(ex){return err(ex)}
   }
@@ -47,8 +47,8 @@ export default {
 export class Catalog {
   constructor(ctx,e){
     this.ctx=ctx
-    this.e=e
     this.db=new Store(ctx.storage)
+    e=this.e={...e,MEDIA:e.MEDIA??new LocalMedia(this.db)}
     this.auth=new Auth(this.db,e)
     this.bot=new Bot(this.db,this.auth,e)
   }
@@ -60,6 +60,7 @@ export class Catalog {
     const url=new URL(req.url),p=url.pathname,e=this.e,db=this.db
     try{
       if(!gate(req,e))return response({},403)
+      if(req.method==='PUT')return await archive(req,e)
       if(p.startsWith('/oauth/')){
         const a=await this.auth.callback(p.slice(7),url)
         return new Response('Đã kết nối '+a.name+'. Quay về Telegram, mở /status kiểm tra kênh.',
@@ -96,6 +97,13 @@ export class Catalog {
         await this.wake()
         if(q)this.ctx.waitUntil(telegram(e,'answerCallbackQuery',{callback_query_id:q.id}).catch(()=>{}))
         return response()
+      }
+      if(p==='/v1/backup'){
+        const {day}=await req.json()
+        check(/^\d{4}-\d{2}-\d{2}$/.test(day))
+        const obj=await e.MEDIA.get('cucla/audit/'+day+'.json')
+        check(obj,'Không có bản sao',404)
+        return response({snapshot:await obj.json()})
       }
       if(p==='/v1/reconcile'){
         const {id}=await req.json()

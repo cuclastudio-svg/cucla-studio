@@ -29,7 +29,7 @@ export function validate(m,key) {
     check(Object.hasOwn(names,role) && /^[a-f0-9]{64}$/.test(a.sha256) &&
       a.object_key==='cucla/media/'+a.sha256+'/'+names[role] &&
       Number.isInteger(a.size_bytes) && a.size_bytes>0 &&
-      a.size_bytes<=({master:96000000,thumbnail:2000000,subtitle:1000000,qc:1500000,review:23500000})[role])
+      a.size_bytes<=({master:23500000,thumbnail:2000000,subtitle:1000000,qc:1500000,review:23500000})[role])
   }
   check(m.media.review ? m.media.review.parent===m.sha256 : m.media.master.size_bytes<=23500000)
 }

@@ -109,6 +109,7 @@ def register(out):
             result=json.load(r)
             require(result.get("ok") is True, "missing acknowledgement")
             return result
+    require(m["media"]["master"]["size_bytes"]<=23500000, "Worker limit 23.5 MB")
     for role, asset in m["media"].items():
         path=out/NAMES[role]
         require(sha(path)==asset["sha256"] and path.stat().st_size==asset["size_bytes"], "changed bytes")
@@ -137,5 +138,7 @@ if __name__=="__main__":
     else:
         try:
             register(args.out)
+        except ValueError as e:
+            raise SystemExit(str(e)) from None
         except Exception as e:
             raise SystemExit("HOLD ingest "+str(getattr(e,"code","uncertain"))+"; reuse the same bundle") from None
