@@ -1,0 +1,38 @@
+{
+ "path": "v1beta/interactions",
+ "body": {
+  "model": "gemini-3.8-flash-tts",
+  "input": [
+   {
+    "type": "user_input",
+    "content": [
+     {
+      "type": "text",
+      "text": "Không sao đâu em, đừng cố quá.\nĐây chỉ là bộ đo nhiễu thôi, không phát sóng đâu.\nAnh dùng để nhìn những thứ ở rất xa.\nXa hơn nhiều. Tối nào trời quang, anh cũng lên đồi ngắm sao.\nĐược chứ.\nỪ, anh quen vậy rồi.\nĐược, nếu trời quang thì anh dẫn em đi.\nBíp thì không cần ghế đâu.\nCẩn thận bậc thứ mười hai nha.\nAnh từng nghe kể thôi.",
+      "annotations": [
+       {
+        "type": "speech_metadata",
+        "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: a man of thirty five who has lived through a great loss. Mature, seasoned, low chest voice, calm authority, unhurried, few words, warm but reserved. Sounds older and steadier than the young people around him. Pauses before painful words. He must not sound like a villain and must not sound boyish."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "response_format": {
+   "type": "audio",
+   "mime_type": "audio/wav"
+  },
+  "generation_config": {
+   "speech_config": [
+    {
+     "voice": "Charon"
+    }
+   ],
+   "temperature": 1
+  },
+  "store": false
+ },
+ "words": 74,
+ "lines": 10
+}

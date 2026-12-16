@@ -1,0 +1,38 @@
+{
+ "path": "v1beta/interactions",
+ "body": {
+  "model": "gemini-3.8-flash-tts",
+  "input": [
+   {
+    "type": "user_input",
+    "content": [
+     {
+      "type": "text",
+      "text": "Em có nhớ chút gì về nơi mình sống trước đây không?\nTrước hết, em giúp chị đừng bấm vào cái gì nha.\nBốn mươi bảy héc. Vẫn đúng tần số đó.\nMáy của chị chỉ thu được tiếng ù, không có giọng hát nào cả.\nChị muốn xem tiếng ù có quay lại theo quy luật nào không.\nEm nói đúng, nhưng mình mới đo được vài lần, chưa đủ để chắc chắn.\nTiếng ù hết rồi. Chị sẽ đối chiếu với trạm khác.\nNhưng bác Tín ơi, hệ thống radio của làng đang mất liên lạc từng đợt. Nếu có thuyền gặp chuyện thì sao?\nNguồn điện của đèn riêng, bác ạ. Chỉ có đường dây liên lạc bị nhiễu thôi.\nNhững chữ này đã ở đây rất lâu rồi, nhưng chị chưa xác định được chính xác bao nhiêu năm.",
+      "annotations": [
+       {
+        "type": "speech_metadata",
+        "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: a woman in her late twenties, a sound technician. Clear, calm, precise, quietly caring; serious but never cold."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "response_format": {
+   "type": "audio",
+   "mime_type": "audio/wav"
+  },
+  "generation_config": {
+   "speech_config": [
+    {
+     "voice": "Erinome"
+    }
+   ],
+   "temperature": 1
+  },
+  "store": false
+ },
+ "words": 143,
+ "lines": 10
+}

@@ -1,0 +1,38 @@
+{
+ "path": "v1beta/interactions",
+ "body": {
+  "model": "gemini-3.8-flash-tts",
+  "input": [
+   {
+    "type": "user_input",
+    "content": [
+     {
+      "type": "text",
+      "text": "Con là ai vậy? Sao lại nằm ở đây?\nCó ai đi cùng con không?\nBác vừa đưa con lên đây. Con định xuống biển nữa hả?\nVề chỗ bác trước nha con. Lau khô người rồi tính.\nCon tên gì?\nVậy con bao nhiêu tuổi? Con có nhớ nhà mình ở đâu không?\nCái đó để đổi kênh. Bác đang chờ người ở bến báo tin về con, đổi kênh là không nghe được họ nữa. Muốn nghe lớn hơn thì vặn cái bên này nè.\nĐúng là một cục lạ...\nTên của con mà, con thích thì cứ lấy.\nCon gấp đôi lại thôi, không cần phải đẹp đâu.\nỪ, con để bác tự dọn chỗ đó nha.\nVào đi!\nBác cũng bất ngờ như tụi con. Hỏi thì con không nhớ mình từ đâu tới. May là giờ tỉnh táo rồi.\nĐây là bé Nhịp. Còn anh này là anh Dấu, thường giúp ghi chép, chụp ảnh ở trạm.\nBà vô chơi đi. Sáng nay con gặp hai vị khách lạ ngoài bãi đá.\nĐây là Cục Lạ, còn đây là Bíp.\nDạ, con cảm ơn bà.\nBác hỏi quanh xem có ai biết con không. Con cứ đi cạnh bác nha.\nTừ sáng tới giờ, bà có nghe ai hỏi tìm hai đứa này không? Con nhờ bà để ý giùm.\nĐi thôi con, để bà làm việc.\nCon đưa hai đứa về trạm trước nha bà.\nỪ, bác đã báo ở bến rồi.\nNếu con nghe thấy gì nữa thì đứng đây gọi bác, đừng đi sát mép nước.\nPhòng đèn bác vẫn bảo trì, nhưng bác không muốn ai xuống tầng dưới.\nMình chỉ kiểm tra phòng đèn, không xuống tầng dưới. Còn chưa đầy một giờ để sang đó rồi quay về.\nKhông được con! Bác đã nói là mình chỉ lên phòng đèn thôi.\nĐèn vẫn chạy bình thường.\nBác kiểm tra trước để tối không có chuyện bất ngờ.\nMình đâu biết lúc nào có người cần nhìn thấy ánh đèn, con.\nCon vừa hát gì vậy? Con hát lại cho bác nghe được không?\nĐể lần sau tìm tiếp nha. Mình phải về rồi.\nChậm thêm chút nữa là mình phải chờ đợt triều rút tiếp theo rồi.\nTạm thời con cứ ở đây. Khi nào tìm được nhà của con thì mình tính tiếp.\nỪ, phòng của con đó.\nĐêm lạnh thì con kéo chăn lên nha.\nỪ, con cứ để ở đây. Nhớ đừng để bát sát mép giường nha.\nKhông đâu con. Khi nào có tin về nhà của con, bác sẽ nói.\nCon cứ ngủ đủ trước đã.\nTín... Tín... nghe anh không?\nĐừng... tắt đèn...\nAnh Khiêm...",
+      "annotations": [
+       {
+        "type": "speech_metadata",
+        "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: a lighthouse keeper in his mid forties. Deep, slightly husky, slow and economical with words, gruff outside and warm inside, dry humor."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "response_format": {
+   "type": "audio",
+   "mime_type": "audio/wav"
+  },
+  "generation_config": {
+   "speech_config": [
+    {
+     "voice": "Algenib"
+    }
+   ],
+   "temperature": 1
+  },
+  "store": false
+ },
+ "words": 452,
+ "lines": 41
+}

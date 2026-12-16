@@ -1,0 +1,38 @@
+{
+ "path": "v1beta/interactions",
+ "body": {
+  "model": "gemini-3.8-flash-tts",
+  "input": [
+   {
+    "type": "user_input",
+    "content": [
+     {
+      "type": "text",
+      "text": "Ủa, bác tìm thấy em ấy ngoài biển thiệt hả bác? Con chưa thấy ai giống vậy bao giờ.\nAnh chụp cho em với Bíp một tấm nha? Bác Tín có thể gửi cho người ở bến để hỏi xem có ai nhận ra hai đứa không.\nĐây là tấm ảnh đầu tiên của hai vị khách mới ở Cửa Vọng.\nĐược chứ. Khi nào có nhiều ảnh, anh làm cho em một cuốn.\nHay mình chụp thêm một tấm chung làm kỷ niệm đi?\nKhoan, bên cạnh còn chữ nữa kìa.\nTất nhiên rồi, anh đã hứa với em mà.",
+      "annotations": [
+       {
+        "type": "speech_metadata",
+        "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: a lively young man of twenty four. Fast, warm, slightly restless, friendly teasing; when hurt he becomes quiet and tense."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "response_format": {
+   "type": "audio",
+   "mime_type": "audio/wav"
+  },
+  "generation_config": {
+   "speech_config": [
+    {
+     "voice": "Fenrir"
+    }
+   ],
+   "temperature": 1
+  },
+  "store": false
+ },
+ "words": 101,
+ "lines": 7
+}
