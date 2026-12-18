@@ -640,7 +640,7 @@
     "day": "2026-12-18",
     "model": "gemini-3.8-flash-tts",
     "video": "cast_mam",
-    "requests": 1,
+    "requests": 2,
     "success": 1,
     "failure": 0,
     "http429": 0,
