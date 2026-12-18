@@ -1,0 +1,17 @@
+{
+ "key": "8feb2eb08b9c1fa54bec09ce5ac48c9737ad8de61667303ee56cd95ef8059f87",
+ "who": "dau",
+ "voice": "Fenrir",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: a lively young man of twenty four. Fast, warm, slightly restless, friendly teasing; when hurt he becomes quiet and tense.",
+ "lines": [
+  "Miếng vá tròn... giống hệt hình vẽ trên trang giấy.",
+  "Chị Lam! Em thấy một con thuyền mắc cạn dưới mũi đá.",
+  "Bác ơi, có chữ K!",
+  "Khoan, để anh chụp trước.",
+  "Chị Lam, cái nắp này... ai làm rơi ở đó vậy?",
+  "Chị Lam, cái này giống máy nghe dưới nước đúng không?"
+ ],
+ "duration": 16.84,
+ "wav_sha256": "6d3defbdc6a414e4eb05bc0c5fad9274b331037b6ea0ecfba75164ec5fe6cb09"
+}
