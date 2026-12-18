@@ -20,6 +20,24 @@ INK = rgb("#0B1020")
 PEOPLE = [["lam", "surprise", "surprise", 925, 1250, 1.65, 1], ["tin", "worry", "surprise", 715, 1290, 1.75, 1]]
 
 
+
+def ink_rows(text, size, width):
+    """Hàng trên/dưới có nét chữ thật trong mask (Unbounded có lề trên dưới rộng)."""
+    m = mask(text, size, 'black', width)[0]
+    a = np.frombuffer(m.get_data(), np.uint8).reshape(m.get_height(), m.get_stride())
+    r = np.where(a.max(1) > 40)[0]
+    return int(r[0]), int(r[-1])
+
+def title_rows(lines, x=60, top=60, width=745, gap=.30):
+    """Xếp các dòng tiêu đề theo chiều cao chữ thật: khoảng hở = gap × chiều cao dòng trên."""
+    rows, y = [], top
+    for i, t in enumerate(lines):
+        size = (180, 200)[min(i, 1)]
+        a, b = ink_rows(t, size, width)
+        rows.append(dict(text=t, x=x, y=y - a, width=width, size=size, tone=('ivory', 'amber')[min(i, 1)]))
+        y += int((b - a) * (1 + gap))
+    return rows
+
 def make(spec, path):
     src=cv2.imread(str(ROOT / 'longform/releases/incursion48/thumb.jpg')).astype(np.float32)
     # --- bầu trời: dựng lại, bỏ hai Trái Đất và chữ cũ
@@ -114,7 +132,7 @@ def make(spec, path):
         C.paint_lit(c, lambda: I.person(c, who, po, fa, x, y, u, f), .45)
     C.paint_lit(c, lambda: I.actor(c, 'bip', 'bip_look_up', 1130, 1066, 205), .30)
     C.paint_lit(c, lambda: I.actor(c, 'cucla', spec.get('pose', 'three'), spec.get('cx', 365), spec.get('cy', 1230), spec.get('ch', 820), shadow=False), .42)  # nét V2.2
-    C.paint_titles(c, [dict(text=t, x=60, y=44 + 160 * i, width=745, size=(180, 200)[i], tone=('ivory', 'amber')[i]) for i, t in enumerate(spec['title'])])
+    C.paint_titles(c, title_rows(spec['title']))
     b = L['brand']; wordmark.draw(c, b['x'], b['y'], b['width'], fixed_black=True)
     cv2.imwrite(str(path), np.frombuffer(im.get_data(), np.uint8).reshape(H, W, 4)[..., :3], [cv2.IMWRITE_JPEG_QUALITY, 93])
 
