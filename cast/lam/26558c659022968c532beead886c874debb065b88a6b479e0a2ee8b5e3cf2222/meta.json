@@ -1,0 +1,24 @@
+{
+ "key": "26558c659022968c532beead886c874debb065b88a6b479e0a2ee8b5e3cf2222",
+ "who": "lam",
+ "voice": "Erinome",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: a woman in her late twenties, a sound technician. Clear, calm, precise, quietly caring; serious but never cold.",
+ "lines": [
+  "Em đứng yên trên đó. Đừng có xuống.",
+  "Giống thì chưa chắc đã là cùng một chiếc đâu em.",
+  "Giấy cũ từ giờ khóa trong tủ. Ra ngoài chỉ mang ảnh thôi.",
+  "Dấu, chụp lại mọi thứ trước khi mình đụng vào.",
+  "Có thể bão đêm qua đẩy nó lên. Chị chưa biết chắc.",
+  "Hộp còn kín. Đừng mở ở đây, mang về trạm.",
+  "Trang năm. Cục Lạ, em đứng sau vạch này nha.",
+  "Khoan, đừng chạm!",
+  "Hai lần, đều quên đúng chuyện vừa xảy ra trước khi chạm. Lần nào cũng là chuyện vui.",
+  "Nắp giống nhau thì chưa nói được gì. Cứ lưu ảnh lại đã.",
+  "Một trang giấy. Chị khóa trong tủ rồi.",
+  "Giống. Mai chị mang đầu thu của chị ra bờ, thả xuống thử.",
+  "Lại là nó. Bốn mươi bảy."
+ ],
+ "duration": 50.06,
+ "wav_sha256": "b98d81288d93ec9e84c0a1a529873f57123b556b240b7f2b7c86e3ba7ddc2628"
+}
