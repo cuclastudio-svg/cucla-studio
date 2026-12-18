@@ -1,0 +1,22 @@
+{
+ "key": "fb1d6c435b5c47ecc2c5b283af4c000aac43d99e970a757dfb4fe50e03b0071d",
+ "who": "tin",
+ "voice": "Algenib",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: a lighthouse keeper in his mid forties. Deep, slightly husky, slow and economical with words, gruff outside and warm inside, dry humor.",
+ "lines": [
+  "Thuyền anh Khiêm có một miếng vá tròn. Bác nhớ, vì chính bác đưa miếng gỗ cho anh ấy.",
+  "Trong lúc chờ, đi hỏi bà Mầm trước. Bác không muốn đoán bừa.",
+  "Dạ. Chiều nay nước rút, con dẫn tụi nhỏ ra.",
+  "Đứng hết trên tảng đá này. Không ai bước xuống cát.",
+  "Đúng rồi. Thuyền anh Khiêm.",
+  "Về thôi. Đi đúng lối cũ.",
+  "Bác nhờ Dấu in thêm một tấm. Tấm trong sổ để ở nhà. Tấm này con mang theo người.",
+  "Anh cất rồi. Em hát lại đoạn cuối cho anh nghe đi.",
+  "Bác vừa đưa con, hồi chiều. Ở bàn ăn.",
+  "Ừ. Lúc đó con còn nói, con cũng có ảnh nhà mình rồi.",
+  "Không nhớ cũng không sao. Ảnh vẫn là của con."
+ ],
+ "duration": 52.61,
+ "wav_sha256": "b93fe6d0ae8630599600b7add370cb5e325ec820abb20f250f422ed6cff7e12c"
+}
