@@ -210,3 +210,4 @@
 {"at": 1797584057.7031884, "day": "2026-12-18", "model": "gemini-3.8-flash-tts", "video": "cast_nhip", "key": "2d8ca68e9f78ddc9a3a9d3e75050b84a59ff481f1af4107a84787ec583d7a7bc", "event": "hit"}
 {"at": 1797584057.7054038, "day": "2026-12-18", "model": "gemini-3.8-flash-tts", "video": "cast_vien", "key": "ffc1fe3eba2125e39a95142b30dae74b37704faca1fc6a2cee484f5e45c22432", "event": "hit"}
 {"at": 1797605157.102666, "day": "2026-12-18", "model": "gemini-3.8-flash-tts", "video": "cast_dan", "key": "3f159a1ac6f179f901b6cccfb88031b22f2263828ceff0705a4f06eca6fa7a08", "event": "requests", "units": 3705}
+{"at": 1797605188.3276975, "day": "2026-12-18", "model": "gemini-3.8-flash-tts", "video": "cast_dan", "key": "3f159a1ac6f179f901b6cccfb88031b22f2263828ceff0705a4f06eca6fa7a08", "event": "success"}
