@@ -1,0 +1,32 @@
+{
+ "key": "56f30729ec65093f32597172670011b797b7030bf2510191ae58de9fdde86141",
+ "who": "cucla",
+ "voice": "Elio",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak in natural Southern Vietnamese with a youthful, curious, playful and friendly personality. Use lively intonation, natural pauses, dynamic pacing and subtle humor. Avoid formal narration, robotic delivery and exaggerated emotions. Maintain a consistent vocal identity. Tên riêng Cục Lạ đọc rõ hai tiếng liền mạch. Cục như trong cục đá. Lạ như trong kỳ lạ, dấu nặng, kết thúc ở nguyên âm a, không thêm âm c, k hay ng. Chỉ đọc lời kể. Voice identity lock: speak as one consistent young adult male Southern Vietnamese narrator, with the same conversational register, timbre, resonance, accent and pronunciation throughout. Keep the familiar relaxed, warm and lightly mischievous delivery; do not switch persona, age, regional accent, vocal register or character voices. Use natural timing and restrained emphasis from punctuation only. Do not imitate exaggerated cartoon voices, shout, or force a higher or lower pitch. Read only the supplied narration.",
+ "lines": [
+  "Hai vòng giống y nhau luôn!",
+  "Vậy mình ra xem đi bác!",
+  "Bà ơi, bà xem giúp con cái này.",
+  "Con chỉ muốn biết nó có liên quan gì tới con không.",
+  "Ba mươi năm... sao giờ nó mới hiện ra vậy bác?",
+  "Có cái hộp dưới ghế kìa!",
+  "Có khi nào trong đó còn trang giấy khác không chị?",
+  "Con cũng có ảnh nhà mình rồi nè.",
+  "Em nhớ rồi. Không chạm.",
+  "Mấy nốt này giống...",
+  "Cô Hạnh?",
+  "Con nghe được giọng cô Hạnh! Cô hát ba nốt rồi dừng. Mà... tấm ảnh này ở đâu ra vậy bác?",
+  "Con... không nhớ.",
+  "Bác viết cho con hả?",
+  "Con tin bác. Nhưng nghe kể lại khác lắm. Nó không ấm như lúc mình nhớ thật.",
+  "Bà ơi! Con nghe một cô hát bài này, ở trên thuyền.",
+  "Vậy đúng là cô Hạnh rồi!",
+  "Mà sao con lại biết bài đó hả bà?",
+  "Nắp có chữ V. Giống nắp ống kính của anh Viễn!",
+  "Trang năm đó anh!",
+  "Nếu tiếng hát ở dưới biển... thì có phải còn ai đó đang ở dưới đó không?"
+ ],
+ "duration": 57.38,
+ "wav_sha256": "321afbb07d6773699a7ec787372525e4e3c9dbc9565edda2b0ce17489ebf9b01"
+}
