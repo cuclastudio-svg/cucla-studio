@@ -1,0 +1,20 @@
+{
+ "key": "4553e0a2baa5d6add9a1cf9c5540a95cc5c4b72e9a7d901e883396226559b561",
+ "who": "mam",
+ "voice": "Gacrux",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: an elderly woman fish seller. Aged, slow, warm, slightly trembling voice of a Southern grandmother, with sadness behind her kindness.",
+ "lines": [
+  "Thuyền của thằng Khiêm. Mạn bên kia có khắc chữ K. Ra đó thì nhìn coi.",
+  "Nó đi trên chiếc thuyền đó đêm ấy, rồi không thấy về.",
+  "Gỗ ngâm nước ba mươi năm, mục hết rồi. Đừng có leo lên. Đừng chui vào khoang.",
+  "Còn nữa. Ở ngoài đó, nếu nghe tiếng người quen gọi... thì cũng đừng đi theo tiếng ấy.",
+  "Đó là bài con Hạnh hay hát. Ở cái bến này, chỉ có nó hát bài đó cho con nít nghe.",
+  "Nó hát ru. Hát tới đó là dừng, chừa đoạn cuối. Nó nói đoạn cuối để dành cho người đi biển về.",
+  "Bà không biết, con à.",
+  "Còn cái tên Cục Lạ... bà cứ thấy quen quen. Mà nghĩ hoài không ra.",
+  "Hạnh à..."
+ ],
+ "duration": 58.03,
+ "wav_sha256": "e208171e4d3451fd27c358bef43b2e99c946fdeea6ee3737d47f6d1be710846c"
+}
