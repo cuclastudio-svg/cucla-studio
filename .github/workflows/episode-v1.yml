@@ -1,0 +1,97 @@
+name: CUCLA V1 episode
+on:
+  push:
+    paths:
+      - '.github/workflows/episode-v1.yml'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: Preview is offline. Release requires approved font and Elio quota.
+        type: choice
+        options: [preview, release]
+        default: preview
+      enable_fallback:
+        description: Only enable after verifying free entitlement and Elio support.
+        type: boolean
+        default: false
+permissions:
+  contents: read
+concurrency:
+  group: cucla-v1-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  voice:
+    if: github.event_name == 'workflow_dispatch' && inputs.mode == 'release'
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - name: Require approved font before spending quota
+        run: test -f assets/fonts/cucla-display-v2.ttf
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt numpy
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            output/v1/narration.wav
+            output/v1/narration.sha256
+          key: cucla-v1-narration-${{ hashFiles('config/voice.json','examples/two_moons_v1.json','engine/voice.py') }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: cucla-v1-narration-${{ hashFiles('config/voice.json','examples/two_moons_v1.json','engine/voice.py') }}-
+      - name: Generate one full narration request, unless cache verified
+        run: python engine/episode_v1.py --stage voice --mode release
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CUCLA_ENABLE_FALLBACK: ${{ inputs.enable_fallback && '1' || '0' }}
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: |
+            output/v1/narration.wav
+            output/v1/narration.sha256
+          key: cucla-v1-narration-${{ hashFiles('config/voice.json','examples/two_moons_v1.json','engine/voice.py') }}-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/upload-artifact@v4
+        if: success()
+        with:
+          name: cucla-v1-verified-narration
+          path: |
+            output/v1/narration.wav
+            output/v1/narration.sha256
+          if-no-files-found: error
+  render:
+    needs: voice
+    if: always() && (needs.voice.result == 'success' || (needs.voice.result == 'skipped' && (github.event_name == 'push' || inputs.mode == 'preview')))
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt numpy
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - run: python -m compileall -q engine
+      - uses: actions/download-artifact@v4
+        if: needs.voice.result == 'success'
+        with:
+          name: cucla-v1-verified-narration
+          path: output/v1
+      - name: Align and render both ratios (no API secret)
+        run: |
+          if [ "${{ needs.voice.result }}" = "success" ]; then
+            pip install faster-whisper
+            python engine/episode_v1.py --stage render --mode release --font assets/fonts/cucla-display-v2.ttf
+          else
+            FONT=assets/fonts/cucla-display-v2.ttf
+            if [ ! -f "$FONT" ]; then FONT=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf; fi
+            python engine/episode_v1.py --stage render --mode preview --font "$FONT"
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cucla-v1-${{ needs.voice.result == 'success' && 'RELEASE-CANDIDATE' || 'OFFLINE-PREVIEW' }}
+          path: |
+            output/v1/*.mp4
+            output/v1/qc.json
+            output/v1/timeline.json
+          if-no-files-found: error

@@ -1,0 +1,104 @@
+name: Incursion · Dựng thử và gửi riêng
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/incursion-preview.yml']
+permissions:
+  contents: read
+concurrency:
+  group: incursion-private-preview
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      CUCLA_FONTS: ${{ github.workspace }}/renderer/fonts/STAGWARH_Fonts
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: cucla-v41-thoi-loi-20261213
+          path: renderer
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: cucla-v41-motion-20261213
+          path: story-source
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: voice-bank
+          path: voice-bank
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Check shot contact logic
+        run: python engine/motion_lint.py story-source/studio/v8/preproduction/incursion.json
+      - name: Install existing V41 graphics dependencies and approved fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg libcairo2
+          python -m pip install numpy==2.3.5 scipy==1.17.0 Pillow==12.2.0 fonttools==4.61.1 cairocffi==1.7.1
+          cd renderer
+          python studio/v8/tools/setup_fonts.py studio/v8/assets/type38.zip
+      - name: Render and decode private preview from stored Elio
+        run: python production/incursion_preview.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Incursion-private-preview
+          path: incursion-output/
+          if-no-files-found: error
+          retention-days: 14
+      - name: Deliver draft to verified private Telegram chat (never publish)
+        if: github.run_attempt == 1 && github.event_name == 'push'
+        env:
+          BOT: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          OWNER: ${{ secrets.TELEGRAM_OWNER_USER_ID }}
+        run: |
+          python - <<'PY'
+          import os, json, re, urllib.request, uuid
+          from pathlib import Path
+          bot, owner=os.environ['BOT'],os.environ['OWNER']
+          if not re.fullmatch(r'\d+:[A-Za-z0-9_-]{24,}',bot) or not re.fullmatch(r'[1-9]\d*',owner):
+              raise SystemExit('HOLD: missing private Telegram configuration; MP4 remains in artifact')
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args): return None
+          opener=urllib.request.build_opener(NoRedirect)
+          base='https://api.telegram.org/bot'+bot+'/'
+          try:
+              req=urllib.request.Request(base+'getChat',data=json.dumps({'chat_id':owner}).encode(),headers={'Content-Type':'application/json'})
+              with opener.open(req,timeout=35) as resp: chat=json.load(resp)
+              assert chat['ok'] and chat['result']['type']=='private' and str(chat['result']['id'])==owner
+              path=Path('incursion-output/Incursion-preview.mp4')
+              assert path.stat().st_size<=45_000_000
+              boundary='cucla'+uuid.uuid4().hex
+              parts=[]
+              def field(name,value):
+                  parts.append(('--'+boundary+'\r\nContent-Disposition: form-data; name="'+name+'"\r\n\r\n'+value+'\r\n').encode())
+              field('chat_id',owner)
+              field('caption','Cục Lạ · Incursion | Bản dựng thử riêng, có giọng Elio. Phụ đề đang căn sơ bộ; chưa QC nghệ thuật, chưa đăng công khai.')
+              field('supports_streaming','true')
+              parts.append(('--'+boundary+'\r\nContent-Disposition: form-data; name="video"; filename="Incursion-preview.mp4"\r\nContent-Type: video/mp4\r\n\r\n').encode()+path.read_bytes()+b'\r\n')
+              parts.append(('--'+boundary+'--\r\n').encode())
+              req=urllib.request.Request(base+'sendVideo',data=b''.join(parts),headers={'Content-Type':'multipart/form-data; boundary='+boundary})
+              with opener.open(req,timeout=180) as resp: result=json.load(resp)
+              assert result['ok'] and result['result']['chat']['type']=='private' and str(result['result']['chat']['id'])==owner
+              receipt={'message_id':result['result']['message_id'],'private':True,'status':'editorial preview'}
+              Path('incursion-output/telegram-receipt.json').write_text(json.dumps(receipt))
+              print('PRIVATE PREVIEW SENT',receipt['message_id'])
+          except Exception as e:
+              raise SystemExit('HOLD private delivery: '+type(e).__name__+'; do not retry without checking Telegram') from None
+          PY
+      - uses: actions/upload-artifact@v4
+        if: success() && hashFiles('incursion-output/telegram-receipt.json') != ''
+        with:
+          name: Incursion-private-receipt
+          path: incursion-output/telegram-receipt.json
+          retention-days: 30

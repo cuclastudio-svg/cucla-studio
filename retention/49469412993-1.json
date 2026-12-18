@@ -1,0 +1,30 @@
+{
+  "schema": 1,
+  "episodes": [
+    {
+      "episode": "incursion",
+      "version": 46,
+      "master_sha256": "46bb66e99324a09db27fa8d41c6657a3ac65f7374e9b9cf409525ca537d409d7",
+      "observed_at": "2026-12-15T05:14:53.085000+00:00",
+      "source": "49469412993-1.json",
+      "status": "awaiting_retention"
+    },
+    {
+      "episode": "khong_biet_dau",
+      "version": 2,
+      "master_sha256": "928617079709d7fde58a3651e7ec3f7b78a234d285a92f09e86a2c3d33f1e428",
+      "observed_at": "2026-12-15T05:14:53.085000+00:00",
+      "source": "49469412993-1.json",
+      "status": "awaiting_retention"
+    },
+    {
+      "episode": "thoi_loi",
+      "version": 42,
+      "master_sha256": "956d08eea39990f8495585f013c7ddd6b0bc3207a5bf5af31746745dfb6668bc",
+      "observed_at": "2026-12-15T05:14:53.085000+00:00",
+      "source": "49469412993-1.json",
+      "status": "missing_verified_timeline"
+    }
+  ],
+  "policy": "Exact master identity and final frame boundaries only; no automatic creative rules or ranking from scene retention."
+}

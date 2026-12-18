@@ -1,0 +1,4646 @@
+{
+  "schema": 1,
+  "episode": "horizon3_black_hole",
+  "version": 1,
+  "title": "Nếu Cục Lạ chỉ mất 6 giờ gần hố đen thì sao?",
+  "run_id": "49110813545",
+  "attempt": "1",
+  "commit": "58a5d37db6270e61515423a833b4be8aaff1e3e0",
+  "job_outcome": "failure",
+  "story_path": "episodes/horizon3_black_hole/story.json",
+  "set": "incursion_sets",
+  "series_id": "space",
+  "beats": 54,
+  "poses": {
+    "turn_back": 5,
+    "shiver": 10,
+    "map": 9,
+    "camera": 9,
+    "look_back": 5,
+    "facepalm": 4,
+    "turn_front": 4,
+    "tape": 4,
+    "magnify": 4
+  },
+  "declared_scene_usage": {
+    "space_stars": 27,
+    "globe": 18,
+    "news": 18,
+    "planet_collision": 36,
+    "meeting": 9
+  },
+  "rendered_background_frames": {},
+  "thumbnail": {
+    "template": "bright_v1",
+    "mascot_rig_height": 650,
+    "mascot_pose": "turn_front",
+    "mascot_anchor": [
+      340,
+      1590
+    ],
+    "mascot_bounds": [
+      68.0,
+      941.0,
+      549.0,
+      1624.0
+    ],
+    "logo": {
+      "x": 584,
+      "y": 355,
+      "width": 310,
+      "dark": true
+    },
+    "color": {
+      "mean_luma": 0.5217761993408203,
+      "median_luma": 0.6648564338684082,
+      "mean_saturation": 0.4479028582572937
+    },
+    "background_id": null
+  },
+  "sound_usage": {
+    "edition": 34,
+    "rendered_accents": {
+      "air": 41,
+      "impact": 13
+    },
+    "comic_cues": [],
+    "speech_duck_samples": 0
+  },
+  "rendered_pose_usage": {
+    "turn_back": 5,
+    "shiver": 10,
+    "map": 9,
+    "camera": 9,
+    "look_back": 5,
+    "facepalm": 4,
+    "turn_front": 4,
+    "tape": 4,
+    "magnify": 4
+  },
+  "camera_usage": [
+    {
+      "beat_id": "b01",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 133
+    },
+    {
+      "beat_id": "b02",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 271
+    },
+    {
+      "beat_id": "b03",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 212
+    },
+    {
+      "beat_id": "b04",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 204
+    },
+    {
+      "beat_id": "b05",
+      "intent": "push",
+      "zoom_min": 1.0,
+      "zoom_max": 1.045,
+      "frames": 204
+    },
+    {
+      "beat_id": "b06",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 195
+    },
+    {
+      "beat_id": "b07",
+      "intent": "push",
+      "zoom_min": 1.0,
+      "zoom_max": 1.045,
+      "frames": 209
+    },
+    {
+      "beat_id": "b08",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 210
+    },
+    {
+      "beat_id": "b09",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 182
+    },
+    {
+      "beat_id": "b10",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 174
+    },
+    {
+      "beat_id": "b11",
+      "intent": "pull",
+      "zoom_min": 1.0,
+      "zoom_max": 1.045,
+      "frames": 195
+    },
+    {
+      "beat_id": "b12",
+      "intent": "push",
+      "zoom_min": 1.0,
+      "zoom_max": 1.045,
+      "frames": 183
+    },
+    {
+      "beat_id": "b13",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 175
+    },
+    {
+      "beat_id": "b14",
+      "intent": "push",
+      "zoom_min": 1.0,
+      "zoom_max": 1.045,
+      "frames": 213
+    },
+    {
+      "beat_id": "b15",
+      "intent": "pull",
+      "zoom_min": 1.0,
+      "zoom_max": 1.045,
+      "frames": 214
+    },
+    {
+      "beat_id": "b16",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 168
+    },
+    {
+      "beat_id": "b17",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 209
+    },
+    {
+      "beat_id": "b18",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 205
+    },
+    {
+      "beat_id": "b19",
+      "intent": "pull",
+      "zoom_min": 1.0,
+      "zoom_max": 1.045,
+      "frames": 240
+    },
+    {
+      "beat_id": "b20",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 168
+    },
+    {
+      "beat_id": "b21",
+      "intent": "push",
+      "zoom_min": 1.0,
+      "zoom_max": 1.045,
+      "frames": 191
+    },
+    {
+      "beat_id": "b22",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 184
+    },
+    {
+      "beat_id": "b23",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 189
+    },
+    {
+      "beat_id": "b24",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 173
+    },
+    {
+      "beat_id": "b25",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 215
+    },
+    {
+      "beat_id": "b26",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 178
+    },
+    {
+      "beat_id": "b27",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 194
+    },
+    {
+      "beat_id": "b28",
+      "intent": "push",
+      "zoom_min": 1.0,
+      "zoom_max": 1.045,
+      "frames": 169
+    },
+    {
+      "beat_id": "b29",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 222
+    },
+    {
+      "beat_id": "b30",
+      "intent": "pull",
+      "zoom_min": 1.00001,
+      "zoom_max": 1.045,
+      "frames": 161
+    },
+    {
+      "beat_id": "b31",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 214
+    },
+    {
+      "beat_id": "b32",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 220
+    },
+    {
+      "beat_id": "b33",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 199
+    },
+    {
+      "beat_id": "b34",
+      "intent": "pull",
+      "zoom_min": 1.0,
+      "zoom_max": 1.045,
+      "frames": 195
+    },
+    {
+      "beat_id": "b35",
+      "intent": "push",
+      "zoom_min": 1.0,
+      "zoom_max": 1.045,
+      "frames": 206
+    },
+    {
+      "beat_id": "b36",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 181
+    },
+    {
+      "beat_id": "b37",
+      "intent": "push",
+      "zoom_min": 1.0,
+      "zoom_max": 1.045,
+      "frames": 180
+    },
+    {
+      "beat_id": "b38",
+      "intent": "pull",
+      "zoom_min": 1.0,
+      "zoom_max": 1.045,
+      "frames": 194
+    },
+    {
+      "beat_id": "b39",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 183
+    },
+    {
+      "beat_id": "b40",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 134
+    },
+    {
+      "beat_id": "b41",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 189
+    },
+    {
+      "beat_id": "b42",
+      "intent": "push",
+      "zoom_min": 1.0,
+      "zoom_max": 1.04499,
+      "frames": 152
+    },
+    {
+      "beat_id": "b43",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 191
+    },
+    {
+      "beat_id": "b44",
+      "intent": "push",
+      "zoom_min": 1.0,
+      "zoom_max": 1.045,
+      "frames": 174
+    },
+    {
+      "beat_id": "b45",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 222
+    },
+    {
+      "beat_id": "b46",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 190
+    },
+    {
+      "beat_id": "b47",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 205
+    },
+    {
+      "beat_id": "b48",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 181
+    },
+    {
+      "beat_id": "b49",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 193
+    },
+    {
+      "beat_id": "b50",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 177
+    },
+    {
+      "beat_id": "b51",
+      "intent": "push",
+      "zoom_min": 1.0,
+      "zoom_max": 1.045,
+      "frames": 221
+    },
+    {
+      "beat_id": "b52",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 222
+    },
+    {
+      "beat_id": "b53",
+      "intent": "pull",
+      "zoom_min": 1.0,
+      "zoom_max": 1.045,
+      "frames": 176
+    },
+    {
+      "beat_id": "b54",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 199
+    }
+  ],
+  "declared_continuity": [
+    {
+      "world": "horizon3",
+      "location": "planet_collision",
+      "transition": "open",
+      "why": "Mở bằng trạm và hố đen để đặt câu hỏi What If"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "time_jump",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "orbital_corridor",
+      "transition": "time_jump",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "orbital_corridor",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "orbital_corridor",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "orbital_corridor",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "orbital_corridor",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "orbital_corridor",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "time_jump",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "time_jump",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    }
+  ],
+  "learning_applied": [
+    "L019",
+    "L020",
+    "L002"
+  ],
+  "planned_seconds": 395.2,
+  "measured_seconds": 347.91,
+  "alignment_suspicious": [],
+  "completed_stage_stamps": [
+    "align",
+    "picture",
+    "sound",
+    "mix",
+    "mux",
+    "qc",
+    "export"
+  ],
+  "voice_sha256": "91010f28b83aac8e4456c184062acc46fcb225419dab4c42c4e10149504e9dd6",
+  "technical_qc": {
+    "status": null,
+    "errors": [],
+    "checks": {
+      "decoded_audio_timing": true,
+      "lead_coverage": true,
+      "resolution": true,
+      "streams": true,
+      "frame_count": true,
+      "fps": true,
+      "duration": true,
+      "sync": true,
+      "faststart": true,
+      "no_black": true,
+      "no_freeze": true,
+      "loudness": true,
+      "true_peak": true
+    },
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": "30/1",
+    "decoded_frames": 10438,
+    "video_seconds": 347.933333
+  },
+  "master_sha256": "2c114da7c3e3df04859fb7ec070b52b8fbe8bf7a6b2a8004f7bdc593c64af6ba",
+  "master_bytes": 64521948,
+  "review_receipt": null,
+  "creative_review": {
+    "schema": 1,
+    "status": "review_required",
+    "video_sha256": "2c114da7c3e3df04859fb7ec070b52b8fbe8bf7a6b2a8004f7bdc593c64af6ba",
+    "method": "One decoded final-MP4 midpoint per beat; actor bounds measured before encoding on same frame. Heuristic review flags, not ratings.",
+    "samples": [
+      {
+        "beat_id": "b01",
+        "frame": 66,
+        "seconds": 4.43,
+        "actor_center_x": 0.255,
+        "actor_height_fraction": 0.275,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.199,
+        "previous_sample_delta": null,
+        "pose": "turn_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 133
+        }
+      },
+      {
+        "beat_id": "b02",
+        "frame": 268,
+        "seconds": 9.03,
+        "actor_center_x": 0.27,
+        "actor_height_fraction": 0.268,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.189,
+        "previous_sample_delta": 0.0626,
+        "pose": "shiver",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 271
+        }
+      },
+      {
+        "beat_id": "b03",
+        "frame": 509,
+        "seconds": 7.07,
+        "actor_center_x": 0.369,
+        "actor_height_fraction": 0.272,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.21,
+        "previous_sample_delta": 0.0647,
+        "pose": "map",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 212
+        }
+      },
+      {
+        "beat_id": "b04",
+        "frame": 717,
+        "seconds": 6.8,
+        "actor_center_x": 0.27,
+        "actor_height_fraction": 0.268,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.189,
+        "previous_sample_delta": 0.0665,
+        "pose": "shiver",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 204
+        }
+      },
+      {
+        "beat_id": "b05",
+        "frame": 921,
+        "seconds": 6.8,
+        "actor_center_x": 0.233,
+        "actor_height_fraction": 0.277,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.191,
+        "previous_sample_delta": 0.0436,
+        "pose": "camera",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.045,
+          "frames": 204
+        }
+      },
+      {
+        "beat_id": "b06",
+        "frame": 1121,
+        "seconds": 6.5,
+        "actor_center_x": 0.255,
+        "actor_height_fraction": 0.274,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.185,
+        "previous_sample_delta": 0.0366,
+        "pose": "look_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 195
+        }
+      },
+      {
+        "beat_id": "b07",
+        "frame": 1323,
+        "seconds": 6.97,
+        "actor_center_x": 0.233,
+        "actor_height_fraction": 0.265,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.216,
+        "previous_sample_delta": 0.0697,
+        "pose": "facepalm",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.045,
+          "frames": 209
+        }
+      },
+      {
+        "beat_id": "b08",
+        "frame": 1532,
+        "seconds": 7.0,
+        "actor_center_x": 0.255,
+        "actor_height_fraction": 0.275,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.185,
+        "previous_sample_delta": 0.0661,
+        "pose": "turn_front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 210
+        }
+      },
+      {
+        "beat_id": "b09",
+        "frame": 1728,
+        "seconds": 6.07,
+        "actor_center_x": 0.239,
+        "actor_height_fraction": 0.269,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.187,
+        "previous_sample_delta": 0.0373,
+        "pose": "camera",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 182
+        }
+      },
+      {
+        "beat_id": "b10",
+        "frame": 1906,
+        "seconds": 5.8,
+        "actor_center_x": 0.255,
+        "actor_height_fraction": 0.275,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.186,
+        "previous_sample_delta": 0.0439,
+        "pose": "turn_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 174
+        }
+      },
+      {
+        "beat_id": "b11",
+        "frame": 2091,
+        "seconds": 6.5,
+        "actor_center_x": 0.275,
+        "actor_height_fraction": 0.276,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.217,
+        "previous_sample_delta": 0.0734,
+        "pose": "shiver",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.0,
+          "zoom_max": 1.045,
+          "frames": 195
+        }
+      },
+      {
+        "beat_id": "b12",
+        "frame": 2280,
+        "seconds": 6.1,
+        "actor_center_x": 0.361,
+        "actor_height_fraction": 0.278,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.211,
+        "previous_sample_delta": 0.0921,
+        "pose": "map",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.045,
+          "frames": 183
+        }
+      },
+      {
+        "beat_id": "b13",
+        "frame": 2459,
+        "seconds": 5.83,
+        "actor_center_x": 0.471,
+        "actor_height_fraction": 0.257,
+        "side": "center",
+        "scale": "medium",
+        "mean_luma": 0.19,
+        "previous_sample_delta": 0.0813,
+        "pose": "tape",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 175
+        }
+      },
+      {
+        "beat_id": "b14",
+        "frame": 2653,
+        "seconds": 7.1,
+        "actor_center_x": 0.412,
+        "actor_height_fraction": 0.262,
+        "side": "center",
+        "scale": "medium",
+        "mean_luma": 0.208,
+        "previous_sample_delta": 0.0831,
+        "pose": "map",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.045,
+          "frames": 213
+        }
+      },
+      {
+        "beat_id": "b15",
+        "frame": 2866,
+        "seconds": 7.13,
+        "actor_center_x": 0.294,
+        "actor_height_fraction": 0.258,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.217,
+        "previous_sample_delta": 0.0853,
+        "pose": "magnify",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.0,
+          "zoom_max": 1.045,
+          "frames": 214
+        }
+      },
+      {
+        "beat_id": "b16",
+        "frame": 3057,
+        "seconds": 5.6,
+        "actor_center_x": 0.295,
+        "actor_height_fraction": 0.247,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.184,
+        "previous_sample_delta": 0.0638,
+        "pose": "facepalm",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 168
+        }
+      },
+      {
+        "beat_id": "b17",
+        "frame": 3246,
+        "seconds": 6.97,
+        "actor_center_x": 0.31,
+        "actor_height_fraction": 0.261,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.183,
+        "previous_sample_delta": 0.0329,
+        "pose": "turn_front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 209
+        }
+      },
+      {
+        "beat_id": "b18",
+        "frame": 3453,
+        "seconds": 6.83,
+        "actor_center_x": 0.295,
+        "actor_height_fraction": 0.258,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.187,
+        "previous_sample_delta": 0.0378,
+        "pose": "camera",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 205
+        }
+      },
+      {
+        "beat_id": "b19",
+        "frame": 3675,
+        "seconds": 8.0,
+        "actor_center_x": 0.289,
+        "actor_height_fraction": 0.289,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.606,
+        "previous_sample_delta": 0.398,
+        "pose": "shiver",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.0,
+          "zoom_max": 1.045,
+          "frames": 240
+        }
+      },
+      {
+        "beat_id": "b20",
+        "frame": 3879,
+        "seconds": 5.6,
+        "actor_center_x": 0.275,
+        "actor_height_fraction": 0.287,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.587,
+        "previous_sample_delta": 0.0615,
+        "pose": "camera",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 168
+        }
+      },
+      {
+        "beat_id": "b21",
+        "frame": 4059,
+        "seconds": 6.37,
+        "actor_center_x": 0.287,
+        "actor_height_fraction": 0.297,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.582,
+        "previous_sample_delta": 0.0464,
+        "pose": "look_back",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.045,
+          "frames": 191
+        }
+      },
+      {
+        "beat_id": "b22",
+        "frame": 4246,
+        "seconds": 6.13,
+        "actor_center_x": 0.466,
+        "actor_height_fraction": 0.257,
+        "side": "center",
+        "scale": "medium",
+        "mean_luma": 0.564,
+        "previous_sample_delta": 0.0959,
+        "pose": "tape",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 184
+        }
+      },
+      {
+        "beat_id": "b23",
+        "frame": 4433,
+        "seconds": 6.3,
+        "actor_center_x": 0.402,
+        "actor_height_fraction": 0.287,
+        "side": "center",
+        "scale": "medium",
+        "mean_luma": 0.618,
+        "previous_sample_delta": 0.1275,
+        "pose": "map",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 189
+        }
+      },
+      {
+        "beat_id": "b24",
+        "frame": 4614,
+        "seconds": 5.77,
+        "actor_center_x": 0.277,
+        "actor_height_fraction": 0.28,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.59,
+        "previous_sample_delta": 0.0865,
+        "pose": "magnify",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 173
+        }
+      },
+      {
+        "beat_id": "b25",
+        "frame": 4808,
+        "seconds": 7.17,
+        "actor_center_x": 0.255,
+        "actor_height_fraction": 0.275,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.184,
+        "previous_sample_delta": 0.3839,
+        "pose": "turn_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 215
+        }
+      },
+      {
+        "beat_id": "b26",
+        "frame": 5004,
+        "seconds": 5.93,
+        "actor_center_x": 0.27,
+        "actor_height_fraction": 0.265,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.187,
+        "previous_sample_delta": 0.0456,
+        "pose": "shiver",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 178
+        }
+      },
+      {
+        "beat_id": "b27",
+        "frame": 5190,
+        "seconds": 6.47,
+        "actor_center_x": 0.363,
+        "actor_height_fraction": 0.27,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.232,
+        "previous_sample_delta": 0.0918,
+        "pose": "map",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 194
+        }
+      },
+      {
+        "beat_id": "b28",
+        "frame": 5372,
+        "seconds": 5.63,
+        "actor_center_x": 0.275,
+        "actor_height_fraction": 0.274,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.187,
+        "previous_sample_delta": 0.0912,
+        "pose": "shiver",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.045,
+          "frames": 169
+        }
+      },
+      {
+        "beat_id": "b29",
+        "frame": 5567,
+        "seconds": 7.4,
+        "actor_center_x": 0.239,
+        "actor_height_fraction": 0.272,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.186,
+        "previous_sample_delta": 0.0418,
+        "pose": "camera",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 222
+        }
+      },
+      {
+        "beat_id": "b30",
+        "frame": 5759,
+        "seconds": 5.37,
+        "actor_center_x": 0.25,
+        "actor_height_fraction": 0.28,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.186,
+        "previous_sample_delta": 0.0437,
+        "pose": "look_back",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.00001,
+          "zoom_max": 1.045,
+          "frames": 161
+        }
+      },
+      {
+        "beat_id": "b31",
+        "frame": 5946,
+        "seconds": 7.13,
+        "actor_center_x": 0.239,
+        "actor_height_fraction": 0.26,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.47,
+        "previous_sample_delta": 0.3115,
+        "pose": "facepalm",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 214
+        }
+      },
+      {
+        "beat_id": "b32",
+        "frame": 6163,
+        "seconds": 7.33,
+        "actor_center_x": 0.255,
+        "actor_height_fraction": 0.275,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.453,
+        "previous_sample_delta": 0.0633,
+        "pose": "turn_front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 220
+        }
+      },
+      {
+        "beat_id": "b33",
+        "frame": 6373,
+        "seconds": 6.63,
+        "actor_center_x": 0.239,
+        "actor_height_fraction": 0.27,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.454,
+        "previous_sample_delta": 0.0378,
+        "pose": "camera",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 199
+        }
+      },
+      {
+        "beat_id": "b34",
+        "frame": 6570,
+        "seconds": 6.5,
+        "actor_center_x": 0.25,
+        "actor_height_fraction": 0.281,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.43,
+        "previous_sample_delta": 0.084,
+        "pose": "turn_back",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.0,
+          "zoom_max": 1.045,
+          "frames": 195
+        }
+      },
+      {
+        "beat_id": "b35",
+        "frame": 6770,
+        "seconds": 6.87,
+        "actor_center_x": 0.275,
+        "actor_height_fraction": 0.273,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.471,
+        "previous_sample_delta": 0.0936,
+        "pose": "shiver",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.045,
+          "frames": 206
+        }
+      },
+      {
+        "beat_id": "b36",
+        "frame": 6964,
+        "seconds": 6.03,
+        "actor_center_x": 0.366,
+        "actor_height_fraction": 0.27,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.46,
+        "previous_sample_delta": 0.0975,
+        "pose": "map",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 181
+        }
+      },
+      {
+        "beat_id": "b37",
+        "frame": 7144,
+        "seconds": 6.0,
+        "actor_center_x": 0.466,
+        "actor_height_fraction": 0.26,
+        "side": "center",
+        "scale": "medium",
+        "mean_luma": 0.216,
+        "previous_sample_delta": 0.2788,
+        "pose": "tape",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.045,
+          "frames": 180
+        }
+      },
+      {
+        "beat_id": "b38",
+        "frame": 7331,
+        "seconds": 6.47,
+        "actor_center_x": 0.365,
+        "actor_height_fraction": 0.278,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.234,
+        "previous_sample_delta": 0.0726,
+        "pose": "map",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.0,
+          "zoom_max": 1.045,
+          "frames": 194
+        }
+      },
+      {
+        "beat_id": "b39",
+        "frame": 7520,
+        "seconds": 6.1,
+        "actor_center_x": 0.241,
+        "actor_height_fraction": 0.265,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.216,
+        "previous_sample_delta": 0.0756,
+        "pose": "magnify",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 183
+        }
+      },
+      {
+        "beat_id": "b40",
+        "frame": 7678,
+        "seconds": 4.47,
+        "actor_center_x": 0.239,
+        "actor_height_fraction": 0.26,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.212,
+        "previous_sample_delta": 0.0265,
+        "pose": "facepalm",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 134
+        }
+      },
+      {
+        "beat_id": "b41",
+        "frame": 7840,
+        "seconds": 6.3,
+        "actor_center_x": 0.255,
+        "actor_height_fraction": 0.275,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.211,
+        "previous_sample_delta": 0.0382,
+        "pose": "turn_front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 189
+        }
+      },
+      {
+        "beat_id": "b42",
+        "frame": 8010,
+        "seconds": 5.07,
+        "actor_center_x": 0.233,
+        "actor_height_fraction": 0.277,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.213,
+        "previous_sample_delta": 0.0402,
+        "pose": "camera",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.04499,
+          "frames": 152
+        }
+      },
+      {
+        "beat_id": "b43",
+        "frame": 8182,
+        "seconds": 6.37,
+        "actor_center_x": 0.27,
+        "actor_height_fraction": 0.269,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.212,
+        "previous_sample_delta": 0.0409,
+        "pose": "shiver",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 191
+        }
+      },
+      {
+        "beat_id": "b44",
+        "frame": 8364,
+        "seconds": 5.8,
+        "actor_center_x": 0.233,
+        "actor_height_fraction": 0.276,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.212,
+        "previous_sample_delta": 0.0411,
+        "pose": "camera",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.045,
+          "frames": 174
+        }
+      },
+      {
+        "beat_id": "b45",
+        "frame": 8562,
+        "seconds": 7.4,
+        "actor_center_x": 0.255,
+        "actor_height_fraction": 0.274,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.209,
+        "previous_sample_delta": 0.0384,
+        "pose": "look_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 222
+        }
+      },
+      {
+        "beat_id": "b46",
+        "frame": 8768,
+        "seconds": 6.33,
+        "actor_center_x": 0.466,
+        "actor_height_fraction": 0.259,
+        "side": "center",
+        "scale": "medium",
+        "mean_luma": 0.212,
+        "previous_sample_delta": 0.0445,
+        "pose": "tape",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 190
+        }
+      },
+      {
+        "beat_id": "b47",
+        "frame": 8966,
+        "seconds": 6.83,
+        "actor_center_x": 0.369,
+        "actor_height_fraction": 0.271,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.232,
+        "previous_sample_delta": 0.0709,
+        "pose": "map",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 205
+        }
+      },
+      {
+        "beat_id": "b48",
+        "frame": 9159,
+        "seconds": 6.03,
+        "actor_center_x": 0.242,
+        "actor_height_fraction": 0.265,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.213,
+        "previous_sample_delta": 0.0646,
+        "pose": "magnify",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 181
+        }
+      },
+      {
+        "beat_id": "b49",
+        "frame": 9346,
+        "seconds": 6.43,
+        "actor_center_x": 0.255,
+        "actor_height_fraction": 0.275,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.209,
+        "previous_sample_delta": 0.0386,
+        "pose": "turn_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 193
+        }
+      },
+      {
+        "beat_id": "b50",
+        "frame": 9531,
+        "seconds": 5.9,
+        "actor_center_x": 0.27,
+        "actor_height_fraction": 0.266,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.211,
+        "previous_sample_delta": 0.0347,
+        "pose": "shiver",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 177
+        }
+      },
+      {
+        "beat_id": "b51",
+        "frame": 9730,
+        "seconds": 7.37,
+        "actor_center_x": 0.362,
+        "actor_height_fraction": 0.276,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.234,
+        "previous_sample_delta": 0.074,
+        "pose": "map",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.045,
+          "frames": 221
+        }
+      },
+      {
+        "beat_id": "b52",
+        "frame": 9951,
+        "seconds": 7.4,
+        "actor_center_x": 0.27,
+        "actor_height_fraction": 0.266,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.21,
+        "previous_sample_delta": 0.0747,
+        "pose": "shiver",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 222
+        }
+      },
+      {
+        "beat_id": "b53",
+        "frame": 10150,
+        "seconds": 5.87,
+        "actor_center_x": 0.234,
+        "actor_height_fraction": 0.277,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.212,
+        "previous_sample_delta": 0.0414,
+        "pose": "camera",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.0,
+          "zoom_max": 1.045,
+          "frames": 176
+        }
+      },
+      {
+        "beat_id": "b54",
+        "frame": 10338,
+        "seconds": 6.63,
+        "actor_center_x": 0.255,
+        "actor_height_fraction": 0.274,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.208,
+        "previous_sample_delta": 0.0434,
+        "pose": "look_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 199
+        }
+      }
+    ],
+    "flags": [
+      {
+        "kind": "long_beat",
+        "beats": [
+          "b02"
+        ],
+        "note": "Inspect pacing or internal cuts; measured beat is not necessarily one shot."
+      },
+      {
+        "kind": "repeated_composition",
+        "beats": [
+          "b01",
+          "b02",
+          "b03",
+          "b04"
+        ],
+        "note": "Four consecutive midpoint samples in same actor position/size bucket; inspect intentional continuity versus monotony."
+      },
+      {
+        "kind": "similar_adjacent_samples",
+        "beats": [
+          "b16",
+          "b17"
+        ],
+        "note": "Low color difference in central region; not proof of duplicate motion."
+      },
+      {
+        "kind": "repeated_composition",
+        "beats": [
+          "b15",
+          "b16",
+          "b17",
+          "b18"
+        ],
+        "note": "Four consecutive midpoint samples in same actor position/size bucket; inspect intentional continuity versus monotony."
+      },
+      {
+        "kind": "long_beat",
+        "beats": [
+          "b19"
+        ],
+        "note": "Inspect pacing or internal cuts; measured beat is not necessarily one shot."
+      },
+      {
+        "kind": "repeated_composition",
+        "beats": [
+          "b24",
+          "b25",
+          "b26",
+          "b27"
+        ],
+        "note": "Four consecutive midpoint samples in same actor position/size bucket; inspect intentional continuity versus monotony."
+      },
+      {
+        "kind": "similar_adjacent_samples",
+        "beats": [
+          "b39",
+          "b40"
+        ],
+        "note": "Low color difference in central region; not proof of duplicate motion."
+      },
+      {
+        "kind": "repeated_composition",
+        "beats": [
+          "b38",
+          "b39",
+          "b40",
+          "b41"
+        ],
+        "note": "Four consecutive midpoint samples in same actor position/size bucket; inspect intentional continuity versus monotony."
+      },
+      {
+        "kind": "repeated_composition",
+        "beats": [
+          "b47",
+          "b48",
+          "b49",
+          "b50"
+        ],
+        "note": "Four consecutive midpoint samples in same actor position/size bucket; inspect intentional continuity versus monotony."
+      },
+      {
+        "kind": "similar_adjacent_samples",
+        "beats": [
+          "b49",
+          "b50"
+        ],
+        "note": "Low color difference in central region; not proof of duplicate motion."
+      }
+    ],
+    "summary": {
+      "beats": 54,
+      "actor_sides": {
+        "left": 48,
+        "center": 6
+      },
+      "actor_scales": {
+        "medium": 54
+      },
+      "flag_count": 10
+    },
+    "manual_checks": [
+      "scientific accuracy",
+      "spoken meaning vs visual",
+      "actual motion and continuity",
+      "humor",
+      "voice and music listening",
+      "thumbnail aesthetic"
+    ],
+    "contact_sheet": "creative_contact.jpg"
+  },
+  "preview_review": {
+    "schema": 1,
+    "status": "review_required",
+    "method": "Real renderer at start/mid/end of each planned beat before TTS. Estimated timing, not final MP4.",
+    "beats": [
+      {
+        "beat_id": "b01",
+        "role": "hook",
+        "samples": [
+          {
+            "frame": 0,
+            "actor_box": [
+              69,
+              755,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 44,
+            "actor_box": [
+              119,
+              745,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 89,
+            "actor_box": [
+              119,
+              748,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b02",
+        "role": "setup",
+        "samples": [
+          {
+            "frame": 90,
+            "actor_box": [
+              70,
+              756,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 200,
+            "actor_box": [
+              53,
+              760,
+              531,
+              1275
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 311,
+            "actor_box": [
+              69,
+              752,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b03",
+        "role": "setup",
+        "samples": [
+          {
+            "frame": 312,
+            "actor_box": [
+              69,
+              752,
+              660,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 422,
+            "actor_box": [
+              69,
+              756,
+              728,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 533,
+            "actor_box": [
+              69,
+              756,
+              667,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b04",
+        "role": "setup",
+        "samples": [
+          {
+            "frame": 534,
+            "actor_box": [
+              69,
+              756,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 644,
+            "actor_box": [
+              53,
+              761,
+              530,
+              1275
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 755,
+            "actor_box": [
+              70,
+              755,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b05",
+        "role": "setup",
+        "samples": [
+          {
+            "frame": 756,
+            "actor_box": [
+              70,
+              754,
+              451,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 866,
+            "actor_box": [
+              59,
+              753,
+              445,
+              1282
+            ],
+            "zoom": 1.022195954171849,
+            "background": null
+          },
+          {
+            "frame": 977,
+            "actor_box": [
+              53,
+              745,
+              461,
+              1290
+            ],
+            "zoom": 1.0449972690001907,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b06",
+        "role": "setup",
+        "samples": [
+          {
+            "frame": 978,
+            "actor_box": [
+              68,
+              753,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 1088,
+            "actor_box": [
+              119,
+              748,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 1199,
+            "actor_box": [
+              70,
+              757,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b07",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 1200,
+            "actor_box": [
+              70,
+              757,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 1310,
+            "actor_box": [
+              59,
+              772,
+              445,
+              1283
+            ],
+            "zoom": 1.022195954171849,
+            "background": null
+          },
+          {
+            "frame": 1421,
+            "actor_box": [
+              53,
+              745,
+              431,
+              1290
+            ],
+            "zoom": 1.0449972690001907,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b08",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 1422,
+            "actor_box": [
+              119,
+              748,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 1532,
+            "actor_box": [
+              119,
+              746,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 1643,
+            "actor_box": [
+              69,
+              755,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b09",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 1644,
+            "actor_box": [
+              69,
+              755,
+              451,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 1754,
+            "actor_box": [
+              69,
+              752,
+              447,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 1865,
+            "actor_box": [
+              70,
+              756,
+              459,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b10",
+        "role": "turn",
+        "samples": [
+          {
+            "frame": 1866,
+            "actor_box": [
+              69,
+              756,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 1976,
+            "actor_box": [
+              119,
+              746,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 2087,
+            "actor_box": [
+              119,
+              748,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b11",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 2088,
+            "actor_box": [
+              53,
+              744,
+              432,
+              1290
+            ],
+            "zoom": 1.045,
+            "background": null
+          },
+          {
+            "frame": 2198,
+            "actor_box": [
+              53,
+              761,
+              541,
+              1283
+            ],
+            "zoom": 1.0228040458281509,
+            "background": null
+          },
+          {
+            "frame": 2309,
+            "actor_box": [
+              70,
+              757,
+              431,
+              1274
+            ],
+            "zoom": 1.0000027309998092,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b12",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 2310,
+            "actor_box": [
+              70,
+              757,
+              672,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 2420,
+            "actor_box": [
+              59,
+              748,
+              725,
+              1282
+            ],
+            "zoom": 1.022195954171849,
+            "background": null
+          },
+          {
+            "frame": 2531,
+            "actor_box": [
+              53,
+              746,
+              669,
+              1290
+            ],
+            "zoom": 1.0449972690001907,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b13",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 2532,
+            "actor_box": [
+              139,
+              806,
+              484,
+              1300
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 2642,
+            "actor_box": [
+              72,
+              809,
+              951,
+              1300
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 2753,
+            "actor_box": [
+              139,
+              805,
+              484,
+              1300
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b14",
+        "role": "turn",
+        "samples": [
+          {
+            "frame": 2754,
+            "actor_box": [
+              139,
+              806,
+              709,
+              1300
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 2864,
+            "actor_box": [
+              131,
+              802,
+              759,
+              1308
+            ],
+            "zoom": 1.022195954171849,
+            "background": null
+          },
+          {
+            "frame": 2975,
+            "actor_box": [
+              123,
+              804,
+              721,
+              1317
+            ],
+            "zoom": 1.0449972690001907,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b15",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 2976,
+            "actor_box": [
+              123,
+              803,
+              609,
+              1317
+            ],
+            "zoom": 1.045,
+            "background": null
+          },
+          {
+            "frame": 3086,
+            "actor_box": [
+              131,
+              815,
+              503,
+              1309
+            ],
+            "zoom": 1.0228040458281509,
+            "background": null
+          },
+          {
+            "frame": 3197,
+            "actor_box": [
+              139,
+              804,
+              606,
+              1300
+            ],
+            "zoom": 1.0000027309998092,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b16",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 3198,
+            "actor_box": [
+              139,
+              804,
+              483,
+              1300
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 3308,
+            "actor_box": [
+              139,
+              829,
+              498,
+              1301
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 3419,
+            "actor_box": [
+              141,
+              807,
+              483,
+              1300
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b17",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 3420,
+            "actor_box": [
+              187,
+              800,
+              483,
+              1300
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 3530,
+            "actor_box": [
+              187,
+              799,
+              483,
+              1300
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 3641,
+            "actor_box": [
+              139,
+              808,
+              484,
+              1300
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b18",
+        "role": "turn",
+        "samples": [
+          {
+            "frame": 3642,
+            "actor_box": [
+              139,
+              807,
+              505,
+              1300
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 3752,
+            "actor_box": [
+              140,
+              808,
+              498,
+              1300
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 3863,
+            "actor_box": [
+              139,
+              804,
+              522,
+              1300
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b19",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 3864,
+            "actor_box": [
+              78,
+              713,
+              479,
+              1291
+            ],
+            "zoom": 1.045,
+            "background": null
+          },
+          {
+            "frame": 3974,
+            "actor_box": [
+              53,
+              728,
+              571,
+              1284
+            ],
+            "zoom": 1.0228040458281509,
+            "background": null
+          },
+          {
+            "frame": 4085,
+            "actor_box": [
+              97,
+              727,
+              481,
+              1276
+            ],
+            "zoom": 1.0000027309998092,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b20",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 4086,
+            "actor_box": [
+              96,
+              727,
+              494,
+              1276
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 4196,
+            "actor_box": [
+              97,
+              723,
+              497,
+              1276
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 4307,
+            "actor_box": [
+              96,
+              723,
+              494,
+              1276
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b21",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 4308,
+            "actor_box": [
+              96,
+              723,
+              481,
+              1276
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 4418,
+            "actor_box": [
+              141,
+              713,
+              480,
+              1283
+            ],
+            "zoom": 1.022195954171849,
+            "background": null
+          },
+          {
+            "frame": 4529,
+            "actor_box": [
+              79,
+              714,
+              479,
+              1291
+            ],
+            "zoom": 1.0449972690001907,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b22",
+        "role": "turn",
+        "samples": [
+          {
+            "frame": 4530,
+            "actor_box": [
+              97,
+              724,
+              481,
+              1276
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 4640,
+            "actor_box": [
+              55,
+              780,
+              951,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 4751,
+            "actor_box": [
+              96,
+              727,
+              481,
+              1276
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b23",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 4752,
+            "actor_box": [
+              96,
+              727,
+              710,
+              1276
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 4862,
+            "actor_box": [
+              96,
+              725,
+              774,
+              1276
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 4973,
+            "actor_box": [
+              97,
+              722,
+              712,
+              1276
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b24",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 4974,
+            "actor_box": [
+              97,
+              722,
+              632,
+              1276
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 5084,
+            "actor_box": [
+              96,
+              739,
+              503,
+              1277
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 5195,
+            "actor_box": [
+              96,
+              726,
+              633,
+              1276
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b25",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 5196,
+            "actor_box": [
+              69,
+              757,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 5306,
+            "actor_box": [
+              119,
+              746,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 5417,
+            "actor_box": [
+              119,
+              748,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b26",
+        "role": "turn",
+        "samples": [
+          {
+            "frame": 5418,
+            "actor_box": [
+              69,
+              755,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 5528,
+            "actor_box": [
+              53,
+              763,
+              530,
+              1275
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 5639,
+            "actor_box": [
+              69,
+              752,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b27",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 5640,
+            "actor_box": [
+              69,
+              753,
+              672,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 5750,
+            "actor_box": [
+              69,
+              754,
+              720,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 5861,
+            "actor_box": [
+              69,
+              757,
+              658,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b28",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 5862,
+            "actor_box": [
+              69,
+              757,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 5972,
+            "actor_box": [
+              53,
+              755,
+              542,
+              1282
+            ],
+            "zoom": 1.022195954171849,
+            "background": null
+          },
+          {
+            "frame": 6083,
+            "actor_box": [
+              53,
+              745,
+              431,
+              1290
+            ],
+            "zoom": 1.0449972690001907,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b29",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 6084,
+            "actor_box": [
+              69,
+              753,
+              451,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 6194,
+            "actor_box": [
+              69,
+              757,
+              447,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 6305,
+            "actor_box": [
+              69,
+              754,
+              459,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b30",
+        "role": "turn",
+        "samples": [
+          {
+            "frame": 6306,
+            "actor_box": [
+              53,
+              747,
+              431,
+              1290
+            ],
+            "zoom": 1.045,
+            "background": null
+          },
+          {
+            "frame": 6416,
+            "actor_box": [
+              110,
+              744,
+              429,
+              1282
+            ],
+            "zoom": 1.0228040458281509,
+            "background": null
+          },
+          {
+            "frame": 6527,
+            "actor_box": [
+              69,
+              756,
+              431,
+              1274
+            ],
+            "zoom": 1.0000027309998092,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b31",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 6528,
+            "actor_box": [
+              69,
+              756,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 6638,
+            "actor_box": [
+              68,
+              777,
+              447,
+              1275
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 6749,
+            "actor_box": [
+              69,
+              752,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b32",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 6750,
+            "actor_box": [
+              119,
+              748,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 6860,
+            "actor_box": [
+              119,
+              746,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 6971,
+            "actor_box": [
+              69,
+              757,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b33",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 6972,
+            "actor_box": [
+              69,
+              757,
+              451,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 7082,
+            "actor_box": [
+              69,
+              752,
+              447,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 7193,
+            "actor_box": [
+              69,
+              754,
+              459,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b34",
+        "role": "turn",
+        "samples": [
+          {
+            "frame": 7194,
+            "actor_box": [
+              53,
+              747,
+              432,
+              1290
+            ],
+            "zoom": 1.045,
+            "background": null
+          },
+          {
+            "frame": 7304,
+            "actor_box": [
+              110,
+              742,
+              429,
+              1282
+            ],
+            "zoom": 1.0228040458281509,
+            "background": null
+          },
+          {
+            "frame": 7415,
+            "actor_box": [
+              119,
+              748,
+              431,
+              1274
+            ],
+            "zoom": 1.0000027309998092,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b35",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 7416,
+            "actor_box": [
+              69,
+              753,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 7526,
+            "actor_box": [
+              53,
+              756,
+              541,
+              1282
+            ],
+            "zoom": 1.022195954171849,
+            "background": null
+          },
+          {
+            "frame": 7637,
+            "actor_box": [
+              53,
+              749,
+              431,
+              1290
+            ],
+            "zoom": 1.0449972690001907,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b36",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 7638,
+            "actor_box": [
+              70,
+              757,
+              657,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 7748,
+            "actor_box": [
+              68,
+              754,
+              720,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 7859,
+            "actor_box": [
+              69,
+              752,
+              672,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b37",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 7860,
+            "actor_box": [
+              69,
+              752,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 7970,
+            "actor_box": [
+              55,
+              787,
+              951,
+              1281
+            ],
+            "zoom": 1.022195954171849,
+            "background": null
+          },
+          {
+            "frame": 8081,
+            "actor_box": [
+              53,
+              747,
+              431,
+              1290
+            ],
+            "zoom": 1.0449972690001907,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b38",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 8082,
+            "actor_box": [
+              53,
+              748,
+              670,
+              1290
+            ],
+            "zoom": 1.045,
+            "background": null
+          },
+          {
+            "frame": 8192,
+            "actor_box": [
+              59,
+              748,
+              733,
+              1282
+            ],
+            "zoom": 1.0228040458281509,
+            "background": null
+          },
+          {
+            "frame": 8303,
+            "actor_box": [
+              69,
+              756,
+              668,
+              1274
+            ],
+            "zoom": 1.0000027309998092,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b39",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 8304,
+            "actor_box": [
+              69,
+              756,
+              566,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 8414,
+            "actor_box": [
+              69,
+              768,
+              452,
+              1275
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 8525,
+            "actor_box": [
+              69,
+              752,
+              566,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b40",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 8526,
+            "actor_box": [
+              69,
+              752,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 8636,
+            "actor_box": [
+              69,
+              776,
+              447,
+              1275
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 8747,
+            "actor_box": [
+              70,
+              757,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b41",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 8748,
+            "actor_box": [
+              119,
+              748,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 8858,
+            "actor_box": [
+              119,
+              746,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 8969,
+            "actor_box": [
+              69,
+              754,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b42",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 8970,
+            "actor_box": [
+              68,
+              753,
+              451,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 9080,
+            "actor_box": [
+              60,
+              753,
+              445,
+              1282
+            ],
+            "zoom": 1.022195954171849,
+            "background": null
+          },
+          {
+            "frame": 9191,
+            "actor_box": [
+              53,
+              746,
+              460,
+              1290
+            ],
+            "zoom": 1.0449972690001907,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b43",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 9192,
+            "actor_box": [
+              69,
+              754,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 9302,
+            "actor_box": [
+              53,
+              763,
+              531,
+              1275
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 9413,
+            "actor_box": [
+              69,
+              757,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b44",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 9414,
+            "actor_box": [
+              69,
+              757,
+              451,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 9524,
+            "actor_box": [
+              59,
+              751,
+              445,
+              1282
+            ],
+            "zoom": 1.022195954171849,
+            "background": null
+          },
+          {
+            "frame": 9635,
+            "actor_box": [
+              53,
+              744,
+              460,
+              1290
+            ],
+            "zoom": 1.0449972690001907,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b45",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 9636,
+            "actor_box": [
+              69,
+              752,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 9746,
+            "actor_box": [
+              119,
+              748,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 9857,
+            "actor_box": [
+              70,
+              756,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b46",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 9858,
+            "actor_box": [
+              70,
+              756,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 9968,
+            "actor_box": [
+              55,
+              776,
+              951,
+              1273
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 10079,
+            "actor_box": [
+              68,
+              755,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b47",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 10080,
+            "actor_box": [
+              68,
+              755,
+              672,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 10190,
+            "actor_box": [
+              70,
+              757,
+              721,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 10301,
+            "actor_box": [
+              69,
+              752,
+              658,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b48",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 10302,
+            "actor_box": [
+              69,
+              752,
+              566,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 10412,
+            "actor_box": [
+              69,
+              766,
+              452,
+              1275
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 10523,
+            "actor_box": [
+              69,
+              757,
+              566,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b49",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 10524,
+            "actor_box": [
+              69,
+              758,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 10634,
+            "actor_box": [
+              119,
+              746,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 10745,
+            "actor_box": [
+              119,
+              748,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b50",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 10746,
+            "actor_box": [
+              69,
+              753,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 10856,
+            "actor_box": [
+              53,
+              767,
+              531,
+              1275
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 10967,
+            "actor_box": [
+              70,
+              754,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b51",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 10968,
+            "actor_box": [
+              70,
+              754,
+              658,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 11078,
+            "actor_box": [
+              59,
+              748,
+              724,
+              1282
+            ],
+            "zoom": 1.022195954171849,
+            "background": null
+          },
+          {
+            "frame": 11189,
+            "actor_box": [
+              53,
+              749,
+              684,
+              1290
+            ],
+            "zoom": 1.0449972690001907,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b52",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 11190,
+            "actor_box": [
+              68,
+              756,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 11300,
+            "actor_box": [
+              53,
+              761,
+              530,
+              1275
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 11411,
+            "actor_box": [
+              70,
+              752,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b53",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 11412,
+            "actor_box": [
+              53,
+              744,
+              451,
+              1290
+            ],
+            "zoom": 1.045,
+            "background": null
+          },
+          {
+            "frame": 11522,
+            "actor_box": [
+              59,
+              752,
+              445,
+              1282
+            ],
+            "zoom": 1.0228040458281509,
+            "background": null
+          },
+          {
+            "frame": 11633,
+            "actor_box": [
+              69,
+              756,
+              459,
+              1274
+            ],
+            "zoom": 1.0000027309998092,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b54",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 11634,
+            "actor_box": [
+              69,
+              756,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 11744,
+            "actor_box": [
+              119,
+              748,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 11855,
+            "actor_box": [
+              69,
+              754,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      }
+    ],
+    "contact_sheet": "preview_contact.jpg"
+  },
+  "mix_balance": {
+    "schema": 1,
+    "status": "review_required",
+    "method": "Actual gain-adjusted pre-master voice and combined music/Foley stems; 20ms active speech windows. Heuristic masking flags, not listening or post-limiter proof.",
+    "beats": [
+      {
+        "beat_id": "b01",
+        "start_seconds": 0.0,
+        "end_seconds": 4.433333333333334,
+        "speech_windows": 149,
+        "voice_rms": 0.154083,
+        "bed_rms": 0.027943,
+        "median_voice_over_bed_db": 15.15,
+        "windows_below_6db": 4,
+        "review": false
+      },
+      {
+        "beat_id": "b02",
+        "start_seconds": 4.433333333333334,
+        "end_seconds": 13.466666666666667,
+        "speech_windows": 251,
+        "voice_rms": 0.134355,
+        "bed_rms": 0.0214,
+        "median_voice_over_bed_db": 17.28,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b03",
+        "start_seconds": 13.466666666666667,
+        "end_seconds": 20.533333333333335,
+        "speech_windows": 160,
+        "voice_rms": 0.12144,
+        "bed_rms": 0.020918,
+        "median_voice_over_bed_db": 17.43,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b04",
+        "start_seconds": 20.533333333333335,
+        "end_seconds": 27.333333333333332,
+        "speech_windows": 201,
+        "voice_rms": 0.125637,
+        "bed_rms": 0.024458,
+        "median_voice_over_bed_db": 15.31,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b05",
+        "start_seconds": 27.333333333333332,
+        "end_seconds": 34.13333333333333,
+        "speech_windows": 158,
+        "voice_rms": 0.106961,
+        "bed_rms": 0.020571,
+        "median_voice_over_bed_db": 16.55,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b06",
+        "start_seconds": 34.13333333333333,
+        "end_seconds": 40.63333333333333,
+        "speech_windows": 169,
+        "voice_rms": 0.129695,
+        "bed_rms": 0.021226,
+        "median_voice_over_bed_db": 17.91,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b07",
+        "start_seconds": 40.63333333333333,
+        "end_seconds": 47.6,
+        "speech_windows": 185,
+        "voice_rms": 0.103971,
+        "bed_rms": 0.02252,
+        "median_voice_over_bed_db": 15.4,
+        "windows_below_6db": 1,
+        "review": false
+      },
+      {
+        "beat_id": "b08",
+        "start_seconds": 47.6,
+        "end_seconds": 54.6,
+        "speech_windows": 145,
+        "voice_rms": 0.12097,
+        "bed_rms": 0.022878,
+        "median_voice_over_bed_db": 15.98,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b09",
+        "start_seconds": 54.6,
+        "end_seconds": 60.666666666666664,
+        "speech_windows": 169,
+        "voice_rms": 0.1322,
+        "bed_rms": 0.022927,
+        "median_voice_over_bed_db": 16.51,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b10",
+        "start_seconds": 60.666666666666664,
+        "end_seconds": 66.46666666666667,
+        "speech_windows": 139,
+        "voice_rms": 0.116783,
+        "bed_rms": 0.029014,
+        "median_voice_over_bed_db": 14.29,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b11",
+        "start_seconds": 66.46666666666667,
+        "end_seconds": 72.96666666666667,
+        "speech_windows": 174,
+        "voice_rms": 0.113747,
+        "bed_rms": 0.019964,
+        "median_voice_over_bed_db": 17.45,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b12",
+        "start_seconds": 72.96666666666667,
+        "end_seconds": 79.06666666666666,
+        "speech_windows": 163,
+        "voice_rms": 0.109156,
+        "bed_rms": 0.022678,
+        "median_voice_over_bed_db": 15.47,
+        "windows_below_6db": 4,
+        "review": false
+      },
+      {
+        "beat_id": "b13",
+        "start_seconds": 79.06666666666666,
+        "end_seconds": 84.9,
+        "speech_windows": 155,
+        "voice_rms": 0.11236,
+        "bed_rms": 0.024245,
+        "median_voice_over_bed_db": 14.57,
+        "windows_below_6db": 3,
+        "review": false
+      },
+      {
+        "beat_id": "b14",
+        "start_seconds": 84.9,
+        "end_seconds": 92.0,
+        "speech_windows": 194,
+        "voice_rms": 0.114912,
+        "bed_rms": 0.026841,
+        "median_voice_over_bed_db": 14.33,
+        "windows_below_6db": 5,
+        "review": false
+      },
+      {
+        "beat_id": "b15",
+        "start_seconds": 92.0,
+        "end_seconds": 99.13333333333334,
+        "speech_windows": 170,
+        "voice_rms": 0.119836,
+        "bed_rms": 0.020604,
+        "median_voice_over_bed_db": 16.84,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b16",
+        "start_seconds": 99.13333333333334,
+        "end_seconds": 104.73333333333333,
+        "speech_windows": 145,
+        "voice_rms": 0.126422,
+        "bed_rms": 0.024248,
+        "median_voice_over_bed_db": 16.65,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b17",
+        "start_seconds": 104.73333333333333,
+        "end_seconds": 111.7,
+        "speech_windows": 159,
+        "voice_rms": 0.123172,
+        "bed_rms": 0.02317,
+        "median_voice_over_bed_db": 16.76,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b18",
+        "start_seconds": 111.7,
+        "end_seconds": 118.53333333333333,
+        "speech_windows": 149,
+        "voice_rms": 0.117065,
+        "bed_rms": 0.026001,
+        "median_voice_over_bed_db": 15.19,
+        "windows_below_6db": 1,
+        "review": false
+      },
+      {
+        "beat_id": "b19",
+        "start_seconds": 118.53333333333333,
+        "end_seconds": 126.53333333333333,
+        "speech_windows": 155,
+        "voice_rms": 0.106751,
+        "bed_rms": 0.022658,
+        "median_voice_over_bed_db": 14.62,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b20",
+        "start_seconds": 126.53333333333333,
+        "end_seconds": 132.13333333333333,
+        "speech_windows": 149,
+        "voice_rms": 0.105992,
+        "bed_rms": 0.021707,
+        "median_voice_over_bed_db": 14.4,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b21",
+        "start_seconds": 132.13333333333333,
+        "end_seconds": 138.5,
+        "speech_windows": 176,
+        "voice_rms": 0.124821,
+        "bed_rms": 0.023525,
+        "median_voice_over_bed_db": 16.48,
+        "windows_below_6db": 2,
+        "review": false
+      },
+      {
+        "beat_id": "b22",
+        "start_seconds": 138.5,
+        "end_seconds": 144.63333333333333,
+        "speech_windows": 165,
+        "voice_rms": 0.146612,
+        "bed_rms": 0.026759,
+        "median_voice_over_bed_db": 15.96,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b23",
+        "start_seconds": 144.63333333333333,
+        "end_seconds": 150.93333333333334,
+        "speech_windows": 141,
+        "voice_rms": 0.106136,
+        "bed_rms": 0.022211,
+        "median_voice_over_bed_db": 17.02,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b24",
+        "start_seconds": 150.93333333333334,
+        "end_seconds": 156.7,
+        "speech_windows": 154,
+        "voice_rms": 0.12368,
+        "bed_rms": 0.022333,
+        "median_voice_over_bed_db": 15.65,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b25",
+        "start_seconds": 156.7,
+        "end_seconds": 163.86666666666667,
+        "speech_windows": 190,
+        "voice_rms": 0.111701,
+        "bed_rms": 0.02342,
+        "median_voice_over_bed_db": 15.04,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b26",
+        "start_seconds": 163.86666666666667,
+        "end_seconds": 169.8,
+        "speech_windows": 146,
+        "voice_rms": 0.090006,
+        "bed_rms": 0.027018,
+        "median_voice_over_bed_db": 11.34,
+        "windows_below_6db": 7,
+        "review": false
+      },
+      {
+        "beat_id": "b27",
+        "start_seconds": 169.8,
+        "end_seconds": 176.26666666666668,
+        "speech_windows": 136,
+        "voice_rms": 0.116819,
+        "bed_rms": 0.021076,
+        "median_voice_over_bed_db": 17.98,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b28",
+        "start_seconds": 176.26666666666668,
+        "end_seconds": 181.9,
+        "speech_windows": 122,
+        "voice_rms": 0.106304,
+        "bed_rms": 0.022399,
+        "median_voice_over_bed_db": 15.09,
+        "windows_below_6db": 4,
+        "review": false
+      },
+      {
+        "beat_id": "b29",
+        "start_seconds": 181.9,
+        "end_seconds": 189.3,
+        "speech_windows": 180,
+        "voice_rms": 0.133283,
+        "bed_rms": 0.024358,
+        "median_voice_over_bed_db": 15.85,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b30",
+        "start_seconds": 189.3,
+        "end_seconds": 194.66666666666666,
+        "speech_windows": 136,
+        "voice_rms": 0.13054,
+        "bed_rms": 0.026637,
+        "median_voice_over_bed_db": 14.65,
+        "windows_below_6db": 1,
+        "review": false
+      },
+      {
+        "beat_id": "b31",
+        "start_seconds": 194.66666666666666,
+        "end_seconds": 201.8,
+        "speech_windows": 181,
+        "voice_rms": 0.126077,
+        "bed_rms": 0.020059,
+        "median_voice_over_bed_db": 18.23,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b32",
+        "start_seconds": 201.8,
+        "end_seconds": 209.13333333333333,
+        "speech_windows": 206,
+        "voice_rms": 0.13948,
+        "bed_rms": 0.023935,
+        "median_voice_over_bed_db": 17.04,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b33",
+        "start_seconds": 209.13333333333333,
+        "end_seconds": 215.76666666666668,
+        "speech_windows": 165,
+        "voice_rms": 0.117737,
+        "bed_rms": 0.024456,
+        "median_voice_over_bed_db": 14.88,
+        "windows_below_6db": 1,
+        "review": false
+      },
+      {
+        "beat_id": "b34",
+        "start_seconds": 215.76666666666668,
+        "end_seconds": 222.26666666666668,
+        "speech_windows": 135,
+        "voice_rms": 0.119126,
+        "bed_rms": 0.025048,
+        "median_voice_over_bed_db": 15.13,
+        "windows_below_6db": 1,
+        "review": false
+      },
+      {
+        "beat_id": "b35",
+        "start_seconds": 222.26666666666668,
+        "end_seconds": 229.13333333333333,
+        "speech_windows": 177,
+        "voice_rms": 0.11873,
+        "bed_rms": 0.02156,
+        "median_voice_over_bed_db": 16.62,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b36",
+        "start_seconds": 229.13333333333333,
+        "end_seconds": 235.16666666666666,
+        "speech_windows": 184,
+        "voice_rms": 0.124688,
+        "bed_rms": 0.02394,
+        "median_voice_over_bed_db": 14.83,
+        "windows_below_6db": 1,
+        "review": false
+      },
+      {
+        "beat_id": "b37",
+        "start_seconds": 235.16666666666666,
+        "end_seconds": 241.16666666666666,
+        "speech_windows": 184,
+        "voice_rms": 0.135319,
+        "bed_rms": 0.02364,
+        "median_voice_over_bed_db": 16.27,
+        "windows_below_6db": 2,
+        "review": false
+      },
+      {
+        "beat_id": "b38",
+        "start_seconds": 241.16666666666666,
+        "end_seconds": 247.63333333333333,
+        "speech_windows": 184,
+        "voice_rms": 0.112645,
+        "bed_rms": 0.025235,
+        "median_voice_over_bed_db": 14.16,
+        "windows_below_6db": 2,
+        "review": false
+      },
+      {
+        "beat_id": "b39",
+        "start_seconds": 247.63333333333333,
+        "end_seconds": 253.73333333333332,
+        "speech_windows": 160,
+        "voice_rms": 0.111507,
+        "bed_rms": 0.025815,
+        "median_voice_over_bed_db": 14.35,
+        "windows_below_6db": 5,
+        "review": false
+      },
+      {
+        "beat_id": "b40",
+        "start_seconds": 253.73333333333332,
+        "end_seconds": 258.2,
+        "speech_windows": 123,
+        "voice_rms": 0.13237,
+        "bed_rms": 0.024563,
+        "median_voice_over_bed_db": 14.97,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b41",
+        "start_seconds": 258.2,
+        "end_seconds": 264.5,
+        "speech_windows": 153,
+        "voice_rms": 0.129516,
+        "bed_rms": 0.024512,
+        "median_voice_over_bed_db": 16.18,
+        "windows_below_6db": 3,
+        "review": false
+      },
+      {
+        "beat_id": "b42",
+        "start_seconds": 264.5,
+        "end_seconds": 269.56666666666666,
+        "speech_windows": 137,
+        "voice_rms": 0.149441,
+        "bed_rms": 0.025212,
+        "median_voice_over_bed_db": 16.94,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b43",
+        "start_seconds": 269.56666666666666,
+        "end_seconds": 275.93333333333334,
+        "speech_windows": 217,
+        "voice_rms": 0.124732,
+        "bed_rms": 0.025877,
+        "median_voice_over_bed_db": 14.01,
+        "windows_below_6db": 6,
+        "review": false
+      },
+      {
+        "beat_id": "b44",
+        "start_seconds": 275.93333333333334,
+        "end_seconds": 281.73333333333335,
+        "speech_windows": 170,
+        "voice_rms": 0.10832,
+        "bed_rms": 0.024455,
+        "median_voice_over_bed_db": 14.0,
+        "windows_below_6db": 6,
+        "review": false
+      },
+      {
+        "beat_id": "b45",
+        "start_seconds": 281.73333333333335,
+        "end_seconds": 289.1333333333333,
+        "speech_windows": 188,
+        "voice_rms": 0.127762,
+        "bed_rms": 0.024672,
+        "median_voice_over_bed_db": 16.38,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b46",
+        "start_seconds": 289.1333333333333,
+        "end_seconds": 295.46666666666664,
+        "speech_windows": 181,
+        "voice_rms": 0.117825,
+        "bed_rms": 0.025741,
+        "median_voice_over_bed_db": 14.45,
+        "windows_below_6db": 2,
+        "review": false
+      },
+      {
+        "beat_id": "b47",
+        "start_seconds": 295.46666666666664,
+        "end_seconds": 302.3,
+        "speech_windows": 163,
+        "voice_rms": 0.109129,
+        "bed_rms": 0.024797,
+        "median_voice_over_bed_db": 13.84,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b48",
+        "start_seconds": 302.3,
+        "end_seconds": 308.3333333333333,
+        "speech_windows": 154,
+        "voice_rms": 0.108364,
+        "bed_rms": 0.023775,
+        "median_voice_over_bed_db": 13.89,
+        "windows_below_6db": 2,
+        "review": false
+      },
+      {
+        "beat_id": "b49",
+        "start_seconds": 308.3333333333333,
+        "end_seconds": 314.76666666666665,
+        "speech_windows": 169,
+        "voice_rms": 0.107779,
+        "bed_rms": 0.026667,
+        "median_voice_over_bed_db": 13.39,
+        "windows_below_6db": 4,
+        "review": false
+      },
+      {
+        "beat_id": "b50",
+        "start_seconds": 314.76666666666665,
+        "end_seconds": 320.6666666666667,
+        "speech_windows": 166,
+        "voice_rms": 0.100785,
+        "bed_rms": 0.023901,
+        "median_voice_over_bed_db": 13.98,
+        "windows_below_6db": 5,
+        "review": false
+      },
+      {
+        "beat_id": "b51",
+        "start_seconds": 320.6666666666667,
+        "end_seconds": 328.03333333333336,
+        "speech_windows": 192,
+        "voice_rms": 0.103622,
+        "bed_rms": 0.023929,
+        "median_voice_over_bed_db": 14.53,
+        "windows_below_6db": 3,
+        "review": false
+      },
+      {
+        "beat_id": "b52",
+        "start_seconds": 328.03333333333336,
+        "end_seconds": 335.43333333333334,
+        "speech_windows": 194,
+        "voice_rms": 0.105462,
+        "bed_rms": 0.026088,
+        "median_voice_over_bed_db": 13.94,
+        "windows_below_6db": 10,
+        "review": false
+      },
+      {
+        "beat_id": "b53",
+        "start_seconds": 335.43333333333334,
+        "end_seconds": 341.3,
+        "speech_windows": 180,
+        "voice_rms": 0.125602,
+        "bed_rms": 0.024892,
+        "median_voice_over_bed_db": 15.17,
+        "windows_below_6db": 3,
+        "review": false
+      },
+      {
+        "beat_id": "b54",
+        "start_seconds": 341.3,
+        "end_seconds": 347.93333333333334,
+        "speech_windows": 146,
+        "voice_rms": 0.120261,
+        "bed_rms": 0.024518,
+        "median_voice_over_bed_db": 16.24,
+        "windows_below_6db": 0,
+        "review": false
+      }
+    ]
+  },
+  "editorial_review": "unreviewed",
+  "public_post_status": "not assessed by production workflow",
+  "notes": "Technical evidence only; read owner feedback and inspect video before promoting a lesson.",
+  "retention_timeline": null,
+  "contact_sheet": {
+    "file": "v1-49110813545-1.jpg",
+    "method": "One decoded final-MP4 midpoint per beat; actor bounds measured before encoding on same frame. Heuristic review flags, not ratings."
+  }
+}

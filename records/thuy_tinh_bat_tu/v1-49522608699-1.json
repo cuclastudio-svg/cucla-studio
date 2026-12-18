@@ -1,0 +1,2279 @@
+{
+  "schema": 1,
+  "episode": "thuy_tinh_bat_tu",
+  "version": 1,
+  "title": "Giọt thủy tinh đập búa không vỡ",
+  "run_id": "49522608699",
+  "attempt": "1",
+  "commit": "42f4945336d5cbd6ff115fc7dd13a8cb939de6d8",
+  "job_outcome": "success",
+  "story_path": "episodes/thuy_tinh_bat_tu/story.json",
+  "set": "rupert_sets",
+  "series_id": "everyday",
+  "beats": 20,
+  "poses": {
+    "turn_front": 2,
+    "turn_back": 2,
+    "tape": 1,
+    "look_back": 2,
+    "camera": 3,
+    "magnify": 2,
+    "facepalm": 1
+  },
+  "declared_scene_usage": {
+    "optics_lab": 20
+  },
+  "rendered_background_frames": {
+    "optics_lab": 2243
+  },
+  "thumbnail": {
+    "template": "bright_v1",
+    "mascot_rig_height": 650,
+    "mascot_pose": "look_back",
+    "mascot_anchor": [
+      350,
+      1595
+    ],
+    "mascot_bounds": [
+      79.0,
+      941.0,
+      556.0,
+      1628.0
+    ],
+    "logo": {
+      "x": 584,
+      "y": 355,
+      "width": 310,
+      "dark": true
+    },
+    "logo_bounds": [
+      586.0,
+      358.0,
+      894.0,
+      420.0
+    ],
+    "title_bounds": [
+      96,
+      459,
+      738,
+      571
+    ],
+    "yellow_panel_bounds": [
+      76,
+      593.5,
+      607,
+      734.5
+    ],
+    "box_text_bounds": [
+      96,
+      606,
+      583,
+      723
+    ],
+    "title_gap_px": 22.5,
+    "title_size": 112,
+    "main_title_backing": "none",
+    "glyph_outline_px": 2,
+    "color": {
+      "mean_luma": 0.5689479112625122,
+      "median_luma": 0.5667027235031128,
+      "mean_saturation": 0.4204689860343933
+    },
+    "background_id": null
+  },
+  "sound_usage": {
+    "edition": 34,
+    "rendered_accents": {
+      "air": 20
+    },
+    "comic_cues": [],
+    "speech_duck_samples": 0
+  },
+  "rendered_pose_usage": {
+    "shock": 1,
+    "turn_front": 2,
+    "turn_back": 2,
+    "point": 3,
+    "tape": 1,
+    "look_back": 2,
+    "camera": 3,
+    "magnify": 2,
+    "brace": 1,
+    "idea": 2,
+    "facepalm": 1
+  },
+  "camera_usage": [
+    {
+      "beat_id": "b01",
+      "intent": "push",
+      "zoom_min": 1.0,
+      "zoom_max": 1.03874,
+      "frames": 147
+    },
+    {
+      "beat_id": "b02",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 132
+    },
+    {
+      "beat_id": "b03",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 76
+    },
+    {
+      "beat_id": "b04",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 179
+    },
+    {
+      "beat_id": "b05",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 82
+    },
+    {
+      "beat_id": "b06",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 84
+    },
+    {
+      "beat_id": "b07",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 122
+    },
+    {
+      "beat_id": "b08",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 70
+    },
+    {
+      "beat_id": "b09",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 155
+    },
+    {
+      "beat_id": "b10",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 107
+    },
+    {
+      "beat_id": "b11",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 139
+    },
+    {
+      "beat_id": "b12",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 91
+    },
+    {
+      "beat_id": "b13",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 135
+    },
+    {
+      "beat_id": "b14",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 109
+    },
+    {
+      "beat_id": "b15",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 113
+    },
+    {
+      "beat_id": "b16",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 91
+    },
+    {
+      "beat_id": "b17",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 78
+    },
+    {
+      "beat_id": "b18",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 118
+    },
+    {
+      "beat_id": "b19",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 103
+    },
+    {
+      "beat_id": "b20",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 112
+    }
+  ],
+  "declared_continuity": [
+    {
+      "world": "rupert_lab",
+      "location": "optics_lab",
+      "transition": "open",
+      "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+    },
+    {
+      "world": "rupert_lab",
+      "location": "optics_lab",
+      "transition": "same",
+      "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+    },
+    {
+      "world": "rupert_lab",
+      "location": "optics_lab",
+      "transition": "same",
+      "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+    },
+    {
+      "world": "rupert_lab",
+      "location": "optics_lab",
+      "transition": "same",
+      "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+    },
+    {
+      "world": "rupert_lab",
+      "location": "optics_lab",
+      "transition": "same",
+      "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+    },
+    {
+      "world": "rupert_lab",
+      "location": "optics_lab",
+      "transition": "same",
+      "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+    },
+    {
+      "world": "rupert_lab",
+      "location": "optics_lab",
+      "transition": "same",
+      "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+    },
+    {
+      "world": "rupert_lab",
+      "location": "optics_lab",
+      "transition": "same",
+      "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+    },
+    {
+      "world": "rupert_lab",
+      "location": "optics_lab",
+      "transition": "same",
+      "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+    },
+    {
+      "world": "rupert_lab",
+      "location": "optics_lab",
+      "transition": "same",
+      "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+    },
+    {
+      "world": "rupert_lab",
+      "location": "optics_lab",
+      "transition": "same",
+      "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+    },
+    {
+      "world": "rupert_lab",
+      "location": "optics_lab",
+      "transition": "same",
+      "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+    },
+    {
+      "world": "rupert_lab",
+      "location": "optics_lab",
+      "transition": "same",
+      "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+    },
+    {
+      "world": "rupert_lab",
+      "location": "optics_lab",
+      "transition": "same",
+      "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+    },
+    {
+      "world": "rupert_lab",
+      "location": "optics_lab",
+      "transition": "same",
+      "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+    },
+    {
+      "world": "rupert_lab",
+      "location": "optics_lab",
+      "transition": "same",
+      "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+    },
+    {
+      "world": "rupert_lab",
+      "location": "optics_lab",
+      "transition": "same",
+      "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+    },
+    {
+      "world": "rupert_lab",
+      "location": "optics_lab",
+      "transition": "same",
+      "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+    },
+    {
+      "world": "rupert_lab",
+      "location": "optics_lab",
+      "transition": "same",
+      "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+    },
+    {
+      "world": "rupert_lab",
+      "location": "optics_lab",
+      "transition": "same",
+      "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+    }
+  ],
+  "learning_applied": [
+    "L019",
+    "L020",
+    "L048",
+    "L049",
+    "L050",
+    "L051",
+    "L053",
+    "L054",
+    "L057",
+    "L060",
+    "L061",
+    "L062"
+  ],
+  "planned_seconds": 92.1,
+  "measured_seconds": 74.76,
+  "alignment_suspicious": [],
+  "completed_stage_stamps": [
+    "align",
+    "picture",
+    "sound",
+    "mix",
+    "mux",
+    "qc",
+    "export"
+  ],
+  "voice_sha256": "ff4c99faf28eb3ed3eef4569499737415d9a04d190d6254e9f7ca2543c015fbf",
+  "technical_qc": {
+    "status": null,
+    "errors": [],
+    "checks": {
+      "decoded_audio_timing": true,
+      "lead_coverage": true,
+      "resolution": true,
+      "streams": true,
+      "frame_count": true,
+      "fps": true,
+      "duration": true,
+      "sync": true,
+      "faststart": true,
+      "no_black": true,
+      "no_freeze": true,
+      "loudness": true,
+      "true_peak": true
+    },
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": "30/1",
+    "decoded_frames": 2243,
+    "video_seconds": 74.766667
+  },
+  "master_sha256": "b02d7695923296b53b92bbf374ec7754b7dbb51f1cac8af93b53d52e3a84857d",
+  "master_bytes": 14965457,
+  "review_receipt": {
+    "id": "b02d7695923296b53b92",
+    "duplicate": false,
+    "review_state": "pending"
+  },
+  "creative_review": {
+    "schema": 1,
+    "status": "review_required",
+    "video_sha256": "b02d7695923296b53b92bbf374ec7754b7dbb51f1cac8af93b53d52e3a84857d",
+    "method": "One decoded final-MP4 midpoint per beat; actor bounds measured before encoding on same frame. Heuristic review flags, not ratings.",
+    "samples": [
+      {
+        "beat_id": "b01",
+        "frame": 73,
+        "seconds": 4.9,
+        "actor_center_x": 0.245,
+        "actor_height_fraction": 0.253,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.583,
+        "previous_sample_delta": null,
+        "pose": "shock",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.03874,
+          "frames": 147
+        }
+      },
+      {
+        "beat_id": "b02",
+        "frame": 212,
+        "seconds": 4.4,
+        "actor_center_x": 0.208,
+        "actor_height_fraction": 0.255,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.573,
+        "previous_sample_delta": 0.1312,
+        "pose": "turn_front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 132
+        }
+      },
+      {
+        "beat_id": "b03",
+        "frame": 316,
+        "seconds": 2.53,
+        "actor_center_x": 0.205,
+        "actor_height_fraction": 0.255,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.577,
+        "previous_sample_delta": 0.0876,
+        "pose": "turn_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 76
+        }
+      },
+      {
+        "beat_id": "b04",
+        "frame": 444,
+        "seconds": 5.97,
+        "actor_center_x": 0.248,
+        "actor_height_fraction": 0.244,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.57,
+        "previous_sample_delta": 0.0672,
+        "pose": "point",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 179
+        }
+      },
+      {
+        "beat_id": "b05",
+        "frame": 574,
+        "seconds": 2.73,
+        "actor_center_x": 0.457,
+        "actor_height_fraction": 0.258,
+        "side": "center",
+        "scale": "medium",
+        "mean_luma": 0.57,
+        "previous_sample_delta": 0.062,
+        "pose": "tape",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 82
+        }
+      },
+      {
+        "beat_id": "b06",
+        "frame": 657,
+        "seconds": 2.8,
+        "actor_center_x": 0.204,
+        "actor_height_fraction": 0.253,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.566,
+        "previous_sample_delta": 0.0844,
+        "pose": "look_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 84
+        }
+      },
+      {
+        "beat_id": "b07",
+        "frame": 760,
+        "seconds": 4.07,
+        "actor_center_x": 0.215,
+        "actor_height_fraction": 0.257,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.57,
+        "previous_sample_delta": 0.0492,
+        "pose": "camera",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 122
+        }
+      },
+      {
+        "beat_id": "b08",
+        "frame": 856,
+        "seconds": 2.33,
+        "actor_center_x": 0.218,
+        "actor_height_fraction": 0.251,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.581,
+        "previous_sample_delta": 0.0758,
+        "pose": "magnify",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 70
+        }
+      },
+      {
+        "beat_id": "b09",
+        "frame": 969,
+        "seconds": 5.17,
+        "actor_center_x": 0.261,
+        "actor_height_fraction": 0.244,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.577,
+        "previous_sample_delta": 0.0467,
+        "pose": "point",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 155
+        }
+      },
+      {
+        "beat_id": "b10",
+        "frame": 1100,
+        "seconds": 3.57,
+        "actor_center_x": 0.208,
+        "actor_height_fraction": 0.258,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.571,
+        "previous_sample_delta": 0.0592,
+        "pose": "turn_front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 107
+        }
+      },
+      {
+        "beat_id": "b11",
+        "frame": 1223,
+        "seconds": 4.63,
+        "actor_center_x": 0.217,
+        "actor_height_fraction": 0.252,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.575,
+        "previous_sample_delta": 0.0392,
+        "pose": "magnify",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 139
+        }
+      },
+      {
+        "beat_id": "b12",
+        "frame": 1338,
+        "seconds": 3.03,
+        "actor_center_x": 0.263,
+        "actor_height_fraction": 0.22,
+        "side": "left",
+        "scale": "small",
+        "mean_luma": 0.569,
+        "previous_sample_delta": 0.046,
+        "pose": "brace",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 91
+        }
+      },
+      {
+        "beat_id": "b13",
+        "frame": 1451,
+        "seconds": 4.5,
+        "actor_center_x": 0.215,
+        "actor_height_fraction": 0.256,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.585,
+        "previous_sample_delta": 0.0747,
+        "pose": "camera",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 135
+        }
+      },
+      {
+        "beat_id": "b14",
+        "frame": 1573,
+        "seconds": 3.63,
+        "actor_center_x": 0.225,
+        "actor_height_fraction": 0.23,
+        "side": "left",
+        "scale": "small",
+        "mean_luma": 0.58,
+        "previous_sample_delta": 0.0686,
+        "pose": "idea",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 109
+        }
+      },
+      {
+        "beat_id": "b15",
+        "frame": 1684,
+        "seconds": 3.77,
+        "actor_center_x": 0.208,
+        "actor_height_fraction": 0.258,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.576,
+        "previous_sample_delta": 0.069,
+        "pose": "look_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 113
+        }
+      },
+      {
+        "beat_id": "b16",
+        "frame": 1786,
+        "seconds": 3.03,
+        "actor_center_x": 0.263,
+        "actor_height_fraction": 0.239,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.572,
+        "previous_sample_delta": 0.0483,
+        "pose": "point",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 91
+        }
+      },
+      {
+        "beat_id": "b17",
+        "frame": 1870,
+        "seconds": 2.6,
+        "actor_center_x": 0.225,
+        "actor_height_fraction": 0.228,
+        "side": "left",
+        "scale": "small",
+        "mean_luma": 0.572,
+        "previous_sample_delta": 0.0285,
+        "pose": "idea",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 78
+        }
+      },
+      {
+        "beat_id": "b18",
+        "frame": 1968,
+        "seconds": 3.93,
+        "actor_center_x": 0.216,
+        "actor_height_fraction": 0.257,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.577,
+        "previous_sample_delta": 0.0691,
+        "pose": "camera",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 118
+        }
+      },
+      {
+        "beat_id": "b19",
+        "frame": 2079,
+        "seconds": 3.43,
+        "actor_center_x": 0.205,
+        "actor_height_fraction": 0.254,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.566,
+        "previous_sample_delta": 0.0784,
+        "pose": "turn_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 103
+        }
+      },
+      {
+        "beat_id": "b20",
+        "frame": 2186,
+        "seconds": 3.73,
+        "actor_center_x": 0.208,
+        "actor_height_fraction": 0.256,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.566,
+        "previous_sample_delta": 0.0299,
+        "pose": "facepalm",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 112
+        }
+      }
+    ],
+    "flags": [
+      {
+        "kind": "repeated_composition",
+        "beats": [
+          "b01",
+          "b02",
+          "b03",
+          "b04"
+        ],
+        "note": "Four consecutive midpoint samples in same actor position/size bucket; inspect intentional continuity versus monotony."
+      },
+      {
+        "kind": "repeated_composition",
+        "beats": [
+          "b06",
+          "b07",
+          "b08",
+          "b09"
+        ],
+        "note": "Four consecutive midpoint samples in same actor position/size bucket; inspect intentional continuity versus monotony."
+      },
+      {
+        "kind": "similar_adjacent_samples",
+        "beats": [
+          "b16",
+          "b17"
+        ],
+        "note": "Low color difference in central region; not proof of duplicate motion."
+      },
+      {
+        "kind": "similar_adjacent_samples",
+        "beats": [
+          "b19",
+          "b20"
+        ],
+        "note": "Low color difference in central region; not proof of duplicate motion."
+      }
+    ],
+    "summary": {
+      "beats": 20,
+      "actor_sides": {
+        "left": 19,
+        "center": 1
+      },
+      "actor_scales": {
+        "medium": 17,
+        "small": 3
+      },
+      "flag_count": 4
+    },
+    "manual_checks": [
+      "scientific accuracy",
+      "spoken meaning vs visual",
+      "actual motion and continuity",
+      "humor",
+      "voice and music listening",
+      "thumbnail aesthetic"
+    ],
+    "contact_sheet": "creative_contact.jpg"
+  },
+  "preview_review": {
+    "schema": 1,
+    "status": "review_required",
+    "method": "Real renderer at start/mid/end of each planned beat before TTS. Estimated timing, not final MP4.",
+    "beats": [
+      {
+        "beat_id": "b01",
+        "role": "hook",
+        "samples": [
+          {
+            "frame": 0,
+            "actor_box": [
+              53,
+              895,
+              460,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 74,
+            "actor_box": [
+              53,
+              852,
+              476,
+              1338
+            ],
+            "zoom": 1.0220500266666668,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 149,
+            "actor_box": [
+              53,
+              864,
+              466,
+              1338
+            ],
+            "zoom": 1.000102224083219,
+            "background": "optics_lab"
+          }
+        ]
+      },
+      {
+        "beat_id": "b02",
+        "role": "setup",
+        "samples": [
+          {
+            "frame": 150,
+            "actor_box": [
+              58,
+              854,
+              384,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 244,
+            "actor_box": [
+              53,
+              843,
+              397,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 338,
+            "actor_box": [
+              53,
+              847,
+              397,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          }
+        ]
+      },
+      {
+        "beat_id": "b03",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 339,
+            "actor_box": [
+              53,
+              847,
+              397,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 388,
+            "actor_box": [
+              57,
+              850,
+              386,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 437,
+            "actor_box": [
+              57,
+              850,
+              384,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          }
+        ]
+      },
+      {
+        "beat_id": "b04",
+        "role": "turn",
+        "samples": [
+          {
+            "frame": 438,
+            "actor_box": [
+              53,
+              870,
+              483,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 553,
+            "actor_box": [
+              53,
+              878,
+              511,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 668,
+            "actor_box": [
+              53,
+              879,
+              511,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          }
+        ]
+      },
+      {
+        "beat_id": "b05",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 669,
+            "actor_box": [
+              53,
+              847,
+              397,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 713,
+            "actor_box": [
+              53,
+              843,
+              936,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 758,
+            "actor_box": [
+              53,
+              844,
+              396,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          }
+        ]
+      },
+      {
+        "beat_id": "b06",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 759,
+            "actor_box": [
+              53,
+              844,
+              396,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 814,
+            "actor_box": [
+              57,
+              853,
+              384,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 869,
+            "actor_box": [
+              53,
+              847,
+              396,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          }
+        ]
+      },
+      {
+        "beat_id": "b07",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 870,
+            "actor_box": [
+              53,
+              847,
+              412,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 952,
+            "actor_box": [
+              53,
+              845,
+              412,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 1034,
+            "actor_box": [
+              53,
+              842,
+              413,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          }
+        ]
+      },
+      {
+        "beat_id": "b08",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 1035,
+            "actor_box": [
+              53,
+              842,
+              529,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 1079,
+            "actor_box": [
+              53,
+              856,
+              417,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 1124,
+            "actor_box": [
+              53,
+              847,
+              531,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          }
+        ]
+      },
+      {
+        "beat_id": "b09",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 1125,
+            "actor_box": [
+              53,
+              879,
+              484,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 1229,
+            "actor_box": [
+              53,
+              870,
+              511,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 1334,
+            "actor_box": [
+              53,
+              876,
+              511,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          }
+        ]
+      },
+      {
+        "beat_id": "b10",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 1335,
+            "actor_box": [
+              57,
+              854,
+              384,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 1406,
+            "actor_box": [
+              53,
+              846,
+              397,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 1478,
+            "actor_box": [
+              53,
+              845,
+              397,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          }
+        ]
+      },
+      {
+        "beat_id": "b11",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 1479,
+            "actor_box": [
+              53,
+              844,
+              529,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 1561,
+            "actor_box": [
+              53,
+              853,
+              417,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 1643,
+            "actor_box": [
+              53,
+              845,
+              530,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          }
+        ]
+      },
+      {
+        "beat_id": "b12",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 1644,
+            "actor_box": [
+              53,
+              897,
+              509,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 1699,
+            "actor_box": [
+              53,
+              907,
+              515,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 1754,
+            "actor_box": [
+              53,
+              901,
+              512,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          }
+        ]
+      },
+      {
+        "beat_id": "b13",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 1755,
+            "actor_box": [
+              53,
+              842,
+              413,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 1837,
+            "actor_box": [
+              53,
+              844,
+              412,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 1919,
+            "actor_box": [
+              53,
+              847,
+              412,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          }
+        ]
+      },
+      {
+        "beat_id": "b14",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 1920,
+            "actor_box": [
+              53,
+              901,
+              433,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 1969,
+            "actor_box": [
+              53,
+              853,
+              441,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 2018,
+            "actor_box": [
+              53,
+              853,
+              442,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          }
+        ]
+      },
+      {
+        "beat_id": "b15",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 2019,
+            "actor_box": [
+              53,
+              842,
+              396,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 2084,
+            "actor_box": [
+              56,
+              849,
+              384,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 2150,
+            "actor_box": [
+              53,
+              842,
+              397,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          }
+        ]
+      },
+      {
+        "beat_id": "b16",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 2151,
+            "actor_box": [
+              53,
+              870,
+              483,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 2212,
+            "actor_box": [
+              53,
+              875,
+              515,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 2273,
+            "actor_box": [
+              53,
+              873,
+              510,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          }
+        ]
+      },
+      {
+        "beat_id": "b17",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 2274,
+            "actor_box": [
+              53,
+              896,
+              433,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 2335,
+            "actor_box": [
+              53,
+              854,
+              440,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 2396,
+            "actor_box": [
+              53,
+              856,
+              443,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          }
+        ]
+      },
+      {
+        "beat_id": "b18",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 2397,
+            "actor_box": [
+              53,
+              845,
+              413,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 2468,
+            "actor_box": [
+              53,
+              843,
+              411,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 2540,
+            "actor_box": [
+              53,
+              842,
+              412,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          }
+        ]
+      },
+      {
+        "beat_id": "b19",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 2541,
+            "actor_box": [
+              53,
+              842,
+              396,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 2602,
+            "actor_box": [
+              58,
+              850,
+              386,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 2663,
+            "actor_box": [
+              57,
+              851,
+              384,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          }
+        ]
+      },
+      {
+        "beat_id": "b20",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 2664,
+            "actor_box": [
+              53,
+              844,
+              397,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 2713,
+            "actor_box": [
+              53,
+              866,
+              412,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          },
+          {
+            "frame": 2762,
+            "actor_box": [
+              53,
+              845,
+              397,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "optics_lab"
+          }
+        ]
+      }
+    ],
+    "contact_sheet": "preview_contact.jpg"
+  },
+  "mix_balance": {
+    "schema": 1,
+    "status": "review_required",
+    "method": "Actual gain-adjusted pre-master voice and combined music/Foley stems; 20ms active speech windows. Heuristic masking flags, not listening or post-limiter proof.",
+    "beats": [
+      {
+        "beat_id": "b01",
+        "start_seconds": 0.0,
+        "end_seconds": 4.9,
+        "speech_windows": 116,
+        "voice_rms": 0.139798,
+        "bed_rms": 0.027514,
+        "median_voice_over_bed_db": 16.0,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b02",
+        "start_seconds": 4.9,
+        "end_seconds": 9.3,
+        "speech_windows": 115,
+        "voice_rms": 0.10398,
+        "bed_rms": 0.022768,
+        "median_voice_over_bed_db": 14.71,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b03",
+        "start_seconds": 9.3,
+        "end_seconds": 11.833333333333334,
+        "speech_windows": 64,
+        "voice_rms": 0.119596,
+        "bed_rms": 0.021841,
+        "median_voice_over_bed_db": 16.71,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b04",
+        "start_seconds": 11.833333333333334,
+        "end_seconds": 17.8,
+        "speech_windows": 138,
+        "voice_rms": 0.140542,
+        "bed_rms": 0.023884,
+        "median_voice_over_bed_db": 17.11,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b05",
+        "start_seconds": 17.8,
+        "end_seconds": 20.533333333333335,
+        "speech_windows": 69,
+        "voice_rms": 0.104456,
+        "bed_rms": 0.021958,
+        "median_voice_over_bed_db": 16.15,
+        "windows_below_6db": 1,
+        "review": false
+      },
+      {
+        "beat_id": "b06",
+        "start_seconds": 20.533333333333335,
+        "end_seconds": 23.333333333333332,
+        "speech_windows": 54,
+        "voice_rms": 0.092175,
+        "bed_rms": 0.024428,
+        "median_voice_over_bed_db": 15.92,
+        "windows_below_6db": 2,
+        "review": false
+      },
+      {
+        "beat_id": "b07",
+        "start_seconds": 23.333333333333332,
+        "end_seconds": 27.4,
+        "speech_windows": 103,
+        "voice_rms": 0.118791,
+        "bed_rms": 0.025693,
+        "median_voice_over_bed_db": 14.25,
+        "windows_below_6db": 1,
+        "review": false
+      },
+      {
+        "beat_id": "b08",
+        "start_seconds": 27.4,
+        "end_seconds": 29.733333333333334,
+        "speech_windows": 39,
+        "voice_rms": 0.081665,
+        "bed_rms": 0.023193,
+        "median_voice_over_bed_db": 12.62,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b09",
+        "start_seconds": 29.733333333333334,
+        "end_seconds": 34.9,
+        "speech_windows": 135,
+        "voice_rms": 0.135898,
+        "bed_rms": 0.021705,
+        "median_voice_over_bed_db": 18.01,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b10",
+        "start_seconds": 34.9,
+        "end_seconds": 38.46666666666667,
+        "speech_windows": 98,
+        "voice_rms": 0.119861,
+        "bed_rms": 0.021298,
+        "median_voice_over_bed_db": 16.59,
+        "windows_below_6db": 1,
+        "review": false
+      },
+      {
+        "beat_id": "b11",
+        "start_seconds": 38.46666666666667,
+        "end_seconds": 43.1,
+        "speech_windows": 101,
+        "voice_rms": 0.127456,
+        "bed_rms": 0.023492,
+        "median_voice_over_bed_db": 16.59,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b12",
+        "start_seconds": 43.1,
+        "end_seconds": 46.13333333333333,
+        "speech_windows": 91,
+        "voice_rms": 0.112037,
+        "bed_rms": 0.025943,
+        "median_voice_over_bed_db": 14.55,
+        "windows_below_6db": 2,
+        "review": false
+      },
+      {
+        "beat_id": "b13",
+        "start_seconds": 46.13333333333333,
+        "end_seconds": 50.63333333333333,
+        "speech_windows": 87,
+        "voice_rms": 0.11197,
+        "bed_rms": 0.023623,
+        "median_voice_over_bed_db": 15.21,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b14",
+        "start_seconds": 50.63333333333333,
+        "end_seconds": 54.266666666666666,
+        "speech_windows": 61,
+        "voice_rms": 0.101556,
+        "bed_rms": 0.02143,
+        "median_voice_over_bed_db": 17.73,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b15",
+        "start_seconds": 54.266666666666666,
+        "end_seconds": 58.03333333333333,
+        "speech_windows": 71,
+        "voice_rms": 0.121653,
+        "bed_rms": 0.022869,
+        "median_voice_over_bed_db": 18.77,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b16",
+        "start_seconds": 58.03333333333333,
+        "end_seconds": 61.06666666666667,
+        "speech_windows": 76,
+        "voice_rms": 0.118576,
+        "bed_rms": 0.024905,
+        "median_voice_over_bed_db": 15.58,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b17",
+        "start_seconds": 61.06666666666667,
+        "end_seconds": 63.666666666666664,
+        "speech_windows": 79,
+        "voice_rms": 0.128479,
+        "bed_rms": 0.025693,
+        "median_voice_over_bed_db": 15.39,
+        "windows_below_6db": 1,
+        "review": false
+      },
+      {
+        "beat_id": "b18",
+        "start_seconds": 63.666666666666664,
+        "end_seconds": 67.6,
+        "speech_windows": 101,
+        "voice_rms": 0.124294,
+        "bed_rms": 0.026477,
+        "median_voice_over_bed_db": 14.07,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b19",
+        "start_seconds": 67.6,
+        "end_seconds": 71.03333333333333,
+        "speech_windows": 83,
+        "voice_rms": 0.130363,
+        "bed_rms": 0.025403,
+        "median_voice_over_bed_db": 15.34,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b20",
+        "start_seconds": 71.03333333333333,
+        "end_seconds": 74.76666666666667,
+        "speech_windows": 82,
+        "voice_rms": 0.101331,
+        "bed_rms": 0.022911,
+        "median_voice_over_bed_db": 16.74,
+        "windows_below_6db": 2,
+        "review": false
+      }
+    ]
+  },
+  "editorial_review": "unreviewed",
+  "public_post_status": "not assessed by production workflow",
+  "notes": "Technical evidence only; read owner feedback and inspect video before promoting a lesson.",
+  "retention_timeline": {
+    "fps": 30,
+    "frames": 2243,
+    "master_sha256": "b02d7695923296b53b92bbf374ec7754b7dbb51f1cac8af93b53d52e3a84857d",
+    "beats": [
+      {
+        "beat_id": "b01",
+        "start_frame": 0,
+        "end_exclusive": 147,
+        "role": "hook",
+        "action": "ask",
+        "scene_ids": [
+          "optics_lab"
+        ],
+        "rendered_pose": "shock",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.03874,
+          "frames": 147
+        }
+      },
+      {
+        "beat_id": "b02",
+        "start_frame": 147,
+        "end_exclusive": 279,
+        "role": "setup",
+        "action": "discover",
+        "scene_ids": [
+          "optics_lab"
+        ],
+        "rendered_pose": "turn_front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 132
+        }
+      },
+      {
+        "beat_id": "b03",
+        "start_frame": 279,
+        "end_exclusive": 355,
+        "role": "detail",
+        "action": "present",
+        "scene_ids": [
+          "optics_lab"
+        ],
+        "rendered_pose": "turn_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 76
+        }
+      },
+      {
+        "beat_id": "b04",
+        "start_frame": 355,
+        "end_exclusive": 534,
+        "role": "turn",
+        "action": "present",
+        "scene_ids": [
+          "optics_lab"
+        ],
+        "rendered_pose": "point",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 179
+        }
+      },
+      {
+        "beat_id": "b05",
+        "start_frame": 534,
+        "end_exclusive": 616,
+        "role": "explain",
+        "action": "discover",
+        "scene_ids": [
+          "optics_lab"
+        ],
+        "rendered_pose": "tape",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 82
+        }
+      },
+      {
+        "beat_id": "b06",
+        "start_frame": 616,
+        "end_exclusive": 700,
+        "role": "detail",
+        "action": "ponder",
+        "scene_ids": [
+          "optics_lab"
+        ],
+        "rendered_pose": "look_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 84
+        }
+      },
+      {
+        "beat_id": "b07",
+        "start_frame": 700,
+        "end_exclusive": 822,
+        "role": "detail",
+        "action": "present",
+        "scene_ids": [
+          "optics_lab"
+        ],
+        "rendered_pose": "camera",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 122
+        }
+      },
+      {
+        "beat_id": "b08",
+        "start_frame": 822,
+        "end_exclusive": 892,
+        "role": "detail",
+        "action": "ponder",
+        "scene_ids": [
+          "optics_lab"
+        ],
+        "rendered_pose": "magnify",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 70
+        }
+      },
+      {
+        "beat_id": "b09",
+        "start_frame": 892,
+        "end_exclusive": 1047,
+        "role": "detail",
+        "action": "present",
+        "scene_ids": [
+          "optics_lab"
+        ],
+        "rendered_pose": "point",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 155
+        }
+      },
+      {
+        "beat_id": "b10",
+        "start_frame": 1047,
+        "end_exclusive": 1154,
+        "role": "detail",
+        "action": "discover",
+        "scene_ids": [
+          "optics_lab"
+        ],
+        "rendered_pose": "turn_front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 107
+        }
+      },
+      {
+        "beat_id": "b11",
+        "start_frame": 1154,
+        "end_exclusive": 1293,
+        "role": "detail",
+        "action": "ponder",
+        "scene_ids": [
+          "optics_lab"
+        ],
+        "rendered_pose": "magnify",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 139
+        }
+      },
+      {
+        "beat_id": "b12",
+        "start_frame": 1293,
+        "end_exclusive": 1384,
+        "role": "detail",
+        "action": "ask",
+        "scene_ids": [
+          "optics_lab"
+        ],
+        "rendered_pose": "brace",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 91
+        }
+      },
+      {
+        "beat_id": "b13",
+        "start_frame": 1384,
+        "end_exclusive": 1519,
+        "role": "detail",
+        "action": "present",
+        "scene_ids": [
+          "optics_lab"
+        ],
+        "rendered_pose": "camera",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 135
+        }
+      },
+      {
+        "beat_id": "b14",
+        "start_frame": 1519,
+        "end_exclusive": 1628,
+        "role": "detail",
+        "action": "discover",
+        "scene_ids": [
+          "optics_lab"
+        ],
+        "rendered_pose": "idea",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 109
+        }
+      },
+      {
+        "beat_id": "b15",
+        "start_frame": 1628,
+        "end_exclusive": 1741,
+        "role": "payoff",
+        "action": "ponder",
+        "scene_ids": [
+          "optics_lab"
+        ],
+        "rendered_pose": "look_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 113
+        }
+      },
+      {
+        "beat_id": "b16",
+        "start_frame": 1741,
+        "end_exclusive": 1832,
+        "role": "payoff",
+        "action": "present",
+        "scene_ids": [
+          "optics_lab"
+        ],
+        "rendered_pose": "point",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 91
+        }
+      },
+      {
+        "beat_id": "b17",
+        "start_frame": 1832,
+        "end_exclusive": 1910,
+        "role": "payoff",
+        "action": "discover",
+        "scene_ids": [
+          "optics_lab"
+        ],
+        "rendered_pose": "idea",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 78
+        }
+      },
+      {
+        "beat_id": "b18",
+        "start_frame": 1910,
+        "end_exclusive": 2028,
+        "role": "payoff",
+        "action": "discover",
+        "scene_ids": [
+          "optics_lab"
+        ],
+        "rendered_pose": "camera",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 118
+        }
+      },
+      {
+        "beat_id": "b19",
+        "start_frame": 2028,
+        "end_exclusive": 2131,
+        "role": "payoff",
+        "action": "discover",
+        "scene_ids": [
+          "optics_lab"
+        ],
+        "rendered_pose": "turn_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 103
+        }
+      },
+      {
+        "beat_id": "b20",
+        "start_frame": 2131,
+        "end_exclusive": 2243,
+        "role": "payoff",
+        "action": "ponder",
+        "scene_ids": [
+          "optics_lab"
+        ],
+        "rendered_pose": "facepalm",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 112
+        }
+      }
+    ]
+  },
+  "learning_followup": [
+    {
+      "kind": "creative_flags",
+      "evidence": [
+        {
+          "kind": "repeated_composition",
+          "beats": [
+            "b01",
+            "b02",
+            "b03",
+            "b04"
+          ],
+          "note": "Four consecutive midpoint samples in same actor position/size bucket; inspect intentional continuity versus monotony."
+        },
+        {
+          "kind": "repeated_composition",
+          "beats": [
+            "b06",
+            "b07",
+            "b08",
+            "b09"
+          ],
+          "note": "Four consecutive midpoint samples in same actor position/size bucket; inspect intentional continuity versus monotony."
+        },
+        {
+          "kind": "similar_adjacent_samples",
+          "beats": [
+            "b16",
+            "b17"
+          ],
+          "note": "Low color difference in central region; not proof of duplicate motion."
+        },
+        {
+          "kind": "similar_adjacent_samples",
+          "beats": [
+            "b19",
+            "b20"
+          ],
+          "note": "Low color difference in central region; not proof of duplicate motion."
+        }
+      ],
+      "next_action": "Inspect flagged shots in actual video; no automatic artistic verdict.",
+      "status": "review_required"
+    },
+    {
+      "kind": "editorial_review",
+      "evidence": {
+        "master_sha256": "b02d7695923296b53b92bbf374ec7754b7dbb51f1cac8af93b53d52e3a84857d"
+      },
+      "next_action": "Watch/listen to master; collect owner feedback and write evidence-based lesson if warranted.",
+      "status": "review_required"
+    }
+  ],
+  "paleo_realism": null,
+  "contact_sheet": {
+    "file": "v1-49522608699-1.jpg",
+    "method": "One decoded final-MP4 midpoint per beat; actor bounds measured before encoding on same frame. Heuristic review flags, not ratings."
+  }
+}

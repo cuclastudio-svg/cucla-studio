@@ -1,0 +1,123 @@
+{
+  "episode": "Nếu Trái Đất mất oxy trong 5 giây?",
+  "accessed": "2026-12-12",
+  "scope": "Các nguồn xác minh từng cơ chế. Việc O₂ biến mất rồi trở lại là giả định hư cấu, chưa từng được quan sát trong các nguồn này.",
+  "assumptions": [
+    "Trong năm giây của câu chuyện, chỉ O₂ tự do trong khí quyển bên ngoài cơ thể biến mất rồi trở lại. Không xóa oxy liên kết, oxy hòa tan hay lượng oxy có sẵn trong máu. Các quá trình sinh lý vẫn diễn ra.",
+    "Các cảnh cho thấy những góc nhìn khác nhau của cùng biến cố được kể chậm. Không gán thời điểm sinh lý chính xác theo từng cảnh.",
+    "Xét một thể tích không khí khô như khí lý tưởng, ngay sau biến cố khi nhiệt độ và thể tích chưa kịp đổi. Không dự báo áp suất về sau hay mức độ tổn thương.",
+    "Xét động cơ xăng thông thường lấy khí trời sau khi hết oxy còn sẵn trong đường nạp. Không suy ra xe dừng tức thì, xe điện mất lực hoặc mọi động cơ phải khởi động lại.",
+    "Trời ban ngày quang mây. Không khẳng định độ sáng hay màu sắc chính xác không đổi.",
+    "Chiếc nến sinh nhật thông thường trong câu chuyện đã tắt và bấc không còn đủ nóng để tự mồi lửa. Đây là lựa chọn tình huống, không suy ra mọi bấc đều nguội sau đúng năm giây."
+  ],
+  "pressure": {
+    "formula": "PV = nRT. Với T, V cố định, P1/P0 = n1/n0 = 1 − 0,20946 = 0,79054.",
+    "reference": "Thang % áp suất tuyệt đối ban đầu. Kim đi từ 100% xuống khoảng 79%, tương ứng giảm khoảng 21%. Đây không phải nồng độ oxy còn lại.",
+    "dry_air_oxygen_mole_fraction": 0.20946,
+    "initial_pressure_ratio_after_removal": 0.79054,
+    "claim_refs": ["noaa", "ideal"]
+  },
+  "claim_refs": {
+    "hook": ["candle"],
+    "fire": ["candle", "noaa"],
+    "engine": ["engine", "noaa"],
+    "pressure": ["noaa", "ideal", "ear"],
+    "lungs": ["gas", "faa"],
+    "blood": ["blood", "gas", "faa"],
+    "sky": ["nitrogen", "sky", "noaa"],
+    "water": ["water"],
+    "return": ["gas", "candle"],
+    "limits": ["candle"],
+    "ending": ["candle"]
+  },
+  "sources": {
+    "noaa": {
+      "title": "The Atmosphere",
+      "publisher": "NOAA JetStream",
+      "url": "https://www.noaa.gov/jetstream/atmosphere",
+      "accessed": "2026-12-12",
+      "claim": "O₂ chiếm xấp xỉ 21% lượng khí trong không khí khô.",
+      "summary": "Bảng thành phần loại trừ hơi nước ghi 20,946% O₂ và 78,084% N₂. Bài cũng mô tả vai trò của oxy trong sự cháy thông thường."
+    },
+    "ideal": {
+      "title": "Chemistry 2e, 9.2 Relating Pressure, Volume, Amount, and Temperature: The Ideal Gas Law",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/chemistry-2e/pages/9-2-relating-pressure-volume-amount-and-temperature-the-ideal-gas-law",
+      "accessed": "2026-12-12",
+      "claim": "Áp suất ban đầu sau khi loại bỏ O₂ còn xấp xỉ 79% giá trị trước đó trong mô hình này.",
+      "summary": "Phương trình khí lý tưởng liên hệ áp suất tuyệt đối, thể tích, số mol và nhiệt độ tuyệt đối. Tỉ số áp suất bằng tỉ số số mol khi giữ nguyên nhiệt độ và thể tích."
+    },
+    "ear": {
+      "title": "Airplane ear, Symptoms and causes",
+      "publisher": "Mayo Clinic",
+      "url": "https://www.mayoclinic.org/diseases-conditions/airplane-ear/symptoms-causes/syc-20351701",
+      "accessed": "2026-12-12",
+      "claim": "Tai có thể bị ù khi áp suất bên ngoài đổi nhanh mà tai giữa chưa cân bằng kịp.",
+      "summary": "Nguồn mô tả cơ chế chênh áp, cảm giác đầy tai, nghe nghẹt và khả năng ù tai ở trường hợp nặng hơn. Chỉ dùng để minh họa khả năng, không dự báo triệu chứng riêng cho mức giảm 21%."
+    },
+    "candle": {
+      "title": "The Secret Science of Flames",
+      "publisher": "American Chemical Society",
+      "url": "https://www.acs.org/education/whatischemistry/adventures-in-chemistry/secret-science-stuff/flames.html",
+      "accessed": "2026-12-12",
+      "claim": "Thiếu oxy thì ngọn nến thường tắt. Oxy trở lại chưa đủ làm nến đã nguội tự cháy.",
+      "summary": "Oxy cần cho phản ứng với hơi sáp. Khi sáp nguội đến mức không cấp đủ hơi nhiên liệu, ngọn lửa không duy trì được. Nguồn không xác định thời gian nguội của bấc."
+    },
+    "engine": {
+      "title": "Internal Combustion Engine Basics",
+      "publisher": "U.S. Department of Energy",
+      "url": "https://www.energy.gov/cmei/vehicles/articles/internal-combustion-engine-basics",
+      "accessed": "2026-12-12",
+      "claim": "Động cơ xăng hút khí trời mất nguồn sinh công từ quá trình cháy khi không còn oxy cho quá trình này.",
+      "summary": "Đốt hỗn hợp nhiên liệu và không khí sinh khí giãn nở đẩy pít tông, truyền chuyển động qua trục khuỷu đến bánh xe."
+    },
+    "gas": {
+      "title": "Anatomy and Physiology 2e, 22.4 Gas Exchange",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange",
+      "accessed": "2026-12-12",
+      "claim": "Hít khí trời không chứa O₂ sẽ không bổ sung O₂ từ ngoài vào phổi.",
+      "summary": "Thông khí đưa khí tới phế nang. Oxy khuếch tán qua màng hô hấp theo chênh lệch phân áp. Không suy ra mọi phân tử O₂ trong phổi biến mất tức khắc."
+    },
+    "blood": {
+      "title": "Anatomy and Physiology 2e, 22.5 Transport of Gases",
+      "publisher": "OpenStax",
+      "url": "https://openstax.org/books/anatomy-and-physiology-2e/pages/22-5-transport-of-gases",
+      "accessed": "2026-12-12",
+      "claim": "Hồng cầu còn mang oxy nhận từ trước khi không khí bên ngoài mất O₂.",
+      "summary": "Hemoglobin trong hồng cầu gắn oxy thuận nghịch và nhả oxy cho mô. Một phần oxy còn gắn với hemoglobin ngay cả trong máu tĩnh mạch."
+    },
+    "faa": {
+      "title": "Airman Education Programs, Beware of Hypoxia",
+      "publisher": "Federal Aviation Administration",
+      "url": "https://www.faa.gov/pilots/training/airman_education/topics_of_interest/hypoxia",
+      "accessed": "2026-12-12",
+      "claim": "Không dự báo mọi người đều tỉnh táo, đều an toàn hay đều tử vong sau năm giây.",
+      "summary": "Ảnh hưởng của thiếu oxy phụ thuộc cá nhân và điều kiện phơi nhiễm. Các số đo ở độ cao trong hàng không không tương đương với giả định mất toàn bộ O₂ ngoài cơ thể."
+    },
+    "sky": {
+      "title": "Why Is the Sky Blue?",
+      "publisher": "NOAA NESDIS",
+      "url": "https://www.nesdis.noaa.gov/about/k-12-education/atmosphere/why-the-sky-blue",
+      "accessed": "2026-12-12",
+      "claim": "Sắc xanh ban ngày liên quan tới tán xạ ánh sáng Mặt Trời.",
+      "summary": "Khí quyển tán xạ ánh sáng theo nhiều hướng, hiệu quả hơn với ánh sáng bước sóng ngắn trong vùng xanh so với vùng đỏ."
+    },
+    "nitrogen": {
+      "title": "Why Uranus and Neptune Are Different Colors, note 2",
+      "publisher": "NASA Science",
+      "url": "https://science.nasa.gov/solar-system/planets/neptune/why-uranus-and-neptune-are-different-colors/",
+      "accessed": "2026-12-12",
+      "claim": "Loại riêng O₂ vẫn để lại nitơ, một tác nhân chính tán xạ ánh sáng trên Trái Đất.",
+      "summary": "Chú thích 2 nói trực tiếp đến vai trò chủ đạo của các phân tử nitơ trong tán xạ Rayleigh khí quyển Trái Đất."
+    },
+    "water": {
+      "title": "How does water from snow and rain get to the numerous hot springs in Yellowstone?",
+      "publisher": "U.S. Geological Survey",
+      "url": "https://www.usgs.gov/observatories/yvo/news/how-does-water-snow-and-rain-get-numerous-hot-springs-yellowstone",
+      "accessed": "2026-12-12",
+      "claim": "Oxy là một phần cấu tạo H₂O, nằm ngoài phạm vi loại bỏ khí O₂.",
+      "summary": "Một phân tử nước có một nguyên tử oxy và hai nguyên tử hiđrô. Cấu tạo này khác oxy phân tử trong không khí."
+    }
+  }
+}

@@ -1,0 +1,2286 @@
+{
+  "schema": 1,
+  "episode": "arthropleura",
+  "version": 6,
+  "title": "Nếu cuốn chiếu dài hơn một chiếc ô tô?",
+  "run_id": "49353668005",
+  "attempt": "1",
+  "commit": "b501c312b1a57842b8f91460915da9caf7dac691",
+  "job_outcome": "success",
+  "story_path": "episodes/arthropleura/story.json",
+  "set": "fossil_sets",
+  "series_id": "prehistoric",
+  "beats": 20,
+  "poses": {
+    "shiver": 2,
+    "look_back": 2,
+    "turn_back": 2,
+    "magnify": 4,
+    "tape": 3,
+    "turn_front": 3,
+    "camera": 1,
+    "facepalm": 1,
+    "map": 1,
+    "slip_fall": 1
+  },
+  "declared_scene_usage": {
+    "fossil_site": 14,
+    "fossil_forest": 6
+  },
+  "rendered_background_frames": {
+    "fossil_site": 1853,
+    "fossil_forest": 546
+  },
+  "thumbnail": {
+    "template": "bright_v1",
+    "mascot_rig_height": 650,
+    "mascot_pose": "turn_front",
+    "mascot_anchor": [
+      350,
+      1595
+    ],
+    "mascot_bounds": [
+      78.0,
+      940.0,
+      556.0,
+      1628.0
+    ],
+    "logo": {
+      "x": 584,
+      "y": 355,
+      "width": 310,
+      "dark": true
+    },
+    "color": {
+      "mean_luma": 0.5664496421813965,
+      "median_luma": 0.5709945559501648,
+      "mean_saturation": 0.5305750370025635
+    },
+    "background_id": null
+  },
+  "sound_usage": {
+    "edition": 34,
+    "rendered_accents": {
+      "impact": 2,
+      "air": 12,
+      "reveal": 5,
+      "comic": 1
+    },
+    "comic_cues": [
+      {
+        "beat_id": "b20",
+        "kind": "physical",
+        "accent": "comic",
+        "at": 75.66666666666667,
+        "music_rms_before": 0.037084147334098816,
+        "music_rms_after": 0.024541528895497322
+      }
+    ],
+    "speech_duck_samples": 0
+  },
+  "rendered_pose_usage": {
+    "shiver": 2,
+    "look_back": 1,
+    "turn_back": 2,
+    "magnify": 4,
+    "tape": 3,
+    "turn_front": 3,
+    "camera": 1,
+    "facepalm": 1,
+    "idea": 1,
+    "map": 1,
+    "slip_fall": 1
+  },
+  "camera_usage": [
+    {
+      "beat_id": "b01",
+      "intent": "push",
+      "zoom_min": 1.0,
+      "zoom_max": 1.04499,
+      "frames": 130
+    },
+    {
+      "beat_id": "b02",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 106
+    },
+    {
+      "beat_id": "b03",
+      "intent": "push",
+      "zoom_min": 1.0,
+      "zoom_max": 1.04499,
+      "frames": 129
+    },
+    {
+      "beat_id": "b04",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 133
+    },
+    {
+      "beat_id": "b05",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 140
+    },
+    {
+      "beat_id": "b06",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 108
+    },
+    {
+      "beat_id": "b07",
+      "intent": "push",
+      "zoom_min": 1.0,
+      "zoom_max": 1.04499,
+      "frames": 100
+    },
+    {
+      "beat_id": "b08",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 115
+    },
+    {
+      "beat_id": "b09",
+      "intent": "push",
+      "zoom_min": 1.0,
+      "zoom_max": 1.04499,
+      "frames": 102
+    },
+    {
+      "beat_id": "b10",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 93
+    },
+    {
+      "beat_id": "b11",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 155
+    },
+    {
+      "beat_id": "b12",
+      "intent": "push",
+      "zoom_min": 1.0,
+      "zoom_max": 1.04491,
+      "frames": 38
+    },
+    {
+      "beat_id": "b13",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 91
+    },
+    {
+      "beat_id": "b14",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 112
+    },
+    {
+      "beat_id": "b15",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 104
+    },
+    {
+      "beat_id": "b16",
+      "intent": "push",
+      "zoom_min": 1.0,
+      "zoom_max": 1.04499,
+      "frames": 118
+    },
+    {
+      "beat_id": "b17",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 83
+    },
+    {
+      "beat_id": "b18",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 193
+    },
+    {
+      "beat_id": "b19",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 131
+    },
+    {
+      "beat_id": "b20",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 218
+    }
+  ],
+  "declared_continuity": [
+    {
+      "world": "fossil_fieldwork",
+      "location": "fossil_site",
+      "transition": "open",
+      "why": "Nhấc mẫu đá và phản ứng với rung động tại điểm khảo sát."
+    },
+    {
+      "world": "fossil_fieldwork",
+      "location": "fossil_site",
+      "transition": "same",
+      "why": "Vẫn ở điểm khảo sát, phản ứng với rung động."
+    },
+    {
+      "world": "fossil_fieldwork",
+      "location": "fossil_site",
+      "transition": "same",
+      "why": "Nhìn gần phần vết đốt mới lộ trên mẫu đá."
+    },
+    {
+      "world": "fossil_fieldwork",
+      "location": "fossil_site",
+      "transition": "same",
+      "why": "Soi các dấu nhỏ dọc hai mép mẫu."
+    },
+    {
+      "world": "fossil_fieldwork",
+      "location": "fossil_site",
+      "transition": "same",
+      "why": "Quan sát chiều dài phần hóa thạch còn khuất."
+    },
+    {
+      "world": "fossil_fieldwork",
+      "location": "fossil_site",
+      "transition": "same",
+      "why": "So hình dáng mẫu đá, loại trừ nhận diện ban đầu."
+    },
+    {
+      "world": "fossil_fieldwork",
+      "location": "fossil_site",
+      "transition": "same",
+      "why": "Tập trung vào bằng chứng chân khớp trên mẫu."
+    },
+    {
+      "world": "fossil_fieldwork",
+      "location": "fossil_site",
+      "transition": "same",
+      "why": "Soi phần đốt để nhận diện quan hệ họ hàng."
+    },
+    {
+      "world": "fossil_fieldwork",
+      "location": "fossil_site",
+      "transition": "same",
+      "why": "So cấu trúc hóa thạch, không giả định hình dáng hiện đại."
+    },
+    {
+      "world": "fossil_fieldwork",
+      "location": "fossil_site",
+      "transition": "same",
+      "why": "Đặt thước cạnh mẫu, giữ Cục Lạ trên nền đất."
+    },
+    {
+      "world": "fossil_fieldwork",
+      "location": "fossil_site",
+      "transition": "same",
+      "why": "Lùi khỏi mẫu để nhìn chiều dài phần đá."
+    },
+    {
+      "world": "prehistoric_reconstruction",
+      "location": "carboniferous_forest",
+      "transition": "cutaway",
+      "why": "Chuyển sang minh họa phục dựng sinh vật trong rừng cổ, chỉ hiện sau cue tên."
+    },
+    {
+      "world": "prehistoric_reconstruction",
+      "location": "carboniferous_forest",
+      "transition": "same",
+      "why": "Cùng rừng phục dựng, so chiều dài thân với nhân vật."
+    },
+    {
+      "world": "prehistoric_reconstruction",
+      "location": "carboniferous_forest",
+      "transition": "same",
+      "why": "Toàn cảnh môi trường sống cổ đại; sinh vật vẫn ở nền đất."
+    },
+    {
+      "world": "prehistoric_reconstruction",
+      "location": "carboniferous_forest",
+      "transition": "same",
+      "why": "Cùng khu rừng, nhấn thảm thực vật thời cổ."
+    },
+    {
+      "world": "prehistoric_reconstruction",
+      "location": "carboniferous_forest",
+      "transition": "same",
+      "why": "Cận cảnh thân đốt trong cùng môi trường phục dựng."
+    },
+    {
+      "world": "prehistoric_reconstruction",
+      "location": "carboniferous_forest",
+      "transition": "same",
+      "why": "Cùng rừng, Cục Lạ phản ứng khi sinh vật bò qua."
+    },
+    {
+      "world": "fossil_fieldwork",
+      "location": "fossil_site",
+      "transition": "return",
+      "why": "Trở về mẫu đá để nhấn giới hạn bằng chứng khẩu phần."
+    },
+    {
+      "world": "fossil_fieldwork",
+      "location": "fossil_site",
+      "transition": "same",
+      "why": "Cùng địa điểm khảo sát, kết luận từ hóa thạch."
+    },
+    {
+      "world": "fossil_fieldwork",
+      "location": "fossil_site",
+      "transition": "same",
+      "why": "Cùng điểm khảo sát, Bíp chạy theo rung động tới khe đá."
+    }
+  ],
+  "learning_applied": [
+    "L001",
+    "L002",
+    "L006",
+    "L009",
+    "L010",
+    "L012",
+    "L019",
+    "L020",
+    "L022",
+    "L046",
+    "L047",
+    "L048"
+  ],
+  "planned_seconds": 94.5,
+  "measured_seconds": 79.96,
+  "alignment_suspicious": [],
+  "completed_stage_stamps": [
+    "align",
+    "picture",
+    "sound",
+    "mix",
+    "mux",
+    "qc",
+    "export"
+  ],
+  "voice_sha256": "b125d9fdca2632a712fe236b3012622bf346a60f591e4577d0ae9bf769c12555",
+  "technical_qc": {
+    "status": null,
+    "errors": [],
+    "checks": {
+      "decoded_audio_timing": true,
+      "lead_coverage": true,
+      "resolution": true,
+      "streams": true,
+      "frame_count": true,
+      "fps": true,
+      "duration": true,
+      "sync": true,
+      "faststart": true,
+      "no_black": true,
+      "no_freeze": true,
+      "loudness": true,
+      "true_peak": true
+    },
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": "30/1",
+    "decoded_frames": 2399,
+    "video_seconds": 79.966667
+  },
+  "master_sha256": "ea69732d3b3e306001ba6a56c5f13ecf9d806c46fff681fc2664019616841108",
+  "master_bytes": 19546070,
+  "review_receipt": {
+    "id": "ea69732d3b3e306001ba",
+    "duplicate": false,
+    "review_state": "pending"
+  },
+  "creative_review": {
+    "schema": 1,
+    "status": "review_required",
+    "video_sha256": "ea69732d3b3e306001ba6a56c5f13ecf9d806c46fff681fc2664019616841108",
+    "method": "One decoded final-MP4 midpoint per beat; actor bounds measured before encoding on same frame. Heuristic review flags, not ratings.",
+    "samples": [
+      {
+        "beat_id": "b01",
+        "frame": 64,
+        "seconds": 4.33,
+        "actor_center_x": 0.238,
+        "actor_height_fraction": 0.23,
+        "side": "left",
+        "scale": "small",
+        "mean_luma": 0.604,
+        "previous_sample_delta": null,
+        "pose": "shiver",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.04499,
+          "frames": 130
+        }
+      },
+      {
+        "beat_id": "b02",
+        "frame": 182,
+        "seconds": 3.53,
+        "actor_center_x": 0.219,
+        "actor_height_fraction": 0.224,
+        "side": "left",
+        "scale": "small",
+        "mean_luma": 0.602,
+        "previous_sample_delta": 0.054,
+        "pose": "look_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 106
+        }
+      },
+      {
+        "beat_id": "b03",
+        "frame": 300,
+        "seconds": 4.3,
+        "actor_center_x": 0.213,
+        "actor_height_fraction": 0.229,
+        "side": "left",
+        "scale": "small",
+        "mean_luma": 0.601,
+        "previous_sample_delta": 0.0544,
+        "pose": "turn_back",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.04499,
+          "frames": 129
+        }
+      },
+      {
+        "beat_id": "b04",
+        "frame": 431,
+        "seconds": 4.43,
+        "actor_center_x": 0.22,
+        "actor_height_fraction": 0.222,
+        "side": "left",
+        "scale": "small",
+        "mean_luma": 0.602,
+        "previous_sample_delta": 0.0605,
+        "pose": "magnify",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 133
+        }
+      },
+      {
+        "beat_id": "b05",
+        "frame": 567,
+        "seconds": 4.67,
+        "actor_center_x": 0.436,
+        "actor_height_fraction": 0.228,
+        "side": "center",
+        "scale": "small",
+        "mean_luma": 0.596,
+        "previous_sample_delta": 0.0482,
+        "pose": "tape",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 140
+        }
+      },
+      {
+        "beat_id": "b06",
+        "frame": 691,
+        "seconds": 3.6,
+        "actor_center_x": 0.212,
+        "actor_height_fraction": 0.227,
+        "side": "left",
+        "scale": "small",
+        "mean_luma": 0.599,
+        "previous_sample_delta": 0.0321,
+        "pose": "turn_front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 108
+        }
+      },
+      {
+        "beat_id": "b07",
+        "frame": 795,
+        "seconds": 3.33,
+        "actor_center_x": 0.212,
+        "actor_height_fraction": 0.231,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.598,
+        "previous_sample_delta": 0.0577,
+        "pose": "camera",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.04499,
+          "frames": 100
+        }
+      },
+      {
+        "beat_id": "b08",
+        "frame": 903,
+        "seconds": 3.83,
+        "actor_center_x": 0.22,
+        "actor_height_fraction": 0.223,
+        "side": "left",
+        "scale": "small",
+        "mean_luma": 0.596,
+        "previous_sample_delta": 0.0551,
+        "pose": "magnify",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 115
+        }
+      },
+      {
+        "beat_id": "b09",
+        "frame": 1011,
+        "seconds": 3.4,
+        "actor_center_x": 0.212,
+        "actor_height_fraction": 0.221,
+        "side": "left",
+        "scale": "small",
+        "mean_luma": 0.602,
+        "previous_sample_delta": 0.0481,
+        "pose": "facepalm",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.04499,
+          "frames": 102
+        }
+      },
+      {
+        "beat_id": "b10",
+        "frame": 1109,
+        "seconds": 3.1,
+        "actor_center_x": 0.419,
+        "actor_height_fraction": 0.228,
+        "side": "center",
+        "scale": "small",
+        "mean_luma": 0.601,
+        "previous_sample_delta": 0.0562,
+        "pose": "tape",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 93
+        }
+      },
+      {
+        "beat_id": "b11",
+        "frame": 1233,
+        "seconds": 5.17,
+        "actor_center_x": 0.189,
+        "actor_height_fraction": 0.228,
+        "side": "left",
+        "scale": "small",
+        "mean_luma": 0.596,
+        "previous_sample_delta": 0.0319,
+        "pose": "turn_front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 155
+        }
+      },
+      {
+        "beat_id": "b12",
+        "frame": 1329,
+        "seconds": 1.27,
+        "actor_center_x": 0.222,
+        "actor_height_fraction": 0.205,
+        "side": "left",
+        "scale": "small",
+        "mean_luma": 0.59,
+        "previous_sample_delta": 0.1612,
+        "pose": "idea",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.04491,
+          "frames": 38
+        }
+      },
+      {
+        "beat_id": "b13",
+        "frame": 1394,
+        "seconds": 3.03,
+        "actor_center_x": 0.438,
+        "actor_height_fraction": 0.226,
+        "side": "center",
+        "scale": "small",
+        "mean_luma": 0.566,
+        "previous_sample_delta": 0.0944,
+        "pose": "tape",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 91
+        }
+      },
+      {
+        "beat_id": "b14",
+        "frame": 1495,
+        "seconds": 3.73,
+        "actor_center_x": 0.321,
+        "actor_height_fraction": 0.228,
+        "side": "left",
+        "scale": "small",
+        "mean_luma": 0.582,
+        "previous_sample_delta": 0.0553,
+        "pose": "map",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 112
+        }
+      },
+      {
+        "beat_id": "b15",
+        "frame": 1603,
+        "seconds": 3.47,
+        "actor_center_x": 0.219,
+        "actor_height_fraction": 0.223,
+        "side": "left",
+        "scale": "small",
+        "mean_luma": 0.577,
+        "previous_sample_delta": 0.045,
+        "pose": "turn_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 104
+        }
+      },
+      {
+        "beat_id": "b16",
+        "frame": 1714,
+        "seconds": 3.93,
+        "actor_center_x": 0.215,
+        "actor_height_fraction": 0.226,
+        "side": "left",
+        "scale": "small",
+        "mean_luma": 0.569,
+        "previous_sample_delta": 0.0846,
+        "pose": "magnify",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.04499,
+          "frames": 118
+        }
+      },
+      {
+        "beat_id": "b17",
+        "frame": 1815,
+        "seconds": 2.77,
+        "actor_center_x": 0.234,
+        "actor_height_fraction": 0.224,
+        "side": "left",
+        "scale": "small",
+        "mean_luma": 0.565,
+        "previous_sample_delta": 0.0734,
+        "pose": "shiver",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 83
+        }
+      },
+      {
+        "beat_id": "b18",
+        "frame": 1953,
+        "seconds": 6.43,
+        "actor_center_x": 0.22,
+        "actor_height_fraction": 0.223,
+        "side": "left",
+        "scale": "small",
+        "mean_luma": 0.598,
+        "previous_sample_delta": 0.1406,
+        "pose": "magnify",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 193
+        }
+      },
+      {
+        "beat_id": "b19",
+        "frame": 2115,
+        "seconds": 4.37,
+        "actor_center_x": 0.219,
+        "actor_height_fraction": 0.222,
+        "side": "left",
+        "scale": "small",
+        "mean_luma": 0.598,
+        "previous_sample_delta": 0.0391,
+        "pose": "turn_front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 131
+        }
+      },
+      {
+        "beat_id": "b20",
+        "frame": 2289,
+        "seconds": 7.27,
+        "actor_center_x": 0.222,
+        "actor_height_fraction": 0.219,
+        "side": "left",
+        "scale": "small",
+        "mean_luma": 0.584,
+        "previous_sample_delta": 0.0554,
+        "pose": "slip_fall",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 218
+        }
+      }
+    ],
+    "flags": [
+      {
+        "kind": "repeated_composition",
+        "beats": [
+          "b01",
+          "b02",
+          "b03",
+          "b04"
+        ],
+        "note": "Four consecutive midpoint samples in same actor position/size bucket; inspect intentional continuity versus monotony."
+      },
+      {
+        "kind": "similar_adjacent_samples",
+        "beats": [
+          "b05",
+          "b06"
+        ],
+        "note": "Low color difference in central region; not proof of duplicate motion."
+      },
+      {
+        "kind": "similar_adjacent_samples",
+        "beats": [
+          "b10",
+          "b11"
+        ],
+        "note": "Low color difference in central region; not proof of duplicate motion."
+      },
+      {
+        "kind": "repeated_composition",
+        "beats": [
+          "b14",
+          "b15",
+          "b16",
+          "b17"
+        ],
+        "note": "Four consecutive midpoint samples in same actor position/size bucket; inspect intentional continuity versus monotony."
+      }
+    ],
+    "summary": {
+      "beats": 20,
+      "actor_sides": {
+        "left": 17,
+        "center": 3
+      },
+      "actor_scales": {
+        "small": 19,
+        "medium": 1
+      },
+      "flag_count": 4
+    },
+    "manual_checks": [
+      "scientific accuracy",
+      "spoken meaning vs visual",
+      "actual motion and continuity",
+      "humor",
+      "voice and music listening",
+      "thumbnail aesthetic"
+    ],
+    "contact_sheet": "creative_contact.jpg"
+  },
+  "preview_review": {
+    "schema": 1,
+    "status": "review_required",
+    "method": "Real renderer at start/mid/end of each planned beat before TTS. Estimated timing, not final MP4.",
+    "beats": [
+      {
+        "beat_id": "b01",
+        "role": "hook",
+        "samples": [
+          {
+            "frame": 0,
+            "actor_box": [
+              77,
+              835,
+              381,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 74,
+            "actor_box": [
+              53,
+              840,
+              462,
+              1278
+            ],
+            "zoom": 1.0220500266666668,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 149,
+            "actor_box": [
+              59,
+              833,
+              375,
+              1285
+            ],
+            "zoom": 1.0449940266666666,
+            "background": "fossil_site"
+          }
+        ]
+      },
+      {
+        "beat_id": "b02",
+        "role": "setup",
+        "samples": [
+          {
+            "frame": 150,
+            "actor_box": [
+              78,
+              837,
+              381,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 215,
+            "actor_box": [
+              91,
+              843,
+              381,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 281,
+            "actor_box": [
+              77,
+              837,
+              381,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          }
+        ]
+      },
+      {
+        "beat_id": "b03",
+        "role": "setup",
+        "samples": [
+          {
+            "frame": 282,
+            "actor_box": [
+              77,
+              837,
+              381,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 347,
+            "actor_box": [
+              83,
+              841,
+              379,
+              1278
+            ],
+            "zoom": 1.0219886754946155,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 413,
+            "actor_box": [
+              73,
+              839,
+              375,
+              1285
+            ],
+            "zoom": 1.044992291197095,
+            "background": "fossil_site"
+          }
+        ]
+      },
+      {
+        "beat_id": "b04",
+        "role": "setup",
+        "samples": [
+          {
+            "frame": 414,
+            "actor_box": [
+              77,
+              837,
+              503,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 484,
+            "actor_box": [
+              77,
+              847,
+              398,
+              1271
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 554,
+            "actor_box": [
+              77,
+              836,
+              504,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          }
+        ]
+      },
+      {
+        "beat_id": "b05",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 555,
+            "actor_box": [
+              78,
+              835,
+              381,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 629,
+            "actor_box": [
+              77,
+              834,
+              864,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 704,
+            "actor_box": [
+              77,
+              833,
+              381,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          }
+        ]
+      },
+      {
+        "beat_id": "b06",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 705,
+            "actor_box": [
+              91,
+              839,
+              381,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 767,
+            "actor_box": [
+              78,
+              833,
+              381,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 830,
+            "actor_box": [
+              77,
+              833,
+              381,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          }
+        ]
+      },
+      {
+        "beat_id": "b07",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 831,
+            "actor_box": [
+              77,
+              833,
+              394,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 898,
+            "actor_box": [
+              68,
+              831,
+              391,
+              1278
+            ],
+            "zoom": 1.0222500045724736,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 965,
+            "actor_box": [
+              58,
+              828,
+              388,
+              1285
+            ],
+            "zoom": 1.0449926291723823,
+            "background": "fossil_site"
+          }
+        ]
+      },
+      {
+        "beat_id": "b08",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 966,
+            "actor_box": [
+              78,
+              833,
+              503,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 1036,
+            "actor_box": [
+              77,
+              843,
+              398,
+              1271
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 1106,
+            "actor_box": [
+              78,
+              833,
+              504,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          }
+        ]
+      },
+      {
+        "beat_id": "b09",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 1107,
+            "actor_box": [
+              78,
+              833,
+              381,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 1174,
+            "actor_box": [
+              68,
+              850,
+              391,
+              1279
+            ],
+            "zoom": 1.0222500045724736,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 1241,
+            "actor_box": [
+              58,
+              829,
+              375,
+              1285
+            ],
+            "zoom": 1.0449926291723823,
+            "background": "fossil_site"
+          }
+        ]
+      },
+      {
+        "beat_id": "b10",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 1242,
+            "actor_box": [
+              77,
+              834,
+              381,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 1301,
+            "actor_box": [
+              58,
+              833,
+              842,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 1361,
+            "actor_box": [
+              53,
+              833,
+              357,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          }
+        ]
+      },
+      {
+        "beat_id": "b11",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 1362,
+            "actor_box": [
+              53,
+              839,
+              342,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 1421,
+            "actor_box": [
+              53,
+              834,
+              356,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 1481,
+            "actor_box": [
+              53,
+              834,
+              357,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          }
+        ]
+      },
+      {
+        "beat_id": "b12",
+        "role": "turn",
+        "samples": [
+          {
+            "frame": 1482,
+            "actor_box": [
+              77,
+              834,
+              381,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_forest"
+          },
+          {
+            "frame": 1544,
+            "actor_box": [
+              82,
+              839,
+              378,
+              1278
+            ],
+            "zoom": 1.0219643307058273,
+            "background": "fossil_forest"
+          },
+          {
+            "frame": 1607,
+            "actor_box": [
+              58,
+              831,
+              375,
+              1285
+            ],
+            "zoom": 1.0449915415901811,
+            "background": "fossil_forest"
+          }
+        ]
+      },
+      {
+        "beat_id": "b13",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 1608,
+            "actor_box": [
+              78,
+              835,
+              381,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_forest"
+          },
+          {
+            "frame": 1667,
+            "actor_box": [
+              78,
+              836,
+              861,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_forest"
+          },
+          {
+            "frame": 1727,
+            "actor_box": [
+              78,
+              837,
+              381,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_forest"
+          }
+        ]
+      },
+      {
+        "beat_id": "b14",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 1728,
+            "actor_box": [
+              78,
+              837,
+              569,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_forest"
+          },
+          {
+            "frame": 1798,
+            "actor_box": [
+              77,
+              836,
+              620,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_forest"
+          },
+          {
+            "frame": 1868,
+            "actor_box": [
+              77,
+              836,
+              567,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_forest"
+          }
+        ]
+      },
+      {
+        "beat_id": "b15",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 1869,
+            "actor_box": [
+              77,
+              835,
+              381,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_forest"
+          },
+          {
+            "frame": 1928,
+            "actor_box": [
+              92,
+              843,
+              382,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_forest"
+          },
+          {
+            "frame": 1988,
+            "actor_box": [
+              92,
+              843,
+              381,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_forest"
+          }
+        ]
+      },
+      {
+        "beat_id": "b16",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 1989,
+            "actor_box": [
+              77,
+              837,
+              503,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_forest"
+          },
+          {
+            "frame": 2051,
+            "actor_box": [
+              68,
+              845,
+              396,
+              1278
+            ],
+            "zoom": 1.0219643307058273,
+            "background": "fossil_forest"
+          },
+          {
+            "frame": 2114,
+            "actor_box": [
+              58,
+              833,
+              504,
+              1285
+            ],
+            "zoom": 1.0449915415901811,
+            "background": "fossil_forest"
+          }
+        ]
+      },
+      {
+        "beat_id": "b17",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 2115,
+            "actor_box": [
+              77,
+              837,
+              381,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_forest"
+          },
+          {
+            "frame": 2174,
+            "actor_box": [
+              54,
+              842,
+              454,
+              1271
+            ],
+            "zoom": 1.0,
+            "background": "fossil_forest"
+          },
+          {
+            "frame": 2234,
+            "actor_box": [
+              77,
+              835,
+              381,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_forest"
+          }
+        ]
+      },
+      {
+        "beat_id": "b18",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 2235,
+            "actor_box": [
+              77,
+              835,
+              503,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 2339,
+            "actor_box": [
+              77,
+              844,
+              398,
+              1271
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 2444,
+            "actor_box": [
+              78,
+              837,
+              504,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          }
+        ]
+      },
+      {
+        "beat_id": "b19",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 2445,
+            "actor_box": [
+              92,
+              843,
+              381,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 2519,
+            "actor_box": [
+              78,
+              837,
+              381,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 2594,
+            "actor_box": [
+              77,
+              835,
+              381,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          }
+        ]
+      },
+      {
+        "beat_id": "b20",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 2595,
+            "actor_box": [
+              77,
+              835,
+              381,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 2714,
+            "actor_box": [
+              78,
+              853,
+              402,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          },
+          {
+            "frame": 2834,
+            "actor_box": [
+              78,
+              837,
+              381,
+              1270
+            ],
+            "zoom": 1.0,
+            "background": "fossil_site"
+          }
+        ]
+      }
+    ],
+    "contact_sheet": "preview_contact.jpg"
+  },
+  "mix_balance": {
+    "schema": 1,
+    "status": "review_required",
+    "method": "Actual gain-adjusted pre-master voice and combined music/Foley stems; 20ms active speech windows. Heuristic masking flags, not listening or post-limiter proof.",
+    "beats": [
+      {
+        "beat_id": "b01",
+        "start_seconds": 0.0,
+        "end_seconds": 4.333333333333333,
+        "speech_windows": 127,
+        "voice_rms": 0.133093,
+        "bed_rms": 0.028822,
+        "median_voice_over_bed_db": 13.87,
+        "windows_below_6db": 4,
+        "review": false
+      },
+      {
+        "beat_id": "b02",
+        "start_seconds": 4.333333333333333,
+        "end_seconds": 7.866666666666666,
+        "speech_windows": 92,
+        "voice_rms": 0.108776,
+        "bed_rms": 0.023168,
+        "median_voice_over_bed_db": 13.89,
+        "windows_below_6db": 2,
+        "review": false
+      },
+      {
+        "beat_id": "b03",
+        "start_seconds": 7.866666666666666,
+        "end_seconds": 12.166666666666666,
+        "speech_windows": 127,
+        "voice_rms": 0.121721,
+        "bed_rms": 0.023049,
+        "median_voice_over_bed_db": 15.15,
+        "windows_below_6db": 3,
+        "review": false
+      },
+      {
+        "beat_id": "b04",
+        "start_seconds": 12.166666666666666,
+        "end_seconds": 16.6,
+        "speech_windows": 119,
+        "voice_rms": 0.132516,
+        "bed_rms": 0.021419,
+        "median_voice_over_bed_db": 16.31,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b05",
+        "start_seconds": 16.6,
+        "end_seconds": 21.266666666666666,
+        "speech_windows": 119,
+        "voice_rms": 0.119336,
+        "bed_rms": 0.02248,
+        "median_voice_over_bed_db": 15.12,
+        "windows_below_6db": 1,
+        "review": false
+      },
+      {
+        "beat_id": "b06",
+        "start_seconds": 21.266666666666666,
+        "end_seconds": 24.866666666666667,
+        "speech_windows": 89,
+        "voice_rms": 0.1252,
+        "bed_rms": 0.025932,
+        "median_voice_over_bed_db": 16.42,
+        "windows_below_6db": 2,
+        "review": false
+      },
+      {
+        "beat_id": "b07",
+        "start_seconds": 24.866666666666667,
+        "end_seconds": 28.2,
+        "speech_windows": 79,
+        "voice_rms": 0.111148,
+        "bed_rms": 0.02594,
+        "median_voice_over_bed_db": 14.71,
+        "windows_below_6db": 2,
+        "review": false
+      },
+      {
+        "beat_id": "b08",
+        "start_seconds": 28.2,
+        "end_seconds": 32.03333333333333,
+        "speech_windows": 98,
+        "voice_rms": 0.133082,
+        "bed_rms": 0.022819,
+        "median_voice_over_bed_db": 17.12,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b09",
+        "start_seconds": 32.03333333333333,
+        "end_seconds": 35.43333333333333,
+        "speech_windows": 112,
+        "voice_rms": 0.140609,
+        "bed_rms": 0.022977,
+        "median_voice_over_bed_db": 17.03,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b10",
+        "start_seconds": 35.43333333333333,
+        "end_seconds": 38.53333333333333,
+        "speech_windows": 57,
+        "voice_rms": 0.101532,
+        "bed_rms": 0.019798,
+        "median_voice_over_bed_db": 17.71,
+        "windows_below_6db": 1,
+        "review": false
+      },
+      {
+        "beat_id": "b11",
+        "start_seconds": 38.53333333333333,
+        "end_seconds": 43.7,
+        "speech_windows": 117,
+        "voice_rms": 0.120241,
+        "bed_rms": 0.022998,
+        "median_voice_over_bed_db": 16.22,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b12",
+        "start_seconds": 43.7,
+        "end_seconds": 44.96666666666667,
+        "speech_windows": 32,
+        "voice_rms": 0.126911,
+        "bed_rms": 0.031495,
+        "median_voice_over_bed_db": 13.89,
+        "windows_below_6db": 6,
+        "review": false
+      },
+      {
+        "beat_id": "b13",
+        "start_seconds": 44.96666666666667,
+        "end_seconds": 48.0,
+        "speech_windows": 84,
+        "voice_rms": 0.129791,
+        "bed_rms": 0.022383,
+        "median_voice_over_bed_db": 17.0,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b14",
+        "start_seconds": 48.0,
+        "end_seconds": 51.733333333333334,
+        "speech_windows": 125,
+        "voice_rms": 0.117242,
+        "bed_rms": 0.023696,
+        "median_voice_over_bed_db": 13.89,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b15",
+        "start_seconds": 51.733333333333334,
+        "end_seconds": 55.2,
+        "speech_windows": 75,
+        "voice_rms": 0.112242,
+        "bed_rms": 0.022443,
+        "median_voice_over_bed_db": 16.76,
+        "windows_below_6db": 2,
+        "review": false
+      },
+      {
+        "beat_id": "b16",
+        "start_seconds": 55.2,
+        "end_seconds": 59.13333333333333,
+        "speech_windows": 98,
+        "voice_rms": 0.134614,
+        "bed_rms": 0.023865,
+        "median_voice_over_bed_db": 17.05,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b17",
+        "start_seconds": 59.13333333333333,
+        "end_seconds": 61.9,
+        "speech_windows": 80,
+        "voice_rms": 0.128962,
+        "bed_rms": 0.024728,
+        "median_voice_over_bed_db": 16.09,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b18",
+        "start_seconds": 61.9,
+        "end_seconds": 68.33333333333333,
+        "speech_windows": 152,
+        "voice_rms": 0.091879,
+        "bed_rms": 0.024686,
+        "median_voice_over_bed_db": 13.3,
+        "windows_below_6db": 5,
+        "review": false
+      },
+      {
+        "beat_id": "b19",
+        "start_seconds": 68.33333333333333,
+        "end_seconds": 72.7,
+        "speech_windows": 88,
+        "voice_rms": 0.123541,
+        "bed_rms": 0.023569,
+        "median_voice_over_bed_db": 17.06,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b20",
+        "start_seconds": 72.7,
+        "end_seconds": 79.96666666666667,
+        "speech_windows": 173,
+        "voice_rms": 0.105463,
+        "bed_rms": 0.024525,
+        "median_voice_over_bed_db": 15.1,
+        "windows_below_6db": 2,
+        "review": false
+      }
+    ]
+  },
+  "editorial_review": "unreviewed",
+  "public_post_status": "not assessed by production workflow",
+  "notes": "Technical evidence only; read owner feedback and inspect video before promoting a lesson.",
+  "retention_timeline": {
+    "fps": 30,
+    "frames": 2399,
+    "master_sha256": "ea69732d3b3e306001ba6a56c5f13ecf9d806c46fff681fc2664019616841108",
+    "beats": [
+      {
+        "beat_id": "b01",
+        "start_frame": 0,
+        "end_exclusive": 130,
+        "role": "hook",
+        "action": "ask",
+        "scene_ids": [
+          "fossil_site"
+        ],
+        "rendered_pose": "shiver",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.04499,
+          "frames": 130
+        }
+      },
+      {
+        "beat_id": "b02",
+        "start_frame": 130,
+        "end_exclusive": 236,
+        "role": "setup",
+        "action": "ask",
+        "scene_ids": [
+          "fossil_site"
+        ],
+        "rendered_pose": "look_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 106
+        }
+      },
+      {
+        "beat_id": "b03",
+        "start_frame": 236,
+        "end_exclusive": 365,
+        "role": "setup",
+        "action": "discover",
+        "scene_ids": [
+          "fossil_site"
+        ],
+        "rendered_pose": "turn_back",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.04499,
+          "frames": 129
+        }
+      },
+      {
+        "beat_id": "b04",
+        "start_frame": 365,
+        "end_exclusive": 498,
+        "role": "setup",
+        "action": "ponder",
+        "scene_ids": [
+          "fossil_site"
+        ],
+        "rendered_pose": "magnify",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 133
+        }
+      },
+      {
+        "beat_id": "b05",
+        "start_frame": 498,
+        "end_exclusive": 638,
+        "role": "detail",
+        "action": "present",
+        "scene_ids": [
+          "fossil_site"
+        ],
+        "rendered_pose": "tape",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 140
+        }
+      },
+      {
+        "beat_id": "b06",
+        "start_frame": 638,
+        "end_exclusive": 746,
+        "role": "detail",
+        "action": "ponder",
+        "scene_ids": [
+          "fossil_site"
+        ],
+        "rendered_pose": "turn_front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 108
+        }
+      },
+      {
+        "beat_id": "b07",
+        "start_frame": 746,
+        "end_exclusive": 846,
+        "role": "detail",
+        "action": "discover",
+        "scene_ids": [
+          "fossil_site"
+        ],
+        "rendered_pose": "camera",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.04499,
+          "frames": 100
+        }
+      },
+      {
+        "beat_id": "b08",
+        "start_frame": 846,
+        "end_exclusive": 961,
+        "role": "detail",
+        "action": "ponder",
+        "scene_ids": [
+          "fossil_site"
+        ],
+        "rendered_pose": "magnify",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 115
+        }
+      },
+      {
+        "beat_id": "b09",
+        "start_frame": 961,
+        "end_exclusive": 1063,
+        "role": "explain",
+        "action": "discover",
+        "scene_ids": [
+          "fossil_site"
+        ],
+        "rendered_pose": "facepalm",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.04499,
+          "frames": 102
+        }
+      },
+      {
+        "beat_id": "b10",
+        "start_frame": 1063,
+        "end_exclusive": 1156,
+        "role": "explain",
+        "action": "present",
+        "scene_ids": [
+          "fossil_site"
+        ],
+        "rendered_pose": "tape",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 93
+        }
+      },
+      {
+        "beat_id": "b11",
+        "start_frame": 1156,
+        "end_exclusive": 1311,
+        "role": "explain",
+        "action": "ask",
+        "scene_ids": [
+          "fossil_site"
+        ],
+        "rendered_pose": "turn_front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 155
+        }
+      },
+      {
+        "beat_id": "b12",
+        "start_frame": 1311,
+        "end_exclusive": 1349,
+        "role": "turn",
+        "action": "discover",
+        "scene_ids": [
+          "fossil_forest"
+        ],
+        "rendered_pose": "idea",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.04491,
+          "frames": 38
+        }
+      },
+      {
+        "beat_id": "b13",
+        "start_frame": 1349,
+        "end_exclusive": 1440,
+        "role": "explain",
+        "action": "present",
+        "scene_ids": [
+          "fossil_forest"
+        ],
+        "rendered_pose": "tape",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 91
+        }
+      },
+      {
+        "beat_id": "b14",
+        "start_frame": 1440,
+        "end_exclusive": 1552,
+        "role": "detail",
+        "action": "ponder",
+        "scene_ids": [
+          "fossil_forest"
+        ],
+        "rendered_pose": "map",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 112
+        }
+      },
+      {
+        "beat_id": "b15",
+        "start_frame": 1552,
+        "end_exclusive": 1656,
+        "role": "detail",
+        "action": "ponder",
+        "scene_ids": [
+          "fossil_forest"
+        ],
+        "rendered_pose": "turn_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 104
+        }
+      },
+      {
+        "beat_id": "b16",
+        "start_frame": 1656,
+        "end_exclusive": 1774,
+        "role": "detail",
+        "action": "discover",
+        "scene_ids": [
+          "fossil_forest"
+        ],
+        "rendered_pose": "magnify",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.04499,
+          "frames": 118
+        }
+      },
+      {
+        "beat_id": "b17",
+        "start_frame": 1774,
+        "end_exclusive": 1857,
+        "role": "detail",
+        "action": "ask",
+        "scene_ids": [
+          "fossil_forest"
+        ],
+        "rendered_pose": "shiver",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 83
+        }
+      },
+      {
+        "beat_id": "b18",
+        "start_frame": 1857,
+        "end_exclusive": 2050,
+        "role": "detail",
+        "action": "ponder",
+        "scene_ids": [
+          "fossil_site"
+        ],
+        "rendered_pose": "magnify",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 193
+        }
+      },
+      {
+        "beat_id": "b19",
+        "start_frame": 2050,
+        "end_exclusive": 2181,
+        "role": "payoff",
+        "action": "discover",
+        "scene_ids": [
+          "fossil_site"
+        ],
+        "rendered_pose": "turn_front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 131
+        }
+      },
+      {
+        "beat_id": "b20",
+        "start_frame": 2181,
+        "end_exclusive": 2399,
+        "role": "payoff",
+        "action": "joke",
+        "scene_ids": [
+          "fossil_site"
+        ],
+        "rendered_pose": "slip_fall",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 218
+        }
+      }
+    ]
+  },
+  "learning_followup": [
+    {
+      "kind": "creative_flags",
+      "evidence": [
+        {
+          "kind": "repeated_composition",
+          "beats": [
+            "b01",
+            "b02",
+            "b03",
+            "b04"
+          ],
+          "note": "Four consecutive midpoint samples in same actor position/size bucket; inspect intentional continuity versus monotony."
+        },
+        {
+          "kind": "similar_adjacent_samples",
+          "beats": [
+            "b05",
+            "b06"
+          ],
+          "note": "Low color difference in central region; not proof of duplicate motion."
+        },
+        {
+          "kind": "similar_adjacent_samples",
+          "beats": [
+            "b10",
+            "b11"
+          ],
+          "note": "Low color difference in central region; not proof of duplicate motion."
+        },
+        {
+          "kind": "repeated_composition",
+          "beats": [
+            "b14",
+            "b15",
+            "b16",
+            "b17"
+          ],
+          "note": "Four consecutive midpoint samples in same actor position/size bucket; inspect intentional continuity versus monotony."
+        }
+      ],
+      "next_action": "Inspect flagged shots in actual video; no automatic artistic verdict.",
+      "status": "review_required"
+    },
+    {
+      "kind": "editorial_review",
+      "evidence": {
+        "master_sha256": "ea69732d3b3e306001ba6a56c5f13ecf9d806c46fff681fc2664019616841108"
+      },
+      "next_action": "Watch/listen to master; collect owner feedback and write evidence-based lesson if warranted.",
+      "status": "review_required"
+    }
+  ],
+  "paleo_realism": {
+    "mode": "reconstruction",
+    "subjects": [
+      {
+        "name": "Arthropleura sp. (phục dựng tổng hợp)",
+        "references": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC11463278/",
+          "https://www.repository.cam.ac.uk/items/030d9d3f-4689-46e8-8a00-e64fc31d9c89",
+          "https://www.nhm.ac.uk/discover/news/2024/october/largest-ever-millipede-head-revealed.html"
+        ],
+        "anatomy": "Thân dẹt rộng với các tấm giáp lưng chồng nhau, các thùy bên, đầu nhỏ nằm dưới giáp cổ, râu phân đốt, mắt có cuống và chân phân khớp dưới thân; hai đôi chân dưới một đơn vị giáp kép ở vùng thân điển hình, số tấm nhìn thấy chỉ minh họa.",
+        "material": "Vỏ cứng nâu ô liu, mặt giáp nổi, cạnh tối, gờ và hạt nhỏ có quy luật, ánh sáng trên trái; màu chỉ là giả định.",
+        "motion": "Sóng pha chân, chân trụ bám mặt đất khi thân tiến; chân nhấc ở pha hồi, thân nặng và ít lắc; chuyển động mô hình không phải dáng đi hóa thạch đã xác định.",
+        "scale": "Dùng ước tính 2,63 m x 0,55 m từ Davies; thanh tỷ lệ 1 m và đường đo 2,63 m trên cùng mặt phẳng hình chiếu, không gán chiều cao thật cho mascot.",
+        "habitat": "Môi trường Carboniferous xích đạo với cây thạch tùng thân cao vân vỏ, dương xỉ và mộc tặc, đất ẩm, không hoa/cỏ hiện đại; minh họa rừng đất thấp, không coi mọi mẫu đều sống đầm lầy.",
+        "uncertainty": "Hóa thạch đầu là cá thể non; ngoại suy con lớn, màu vỏ, mô mềm, số giáp hoàn chỉnh và dáng đi còn chưa biết. Cảnh tái dựng, không phải ảnh quay thật."
+      }
+    ]
+  },
+  "contact_sheet": {
+    "file": "v6-49353668005-1.jpg",
+    "method": "One decoded final-MP4 midpoint per beat; actor bounds measured before encoding on same frame. Heuristic review flags, not ratings."
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "slug": "nhat_thuc",
+  "title": "Mặt Trăng nhỏ mà che được Mặt Trời?",
+  "mood": "mystery",
+  "sources": [
+    "https://science.nasa.gov/eclipses/future-eclipses/eclipse-2024/faq/",
+    "https://science.nasa.gov/eclipses/future-eclipses/eclipse-2024/safety/"
+  ],
+  "beats": [
+    {
+      "role": "hook",
+      "seconds": 2.8,
+      "place": "ridge",
+      "action": "crescent",
+      "sound": "wind",
+      "hit": 0.14,
+      "copy": [
+        "NHỎ HƠN",
+        "SAO CHE KÍN?"
+      ],
+      "caption": "Mặt Trăng đang che Mặt Trời.",
+      "spoken": "Sao Mặt Trăng bé thế mà che được cả Mặt Trời?",
+      "energy": 0.75
+    },
+    {
+      "role": "setup",
+      "seconds": 3.2,
+      "place": "orbit",
+      "action": "size",
+      "sound": "glint",
+      "hit": 0.29,
+      "copy": [
+        "ĐƯỜNG KÍNH MẶT TRỜI",
+        "GẤP GẦN 400 LẦN"
+      ],
+      "caption": "So với đường kính Mặt Trăng.",
+      "spoken": "Đường kính Mặt Trời gần gấp bốn trăm lần Mặt Trăng.",
+      "energy": 0.57
+    },
+    {
+      "role": "detail",
+      "seconds": 3.3,
+      "place": "orbit",
+      "action": "distance",
+      "sound": "swish",
+      "hit": 0.28,
+      "copy": [
+        "NHƯNG CŨNG",
+        "XA GẤP GẦN 400 LẦN"
+      ],
+      "caption": "Tính từ Trái Đất.",
+      "spoken": "Nhưng từ Trái Đất, Mặt Trời cũng xa gấp khoảng bốn trăm lần.",
+      "energy": 0.61
+    },
+    {
+      "role": "explain",
+      "seconds": 3.2,
+      "place": "orbit",
+      "action": "apparent",
+      "sound": "chime",
+      "hit": 0.43,
+      "copy": [
+        "NHÌN TỪ ĐÂY",
+        "GẦN BẰNG NHAU"
+      ],
+      "caption": "Hai đĩa tròn trông gần bằng nhau.",
+      "spoken": "Vậy nên nhìn từ đây, hai đĩa tròn trông gần bằng nhau.",
+      "energy": 0.42
+    },
+    {
+      "role": "turn",
+      "seconds": 3.3,
+      "place": "ridge",
+      "action": "cover",
+      "sound": "shadow",
+      "hit": 0.84,
+      "copy": [
+        "KHI TRĂNG",
+        "CHE VỪA KÍN"
+      ],
+      "caption": "Trăng ở giữa Trái Đất và Mặt Trời.",
+      "spoken": "Khi thẳng hàng và Mặt Trăng trông đủ lớn để che kín Mặt Trời…",
+      "energy": 0.97
+    },
+    {
+      "role": "payoff",
+      "seconds": 3,
+      "place": "ridge",
+      "action": "corona",
+      "sound": "hush",
+      "hit": 0.08,
+      "copy": [
+        "NHẬT THỰC",
+        "TOÀN PHẦN"
+      ],
+      "caption": "Vầng sáng ngoài rìa là vành nhật hoa.",
+      "spoken": "Nhật thực toàn phần! Viền sáng kia là vành nhật hoa.",
+      "energy": 0.48
+    },
+    {
+      "role": "explain",
+      "seconds": 3,
+      "place": "ridge",
+      "action": "filter",
+      "sound": "reveal",
+      "hit": 0.22,
+      "copy": [
+        "XEM NHẬT THỰC",
+        "DÙNG KÍNH CHUYÊN DỤNG"
+      ],
+      "caption": "Kính râm thường không bảo vệ mắt.",
+      "spoken": "Hãy dùng kính xem nhật thực chuyên dụng, đừng dùng kính râm thường.",
+      "energy": 0.62
+    }
+  ]
+}

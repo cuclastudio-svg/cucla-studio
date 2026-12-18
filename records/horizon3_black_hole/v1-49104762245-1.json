@@ -1,0 +1,559 @@
+{
+  "schema": 1,
+  "episode": "horizon3_black_hole",
+  "version": 1,
+  "title": "Nếu Cục Lạ chỉ mất 6 giờ gần hố đen thì sao?",
+  "run_id": "49104762245",
+  "attempt": "1",
+  "commit": "e8a448476242ba7bad3c9f873d9f4670466be926",
+  "job_outcome": "failure",
+  "story_path": "episodes/horizon3_black_hole/story.json",
+  "set": "incursion_sets",
+  "series_id": "space",
+  "beats": 81,
+  "poses": {
+    "turn_back": 7,
+    "shiver": 14,
+    "map": 14,
+    "camera": 13,
+    "look_back": 7,
+    "tape": 7,
+    "magnify": 7,
+    "facepalm": 6,
+    "turn_front": 6
+  },
+  "declared_scene_usage": {
+    "space_stars": 45,
+    "globe": 27,
+    "news": 27,
+    "planet_collision": 45,
+    "meeting": 18
+  },
+  "rendered_background_frames": {},
+  "thumbnail": null,
+  "sound_usage": {
+    "edition": null,
+    "rendered_accents": {},
+    "comic_cues": [],
+    "speech_duck_samples": null
+  },
+  "rendered_pose_usage": {},
+  "camera_usage": [],
+  "declared_continuity": [
+    {
+      "world": "horizon3",
+      "location": "planet_collision",
+      "transition": "open",
+      "why": "Mở bằng trạm và hố đen để đặt câu hỏi What If"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "time_jump",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "time_jump",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "orbital_corridor",
+      "transition": "time_jump",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "orbital_corridor",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "orbital_corridor",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "orbital_corridor",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "orbital_corridor",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "orbital_corridor",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "orbital_corridor",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "orbital_corridor",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "orbital_corridor",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "time_jump",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "time_jump",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "time_jump",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "time_jump",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "time_jump",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    }
+  ],
+  "learning_applied": [
+    "L019",
+    "L020",
+    "L002"
+  ],
+  "planned_seconds": 657.0,
+  "measured_seconds": null,
+  "alignment_suspicious": null,
+  "completed_stage_stamps": [],
+  "voice_sha256": null,
+  "technical_qc": {
+    "status": null,
+    "errors": null,
+    "checks": null,
+    "resolution": null,
+    "fps": null,
+    "decoded_frames": null,
+    "video_seconds": null
+  },
+  "master_sha256": null,
+  "master_bytes": null,
+  "review_receipt": null,
+  "creative_review": null,
+  "preview_review": null,
+  "mix_balance": null,
+  "editorial_review": "unreviewed",
+  "public_post_status": "not assessed by production workflow",
+  "notes": "Technical evidence only; read owner feedback and inspect video before promoting a lesson.",
+  "retention_timeline": null
+}

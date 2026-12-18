@@ -1,0 +1,145 @@
+{
+  "slug": "banh_mi",
+  "title": "Vẫn 40 nghìn, sao mất một ổ bánh mì?",
+  "mood": "comedy",
+  "sources": [
+    "https://fraser.stlouisfed.org/docs/publications/crs/crs_federalreserve_20250113b.pdf"
+  ],
+  "beats": [
+    {
+      "role": "hook",
+      "seconds": 2.4,
+      "place": "market",
+      "action": "wallet",
+      "sound": "paper",
+      "hit": 0.17,
+      "copy": [
+        "VẪN 40 NGHÌN",
+        "SAO THIẾU 1 Ổ?"
+      ],
+      "caption": "Thử tính tiền bánh mì nhé.",
+      "spoken": "Vẫn bốn mươi nghìn, sao thiếu mất một ổ?",
+      "energy": 0.83
+    },
+    {
+      "role": "setup",
+      "seconds": 2.7,
+      "place": "market",
+      "action": "price",
+      "sound": "bell",
+      "hit": 0.26,
+      "copy": [
+        "GIẢ SỬ",
+        "10 NGHÌN MỘT Ổ"
+      ],
+      "caption": "Có 40 nghìn trong túi.",
+      "spoken": "Giả sử một ổ bánh mì giá mười nghìn.",
+      "energy": 0.47
+    },
+    {
+      "role": "detail",
+      "seconds": 2.7,
+      "place": "market",
+      "action": "four",
+      "sound": "pop",
+      "hit": 0.69,
+      "copy": [
+        "40 NGHÌN",
+        "MUA ĐƯỢC 4 Ổ"
+      ],
+      "caption": "Vừa hết tiền.",
+      "spoken": "Bốn mươi nghìn mua vừa đủ bốn ổ.",
+      "energy": 0.81,
+      "accents": [
+        0.12,
+        0.31,
+        0.5
+      ]
+    },
+    {
+      "role": "turn",
+      "seconds": 2.4,
+      "place": "market",
+      "action": "newprice",
+      "sound": "till",
+      "hit": 0.36,
+      "copy": [
+        "GIỜ GIÁ LÊN",
+        "12 NGHÌN MỘT Ổ"
+      ],
+      "caption": "Tiền trong túi vẫn vậy.",
+      "spoken": "Giờ mỗi ổ lên mười hai nghìn.",
+      "energy": 0.93
+    },
+    {
+      "role": "detail",
+      "seconds": 2.7,
+      "place": "market",
+      "action": "three",
+      "sound": "swish",
+      "hit": 0.24,
+      "copy": [
+        "3 Ổ BÁNH",
+        "HẾT 36 NGHÌN"
+      ],
+      "caption": "Còn lại 4 nghìn.",
+      "spoken": "Ba ổ hết ba mươi sáu nghìn, còn bốn nghìn.",
+      "energy": 0.65
+    },
+    {
+      "role": "explain",
+      "seconds": 2.5,
+      "place": "market",
+      "action": "change",
+      "sound": "coin",
+      "hit": 0.24,
+      "copy": [
+        "MUA Ổ THỨ TƯ?",
+        "THIẾU 8 NGHÌN"
+      ],
+      "caption": "Cần tới 48 nghìn cho 4 ổ.",
+      "spoken": "Muốn mua ổ thứ tư, còn thiếu tám nghìn.",
+      "energy": 0.38,
+      "accents": [
+        0.15,
+        0.32,
+        0.4
+      ]
+    },
+    {
+      "role": "explain",
+      "seconds": 2.9,
+      "place": "market",
+      "action": "value",
+      "sound": "paper",
+      "hit": 0.36,
+      "copy": [
+        "CÙNG SỐ TIỀN",
+        "ÍT BÁNH HƠN"
+      ],
+      "caption": "Sức mua tính theo bánh mì giảm.",
+      "spoken": "Vẫn từng ấy tiền, nhưng sức mua tính theo bánh mì đã giảm.",
+      "energy": 0.56
+    },
+    {
+      "role": "payoff",
+      "seconds": 2.6,
+      "place": "market",
+      "action": "hunger",
+      "sound": "fabric",
+      "hit": 0.46,
+      "copy": [
+        "VÍ VẪN THẾ",
+        "BỤNG THÌ…"
+      ],
+      "caption": "Vẫn đòi đủ 4 ổ!",
+      "spoken": "Riêng cái bụng thì vẫn đòi đủ bốn ổ!",
+      "energy": 0.95,
+      "accents": [
+        0.12,
+        0.16,
+        0.2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "slug": "reef_test",
+  "title": "Nếu dòng nước đột ngột dừng lại?",
+  "mood": "rush",
+  "sources": [
+    "Thử nghiệm giả tưởng của Cục Lạ Studio"
+  ],
+  "story": {
+    "mode": "what_if",
+    "premise": "Dòng nước đột ngột yếu đi khi Cục Lạ đang gồng mình",
+    "goal": "Giữ thăng bằng",
+    "question": "Nếu dòng nước đột ngột dừng lại?",
+    "answer": "Phải đứng thẳng lại",
+    "gag": "Tay giữ cạp",
+    "initial_state": "đứng yên"
+  },
+  "beats": [
+    {
+      "place": "reef",
+      "act": "hook",
+      "move": "brace",
+      "level": 1,
+      "copy": [
+        "NẾU DÒNG NƯỚC",
+        "DỪNG LẠI?"
+      ],
+      "caption": "Cục Lạ đang gồng hết sức.",
+      "spoken": "Nếu nước ngừng đẩy ngay bây giờ thì sao?",
+      "cause": "đứng yên",
+      "result": "nghiêng người",
+      "seconds": 2.7
+    },
+    {
+      "place": "reef",
+      "act": "problem",
+      "move": "inspect",
+      "level": 0.85,
+      "copy": [
+        "ĐỨNG THẲNG",
+        "KHÓ GHÊ"
+      ],
+      "caption": "Nhìn đám rong kìa.",
+      "spoken": "Rong nghiêng sang phải. Cục Lạ cũng bị đẩy theo.",
+      "cause": "nghiêng người",
+      "result": "thấy dòng chảy",
+      "seconds": 2.7
+    },
+    {
+      "place": "reef",
+      "act": "explore",
+      "move": "brace",
+      "level": 1,
+      "copy": [
+        "GỒNG NGƯỜI",
+        "GIỮ CHỖ"
+      ],
+      "caption": "Hai chân ghì xuống cát.",
+      "spoken": "Cục Lạ ghì chân, cố giữ nguyên chỗ.",
+      "cause": "thấy dòng chảy",
+      "result": "gồng",
+      "seconds": 3.2,
+      "step": "attempt"
+    },
+    {
+      "place": "reef",
+      "act": "explore",
+      "move": "startle",
+      "level": 0,
+      "copy": [
+        "Ơ KÌA",
+        "HẾT LỰC ĐẨY"
+      ],
+      "caption": "Rong thôi nghiêng.",
+      "spoken": "Đúng lúc ấy, dòng nước ngừng đẩy!",
+      "cause": "gồng",
+      "result": "nước dừng",
+      "seconds": 3.2,
+      "step": "consequence"
+    },
+    {
+      "place": "reef",
+      "act": "explore",
+      "move": "notice",
+      "level": 0,
+      "copy": [
+        "THẢ LỎNG",
+        "ĐƯỢC RỒI"
+      ],
+      "caption": "Không cần gồng nữa.",
+      "spoken": "Nước không đẩy nữa, gồng làm gì cho mệt?",
+      "cause": "nước dừng",
+      "result": "hết gồng",
+      "seconds": 3.2,
+      "step": "insight"
+    },
+    {
+      "place": "reef",
+      "act": "conclusion",
+      "move": "tug",
+      "level": 0,
+      "copy": [
+        "THẢ LỎNG",
+        "TRỪ MỘT TAY"
+      ],
+      "caption": "Tay này bận giữ quần.",
+      "spoken": "Phải đứng thẳng lại. Riêng tay này vẫn bận!",
+      "cause": "hết gồng",
+      "result": "giữ quần",
+      "seconds": 2.7
+    }
+  ]
+}

@@ -1,0 +1,2239 @@
+{
+  "schema": 1,
+  "episode": "cat_lun",
+  "version": 1,
+  "title": "Cát lún có nuốt chửng bạn như trong phim?",
+  "run_id": "49743834280",
+  "attempt": "1",
+  "commit": "f461a90f76dbeebe8e3f5e9bb8752f0bc7b26a27",
+  "job_outcome": "success",
+  "story_path": "episodes/cat_lun/story.json",
+  "set": "v22_sets",
+  "series_id": "fiction",
+  "beats": 20,
+  "poses": {},
+  "declared_scene_usage": {
+    "v22_quicksand_pit": 8,
+    "v22_cinema": 1,
+    "v22_lab": 4,
+    "v22_sand_section": 3,
+    "v22_beach_flat": 2,
+    "v22_beach_dusk": 2
+  },
+  "rendered_background_frames": {
+    "v22_quicksand_pit": 875,
+    "v22_cinema": 115,
+    "v22_lab": 404,
+    "v22_sand_section": 325,
+    "v22_beach_flat": 200,
+    "v22_beach_dusk": 208
+  },
+  "thumbnail": {
+    "template": "bright_v1",
+    "mascot_rig_height": 650,
+    "mascot_pose": "surprise",
+    "mascot_anchor": [
+      370,
+      1560
+    ],
+    "mascot_bounds": [
+      138.0,
+      898.0,
+      1014.0,
+      1493.0
+    ],
+    "logo": {
+      "x": 584,
+      "y": 355,
+      "width": 310,
+      "dark": true
+    },
+    "logo_bounds": [
+      586.0,
+      358.0,
+      894.0,
+      420.0
+    ],
+    "title_bounds": [
+      96,
+      462,
+      598,
+      567
+    ],
+    "yellow_panel_bounds": [
+      76,
+      589.5,
+      945,
+      732.5
+    ],
+    "box_text_bounds": [
+      96,
+      602,
+      921,
+      721
+    ],
+    "title_gap_px": 22.5,
+    "title_size": 112,
+    "main_title_backing": "none",
+    "glyph_outline_px": 2,
+    "color": {
+      "mean_luma": 0.6025328040122986,
+      "median_luma": 0.6674713492393494,
+      "mean_saturation": 0.37174057960510254
+    },
+    "background_id": "v22_beach_flat"
+  },
+  "sound_usage": {
+    "edition": 34,
+    "rendered_accents": {
+      "air": 20
+    },
+    "comic_cues": [],
+    "speech_duck_samples": 0
+  },
+  "rendered_pose_usage": {
+    "front": 3,
+    "strain": 3,
+    "rear180": 1,
+    "front_half": 1,
+    "explain": 3,
+    "think": 1,
+    "three": 2,
+    "point": 1,
+    "surprise": 3,
+    "idle": 1,
+    "briefs": 1
+  },
+  "camera_usage": [
+    {
+      "beat_id": "b01",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 118
+    },
+    {
+      "beat_id": "b02",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 108
+    },
+    {
+      "beat_id": "b03",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 115
+    },
+    {
+      "beat_id": "b04",
+      "intent": "push",
+      "zoom_min": 1.0,
+      "zoom_max": 1.07,
+      "frames": 94
+    },
+    {
+      "beat_id": "b05",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 153
+    },
+    {
+      "beat_id": "b06",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 97
+    },
+    {
+      "beat_id": "b07",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 73
+    },
+    {
+      "beat_id": "b08",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 81
+    },
+    {
+      "beat_id": "b09",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 100
+    },
+    {
+      "beat_id": "b10",
+      "intent": "push",
+      "zoom_min": 1.0,
+      "zoom_max": 1.06,
+      "frames": 87
+    },
+    {
+      "beat_id": "b11",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 85
+    },
+    {
+      "beat_id": "b12",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 110
+    },
+    {
+      "beat_id": "b13",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 107
+    },
+    {
+      "beat_id": "b14",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 128
+    },
+    {
+      "beat_id": "b15",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 130
+    },
+    {
+      "beat_id": "b16",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 100
+    },
+    {
+      "beat_id": "b17",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 108
+    },
+    {
+      "beat_id": "b18",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 124
+    },
+    {
+      "beat_id": "b19",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 93
+    },
+    {
+      "beat_id": "b20",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 116
+    }
+  ],
+  "declared_continuity": [
+    {
+      "world": "cat_lun",
+      "location": "v22_quicksand_pit",
+      "transition": "open",
+      "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+    },
+    {
+      "world": "cat_lun",
+      "location": "v22_quicksand_pit",
+      "transition": "same",
+      "why": "Cùng bối cảnh, đổi trạng thái cát."
+    },
+    {
+      "world": "cat_lun",
+      "location": "v22_cinema",
+      "transition": "cutaway",
+      "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+    },
+    {
+      "world": "cat_lun",
+      "location": "v22_quicksand_pit",
+      "transition": "cutaway",
+      "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+    },
+    {
+      "world": "cat_lun",
+      "location": "v22_lab",
+      "transition": "cutaway",
+      "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+    },
+    {
+      "world": "cat_lun",
+      "location": "v22_lab",
+      "transition": "same",
+      "why": "Cùng bối cảnh, đổi trạng thái cát."
+    },
+    {
+      "world": "cat_lun",
+      "location": "v22_lab",
+      "transition": "same",
+      "why": "Cùng bối cảnh, đổi trạng thái cát."
+    },
+    {
+      "world": "cat_lun",
+      "location": "v22_lab",
+      "transition": "same",
+      "why": "Cùng bối cảnh, đổi trạng thái cát."
+    },
+    {
+      "world": "cat_lun",
+      "location": "v22_quicksand_pit",
+      "transition": "cutaway",
+      "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+    },
+    {
+      "world": "cat_lun",
+      "location": "v22_quicksand_pit",
+      "transition": "same",
+      "why": "Cùng bối cảnh, đổi trạng thái cát."
+    },
+    {
+      "world": "cat_lun",
+      "location": "v22_sand_section",
+      "transition": "cutaway",
+      "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+    },
+    {
+      "world": "cat_lun",
+      "location": "v22_sand_section",
+      "transition": "same",
+      "why": "Cùng bối cảnh, đổi trạng thái cát."
+    },
+    {
+      "world": "cat_lun",
+      "location": "v22_beach_flat",
+      "transition": "cutaway",
+      "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+    },
+    {
+      "world": "cat_lun",
+      "location": "v22_quicksand_pit",
+      "transition": "cutaway",
+      "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+    },
+    {
+      "world": "cat_lun",
+      "location": "v22_sand_section",
+      "transition": "cutaway",
+      "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+    },
+    {
+      "world": "cat_lun",
+      "location": "v22_beach_dusk",
+      "transition": "cutaway",
+      "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+    },
+    {
+      "world": "cat_lun",
+      "location": "v22_beach_dusk",
+      "transition": "same",
+      "why": "Cùng bối cảnh, đổi trạng thái cát."
+    },
+    {
+      "world": "cat_lun",
+      "location": "v22_quicksand_pit",
+      "transition": "cutaway",
+      "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+    },
+    {
+      "world": "cat_lun",
+      "location": "v22_beach_flat",
+      "transition": "cutaway",
+      "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+    },
+    {
+      "world": "cat_lun",
+      "location": "v22_quicksand_pit",
+      "transition": "cutaway",
+      "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+    }
+  ],
+  "learning_applied": [
+    "L019",
+    "L020",
+    "L053",
+    "L064",
+    "L067",
+    "L069"
+  ],
+  "planned_seconds": 86.3,
+  "measured_seconds": 70.88,
+  "alignment_suspicious": [],
+  "completed_stage_stamps": [
+    "align",
+    "picture",
+    "sound",
+    "mix",
+    "mux",
+    "qc",
+    "export"
+  ],
+  "voice_sha256": "8d2020e7682274c708fe46ff51096a681803fbb18a492f98e17ebc22469f16c1",
+  "technical_qc": {
+    "status": null,
+    "errors": [],
+    "checks": {
+      "decoded_audio_timing": true,
+      "lead_coverage": true,
+      "resolution": true,
+      "streams": true,
+      "frame_count": true,
+      "fps": true,
+      "duration": true,
+      "sync": true,
+      "faststart": true,
+      "no_black": true,
+      "no_freeze": true,
+      "loudness": true,
+      "true_peak": true
+    },
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": "30/1",
+    "decoded_frames": 2127,
+    "video_seconds": 70.9
+  },
+  "master_sha256": "6a42b34a227542c11fc1206125ac944e1eb44dcda04e502a1d7ebb5d1ffa28ad",
+  "master_bytes": 8996796,
+  "review_receipt": {
+    "id": "6a42b34a227542c11fc1",
+    "duplicate": false,
+    "review_state": "pending"
+  },
+  "creative_review": {
+    "schema": 1,
+    "status": "review_required",
+    "video_sha256": "6a42b34a227542c11fc1206125ac944e1eb44dcda04e502a1d7ebb5d1ffa28ad",
+    "method": "One decoded final-MP4 midpoint per beat; actor bounds measured before encoding on same frame. Heuristic review flags, not ratings.",
+    "samples": [
+      {
+        "beat_id": "b01",
+        "frame": 58,
+        "seconds": 3.93,
+        "actor_center_x": 0.355,
+        "actor_height_fraction": 0.376,
+        "side": "left",
+        "scale": "large",
+        "mean_luma": 0.565,
+        "previous_sample_delta": null,
+        "pose": "front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 118
+        }
+      },
+      {
+        "beat_id": "b02",
+        "frame": 171,
+        "seconds": 3.6,
+        "actor_center_x": 0.303,
+        "actor_height_fraction": 0.284,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.561,
+        "previous_sample_delta": 0.1334,
+        "pose": "strain",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 108
+        }
+      },
+      {
+        "beat_id": "b03",
+        "frame": 283,
+        "seconds": 3.83,
+        "actor_center_x": 0.371,
+        "actor_height_fraction": 0.328,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.338,
+        "previous_sample_delta": 0.298,
+        "pose": "rear180",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 115
+        }
+      },
+      {
+        "beat_id": "b04",
+        "frame": 387,
+        "seconds": 3.13,
+        "actor_center_x": 0.364,
+        "actor_height_fraction": 0.3,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.572,
+        "previous_sample_delta": 0.317,
+        "pose": "front_half",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.07,
+          "frames": 94
+        }
+      },
+      {
+        "beat_id": "b05",
+        "frame": 511,
+        "seconds": 5.1,
+        "actor_center_x": 0.205,
+        "actor_height_fraction": 0.3,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.546,
+        "previous_sample_delta": 0.2563,
+        "pose": "explain",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 153
+        }
+      },
+      {
+        "beat_id": "b06",
+        "frame": 636,
+        "seconds": 3.23,
+        "actor_center_x": 0.188,
+        "actor_height_fraction": 0.3,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.545,
+        "previous_sample_delta": 0.0262,
+        "pose": "think",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 97
+        }
+      },
+      {
+        "beat_id": "b07",
+        "frame": 721,
+        "seconds": 2.43,
+        "actor_center_x": 0.188,
+        "actor_height_fraction": 0.3,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.549,
+        "previous_sample_delta": 0.0433,
+        "pose": "three",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 73
+        }
+      },
+      {
+        "beat_id": "b08",
+        "frame": 798,
+        "seconds": 2.7,
+        "actor_center_x": 0.227,
+        "actor_height_fraction": 0.295,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.543,
+        "previous_sample_delta": 0.0944,
+        "pose": "point",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 81
+        }
+      },
+      {
+        "beat_id": "b09",
+        "frame": 888,
+        "seconds": 3.33,
+        "actor_center_x": 0.363,
+        "actor_height_fraction": 0.282,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.563,
+        "previous_sample_delta": 0.2297,
+        "pose": "explain",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 100
+        }
+      },
+      {
+        "beat_id": "b10",
+        "frame": 982,
+        "seconds": 2.9,
+        "actor_center_x": 0.292,
+        "actor_height_fraction": 0.302,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.573,
+        "previous_sample_delta": 0.1478,
+        "pose": "strain",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.06,
+          "frames": 87
+        }
+      },
+      {
+        "beat_id": "b11",
+        "frame": 1068,
+        "seconds": 2.83,
+        "actor_center_x": 0.337,
+        "actor_height_fraction": 0.367,
+        "side": "left",
+        "scale": "large",
+        "mean_luma": 0.56,
+        "previous_sample_delta": 0.2565,
+        "pose": "front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 85
+        }
+      },
+      {
+        "beat_id": "b12",
+        "frame": 1165,
+        "seconds": 3.67,
+        "actor_center_x": 0.337,
+        "actor_height_fraction": 0.371,
+        "side": "left",
+        "scale": "large",
+        "mean_luma": 0.562,
+        "previous_sample_delta": 0.0938,
+        "pose": "surprise",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 110
+        }
+      },
+      {
+        "beat_id": "b13",
+        "frame": 1274,
+        "seconds": 3.57,
+        "actor_center_x": 0.238,
+        "actor_height_fraction": 0.275,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.606,
+        "previous_sample_delta": 0.2203,
+        "pose": "strain",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 107
+        }
+      },
+      {
+        "beat_id": "b14",
+        "frame": 1391,
+        "seconds": 4.27,
+        "actor_center_x": 0.391,
+        "actor_height_fraction": 0.29,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.569,
+        "previous_sample_delta": 0.2325,
+        "pose": "three",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 128
+        }
+      },
+      {
+        "beat_id": "b15",
+        "frame": 1520,
+        "seconds": 4.33,
+        "actor_center_x": 0.355,
+        "actor_height_fraction": 0.363,
+        "side": "left",
+        "scale": "large",
+        "mean_luma": 0.555,
+        "previous_sample_delta": 0.2336,
+        "pose": "idle",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 130
+        }
+      },
+      {
+        "beat_id": "b16",
+        "frame": 1635,
+        "seconds": 3.33,
+        "actor_center_x": 0.338,
+        "actor_height_fraction": 0.277,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.556,
+        "previous_sample_delta": 0.2303,
+        "pose": "surprise",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 100
+        }
+      },
+      {
+        "beat_id": "b17",
+        "frame": 1739,
+        "seconds": 3.6,
+        "actor_center_x": 0.345,
+        "actor_height_fraction": 0.274,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.556,
+        "previous_sample_delta": 0.1136,
+        "pose": "explain",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 108
+        }
+      },
+      {
+        "beat_id": "b18",
+        "frame": 1855,
+        "seconds": 4.13,
+        "actor_center_x": 0.373,
+        "actor_height_fraction": 0.288,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.574,
+        "previous_sample_delta": 0.2059,
+        "pose": "front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 124
+        }
+      },
+      {
+        "beat_id": "b19",
+        "frame": 1964,
+        "seconds": 3.1,
+        "actor_center_x": 0.492,
+        "actor_height_fraction": 0.641,
+        "side": "center",
+        "scale": "large",
+        "mean_luma": 0.53,
+        "previous_sample_delta": 0.3351,
+        "pose": "surprise",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 93
+        }
+      },
+      {
+        "beat_id": "b20",
+        "frame": 2068,
+        "seconds": 3.87,
+        "actor_center_x": 0.225,
+        "actor_height_fraction": 0.336,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.57,
+        "previous_sample_delta": 0.3314,
+        "pose": "briefs",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 116
+        }
+      }
+    ],
+    "flags": [
+      {
+        "kind": "repeated_composition",
+        "beats": [
+          "b02",
+          "b03",
+          "b04",
+          "b05"
+        ],
+        "note": "Four consecutive midpoint samples in same actor position/size bucket; inspect intentional continuity versus monotony."
+      },
+      {
+        "kind": "similar_adjacent_samples",
+        "beats": [
+          "b05",
+          "b06"
+        ],
+        "note": "Low color difference in central region; not proof of duplicate motion."
+      }
+    ],
+    "summary": {
+      "beats": 20,
+      "actor_sides": {
+        "left": 19,
+        "center": 1
+      },
+      "actor_scales": {
+        "large": 5,
+        "medium": 15
+      },
+      "flag_count": 2
+    },
+    "manual_checks": [
+      "scientific accuracy",
+      "spoken meaning vs visual",
+      "actual motion and continuity",
+      "humor",
+      "voice and music listening",
+      "thumbnail aesthetic"
+    ],
+    "contact_sheet": "creative_contact.jpg"
+  },
+  "preview_review": {
+    "schema": 1,
+    "status": "review_required",
+    "method": "Real renderer at start/mid/end of each planned beat before TTS. Estimated timing, not final MP4.",
+    "beats": [
+      {
+        "beat_id": "b01",
+        "role": "hook",
+        "samples": [
+          {
+            "frame": 0,
+            "actor_box": [
+              144.05998928762722,
+              539.7877878950188,
+              622.0599892876272,
+              1262.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_quicksand_pit"
+          },
+          {
+            "frame": 71,
+            "actor_box": [
+              144.05998928762722,
+              539.7877878950188,
+              622.0599892876272,
+              1262.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_quicksand_pit"
+          },
+          {
+            "frame": 143,
+            "actor_box": [
+              144.05998928762722,
+              633.3877878950187,
+              622.0599892876272,
+              1262.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_quicksand_pit"
+          }
+        ]
+      },
+      {
+        "beat_id": "b02",
+        "role": "setup",
+        "samples": [
+          {
+            "frame": 144,
+            "actor_box": [
+              43.699406368051825,
+              641.9880194279546,
+              611.6994063680518,
+              1262.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_quicksand_pit"
+          },
+          {
+            "frame": 200,
+            "actor_box": [
+              43.699406368051825,
+              720.0082158614251,
+              611.6994063680518,
+              1262.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_quicksand_pit"
+          },
+          {
+            "frame": 257,
+            "actor_box": [
+              43.699406368051825,
+              728.3880194279546,
+              611.6994063680518,
+              1262.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_quicksand_pit"
+          }
+        ]
+      },
+      {
+        "beat_id": "b03",
+        "role": "setup",
+        "samples": [
+          {
+            "frame": 258,
+            "actor_box": [
+              186.21348911311736,
+              931.3340414232607,
+              614.2134891131174,
+              1560.3340414232607
+            ],
+            "zoom": 1.0,
+            "background": "v22_cinema"
+          },
+          {
+            "frame": 329,
+            "actor_box": [
+              186.21348911311736,
+              931.3340414232607,
+              614.2134891131174,
+              1560.3340414232607
+            ],
+            "zoom": 1.0,
+            "background": "v22_cinema"
+          },
+          {
+            "frame": 401,
+            "actor_box": [
+              186.21348911311736,
+              931.3340414232607,
+              614.2134891131174,
+              1560.3340414232607
+            ],
+            "zoom": 1.0,
+            "background": "v22_cinema"
+          }
+        ]
+      },
+      {
+        "beat_id": "b04",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 402,
+            "actor_box": [
+              164.05998928762722,
+              723.3877878950187,
+              642.0599892876272,
+              1262.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_quicksand_pit"
+          },
+          {
+            "frame": 458,
+            "actor_box": [
+              137.74418853776106,
+              704.0249330476701,
+              649.2041885377611,
+              1280.3400000000001
+            ],
+            "zoom": 1.07,
+            "background": "v22_quicksand_pit"
+          },
+          {
+            "frame": 515,
+            "actor_box": [
+              137.74418853776106,
+              704.0249330476701,
+              649.2041885377611,
+              1280.3400000000001
+            ],
+            "zoom": 1.07,
+            "background": "v22_quicksand_pit"
+          }
+        ]
+      },
+      {
+        "beat_id": "b05",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 516,
+            "actor_box": [
+              0,
+              769.3072,
+              443.4432,
+              1345.3072
+            ],
+            "zoom": 1.0,
+            "background": "v22_lab"
+          },
+          {
+            "frame": 617,
+            "actor_box": [
+              0,
+              769.3072,
+              443.4432,
+              1345.3072
+            ],
+            "zoom": 1.0,
+            "background": "v22_lab"
+          },
+          {
+            "frame": 719,
+            "actor_box": [
+              0,
+              769.3072,
+              443.4432,
+              1345.3072
+            ],
+            "zoom": 1.0,
+            "background": "v22_lab"
+          }
+        ]
+      },
+      {
+        "beat_id": "b06",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 720,
+            "actor_box": [
+              0,
+              769.3072,
+              405.4432,
+              1345.3072
+            ],
+            "zoom": 1.0,
+            "background": "v22_lab"
+          },
+          {
+            "frame": 791,
+            "actor_box": [
+              0,
+              769.3072,
+              405.4432,
+              1345.3072
+            ],
+            "zoom": 1.0,
+            "background": "v22_lab"
+          },
+          {
+            "frame": 863,
+            "actor_box": [
+              0,
+              769.3072,
+              405.4432,
+              1345.3072
+            ],
+            "zoom": 1.0,
+            "background": "v22_lab"
+          }
+        ]
+      },
+      {
+        "beat_id": "b07",
+        "role": "turn",
+        "samples": [
+          {
+            "frame": 864,
+            "actor_box": [
+              0,
+              769.3072,
+              405.4432,
+              1345.3072
+            ],
+            "zoom": 1.0,
+            "background": "v22_lab"
+          },
+          {
+            "frame": 911,
+            "actor_box": [
+              0,
+              769.3072,
+              405.4432,
+              1345.3072
+            ],
+            "zoom": 1.0,
+            "background": "v22_lab"
+          },
+          {
+            "frame": 959,
+            "actor_box": [
+              25.218402961396094,
+              764.3072448439979,
+              404.2184029613961,
+              1345.307244843998
+            ],
+            "zoom": 1.0,
+            "background": "v22_lab"
+          }
+        ]
+      },
+      {
+        "beat_id": "b08",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 960,
+            "actor_box": [
+              10.411200000000008,
+              779.3018666666667,
+              479.4112,
+              1345.3018666666667
+            ],
+            "zoom": 1.0,
+            "background": "v22_lab"
+          },
+          {
+            "frame": 1013,
+            "actor_box": [
+              10.411200000000008,
+              779.3018666666667,
+              479.4112,
+              1345.3018666666667
+            ],
+            "zoom": 1.0,
+            "background": "v22_lab"
+          },
+          {
+            "frame": 1067,
+            "actor_box": [
+              10.411200000000008,
+              779.3018666666667,
+              479.4112,
+              1345.3018666666667
+            ],
+            "zoom": 1.0,
+            "background": "v22_lab"
+          }
+        ]
+      },
+      {
+        "beat_id": "b09",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 1068,
+            "actor_box": [
+              111.52640000000002,
+              785.1877333333333,
+              671.5264,
+              1262.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_quicksand_pit"
+          },
+          {
+            "frame": 1129,
+            "actor_box": [
+              111.52640000000002,
+              720.3877333333334,
+              671.5264,
+              1262.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_quicksand_pit"
+          },
+          {
+            "frame": 1190,
+            "actor_box": [
+              111.52640000000002,
+              720.3877333333334,
+              671.5264,
+              1262.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_quicksand_pit"
+          }
+        ]
+      },
+      {
+        "beat_id": "b10",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 1191,
+            "actor_box": [
+              43.699406368051825,
+              713.3880194279546,
+              611.6994063680518,
+              1262.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_quicksand_pit"
+          },
+          {
+            "frame": 1237,
+            "actor_box": [
+              14.072156520769667,
+              696.2783788863404,
+              615.9795870763252,
+              1277.6403993055555
+            ],
+            "zoom": 1.0596961805555556,
+            "background": "v22_quicksand_pit"
+          },
+          {
+            "frame": 1283,
+            "actor_box": [
+              13.921370750134962,
+              696.1913005936319,
+              616.0013707501349,
+              1277.72
+            ],
+            "zoom": 1.06,
+            "background": "v22_quicksand_pit"
+          }
+        ]
+      },
+      {
+        "beat_id": "b11",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 1284,
+            "actor_box": [
+              131.13015532940545,
+              476.3770755222282,
+              596.1301553294054,
+              1180.377075522228
+            ],
+            "zoom": 1.0,
+            "background": "v22_sand_section"
+          },
+          {
+            "frame": 1327,
+            "actor_box": [
+              131.13015532940545,
+              476.3770755222282,
+              596.1301553294054,
+              1180.377075522228
+            ],
+            "zoom": 1.0,
+            "background": "v22_sand_section"
+          },
+          {
+            "frame": 1370,
+            "actor_box": [
+              131.13015532940545,
+              476.3770755222282,
+              596.1301553294054,
+              1180.377075522228
+            ],
+            "zoom": 1.0,
+            "background": "v22_sand_section"
+          }
+        ]
+      },
+      {
+        "beat_id": "b12",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 1371,
+            "actor_box": [
+              131.14754098360655,
+              467.37704918032784,
+              596.1475409836065,
+              1180.377049180328
+            ],
+            "zoom": 1.0,
+            "background": "v22_sand_section"
+          },
+          {
+            "frame": 1432,
+            "actor_box": [
+              131.14754098360655,
+              467.37704918032784,
+              596.1475409836065,
+              1180.377049180328
+            ],
+            "zoom": 1.0,
+            "background": "v22_sand_section"
+          },
+          {
+            "frame": 1493,
+            "actor_box": [
+              131.14754098360655,
+              467.37704918032784,
+              596.1475409836065,
+              1180.377049180328
+            ],
+            "zoom": 1.0,
+            "background": "v22_sand_section"
+          }
+        ]
+      },
+      {
+        "beat_id": "b13",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 1494,
+            "actor_box": [
+              4.463032919589864,
+              733.3448461953589,
+              509.46303291958986,
+              1262.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_beach_flat"
+          },
+          {
+            "frame": 1571,
+            "actor_box": [
+              4.463032919589864,
+              733.3448461953589,
+              509.46303291958986,
+              1262.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_beach_flat"
+          },
+          {
+            "frame": 1649,
+            "actor_box": [
+              4.463032919589864,
+              733.3448461953589,
+              509.46303291958986,
+              1262.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_beach_flat"
+          }
+        ]
+      },
+      {
+        "beat_id": "b14",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 1650,
+            "actor_box": [
+              166.52640000000002,
+              705.3877333333334,
+              678.5264,
+              1262.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_quicksand_pit"
+          },
+          {
+            "frame": 1711,
+            "actor_box": [
+              166.52640000000002,
+              705.3877333333334,
+              678.5264,
+              1262.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_quicksand_pit"
+          },
+          {
+            "frame": 1772,
+            "actor_box": [
+              47.50149700598803,
+              914.3877245508982,
+              895.5014970059881,
+              1262.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_quicksand_pit"
+          }
+        ]
+      },
+      {
+        "beat_id": "b15",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 1773,
+            "actor_box": [
+              141.07142857142858,
+              483.37716450216453,
+              626.0714285714286,
+              1180.3771645021645
+            ],
+            "zoom": 1.0,
+            "background": "v22_sand_section"
+          },
+          {
+            "frame": 1846,
+            "actor_box": [
+              141.07142857142858,
+              483.37716450216453,
+              626.0714285714286,
+              1180.3771645021645
+            ],
+            "zoom": 1.0,
+            "background": "v22_sand_section"
+          },
+          {
+            "frame": 1919,
+            "actor_box": [
+              141.07142857142858,
+              483.37716450216453,
+              626.0714285714286,
+              1180.3771645021645
+            ],
+            "zoom": 1.0,
+            "background": "v22_sand_section"
+          }
+        ]
+      },
+      {
+        "beat_id": "b16",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 1920,
+            "actor_box": [
+              152.43786356425173,
+              708.3447911158117,
+              577.4378635642518,
+              1240.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_beach_dusk"
+          },
+          {
+            "frame": 1984,
+            "actor_box": [
+              152.43786356425173,
+              708.3447911158117,
+              577.4378635642518,
+              1240.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_beach_dusk"
+          },
+          {
+            "frame": 2048,
+            "actor_box": [
+              152.43786356425173,
+              708.3447911158117,
+              577.4378635642518,
+              1240.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_beach_dusk"
+          }
+        ]
+      },
+      {
+        "beat_id": "b17",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 2049,
+            "actor_box": [
+              123.2704,
+              713.3450666666666,
+              622.2704,
+              1240.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_beach_dusk"
+          },
+          {
+            "frame": 2131,
+            "actor_box": [
+              123.2704,
+              713.3450666666666,
+              622.2704,
+              1240.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_beach_dusk"
+          },
+          {
+            "frame": 2213,
+            "actor_box": [
+              123.2704,
+              713.3450666666666,
+              622.2704,
+              1240.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_beach_dusk"
+          }
+        ]
+      },
+      {
+        "beat_id": "b18",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 2214,
+            "actor_box": [
+              164.05998928762722,
+              708.3877878950187,
+              642.0599892876272,
+              1262.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_quicksand_pit"
+          },
+          {
+            "frame": 2282,
+            "actor_box": [
+              164.05998928762722,
+              708.3877878950187,
+              642.0599892876272,
+              1262.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_quicksand_pit"
+          },
+          {
+            "frame": 2351,
+            "actor_box": [
+              164.05998928762722,
+              708.3877878950187,
+              642.0599892876272,
+              1262.0
+            ],
+            "zoom": 1.0,
+            "background": "v22_quicksand_pit"
+          }
+        ]
+      },
+      {
+        "beat_id": "b19",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 2352,
+            "actor_box": [
+              0,
+              1028.915917503966,
+              1063.4944473823375,
+              1920
+            ],
+            "zoom": 1.0,
+            "background": "v22_beach_flat"
+          },
+          {
+            "frame": 2405,
+            "actor_box": [
+              0,
+              688.915917503966,
+              1063.4944473823375,
+              1920
+            ],
+            "zoom": 1.0,
+            "background": "v22_beach_flat"
+          },
+          {
+            "frame": 2459,
+            "actor_box": [
+              0,
+              688.915917503966,
+              1063.4944473823375,
+              1920
+            ],
+            "zoom": 1.0,
+            "background": "v22_beach_flat"
+          }
+        ]
+      },
+      {
+        "beat_id": "b20",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 2460,
+            "actor_box": [
+              31.110992529348977,
+              694.3447171824973,
+              455.110992529349,
+              1340.3447171824973
+            ],
+            "zoom": 1.0,
+            "background": "v22_quicksand_pit"
+          },
+          {
+            "frame": 2524,
+            "actor_box": [
+              31.110992529348977,
+              694.3447171824973,
+              455.110992529349,
+              1340.3447171824973
+            ],
+            "zoom": 1.0,
+            "background": "v22_quicksand_pit"
+          },
+          {
+            "frame": 2588,
+            "actor_box": [
+              31.110992529348977,
+              694.3447171824973,
+              455.110992529349,
+              1340.3447171824973
+            ],
+            "zoom": 1.0,
+            "background": "v22_quicksand_pit"
+          }
+        ]
+      }
+    ],
+    "contact_sheet": "preview_contact.jpg"
+  },
+  "mix_balance": {
+    "schema": 1,
+    "status": "review_required",
+    "method": "Actual gain-adjusted pre-master voice and combined music/Foley stems; 20ms active speech windows. Heuristic masking flags, not listening or post-limiter proof.",
+    "beats": [
+      {
+        "beat_id": "b01",
+        "start_seconds": 0.0,
+        "end_seconds": 3.933333333333333,
+        "speech_windows": 121,
+        "voice_rms": 0.152896,
+        "bed_rms": 0.027194,
+        "median_voice_over_bed_db": 14.97,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b02",
+        "start_seconds": 3.933333333333333,
+        "end_seconds": 7.533333333333333,
+        "speech_windows": 98,
+        "voice_rms": 0.139055,
+        "bed_rms": 0.023999,
+        "median_voice_over_bed_db": 16.24,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b03",
+        "start_seconds": 7.533333333333333,
+        "end_seconds": 11.366666666666667,
+        "speech_windows": 94,
+        "voice_rms": 0.106189,
+        "bed_rms": 0.021855,
+        "median_voice_over_bed_db": 15.19,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b04",
+        "start_seconds": 11.366666666666667,
+        "end_seconds": 14.5,
+        "speech_windows": 93,
+        "voice_rms": 0.137135,
+        "bed_rms": 0.02171,
+        "median_voice_over_bed_db": 17.4,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b05",
+        "start_seconds": 14.5,
+        "end_seconds": 19.6,
+        "speech_windows": 138,
+        "voice_rms": 0.103523,
+        "bed_rms": 0.021415,
+        "median_voice_over_bed_db": 14.76,
+        "windows_below_6db": 2,
+        "review": false
+      },
+      {
+        "beat_id": "b06",
+        "start_seconds": 19.6,
+        "end_seconds": 22.833333333333332,
+        "speech_windows": 102,
+        "voice_rms": 0.134448,
+        "bed_rms": 0.025135,
+        "median_voice_over_bed_db": 15.17,
+        "windows_below_6db": 1,
+        "review": false
+      },
+      {
+        "beat_id": "b07",
+        "start_seconds": 22.833333333333332,
+        "end_seconds": 25.266666666666666,
+        "speech_windows": 47,
+        "voice_rms": 0.138016,
+        "bed_rms": 0.03027,
+        "median_voice_over_bed_db": 15.54,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b08",
+        "start_seconds": 25.266666666666666,
+        "end_seconds": 27.966666666666665,
+        "speech_windows": 51,
+        "voice_rms": 0.12005,
+        "bed_rms": 0.021766,
+        "median_voice_over_bed_db": 17.07,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b09",
+        "start_seconds": 27.966666666666665,
+        "end_seconds": 31.3,
+        "speech_windows": 70,
+        "voice_rms": 0.116694,
+        "bed_rms": 0.022838,
+        "median_voice_over_bed_db": 16.04,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b10",
+        "start_seconds": 31.3,
+        "end_seconds": 34.2,
+        "speech_windows": 72,
+        "voice_rms": 0.107764,
+        "bed_rms": 0.021952,
+        "median_voice_over_bed_db": 15.28,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b11",
+        "start_seconds": 34.2,
+        "end_seconds": 37.03333333333333,
+        "speech_windows": 56,
+        "voice_rms": 0.114837,
+        "bed_rms": 0.020126,
+        "median_voice_over_bed_db": 18.24,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b12",
+        "start_seconds": 37.03333333333333,
+        "end_seconds": 40.7,
+        "speech_windows": 109,
+        "voice_rms": 0.112691,
+        "bed_rms": 0.023023,
+        "median_voice_over_bed_db": 15.43,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b13",
+        "start_seconds": 40.7,
+        "end_seconds": 44.266666666666666,
+        "speech_windows": 89,
+        "voice_rms": 0.127194,
+        "bed_rms": 0.024818,
+        "median_voice_over_bed_db": 16.03,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b14",
+        "start_seconds": 44.266666666666666,
+        "end_seconds": 48.53333333333333,
+        "speech_windows": 77,
+        "voice_rms": 0.094468,
+        "bed_rms": 0.024408,
+        "median_voice_over_bed_db": 14.46,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b15",
+        "start_seconds": 48.53333333333333,
+        "end_seconds": 52.86666666666667,
+        "speech_windows": 117,
+        "voice_rms": 0.109996,
+        "bed_rms": 0.019787,
+        "median_voice_over_bed_db": 15.91,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b16",
+        "start_seconds": 52.86666666666667,
+        "end_seconds": 56.2,
+        "speech_windows": 70,
+        "voice_rms": 0.120211,
+        "bed_rms": 0.023592,
+        "median_voice_over_bed_db": 17.06,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b17",
+        "start_seconds": 56.2,
+        "end_seconds": 59.8,
+        "speech_windows": 81,
+        "voice_rms": 0.128266,
+        "bed_rms": 0.025203,
+        "median_voice_over_bed_db": 15.67,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b18",
+        "start_seconds": 59.8,
+        "end_seconds": 63.93333333333333,
+        "speech_windows": 90,
+        "voice_rms": 0.121011,
+        "bed_rms": 0.026945,
+        "median_voice_over_bed_db": 14.6,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b19",
+        "start_seconds": 63.93333333333333,
+        "end_seconds": 67.03333333333333,
+        "speech_windows": 65,
+        "voice_rms": 0.108839,
+        "bed_rms": 0.025515,
+        "median_voice_over_bed_db": 15.12,
+        "windows_below_6db": 1,
+        "review": false
+      },
+      {
+        "beat_id": "b20",
+        "start_seconds": 67.03333333333333,
+        "end_seconds": 70.9,
+        "speech_windows": 74,
+        "voice_rms": 0.105491,
+        "bed_rms": 0.026135,
+        "median_voice_over_bed_db": 15.3,
+        "windows_below_6db": 1,
+        "review": false
+      }
+    ]
+  },
+  "editorial_review": "unreviewed",
+  "public_post_status": "not assessed by production workflow",
+  "notes": "Technical evidence only; read owner feedback and inspect video before promoting a lesson.",
+  "retention_timeline": {
+    "fps": 30,
+    "frames": 2127,
+    "master_sha256": "6a42b34a227542c11fc1206125ac944e1eb44dcda04e502a1d7ebb5d1ffa28ad",
+    "beats": [
+      {
+        "beat_id": "b01",
+        "start_frame": 0,
+        "end_exclusive": 118,
+        "role": "hook",
+        "action": "ask",
+        "scene_ids": [
+          "v22_quicksand_pit"
+        ],
+        "rendered_pose": "front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 118
+        }
+      },
+      {
+        "beat_id": "b02",
+        "start_frame": 118,
+        "end_exclusive": 226,
+        "role": "setup",
+        "action": "ask",
+        "scene_ids": [
+          "v22_quicksand_pit"
+        ],
+        "rendered_pose": "strain",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 108
+        }
+      },
+      {
+        "beat_id": "b03",
+        "start_frame": 226,
+        "end_exclusive": 341,
+        "role": "setup",
+        "action": "ponder",
+        "scene_ids": [
+          "v22_cinema"
+        ],
+        "rendered_pose": "rear180",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 115
+        }
+      },
+      {
+        "beat_id": "b04",
+        "start_frame": 341,
+        "end_exclusive": 435,
+        "role": "detail",
+        "action": "discover",
+        "scene_ids": [
+          "v22_quicksand_pit"
+        ],
+        "rendered_pose": "front_half",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.07,
+          "frames": 94
+        }
+      },
+      {
+        "beat_id": "b05",
+        "start_frame": 435,
+        "end_exclusive": 588,
+        "role": "detail",
+        "action": "ponder",
+        "scene_ids": [
+          "v22_lab"
+        ],
+        "rendered_pose": "explain",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 153
+        }
+      },
+      {
+        "beat_id": "b06",
+        "start_frame": 588,
+        "end_exclusive": 685,
+        "role": "detail",
+        "action": "present",
+        "scene_ids": [
+          "v22_lab"
+        ],
+        "rendered_pose": "think",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 97
+        }
+      },
+      {
+        "beat_id": "b07",
+        "start_frame": 685,
+        "end_exclusive": 758,
+        "role": "turn",
+        "action": "discover",
+        "scene_ids": [
+          "v22_lab"
+        ],
+        "rendered_pose": "three",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 73
+        }
+      },
+      {
+        "beat_id": "b08",
+        "start_frame": 758,
+        "end_exclusive": 839,
+        "role": "explain",
+        "action": "present",
+        "scene_ids": [
+          "v22_lab"
+        ],
+        "rendered_pose": "point",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 81
+        }
+      },
+      {
+        "beat_id": "b09",
+        "start_frame": 839,
+        "end_exclusive": 939,
+        "role": "detail",
+        "action": "discover",
+        "scene_ids": [
+          "v22_quicksand_pit"
+        ],
+        "rendered_pose": "explain",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 100
+        }
+      },
+      {
+        "beat_id": "b10",
+        "start_frame": 939,
+        "end_exclusive": 1026,
+        "role": "detail",
+        "action": "ask",
+        "scene_ids": [
+          "v22_quicksand_pit"
+        ],
+        "rendered_pose": "strain",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.06,
+          "frames": 87
+        }
+      },
+      {
+        "beat_id": "b11",
+        "start_frame": 1026,
+        "end_exclusive": 1111,
+        "role": "detail",
+        "action": "present",
+        "scene_ids": [
+          "v22_sand_section"
+        ],
+        "rendered_pose": "front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 85
+        }
+      },
+      {
+        "beat_id": "b12",
+        "start_frame": 1111,
+        "end_exclusive": 1221,
+        "role": "explain",
+        "action": "ask",
+        "scene_ids": [
+          "v22_sand_section"
+        ],
+        "rendered_pose": "surprise",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 110
+        }
+      },
+      {
+        "beat_id": "b13",
+        "start_frame": 1221,
+        "end_exclusive": 1328,
+        "role": "detail",
+        "action": "joke",
+        "scene_ids": [
+          "v22_beach_flat"
+        ],
+        "rendered_pose": "strain",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 107
+        }
+      },
+      {
+        "beat_id": "b14",
+        "start_frame": 1328,
+        "end_exclusive": 1456,
+        "role": "detail",
+        "action": "discover",
+        "scene_ids": [
+          "v22_quicksand_pit"
+        ],
+        "rendered_pose": "three",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 128
+        }
+      },
+      {
+        "beat_id": "b15",
+        "start_frame": 1456,
+        "end_exclusive": 1586,
+        "role": "explain",
+        "action": "present",
+        "scene_ids": [
+          "v22_sand_section"
+        ],
+        "rendered_pose": "idle",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 130
+        }
+      },
+      {
+        "beat_id": "b16",
+        "start_frame": 1586,
+        "end_exclusive": 1686,
+        "role": "payoff",
+        "action": "discover",
+        "scene_ids": [
+          "v22_beach_dusk"
+        ],
+        "rendered_pose": "surprise",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 100
+        }
+      },
+      {
+        "beat_id": "b17",
+        "start_frame": 1686,
+        "end_exclusive": 1794,
+        "role": "payoff",
+        "action": "present",
+        "scene_ids": [
+          "v22_beach_dusk"
+        ],
+        "rendered_pose": "explain",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 108
+        }
+      },
+      {
+        "beat_id": "b18",
+        "start_frame": 1794,
+        "end_exclusive": 1918,
+        "role": "payoff",
+        "action": "discover",
+        "scene_ids": [
+          "v22_quicksand_pit"
+        ],
+        "rendered_pose": "front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 124
+        }
+      },
+      {
+        "beat_id": "b19",
+        "start_frame": 1918,
+        "end_exclusive": 2011,
+        "role": "payoff",
+        "action": "joke",
+        "scene_ids": [
+          "v22_beach_flat"
+        ],
+        "rendered_pose": "surprise",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 93
+        }
+      },
+      {
+        "beat_id": "b20",
+        "start_frame": 2011,
+        "end_exclusive": 2127,
+        "role": "payoff",
+        "action": "ask",
+        "scene_ids": [
+          "v22_quicksand_pit"
+        ],
+        "rendered_pose": "briefs",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 116
+        }
+      }
+    ]
+  },
+  "learning_followup": [
+    {
+      "kind": "creative_flags",
+      "evidence": [
+        {
+          "kind": "repeated_composition",
+          "beats": [
+            "b02",
+            "b03",
+            "b04",
+            "b05"
+          ],
+          "note": "Four consecutive midpoint samples in same actor position/size bucket; inspect intentional continuity versus monotony."
+        },
+        {
+          "kind": "similar_adjacent_samples",
+          "beats": [
+            "b05",
+            "b06"
+          ],
+          "note": "Low color difference in central region; not proof of duplicate motion."
+        }
+      ],
+      "next_action": "Inspect flagged shots in actual video; no automatic artistic verdict.",
+      "status": "review_required"
+    },
+    {
+      "kind": "editorial_review",
+      "evidence": {
+        "master_sha256": "6a42b34a227542c11fc1206125ac944e1eb44dcda04e502a1d7ebb5d1ffa28ad"
+      },
+      "next_action": "Watch/listen to master; collect owner feedback and write evidence-based lesson if warranted.",
+      "status": "review_required"
+    }
+  ],
+  "paleo_realism": null,
+  "contact_sheet": {
+    "file": "v1-49743834280-1.jpg",
+    "method": "One decoded final-MP4 midpoint per beat; actor bounds measured before encoding on same frame. Heuristic review flags, not ratings."
+  }
+}

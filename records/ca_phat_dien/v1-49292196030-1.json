@@ -1,0 +1,169 @@
+{
+  "schema": 1,
+  "episode": "ca_phat_dien",
+  "version": 1,
+  "title": "Nếu tiến hóa nhiều lần tạo ra cá biết phóng điện?",
+  "run_id": "49292196030",
+  "attempt": "1",
+  "commit": "c87e2bcae75728b6465d9bf5ef2c8f175e98b271",
+  "job_outcome": "skipped",
+  "story_path": "episodes/ca_phat_dien/story.json",
+  "set": "volt_sets",
+  "series_id": "evolution",
+  "beats": 14,
+  "poses": {
+    "shiver": 1,
+    "look_back": 2,
+    "map": 1,
+    "turn_front": 3,
+    "magnify": 1,
+    "camera": 1,
+    "turn_back": 2,
+    "tape": 1,
+    "flashlight": 1,
+    "facepalm": 1
+  },
+  "declared_scene_usage": {
+    "volt_amazon": 1,
+    "volt_africa": 1,
+    "volt_map": 1,
+    "volt_tanks": 1,
+    "volt_eel": 1,
+    "volt_catfish": 1,
+    "volt_cells": 1,
+    "volt_stack": 1,
+    "volt_dark": 1,
+    "volt_tree": 2,
+    "volt_twin": 1,
+    "volt_phone": 1,
+    "volt_sign": 1
+  },
+  "rendered_background_frames": {},
+  "thumbnail": null,
+  "sound_usage": {
+    "edition": null,
+    "rendered_accents": {},
+    "comic_cues": [],
+    "speech_duck_samples": null
+  },
+  "rendered_pose_usage": {},
+  "camera_usage": [],
+  "declared_continuity": [
+    {
+      "world": "electric_fish",
+      "location": "amazon_bank",
+      "transition": "open",
+      "why": "Mở truyện tại bờ sông Amazon."
+    },
+    {
+      "world": "electric_fish",
+      "location": "africa_bank",
+      "transition": "travel",
+      "why": "Vài ngày sau Cục Lạ sang châu Phi và gặp cá trê điện."
+    },
+    {
+      "world": "electric_fish",
+      "location": "field_camp",
+      "transition": "cutaway",
+      "why": "Về lán nghiên cứu ven sông để so hai nơi trên bản đồ."
+    },
+    {
+      "world": "electric_fish",
+      "location": "field_camp",
+      "transition": "same",
+      "why": "Cùng lán, hai mẫu cá đặt cạnh nhau."
+    },
+    {
+      "world": "electric_fish",
+      "location": "field_camp",
+      "transition": "same",
+      "why": "Cùng lán, xem sơ đồ cá thứ nhất."
+    },
+    {
+      "world": "electric_fish",
+      "location": "field_camp",
+      "transition": "same",
+      "why": "Cùng lán, xem sơ đồ cá thứ hai."
+    },
+    {
+      "world": "electric_fish",
+      "location": "field_camp",
+      "transition": "same",
+      "why": "Cùng lán, từ cá đi vào tế bào."
+    },
+    {
+      "world": "electric_fish",
+      "location": "field_camp",
+      "transition": "same",
+      "why": "Cùng lán, từ một tế bào đến cả chồng."
+    },
+    {
+      "world": "electric_fish",
+      "location": "amazon_bank",
+      "transition": "time_jump",
+      "why": "Đêm xuống, ra bờ sông xem cá định vị trong nước tối."
+    },
+    {
+      "world": "electric_fish",
+      "location": "field_camp",
+      "transition": "return",
+      "why": "Quay lại bảng để ghép các dòng cá."
+    },
+    {
+      "world": "electric_fish",
+      "location": "field_camp",
+      "transition": "same",
+      "why": "Cùng lán, so hai môi trường."
+    },
+    {
+      "world": "electric_fish",
+      "location": "field_camp",
+      "transition": "same",
+      "why": "Cùng lán, gọi tên hiện tượng."
+    },
+    {
+      "world": "electric_fish",
+      "location": "amazon_bank",
+      "transition": "return",
+      "why": "Ra bờ sông thử sạc điện thoại bằng cá."
+    },
+    {
+      "world": "electric_fish",
+      "location": "amazon_bank",
+      "transition": "same",
+      "why": "Cùng bờ sông, kết gag."
+    }
+  ],
+  "learning_applied": [
+    "L012",
+    "L016",
+    "L019",
+    "L020",
+    "L021",
+    "L022"
+  ],
+  "planned_seconds": 93.1,
+  "measured_seconds": null,
+  "alignment_suspicious": null,
+  "completed_stage_stamps": [],
+  "voice_sha256": null,
+  "technical_qc": {
+    "status": null,
+    "errors": null,
+    "checks": null,
+    "resolution": null,
+    "fps": null,
+    "decoded_frames": null,
+    "video_seconds": null
+  },
+  "master_sha256": null,
+  "master_bytes": null,
+  "review_receipt": null,
+  "creative_review": null,
+  "preview_review": null,
+  "mix_balance": null,
+  "editorial_review": "unreviewed",
+  "public_post_status": "not assessed by production workflow",
+  "notes": "Technical evidence only; read owner feedback and inspect video before promoting a lesson.",
+  "retention_timeline": null
+}

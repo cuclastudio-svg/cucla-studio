@@ -1,0 +1,152 @@
+{
+  "schema": 1,
+  "episode": "ca_phat_dien",
+  "version": 1,
+  "title": "Nếu tiến hóa nhiều lần tạo ra cá biết phóng điện?",
+  "run_id": "49287431191",
+  "attempt": "1",
+  "commit": "f83e6e6e4bc29ce6ee0bfc1491cdf70b656f124b",
+  "job_outcome": "skipped",
+  "story_path": "episodes/ca_phat_dien/story.json",
+  "set": "thoi41",
+  "series_id": "evolution",
+  "beats": 14,
+  "poses": {
+    "look_back": 1,
+    "turn_back": 3,
+    "map": 2,
+    "turn_front": 5,
+    "magnify": 2,
+    "flashlight": 1
+  },
+  "declared_scene_usage": {
+    "mangrove_flat": 2,
+    "micro_world": 6,
+    "lab": 6
+  },
+  "rendered_background_frames": {},
+  "thumbnail": null,
+  "sound_usage": {
+    "edition": null,
+    "rendered_accents": {},
+    "comic_cues": [],
+    "speech_duck_samples": null
+  },
+  "rendered_pose_usage": {},
+  "camera_usage": [],
+  "declared_continuity": [
+    {
+      "world": "electric_fish_story",
+      "location": "riverbank",
+      "transition": "open",
+      "why": "Hậu quả cảnh trước dẫn sang phát hiện kế tiếp."
+    },
+    {
+      "world": "electric_fish_story",
+      "location": "riverbank",
+      "transition": "cutaway",
+      "why": "Hậu quả cảnh trước dẫn sang phát hiện kế tiếp."
+    },
+    {
+      "world": "electric_fish_story",
+      "location": "riverbank",
+      "transition": "cutaway",
+      "why": "Hậu quả cảnh trước dẫn sang phát hiện kế tiếp."
+    },
+    {
+      "world": "electric_fish_story",
+      "location": "mangrove_lab",
+      "transition": "cutaway",
+      "why": "Hậu quả cảnh trước dẫn sang phát hiện kế tiếp."
+    },
+    {
+      "world": "electric_fish_story",
+      "location": "mangrove_lab",
+      "transition": "cutaway",
+      "why": "Hậu quả cảnh trước dẫn sang phát hiện kế tiếp."
+    },
+    {
+      "world": "electric_fish_story",
+      "location": "riverbank",
+      "transition": "cutaway",
+      "why": "Hậu quả cảnh trước dẫn sang phát hiện kế tiếp."
+    },
+    {
+      "world": "electric_fish_story",
+      "location": "riverbank",
+      "transition": "cutaway",
+      "why": "Hậu quả cảnh trước dẫn sang phát hiện kế tiếp."
+    },
+    {
+      "world": "electric_fish_story",
+      "location": "riverbank",
+      "transition": "cutaway",
+      "why": "Hậu quả cảnh trước dẫn sang phát hiện kế tiếp."
+    },
+    {
+      "world": "electric_fish_story",
+      "location": "mangrove_lab",
+      "transition": "cutaway",
+      "why": "Hậu quả cảnh trước dẫn sang phát hiện kế tiếp."
+    },
+    {
+      "world": "electric_fish_story",
+      "location": "riverbank",
+      "transition": "cutaway",
+      "why": "Hậu quả cảnh trước dẫn sang phát hiện kế tiếp."
+    },
+    {
+      "world": "electric_fish_story",
+      "location": "mangrove_lab",
+      "transition": "cutaway",
+      "why": "Hậu quả cảnh trước dẫn sang phát hiện kế tiếp."
+    },
+    {
+      "world": "electric_fish_story",
+      "location": "riverbank",
+      "transition": "cutaway",
+      "why": "Hậu quả cảnh trước dẫn sang phát hiện kế tiếp."
+    },
+    {
+      "world": "electric_fish_story",
+      "location": "mangrove_lab",
+      "transition": "cutaway",
+      "why": "Hậu quả cảnh trước dẫn sang phát hiện kế tiếp."
+    },
+    {
+      "world": "electric_fish_story",
+      "location": "mangrove_lab",
+      "transition": "cutaway",
+      "why": "Hậu quả cảnh trước dẫn sang phát hiện kế tiếp."
+    }
+  ],
+  "learning_applied": [
+    "L019",
+    "L020",
+    "L012"
+  ],
+  "planned_seconds": 93.1,
+  "measured_seconds": null,
+  "alignment_suspicious": null,
+  "completed_stage_stamps": [],
+  "voice_sha256": null,
+  "technical_qc": {
+    "status": null,
+    "errors": null,
+    "checks": null,
+    "resolution": null,
+    "fps": null,
+    "decoded_frames": null,
+    "video_seconds": null
+  },
+  "master_sha256": null,
+  "master_bytes": null,
+  "review_receipt": null,
+  "creative_review": null,
+  "preview_review": null,
+  "mix_balance": null,
+  "editorial_review": "unreviewed",
+  "public_post_status": "not assessed by production workflow",
+  "notes": "Technical evidence only; read owner feedback and inspect video before promoting a lesson.",
+  "retention_timeline": null
+}

@@ -1,0 +1,27 @@
+{
+  "format": "short",
+  "scenes": [
+    {
+      "narration": "Nếu Trái Đất có tới hai Mặt Trăng thì sao ta?",
+      "mascot": {
+        "visible": true,
+        "emotion": "curious",
+        "action": "tilt",
+        "x": 0.25,
+        "y": 0.75,
+        "scale": 0.25
+      }
+    },
+    {
+      "narration": "Nhưng mọi chuyện không đơn giản vậy đâu.",
+      "mascot": {
+        "visible": true,
+        "emotion": "worried",
+        "action": "tremble",
+        "x": 0.75,
+        "y": 0.75,
+        "scale": 0.25
+      }
+    }
+  ]
+}

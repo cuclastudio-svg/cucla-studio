@@ -1,0 +1,1 @@
+Modified from Coiny via V1. V2: wider outlines, tighter spacing, 3 degree shear. 3D effect is separate PNG rendering. Prototype.

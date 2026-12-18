@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "observed_at": "2026-12-13T03:52:11.800Z",
+  "platforms": {
+    "yt": "ok",
+    "fb": "needs_insights_permission",
+    "tt": "needs_video_list_permission"
+  },
+  "videos": [
+    {
+      "platform": "yt",
+      "episode": "thoi_loi",
+      "version": 42,
+      "master_sha256": "956d08eea39990f8495585f013c7ddd6b0bc3207a5bf5af31746745dfb6668bc",
+      "published_at": "2026-12-13T02:39:18Z",
+      "views": 272,
+      "likes": 5,
+      "comments": 0
+    }
+  ]
+}

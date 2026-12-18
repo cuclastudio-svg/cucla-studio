@@ -1,0 +1,550 @@
+{
+  "schema": 1,
+  "episodes": [
+    {
+      "episode": "dong_ho_tau_bien",
+      "version": 1,
+      "master_sha256": "72234e5a3e791955421fa8af34b598282fe0c8e9f6420454180d25339bd8df0c",
+      "observed_at": "2026-12-16T02:59:40.885000+00:00",
+      "source": "49706161426-1.json",
+      "status": "awaiting_retention"
+    },
+    {
+      "episode": "incursion",
+      "version": 46,
+      "master_sha256": "46bb66e99324a09db27fa8d41c6657a3ac65f7374e9b9cf409525ca537d409d7",
+      "observed_at": "2026-12-16T02:59:40.885000+00:00",
+      "source": "49706161426-1.json",
+      "status": "exploratory_review",
+      "report_start": "2026-12-13",
+      "report_end": "2026-12-15",
+      "beats": [
+        {
+          "beat_id": "b01",
+          "start_frame": 0,
+          "end_exclusive": 185,
+          "role": "hook",
+          "action": "ask",
+          "scene_ids": [
+            "coastal_house",
+            "globe"
+          ],
+          "rendered_pose": "turn_back",
+          "camera": {
+            "intent": "push",
+            "zoom_min": 1.0,
+            "zoom_max": 1.045,
+            "frames": 185
+          },
+          "start_seconds": 0.0,
+          "end_seconds": 6.167,
+          "bins": 6,
+          "mean_watch_ratio": 1.1517,
+          "median_relative_retention": 0.4806,
+          "change_within_beat": -0.2549,
+          "change_vs_previous_beat": null
+        },
+        {
+          "beat_id": "b02",
+          "start_frame": 185,
+          "end_exclusive": 307,
+          "role": "setup",
+          "action": "discover",
+          "scene_ids": [
+            "coastal_house",
+            "globe"
+          ],
+          "rendered_pose": "camera",
+          "camera": {
+            "intent": "pull",
+            "zoom_min": 1.00001,
+            "zoom_max": 1.045,
+            "frames": 122
+          },
+          "start_seconds": 6.167,
+          "end_seconds": 10.233,
+          "bins": 3,
+          "mean_watch_ratio": 0.8469,
+          "median_relative_retention": 0.3362,
+          "change_within_beat": -0.0701,
+          "change_vs_previous_beat": -0.3048
+        },
+        {
+          "beat_id": "b03",
+          "start_frame": 307,
+          "end_exclusive": 421,
+          "role": "setup",
+          "action": "ask",
+          "scene_ids": [
+            "planet_collision",
+            "space_stars"
+          ],
+          "rendered_pose": "look_back",
+          "camera": {
+            "intent": "push",
+            "zoom_min": 1.0,
+            "zoom_max": 1.04499,
+            "frames": 114
+          },
+          "start_seconds": 10.233,
+          "end_seconds": 14.033,
+          "bins": 3,
+          "mean_watch_ratio": 0.761,
+          "median_relative_retention": 0.3156,
+          "change_within_beat": -0.0224,
+          "change_vs_previous_beat": -0.0859
+        },
+        {
+          "beat_id": "b04",
+          "start_frame": 421,
+          "end_exclusive": 603,
+          "role": "detail",
+          "action": "ponder",
+          "scene_ids": [
+            "heroes",
+            "hero_character"
+          ],
+          "rendered_pose": "turn_front",
+          "camera": {
+            "intent": "pull",
+            "zoom_min": 1.0,
+            "zoom_max": 1.045,
+            "frames": 182
+          },
+          "start_seconds": 14.033,
+          "end_seconds": 20.1,
+          "bins": 5,
+          "mean_watch_ratio": 0.6824,
+          "median_relative_retention": 0.3052,
+          "change_within_beat": -0.0448,
+          "change_vs_previous_beat": -0.0786
+        },
+        {
+          "beat_id": "b05",
+          "start_frame": 603,
+          "end_exclusive": 866,
+          "role": "detail",
+          "action": "discover",
+          "scene_ids": [
+            "news",
+            "coastal_house",
+            "phone_social"
+          ],
+          "rendered_pose": "facepalm",
+          "camera": {
+            "intent": "locked",
+            "zoom_min": 1.0,
+            "zoom_max": 1.0,
+            "frames": 263
+          },
+          "start_seconds": 20.1,
+          "end_seconds": 28.867,
+          "bins": 8,
+          "mean_watch_ratio": 0.6008,
+          "median_relative_retention": 0.2915,
+          "change_within_beat": -0.0561,
+          "change_vs_previous_beat": -0.0816
+        },
+        {
+          "beat_id": "b06",
+          "start_frame": 866,
+          "end_exclusive": 1017,
+          "role": "detail",
+          "action": "joke",
+          "scene_ids": [
+            "coastal_house",
+            "phone_calendar"
+          ],
+          "rendered_pose": "magnify",
+          "camera": {
+            "intent": "push",
+            "zoom_min": 1.0,
+            "zoom_max": 1.04499,
+            "frames": 151
+          },
+          "start_seconds": 28.867,
+          "end_seconds": 33.9,
+          "bins": 4,
+          "mean_watch_ratio": 0.5329,
+          "median_relative_retention": 0.2861,
+          "change_within_beat": -0.0308,
+          "change_vs_previous_beat": -0.0679
+        },
+        {
+          "beat_id": "b07",
+          "start_frame": 1017,
+          "end_exclusive": 1234,
+          "role": "turn",
+          "action": "present",
+          "scene_ids": [
+            "planet_collision",
+            "globe"
+          ],
+          "rendered_pose": "tape",
+          "camera": {
+            "intent": "locked",
+            "zoom_min": 1.0,
+            "zoom_max": 1.0,
+            "frames": 217
+          },
+          "start_seconds": 33.9,
+          "end_seconds": 41.133,
+          "bins": 7,
+          "mean_watch_ratio": 0.4614,
+          "median_relative_retention": 0.308,
+          "change_within_beat": -0.0616,
+          "change_vs_previous_beat": -0.0715
+        },
+        {
+          "beat_id": "b08",
+          "start_frame": 1234,
+          "end_exclusive": 1447,
+          "role": "detail",
+          "action": "ask",
+          "scene_ids": [
+            "coastal_flood",
+            "coastal_house"
+          ],
+          "rendered_pose": "look_back",
+          "camera": {
+            "intent": "pull",
+            "zoom_min": 1.0,
+            "zoom_max": 1.045,
+            "frames": 213
+          },
+          "start_seconds": 41.133,
+          "end_seconds": 48.233,
+          "bins": 6,
+          "mean_watch_ratio": 0.4039,
+          "median_relative_retention": 0.394,
+          "change_within_beat": -0.014,
+          "change_vs_previous_beat": -0.0575
+        },
+        {
+          "beat_id": "b09",
+          "start_frame": 1447,
+          "end_exclusive": 1569,
+          "role": "detail",
+          "action": "ponder",
+          "scene_ids": [
+            "living_room",
+            "meeting"
+          ],
+          "rendered_pose": "turn_front",
+          "camera": {
+            "intent": "locked",
+            "zoom_min": 1.0,
+            "zoom_max": 1.0,
+            "frames": 122
+          },
+          "start_seconds": 48.233,
+          "end_seconds": 52.3,
+          "bins": 3,
+          "mean_watch_ratio": 0.3772,
+          "median_relative_retention": 0.4835,
+          "change_within_beat": -0.0225,
+          "change_vs_previous_beat": -0.0267
+        },
+        {
+          "beat_id": "b10",
+          "start_frame": 1569,
+          "end_exclusive": 1706,
+          "role": "detail",
+          "action": "present",
+          "scene_ids": [
+            "living_room",
+            "meeting"
+          ],
+          "rendered_pose": "map",
+          "camera": {
+            "intent": "locked",
+            "zoom_min": 1.0,
+            "zoom_max": 1.0,
+            "frames": 137
+          },
+          "start_seconds": 52.3,
+          "end_seconds": 56.867,
+          "bins": 4,
+          "mean_watch_ratio": 0.3557,
+          "median_relative_retention": 0.5343,
+          "change_within_beat": -0.0056,
+          "change_vs_previous_beat": -0.0215
+        },
+        {
+          "beat_id": "b11",
+          "start_frame": 1706,
+          "end_exclusive": 1816,
+          "role": "detail",
+          "action": "discover",
+          "scene_ids": [
+            "living_room",
+            "meeting"
+          ],
+          "rendered_pose": "facepalm",
+          "camera": {
+            "intent": "reaction",
+            "zoom_min": 1.0,
+            "zoom_max": 1.035,
+            "frames": 110
+          },
+          "start_seconds": 56.867,
+          "end_seconds": 60.533,
+          "bins": 2,
+          "mean_watch_ratio": 0.3487,
+          "median_relative_retention": 0.5616,
+          "change_within_beat": -0.0028,
+          "change_vs_previous_beat": -0.007
+        },
+        {
+          "beat_id": "b12",
+          "start_frame": 1816,
+          "end_exclusive": 2012,
+          "role": "explain",
+          "action": "ponder",
+          "scene_ids": [
+            "planet_collision",
+            "globe"
+          ],
+          "rendered_pose": "tape",
+          "camera": {
+            "intent": "locked",
+            "zoom_min": 1.0,
+            "zoom_max": 1.0,
+            "frames": 196
+          },
+          "start_seconds": 60.533,
+          "end_seconds": 67.067,
+          "bins": 6,
+          "mean_watch_ratio": 0.3384,
+          "median_relative_retention": 0.5917,
+          "change_within_beat": -0.0112,
+          "change_vs_previous_beat": -0.0103
+        },
+        {
+          "beat_id": "b13",
+          "start_frame": 2012,
+          "end_exclusive": 2171,
+          "role": "detail",
+          "action": "discover",
+          "scene_ids": [
+            "living_room",
+            "phone_mars"
+          ],
+          "rendered_pose": "map",
+          "camera": {
+            "intent": "push",
+            "zoom_min": 1.0,
+            "zoom_max": 1.04499,
+            "frames": 159
+          },
+          "start_seconds": 67.067,
+          "end_seconds": 72.367,
+          "bins": 4,
+          "mean_watch_ratio": 0.3326,
+          "median_relative_retention": 0.6244,
+          "change_within_beat": -0.0028,
+          "change_vs_previous_beat": -0.0058
+        },
+        {
+          "beat_id": "b14",
+          "start_frame": 2171,
+          "end_exclusive": 2327,
+          "role": "detail",
+          "action": "ask",
+          "scene_ids": [
+            "planet_collision",
+            "space_stars"
+          ],
+          "rendered_pose": "shiver",
+          "camera": {
+            "intent": "push",
+            "zoom_min": 1.0,
+            "zoom_max": 1.04499,
+            "frames": 156
+          },
+          "start_seconds": 72.367,
+          "end_seconds": 77.567,
+          "bins": 5,
+          "mean_watch_ratio": 0.3187,
+          "median_relative_retention": 0.6823,
+          "change_within_beat": -0.014,
+          "change_vs_previous_beat": -0.0139
+        },
+        {
+          "beat_id": "b15",
+          "start_frame": 2327,
+          "end_exclusive": 2529,
+          "role": "detail",
+          "action": "present",
+          "scene_ids": [
+            "planet_collision",
+            "globe"
+          ],
+          "rendered_pose": "turn_back",
+          "camera": {
+            "intent": "pull",
+            "zoom_min": 1.0,
+            "zoom_max": 1.045,
+            "frames": 202
+          },
+          "start_seconds": 77.567,
+          "end_seconds": 84.3,
+          "bins": 6,
+          "mean_watch_ratio": 0.3137,
+          "median_relative_retention": 0.7461,
+          "change_within_beat": -0.014,
+          "change_vs_previous_beat": -0.005
+        },
+        {
+          "beat_id": "b16",
+          "start_frame": 2529,
+          "end_exclusive": 2593,
+          "role": "detail",
+          "action": "ponder",
+          "scene_ids": [
+            "planet_collision",
+            "space_stars"
+          ],
+          "rendered_pose": "idle",
+          "camera": {
+            "intent": "locked",
+            "zoom_min": 1.0,
+            "zoom_max": 1.0,
+            "frames": 64
+          },
+          "start_seconds": 84.3,
+          "end_seconds": 86.433,
+          "bins": 1,
+          "mean_watch_ratio": null,
+          "median_relative_retention": null,
+          "change_within_beat": null,
+          "change_vs_previous_beat": null
+        },
+        {
+          "beat_id": "b17",
+          "start_frame": 2593,
+          "end_exclusive": 2690,
+          "role": "detail",
+          "action": "ponder",
+          "scene_ids": [
+            "space_stars",
+            "globe"
+          ],
+          "rendered_pose": "magnify",
+          "camera": {
+            "intent": "locked",
+            "zoom_min": 1.0,
+            "zoom_max": 1.0,
+            "frames": 97
+          },
+          "start_seconds": 86.433,
+          "end_seconds": 89.667,
+          "bins": 2,
+          "mean_watch_ratio": 0.3025,
+          "median_relative_retention": 0.7483,
+          "change_within_beat": 0.0,
+          "change_vs_previous_beat": null
+        },
+        {
+          "beat_id": "b18",
+          "start_frame": 2690,
+          "end_exclusive": 2798,
+          "role": "payoff",
+          "action": "discover",
+          "scene_ids": [
+            "planet_collision",
+            "globe"
+          ],
+          "rendered_pose": "look_back",
+          "camera": {
+            "intent": "reaction",
+            "zoom_min": 1.0,
+            "zoom_max": 1.035,
+            "frames": 108
+          },
+          "start_seconds": 89.667,
+          "end_seconds": 93.267,
+          "bins": 3,
+          "mean_watch_ratio": 0.2885,
+          "median_relative_retention": 0.75,
+          "change_within_beat": -0.0056,
+          "change_vs_previous_beat": -0.014
+        },
+        {
+          "beat_id": "b19",
+          "start_frame": 2798,
+          "end_exclusive": 2895,
+          "role": "payoff",
+          "action": "discover",
+          "scene_ids": [
+            "living_room"
+          ],
+          "rendered_pose": "turn_front",
+          "camera": {
+            "intent": "pull",
+            "zoom_min": 1.00001,
+            "zoom_max": 1.045,
+            "frames": 97
+          },
+          "start_seconds": 93.267,
+          "end_seconds": 96.5,
+          "bins": 2,
+          "mean_watch_ratio": 0.2745,
+          "median_relative_retention": 0.7703,
+          "change_within_beat": 0.0,
+          "change_vs_previous_beat": -0.014
+        },
+        {
+          "beat_id": "b20",
+          "start_frame": 2895,
+          "end_exclusive": 2934,
+          "role": "payoff",
+          "action": "joke",
+          "scene_ids": [
+            "living_room"
+          ],
+          "rendered_pose": "tug",
+          "camera": {
+            "intent": "locked",
+            "zoom_min": 1.0,
+            "zoom_max": 1.0,
+            "frames": 39
+          },
+          "start_seconds": 96.5,
+          "end_seconds": 97.8,
+          "bins": 1,
+          "mean_watch_ratio": null,
+          "median_relative_retention": null,
+          "change_within_beat": null,
+          "change_vs_previous_beat": null
+        }
+      ],
+      "review_flags": [
+        {
+          "beat_id": "b01",
+          "start_seconds": 0.0,
+          "change": -0.2549,
+          "reason": "review_drop"
+        }
+      ],
+      "note": "Observational only. Ratio may exceed 1 from replays. No attribution to sound, script, or camera; public views are not the retention sample count."
+    },
+    {
+      "episode": "khong_biet_dau",
+      "version": 2,
+      "master_sha256": "928617079709d7fde58a3651e7ec3f7b78a234d285a92f09e86a2c3d33f1e428",
+      "observed_at": "2026-12-16T02:59:40.885000+00:00",
+      "source": "49706161426-1.json",
+      "status": "awaiting_retention"
+    },
+    {
+      "episode": "thoi_loi",
+      "version": 42,
+      "master_sha256": "956d08eea39990f8495585f013c7ddd6b0bc3207a5bf5af31746745dfb6668bc",
+      "observed_at": "2026-12-16T02:59:40.885000+00:00",
+      "source": "49706161426-1.json",
+      "status": "missing_verified_timeline"
+    }
+  ],
+  "policy": "Exact master identity and final frame boundaries only; no automatic creative rules or ranking from scene retention."
+}

@@ -1,0 +1,22 @@
+name: CUCLA V4 checks
+on: [push, workflow_dispatch]
+jobs:
+  smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install Pillow
+      - run: python -m compileall -q engine
+      - run: |
+          PYTHONPATH=engine python - <<'PY'
+          from articulated import draw_character
+          from director import reaction
+          from captions import safe_rect
+          for t in [0, 3.1, 3.3, 3.5, 4, 9]:
+              assert draw_character(t,300,(1,-1),'wow',3.3).size == (300,300)
+          assert safe_rect(1080,1920)==(100,220,850,1450)
+          assert reaction(3.3,3.3)['eye_scale']>1
+          PY

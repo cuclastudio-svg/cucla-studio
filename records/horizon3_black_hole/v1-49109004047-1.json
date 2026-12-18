@@ -1,0 +1,2512 @@
+{
+  "schema": 1,
+  "episode": "horizon3_black_hole",
+  "version": 1,
+  "title": "Nếu Cục Lạ chỉ mất 6 giờ gần hố đen thì sao?",
+  "run_id": "49109004047",
+  "attempt": "1",
+  "commit": "1993634ba939c0a2de3c64e1ae169f859ee133ac",
+  "job_outcome": "failure",
+  "story_path": "episodes/horizon3_black_hole/story.json",
+  "set": "incursion_sets",
+  "series_id": "space",
+  "beats": 54,
+  "poses": {
+    "turn_back": 5,
+    "shiver": 10,
+    "map": 9,
+    "camera": 9,
+    "look_back": 5,
+    "facepalm": 4,
+    "turn_front": 4,
+    "tape": 4,
+    "magnify": 4
+  },
+  "declared_scene_usage": {
+    "space_stars": 27,
+    "globe": 18,
+    "news": 18,
+    "planet_collision": 36,
+    "meeting": 9
+  },
+  "rendered_background_frames": {},
+  "thumbnail": null,
+  "sound_usage": {
+    "edition": null,
+    "rendered_accents": {},
+    "comic_cues": [],
+    "speech_duck_samples": null
+  },
+  "rendered_pose_usage": {},
+  "camera_usage": [],
+  "declared_continuity": [
+    {
+      "world": "horizon3",
+      "location": "planet_collision",
+      "transition": "open",
+      "why": "Mở bằng trạm và hố đen để đặt câu hỏi What If"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "time_jump",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "repair_bay",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "orbital_corridor",
+      "transition": "time_jump",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "orbital_corridor",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "orbital_corridor",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "orbital_corridor",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "orbital_corridor",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "orbital_corridor",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "time_jump",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "control_room",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "time_jump",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    },
+    {
+      "world": "horizon3",
+      "location": "return_dock",
+      "transition": "same",
+      "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+    }
+  ],
+  "learning_applied": [
+    "L019",
+    "L020",
+    "L002"
+  ],
+  "planned_seconds": 395.2,
+  "measured_seconds": 347.91,
+  "alignment_suspicious": [],
+  "completed_stage_stamps": [
+    "align"
+  ],
+  "voice_sha256": null,
+  "technical_qc": {
+    "status": null,
+    "errors": null,
+    "checks": null,
+    "resolution": null,
+    "fps": null,
+    "decoded_frames": null,
+    "video_seconds": null
+  },
+  "master_sha256": null,
+  "master_bytes": null,
+  "review_receipt": null,
+  "creative_review": null,
+  "preview_review": {
+    "schema": 1,
+    "status": "review_required",
+    "method": "Real renderer at start/mid/end of each planned beat before TTS. Estimated timing, not final MP4.",
+    "beats": [
+      {
+        "beat_id": "b01",
+        "role": "hook",
+        "samples": [
+          {
+            "frame": 0,
+            "actor_box": [
+              69,
+              755,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 44,
+            "actor_box": [
+              119,
+              745,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 89,
+            "actor_box": [
+              119,
+              748,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b02",
+        "role": "setup",
+        "samples": [
+          {
+            "frame": 90,
+            "actor_box": [
+              70,
+              756,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 200,
+            "actor_box": [
+              53,
+              760,
+              531,
+              1275
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 311,
+            "actor_box": [
+              69,
+              752,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b03",
+        "role": "setup",
+        "samples": [
+          {
+            "frame": 312,
+            "actor_box": [
+              69,
+              752,
+              660,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 422,
+            "actor_box": [
+              69,
+              756,
+              728,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 533,
+            "actor_box": [
+              69,
+              756,
+              667,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b04",
+        "role": "setup",
+        "samples": [
+          {
+            "frame": 534,
+            "actor_box": [
+              69,
+              756,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 644,
+            "actor_box": [
+              53,
+              761,
+              530,
+              1275
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 755,
+            "actor_box": [
+              70,
+              755,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b05",
+        "role": "setup",
+        "samples": [
+          {
+            "frame": 756,
+            "actor_box": [
+              70,
+              754,
+              451,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 866,
+            "actor_box": [
+              59,
+              753,
+              445,
+              1282
+            ],
+            "zoom": 1.022195954171849,
+            "background": null
+          },
+          {
+            "frame": 977,
+            "actor_box": [
+              53,
+              745,
+              461,
+              1290
+            ],
+            "zoom": 1.0449972690001907,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b06",
+        "role": "setup",
+        "samples": [
+          {
+            "frame": 978,
+            "actor_box": [
+              68,
+              753,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 1088,
+            "actor_box": [
+              119,
+              748,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 1199,
+            "actor_box": [
+              70,
+              757,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b07",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 1200,
+            "actor_box": [
+              70,
+              757,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 1310,
+            "actor_box": [
+              59,
+              772,
+              445,
+              1283
+            ],
+            "zoom": 1.022195954171849,
+            "background": null
+          },
+          {
+            "frame": 1421,
+            "actor_box": [
+              53,
+              745,
+              431,
+              1290
+            ],
+            "zoom": 1.0449972690001907,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b08",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 1422,
+            "actor_box": [
+              119,
+              748,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 1532,
+            "actor_box": [
+              119,
+              746,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 1643,
+            "actor_box": [
+              69,
+              755,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b09",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 1644,
+            "actor_box": [
+              69,
+              755,
+              451,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 1754,
+            "actor_box": [
+              69,
+              752,
+              447,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 1865,
+            "actor_box": [
+              70,
+              756,
+              459,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b10",
+        "role": "turn",
+        "samples": [
+          {
+            "frame": 1866,
+            "actor_box": [
+              69,
+              756,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 1976,
+            "actor_box": [
+              119,
+              746,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 2087,
+            "actor_box": [
+              119,
+              748,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b11",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 2088,
+            "actor_box": [
+              53,
+              744,
+              432,
+              1290
+            ],
+            "zoom": 1.045,
+            "background": null
+          },
+          {
+            "frame": 2198,
+            "actor_box": [
+              53,
+              761,
+              541,
+              1283
+            ],
+            "zoom": 1.0228040458281509,
+            "background": null
+          },
+          {
+            "frame": 2309,
+            "actor_box": [
+              70,
+              757,
+              431,
+              1274
+            ],
+            "zoom": 1.0000027309998092,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b12",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 2310,
+            "actor_box": [
+              70,
+              757,
+              672,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 2420,
+            "actor_box": [
+              59,
+              748,
+              725,
+              1282
+            ],
+            "zoom": 1.022195954171849,
+            "background": null
+          },
+          {
+            "frame": 2531,
+            "actor_box": [
+              53,
+              746,
+              669,
+              1290
+            ],
+            "zoom": 1.0449972690001907,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b13",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 2532,
+            "actor_box": [
+              139,
+              806,
+              484,
+              1300
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 2642,
+            "actor_box": [
+              72,
+              809,
+              951,
+              1300
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 2753,
+            "actor_box": [
+              139,
+              805,
+              484,
+              1300
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b14",
+        "role": "turn",
+        "samples": [
+          {
+            "frame": 2754,
+            "actor_box": [
+              139,
+              806,
+              709,
+              1300
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 2864,
+            "actor_box": [
+              131,
+              802,
+              759,
+              1308
+            ],
+            "zoom": 1.022195954171849,
+            "background": null
+          },
+          {
+            "frame": 2975,
+            "actor_box": [
+              123,
+              804,
+              721,
+              1317
+            ],
+            "zoom": 1.0449972690001907,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b15",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 2976,
+            "actor_box": [
+              123,
+              803,
+              609,
+              1317
+            ],
+            "zoom": 1.045,
+            "background": null
+          },
+          {
+            "frame": 3086,
+            "actor_box": [
+              131,
+              815,
+              503,
+              1309
+            ],
+            "zoom": 1.0228040458281509,
+            "background": null
+          },
+          {
+            "frame": 3197,
+            "actor_box": [
+              139,
+              804,
+              606,
+              1300
+            ],
+            "zoom": 1.0000027309998092,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b16",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 3198,
+            "actor_box": [
+              139,
+              804,
+              483,
+              1300
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 3308,
+            "actor_box": [
+              139,
+              829,
+              498,
+              1301
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 3419,
+            "actor_box": [
+              141,
+              807,
+              483,
+              1300
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b17",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 3420,
+            "actor_box": [
+              187,
+              800,
+              483,
+              1300
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 3530,
+            "actor_box": [
+              187,
+              799,
+              483,
+              1300
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 3641,
+            "actor_box": [
+              139,
+              808,
+              484,
+              1300
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b18",
+        "role": "turn",
+        "samples": [
+          {
+            "frame": 3642,
+            "actor_box": [
+              139,
+              807,
+              505,
+              1300
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 3752,
+            "actor_box": [
+              140,
+              808,
+              498,
+              1300
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 3863,
+            "actor_box": [
+              139,
+              804,
+              522,
+              1300
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b19",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 3864,
+            "actor_box": [
+              78,
+              713,
+              479,
+              1291
+            ],
+            "zoom": 1.045,
+            "background": null
+          },
+          {
+            "frame": 3974,
+            "actor_box": [
+              53,
+              728,
+              571,
+              1284
+            ],
+            "zoom": 1.0228040458281509,
+            "background": null
+          },
+          {
+            "frame": 4085,
+            "actor_box": [
+              97,
+              727,
+              481,
+              1276
+            ],
+            "zoom": 1.0000027309998092,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b20",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 4086,
+            "actor_box": [
+              96,
+              727,
+              494,
+              1276
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 4196,
+            "actor_box": [
+              97,
+              723,
+              497,
+              1276
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 4307,
+            "actor_box": [
+              96,
+              723,
+              494,
+              1276
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b21",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 4308,
+            "actor_box": [
+              96,
+              723,
+              481,
+              1276
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 4418,
+            "actor_box": [
+              141,
+              713,
+              480,
+              1283
+            ],
+            "zoom": 1.022195954171849,
+            "background": null
+          },
+          {
+            "frame": 4529,
+            "actor_box": [
+              79,
+              714,
+              479,
+              1291
+            ],
+            "zoom": 1.0449972690001907,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b22",
+        "role": "turn",
+        "samples": [
+          {
+            "frame": 4530,
+            "actor_box": [
+              97,
+              724,
+              481,
+              1276
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 4640,
+            "actor_box": [
+              55,
+              780,
+              951,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 4751,
+            "actor_box": [
+              96,
+              727,
+              481,
+              1276
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b23",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 4752,
+            "actor_box": [
+              96,
+              727,
+              710,
+              1276
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 4862,
+            "actor_box": [
+              96,
+              725,
+              774,
+              1276
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 4973,
+            "actor_box": [
+              97,
+              722,
+              712,
+              1276
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b24",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 4974,
+            "actor_box": [
+              97,
+              722,
+              632,
+              1276
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 5084,
+            "actor_box": [
+              96,
+              739,
+              503,
+              1277
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 5195,
+            "actor_box": [
+              96,
+              726,
+              633,
+              1276
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b25",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 5196,
+            "actor_box": [
+              69,
+              757,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 5306,
+            "actor_box": [
+              119,
+              746,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 5417,
+            "actor_box": [
+              119,
+              748,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b26",
+        "role": "turn",
+        "samples": [
+          {
+            "frame": 5418,
+            "actor_box": [
+              69,
+              755,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 5528,
+            "actor_box": [
+              53,
+              763,
+              530,
+              1275
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 5639,
+            "actor_box": [
+              69,
+              752,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b27",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 5640,
+            "actor_box": [
+              69,
+              753,
+              672,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 5750,
+            "actor_box": [
+              69,
+              754,
+              720,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 5861,
+            "actor_box": [
+              69,
+              757,
+              658,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b28",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 5862,
+            "actor_box": [
+              69,
+              757,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 5972,
+            "actor_box": [
+              53,
+              755,
+              542,
+              1282
+            ],
+            "zoom": 1.022195954171849,
+            "background": null
+          },
+          {
+            "frame": 6083,
+            "actor_box": [
+              53,
+              745,
+              431,
+              1290
+            ],
+            "zoom": 1.0449972690001907,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b29",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 6084,
+            "actor_box": [
+              69,
+              753,
+              451,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 6194,
+            "actor_box": [
+              69,
+              757,
+              447,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 6305,
+            "actor_box": [
+              69,
+              754,
+              459,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b30",
+        "role": "turn",
+        "samples": [
+          {
+            "frame": 6306,
+            "actor_box": [
+              53,
+              747,
+              431,
+              1290
+            ],
+            "zoom": 1.045,
+            "background": null
+          },
+          {
+            "frame": 6416,
+            "actor_box": [
+              110,
+              744,
+              429,
+              1282
+            ],
+            "zoom": 1.0228040458281509,
+            "background": null
+          },
+          {
+            "frame": 6527,
+            "actor_box": [
+              69,
+              756,
+              431,
+              1274
+            ],
+            "zoom": 1.0000027309998092,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b31",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 6528,
+            "actor_box": [
+              69,
+              756,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 6638,
+            "actor_box": [
+              68,
+              777,
+              447,
+              1275
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 6749,
+            "actor_box": [
+              69,
+              752,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b32",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 6750,
+            "actor_box": [
+              119,
+              748,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 6860,
+            "actor_box": [
+              119,
+              746,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 6971,
+            "actor_box": [
+              69,
+              757,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b33",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 6972,
+            "actor_box": [
+              69,
+              757,
+              451,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 7082,
+            "actor_box": [
+              69,
+              752,
+              447,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 7193,
+            "actor_box": [
+              69,
+              754,
+              459,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b34",
+        "role": "turn",
+        "samples": [
+          {
+            "frame": 7194,
+            "actor_box": [
+              53,
+              747,
+              432,
+              1290
+            ],
+            "zoom": 1.045,
+            "background": null
+          },
+          {
+            "frame": 7304,
+            "actor_box": [
+              110,
+              742,
+              429,
+              1282
+            ],
+            "zoom": 1.0228040458281509,
+            "background": null
+          },
+          {
+            "frame": 7415,
+            "actor_box": [
+              119,
+              748,
+              431,
+              1274
+            ],
+            "zoom": 1.0000027309998092,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b35",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 7416,
+            "actor_box": [
+              69,
+              753,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 7526,
+            "actor_box": [
+              53,
+              756,
+              541,
+              1282
+            ],
+            "zoom": 1.022195954171849,
+            "background": null
+          },
+          {
+            "frame": 7637,
+            "actor_box": [
+              53,
+              749,
+              431,
+              1290
+            ],
+            "zoom": 1.0449972690001907,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b36",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 7638,
+            "actor_box": [
+              70,
+              757,
+              657,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 7748,
+            "actor_box": [
+              68,
+              754,
+              720,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 7859,
+            "actor_box": [
+              69,
+              752,
+              672,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b37",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 7860,
+            "actor_box": [
+              69,
+              752,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 7970,
+            "actor_box": [
+              55,
+              787,
+              951,
+              1281
+            ],
+            "zoom": 1.022195954171849,
+            "background": null
+          },
+          {
+            "frame": 8081,
+            "actor_box": [
+              53,
+              747,
+              431,
+              1290
+            ],
+            "zoom": 1.0449972690001907,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b38",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 8082,
+            "actor_box": [
+              53,
+              748,
+              670,
+              1290
+            ],
+            "zoom": 1.045,
+            "background": null
+          },
+          {
+            "frame": 8192,
+            "actor_box": [
+              59,
+              748,
+              733,
+              1282
+            ],
+            "zoom": 1.0228040458281509,
+            "background": null
+          },
+          {
+            "frame": 8303,
+            "actor_box": [
+              69,
+              756,
+              668,
+              1274
+            ],
+            "zoom": 1.0000027309998092,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b39",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 8304,
+            "actor_box": [
+              69,
+              756,
+              566,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 8414,
+            "actor_box": [
+              69,
+              768,
+              452,
+              1275
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 8525,
+            "actor_box": [
+              69,
+              752,
+              566,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b40",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 8526,
+            "actor_box": [
+              69,
+              752,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 8636,
+            "actor_box": [
+              69,
+              776,
+              447,
+              1275
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 8747,
+            "actor_box": [
+              70,
+              757,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b41",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 8748,
+            "actor_box": [
+              119,
+              748,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 8858,
+            "actor_box": [
+              119,
+              746,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 8969,
+            "actor_box": [
+              69,
+              754,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b42",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 8970,
+            "actor_box": [
+              68,
+              753,
+              451,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 9080,
+            "actor_box": [
+              60,
+              753,
+              445,
+              1282
+            ],
+            "zoom": 1.022195954171849,
+            "background": null
+          },
+          {
+            "frame": 9191,
+            "actor_box": [
+              53,
+              746,
+              460,
+              1290
+            ],
+            "zoom": 1.0449972690001907,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b43",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 9192,
+            "actor_box": [
+              69,
+              754,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 9302,
+            "actor_box": [
+              53,
+              763,
+              531,
+              1275
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 9413,
+            "actor_box": [
+              69,
+              757,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b44",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 9414,
+            "actor_box": [
+              69,
+              757,
+              451,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 9524,
+            "actor_box": [
+              59,
+              751,
+              445,
+              1282
+            ],
+            "zoom": 1.022195954171849,
+            "background": null
+          },
+          {
+            "frame": 9635,
+            "actor_box": [
+              53,
+              744,
+              460,
+              1290
+            ],
+            "zoom": 1.0449972690001907,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b45",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 9636,
+            "actor_box": [
+              69,
+              752,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 9746,
+            "actor_box": [
+              119,
+              748,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 9857,
+            "actor_box": [
+              70,
+              756,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b46",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 9858,
+            "actor_box": [
+              70,
+              756,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 9968,
+            "actor_box": [
+              55,
+              776,
+              951,
+              1273
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 10079,
+            "actor_box": [
+              68,
+              755,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b47",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 10080,
+            "actor_box": [
+              68,
+              755,
+              672,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 10190,
+            "actor_box": [
+              70,
+              757,
+              721,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 10301,
+            "actor_box": [
+              69,
+              752,
+              658,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b48",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 10302,
+            "actor_box": [
+              69,
+              752,
+              566,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 10412,
+            "actor_box": [
+              69,
+              766,
+              452,
+              1275
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 10523,
+            "actor_box": [
+              69,
+              757,
+              566,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b49",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 10524,
+            "actor_box": [
+              69,
+              758,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 10634,
+            "actor_box": [
+              119,
+              746,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 10745,
+            "actor_box": [
+              119,
+              748,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b50",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 10746,
+            "actor_box": [
+              69,
+              753,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 10856,
+            "actor_box": [
+              53,
+              767,
+              531,
+              1275
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 10967,
+            "actor_box": [
+              70,
+              754,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b51",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 10968,
+            "actor_box": [
+              70,
+              754,
+              658,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 11078,
+            "actor_box": [
+              59,
+              748,
+              724,
+              1282
+            ],
+            "zoom": 1.022195954171849,
+            "background": null
+          },
+          {
+            "frame": 11189,
+            "actor_box": [
+              53,
+              749,
+              684,
+              1290
+            ],
+            "zoom": 1.0449972690001907,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b52",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 11190,
+            "actor_box": [
+              68,
+              756,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 11300,
+            "actor_box": [
+              53,
+              761,
+              530,
+              1275
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 11411,
+            "actor_box": [
+              70,
+              752,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b53",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 11412,
+            "actor_box": [
+              53,
+              744,
+              451,
+              1290
+            ],
+            "zoom": 1.045,
+            "background": null
+          },
+          {
+            "frame": 11522,
+            "actor_box": [
+              59,
+              752,
+              445,
+              1282
+            ],
+            "zoom": 1.0228040458281509,
+            "background": null
+          },
+          {
+            "frame": 11633,
+            "actor_box": [
+              69,
+              756,
+              459,
+              1274
+            ],
+            "zoom": 1.0000027309998092,
+            "background": null
+          }
+        ]
+      },
+      {
+        "beat_id": "b54",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 11634,
+            "actor_box": [
+              69,
+              756,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 11744,
+            "actor_box": [
+              119,
+              748,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          },
+          {
+            "frame": 11855,
+            "actor_box": [
+              69,
+              754,
+              431,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": null
+          }
+        ]
+      }
+    ],
+    "contact_sheet": "preview_contact.jpg"
+  },
+  "mix_balance": null,
+  "editorial_review": "unreviewed",
+  "public_post_status": "not assessed by production workflow",
+  "notes": "Technical evidence only; read owner feedback and inspect video before promoting a lesson.",
+  "retention_timeline": null
+}

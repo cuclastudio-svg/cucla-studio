@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "observed_at": "2026-12-13T04:46:30.523Z",
+  "platforms": {
+    "yt": "ok",
+    "fb": "ok",
+    "tt": "ok"
+  },
+  "videos": [
+    {
+      "platform": "fb",
+      "episode": "thoi_loi",
+      "version": 42,
+      "master_sha256": "956d08eea39990f8495585f013c7ddd6b0bc3207a5bf5af31746745dfb6668bc",
+      "published_at": "2026-12-13T02:38:46+0000",
+      "views": 8,
+      "view_metric": "fb_reels_total_plays",
+      "average_watch_ms": 27000,
+      "watch_metric": "post_video_avg_time_watched",
+      "likes": null,
+      "comments": null,
+      "insight_diagnostics": {
+        "total_video_avg_time_watched": {
+          "status": "no_value"
+        },
+        "total_video_views": {
+          "status": "no_value"
+        },
+        "fb_reels_total_plays": {
+          "status": "ok"
+        },
+        "post_video_avg_time_watched": {
+          "status": "ok"
+        }
+      }
+    },
+    {
+      "platform": "yt",
+      "episode": "thoi_loi",
+      "version": 42,
+      "master_sha256": "956d08eea39990f8495585f013c7ddd6b0bc3207a5bf5af31746745dfb6668bc",
+      "published_at": "2026-12-13T02:39:18Z",
+      "views": 688,
+      "likes": 16,
+      "comments": 0,
+      "analytics": {
+        "status": "no_data",
+        "start_date": "2026-12-13",
+        "end_date": "2026-12-13",
+        "average_view_seconds": null,
+        "average_view_percentage": null,
+        "retention": []
+      }
+    }
+  ],
+  "tiktok": {
+    "channel": {
+      "followers": 0,
+      "following": 1,
+      "likes": 15,
+      "video_count": 1
+    },
+    "public_videos": [
+      {
+        "video_id": "7718435187012488469",
+        "title": "\u1ee6a\u2026 kh\u1ee7ng long n\u1eb7ng h\u00e0ng ch\u1ee5c t\u1ea5n m\u00e0 bi\u1ebft leo t\u01b0\u1eddng \u00e1? \ud83e\udd95 #cuclastudio #whatif #khunglong #khoahoc #suthatthuvi",
+        "published_at": "2026-12-12T15:10:37.000Z",
+        "views": 235,
+        "likes": 15,
+        "comments": 0,
+        "shares": 0,
+        "episode_match": null
+      }
+    ],
+    "video_list_status": "ok",
+    "channel_status": "ok",
+    "coverage": "latest 20 public videos; no assumed episode match",
+    "has_more": false
+  },
+  "youtube_analytics": {
+    "scope_granted": true,
+    "status": "no_data"
+  },
+  "youtube_playlist_scope": true
+}

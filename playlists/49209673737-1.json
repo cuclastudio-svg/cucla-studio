@@ -1,0 +1,111 @@
+{
+  "ok": true,
+  "status": "partial",
+  "playlists": [
+    {
+      "series": "fiction",
+      "id": "PLCRgPBlDq98o",
+      "status": "existing",
+      "privacy": "public"
+    },
+    {
+      "series": "space",
+      "id": "PLWfN3_x3e8bk",
+      "status": "existing",
+      "privacy": "public"
+    },
+    {
+      "series": "prehistoric",
+      "id": "PLDPhZ3o9H27w",
+      "status": "existing",
+      "privacy": "public"
+    },
+    {
+      "series": "wildlife",
+      "id": "PLJK3FklUC8yI",
+      "status": "existing",
+      "privacy": "public"
+    },
+    {
+      "series": "human",
+      "id": "PLPJmx0-ZTmS4",
+      "status": "existing",
+      "privacy": "public"
+    },
+    {
+      "series": "earth",
+      "id": "PLPzEf_6G5mCY",
+      "status": "existing",
+      "privacy": "public"
+    },
+    {
+      "series": "everyday",
+      "id": "PLJYioOLY3uaY",
+      "status": "existing",
+      "privacy": "public"
+    },
+    {
+      "series": "micro",
+      "id": "PLNRtmiDnLUdE",
+      "status": "existing",
+      "privacy": "public"
+    },
+    {
+      "series": "future",
+      "id": "PLKzdMAvtr1TM",
+      "status": "existing",
+      "privacy": "public"
+    },
+    {
+      "series": "civilization",
+      "id": "PLbwziabyZD48",
+      "status": "existing",
+      "privacy": "public"
+    },
+    {
+      "series": "history",
+      "id": "PLA6CFlwXSKGs",
+      "status": "existing",
+      "privacy": "public"
+    },
+    {
+      "series": "extreme",
+      "id": "PLDAF-mYkOXV8",
+      "status": "existing",
+      "privacy": "public"
+    },
+    {
+      "series": "physics",
+      "id": "PLWBRiOTn8n7I",
+      "status": "existing",
+      "privacy": "public"
+    },
+    {
+      "series": "evolution",
+      "status": "rate_limit_cooldown",
+      "retry_not_before": "2026-12-14T04:47:25.948Z"
+    },
+    {
+      "series": "paradox",
+      "status": "rate_limit_cooldown",
+      "retry_not_before": "2026-12-14T04:47:25.948Z"
+    }
+  ],
+  "videos": [
+    {
+      "episode": "incursion",
+      "version": 46,
+      "series": "fiction",
+      "playlist_id": "PLCRgPBlDq98o",
+      "status": "rate_limit_cooldown",
+      "retry_not_before": "2026-12-14T04:47:25.948Z"
+    },
+    {
+      "episode": "thoi_loi",
+      "version": 42,
+      "series": "wildlife",
+      "playlist_id": "PLJK3FklUC8yI",
+      "status": "existing"
+    }
+  ]
+}

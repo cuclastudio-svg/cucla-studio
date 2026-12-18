@@ -1,0 +1,88 @@
+name: V38 · Dựng từ WAV đã lưu
+on:
+  workflow_dispatch:
+    inputs:
+      stage:
+        type: choice
+        options: [voice, align, picture, sound, mix, qc, export]
+        default: export
+      prior:
+        type: string
+        default: ''
+        description: Optional prior run with saved stages
+permissions:
+  contents: read
+  actions: read
+jobs:
+  resume:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      CUCLA_FONTS: ${{ github.workspace }}/fonts/STAGWARH_Fonts
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: cucla-v38-cal-orcko-20261212
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: voice-bank
+          path: voice-bank
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        if: inputs.prior != ''
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.prior }}
+          name: V38-stages
+          path: work39
+      - uses: actions/cache/restore@v4
+        if: inputs.prior == ''
+        with:
+          path: work39
+          key: v38-stages-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: v38-stages-
+      - name: Prepare
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg libcairo2
+          python -m pip install numpy==2.3.5 scipy==1.17.0 Pillow==12.2.0 fonttools==4.61.1 cairocffi==1.7.1
+          python studio/v8/tools/setup_fonts.py studio/v8/assets/type38.zip
+      - name: Resume verified stages
+        env:
+          STOP: ${{ inputs.stage }}
+        run: python studio/v8/tools/stages39.py "$STOP"
+      - uses: actions/cache/save@v4
+        if: always() && hashFiles('work39/*.stamp') != ''
+        with:
+          path: work39
+          key: v38-stages-${{ github.run_id }}-${{ github.run_attempt }}
+      - uses: actions/upload-artifact@v4
+        if: failure() && hashFiles('work39/*.stamp') != ''
+        with:
+          name: V38-stages
+          path: work39
+          include-hidden-files: true
+          retention-days: 5
+      - uses: actions/upload-artifact@v4
+        if: success() && inputs.stage == 'export'
+        with:
+          name: Cucla-V38-Elio
+          path: |
+            work39/Cucla-V38-Elio.mp4
+            work39/Cucla-V38-Elio.srt
+            work39/qc.json
+          retention-days: 14
+  distribution:
+    needs: resume
+    if: success() && inputs.stage == 'export' && github.ref == 'refs/heads/main'
+    uses: ./.github/workflows/distribution-ingest.yml
+    with:
+      source_run: ${{ format('{0}', github.run_id) }}
+    secrets:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}

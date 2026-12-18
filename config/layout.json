@@ -1,0 +1,39 @@
+{
+  "short": {
+    "canvas": [
+      1080,
+      1920
+    ],
+    "safe": {
+      "left": 100,
+      "top": 220,
+      "right": 850,
+      "bottom": 1450
+    },
+    "caption": {
+      "enabled": true,
+      "font": "Cuc La Display V2",
+      "fill": "#FFFFFF",
+      "stroke": "#101010",
+      "stroke_width": 5,
+      "shadow_offset": [
+        2,
+        4
+      ],
+      "max_lines": 2,
+      "center_x": 475,
+      "center_y": 1310,
+      "font_size": 56
+    }
+  },
+  "long": {
+    "canvas": [
+      1920,
+      1080
+    ],
+    "caption": {
+      "enabled": false
+    }
+  },
+  "notes": "Conservative design margins, not official platform guarantees. Background may bleed; essential elements must fit safe rectangle. Verify on actual platform previews."
+}

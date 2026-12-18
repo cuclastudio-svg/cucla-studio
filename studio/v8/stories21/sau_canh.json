@@ -1,0 +1,176 @@
+{
+  "slug": "sau_canh",
+  "title": "Nếu mỗi lần kéo quần là một chuyến đi?",
+  "mood": "comedy",
+  "sources": [
+    "Truyện hư cấu của Cục Lạ Studio"
+  ],
+  "story": {
+    "mode": "what_if",
+    "premise": "Mỗi lần kéo cạp là một lần đổi nơi",
+    "goal": "Tìm cách đứng yên",
+    "question": "Làm sao dừng chuyến đi?",
+    "answer": "Giữ thôi, đừng kéo",
+    "gag": "Cạp quần dịch chuyển",
+    "initial_state": "đứng trong gió"
+  },
+  "beats": [
+    {
+      "place": "desert",
+      "level": 0.86,
+      "act": "hook",
+      "move": "tug",
+      "copy": [
+        "KÉO CẠP",
+        "ĐỔI CHỖ?"
+      ],
+      "caption": "Cát chui cả vào quần.",
+      "spoken": "Nếu mỗi lần kéo quần là một chuyến đi?",
+      "cause": "đứng trong gió",
+      "result": "kéo giữa sa mạc",
+      "seconds": 2.6
+    },
+    {
+      "place": "ice",
+      "level": 0.92,
+      "act": "problem",
+      "move": "startle",
+      "copy": [
+        "NÓNG QUÁ",
+        "HÓA RÉT!"
+      ],
+      "caption": "Vừa rồi còn là cát mà.",
+      "spoken": "Ơ, tuyết à? Làm sao quay lại đây?",
+      "cause": "kéo giữa sa mạc",
+      "result": "lạc giữa tuyết",
+      "seconds": 2.6
+    },
+    {
+      "place": "ice",
+      "level": 0.52,
+      "act": "explore",
+      "move": "tug",
+      "copy": [
+        "THỬ KÉO",
+        "LẦN NỮA"
+      ],
+      "caption": "Biết đâu về lại sa mạc.",
+      "spoken": "Kéo thử thêm lần nữa xem sao.",
+      "cause": "lạc giữa tuyết",
+      "result": "kéo giữa tuyết",
+      "seconds": 2.6,
+      "step": "attempt"
+    },
+    {
+      "place": "jungle",
+      "level": 1,
+      "act": "explore",
+      "move": "brace",
+      "copy": [
+        "LẠI ƯỚT",
+        "NHƯ CHUỘT"
+      ],
+      "caption": "Lần này là rừng mưa.",
+      "spoken": "Chưa hết run đã ướt sũng!",
+      "cause": "kéo giữa tuyết",
+      "result": "đến rừng mưa",
+      "seconds": 2.6,
+      "step": "consequence"
+    },
+    {
+      "place": "jungle",
+      "level": 0.65,
+      "act": "explore",
+      "move": "tug",
+      "copy": [
+        "KIẾM CHỖ",
+        "KHÔ RÁO"
+      ],
+      "caption": "Cục Lạ kéo thật nhẹ.",
+      "spoken": "Kéo nhẹ thôi, chắc đi gần thôi nhỉ?",
+      "cause": "đến rừng mưa",
+      "result": "kéo nhẹ",
+      "seconds": 2.6,
+      "step": "attempt"
+    },
+    {
+      "place": "city",
+      "level": 1,
+      "act": "explore",
+      "move": "startle",
+      "copy": [
+        "GẦN GHÊ",
+        "TỚI PHỐ LUÔN"
+      ],
+      "caption": "Đèn sáng chói cả kính.",
+      "spoken": "Gần dữ chưa! Tới tận thành phố rồi!",
+      "cause": "kéo nhẹ",
+      "result": "ở thành phố",
+      "seconds": 2.6,
+      "step": "consequence"
+    },
+    {
+      "place": "city",
+      "level": 0.18,
+      "act": "explore",
+      "move": "tug",
+      "copy": [
+        "ĐÈN TẮT",
+        "KÉO TIẾP"
+      ],
+      "caption": "Một lần nữa thôi.",
+      "spoken": "Đèn mờ rồi. Thử thêm lần cuối.",
+      "cause": "ở thành phố",
+      "result": "kéo lúc đèn mờ",
+      "seconds": 2.6,
+      "step": "verify"
+    },
+    {
+      "place": "cave",
+      "level": 0.95,
+      "act": "explore",
+      "move": "notice",
+      "copy": [
+        "CỨ KÉO",
+        "LÀ ĐI"
+      ],
+      "caption": "Hang đá cũng sáng.",
+      "spoken": "Hiểu rồi. Cứ kéo là đổi chỗ, mạnh nhẹ như nhau.",
+      "cause": "kéo lúc đèn mờ",
+      "result": "hiểu quy luật",
+      "seconds": 2.6,
+      "step": "insight"
+    },
+    {
+      "place": "cave",
+      "level": 0.42,
+      "act": "explore",
+      "move": "tug",
+      "copy": [
+        "ẤY CHẾT",
+        "QUEN TAY!"
+      ],
+      "caption": "Lỡ kéo mất rồi.",
+      "spoken": "Biết vậy mà tay vẫn cứ kéo!",
+      "cause": "hiểu quy luật",
+      "result": "lỡ kéo",
+      "seconds": 2.6,
+      "step": "verify"
+    },
+    {
+      "place": "planet",
+      "level": 1,
+      "act": "conclusion",
+      "move": "wait",
+      "copy": [
+        "GIỮ THÔI",
+        "ĐỪNG KÉO"
+      ],
+      "caption": "Xa quá rồi đó.",
+      "spoken": "Giữ thôi, đừng kéo. Giờ về Trái Đất kiểu gì?",
+      "cause": "lỡ kéo",
+      "result": "ngừng kéo",
+      "seconds": 2.6
+    }
+  ]
+}

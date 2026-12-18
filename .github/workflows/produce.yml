@@ -1,0 +1,86 @@
+name: Cục Lạ · Sản xuất tập (story → giọng → dựng → Telegram)
+# Một nút duy nhất. Đẩy episodes/<slug>/story.json lên main là tự chạy; hoặc bấm Run với slug.
+# Giọng Elio: lấy từ voice-bank, thiếu thì gọi API một lần (chủ kênh đã duyệt kịch bản trong chat).
+# Kết quả chỉ vào kho duyệt Telegram (HOLD). Không tự đăng công khai.
+on:
+  push:
+    branches: [main]
+    paths: ['episodes/*/story.json']
+  workflow_dispatch:
+    inputs:
+      slug: {description: 'Tên thư mục trong episodes/', required: true, type: string}
+      stop:
+        type: choice
+        options: [register, pack, export, qc, picture, align, voice, gate]
+        default: register
+concurrency:
+  group: cucla-gemini-project
+  cancel-in-progress: false
+permissions:
+  contents: write
+  actions: read
+jobs:
+  produce:
+    if: github.ref == 'refs/heads/main' && github.repository == 'cuclastudio-svg/cucla-studio'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      CUCLA_FONTS: ${{ github.workspace }}/fonts/STAGWARH_Fonts
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: voice-bank
+          path: voice-bank
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Chọn tập
+        id: pick
+        env:
+          SLUG: ${{ inputs.slug }}
+        run: |
+          if [ -n "$SLUG" ]; then list="$SLUG"; else
+            list=$(git diff --name-only HEAD~1 HEAD -- 'episodes/*/story.json' | cut -d/ -f2 | sort -u | tr '\n' ' ')
+          fi
+          for s in $list; do [[ "$s" =~ ^[a-z][a-z0-9_]{0,55}$ ]] && test -f "episodes/$s/story.json"; done
+          echo "list=$list" >> "$GITHUB_OUTPUT"
+          echo "Tập: $list"
+      - name: Cài công cụ
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg libcairo2
+          python -m pip install numpy==2.3.5 scipy==1.17.0 Pillow==12.2.0 fonttools==4.61.1 cairocffi==1.7.1
+          python studio/v8/tools/setup_fonts.py studio/v8/assets/type38.zip
+          git -C voice-bank config user.name github-actions
+          git -C voice-bank config user.email github-actions[bot]@users.noreply.github.com
+      - name: Kiểm thử bộ dựng
+        working-directory: studio/v8
+        run: python -B -m unittest test_cast41 test_thoi41
+      - name: Sản xuất
+        env:
+          LIST: ${{ steps.pick.outputs.list }}
+          STOP: ${{ inputs.stop || 'register' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          for s in $LIST; do python -B studio/v8/tools/produce.py "episodes/$s/story.json" "$STOP"; done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cucla-produce-${{ github.run_id }}
+          path: |
+            work/*/Cucla-*.mp4
+            work/*/Cucla-*.srt
+            work/*/cover.jpg
+            work/*/qc.json
+            work/*/align_report.json
+            work/*/bundle/media_manifest.json
+            work/*/bundle/ingest_receipt.json
+          if-no-files-found: ignore
+          retention-days: 14

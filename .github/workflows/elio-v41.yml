@@ -1,0 +1,60 @@
+name: V41 · Cá thòi lòi · Dựng từ WAV đã lưu và chuyển duyệt
+on:
+  workflow_dispatch:
+    inputs:
+      stage:
+        type: choice
+        options: [voice, align, picture, sound, mix, qc, export]
+        default: export
+permissions:
+  contents: read
+  actions: read
+jobs:
+  resume:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      CUCLA_FONTS: ${{ github.workspace }}/fonts/STAGWARH_Fonts
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: cucla-v41-thoi-loi-20261213
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: voice-bank
+          path: voice-bank
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Prepare
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg libcairo2
+          python -m pip install numpy==2.3.5 scipy==1.17.0 Pillow==12.2.0 fonttools==4.61.1 cairocffi==1.7.1
+          python studio/v8/tools/setup_fonts.py studio/v8/assets/type38.zip
+      - name: Resume verified stages (không gọi TTS)
+        env:
+          STOP: ${{ inputs.stage }}
+        run: python studio/v8/tools/stages41.py "$STOP"
+      - uses: actions/upload-artifact@v4
+        if: success() && inputs.stage == 'export'
+        with:
+          name: Cucla-V41-Thoi-Loi
+          path: |
+            work41/Cucla-V41-Thoi-Loi.mp4
+            work41/Cucla-V41-Thoi-Loi.srt
+            work41/qc.json
+          retention-days: 14
+  distribution:
+    needs: resume
+    if: success() && inputs.stage == 'export' && github.ref == 'refs/heads/main'
+    uses: ./.github/workflows/distribution-ingest.yml
+    with:
+      source_run: ${{ format('{0}', github.run_id) }}
+      episode: thoi_loi
+    secrets:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}

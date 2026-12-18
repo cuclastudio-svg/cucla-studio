@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "episode": "incursion",
+  "version": 44,
+  "title": "Nếu hai Trái Đất va chạm?",
+  "run_id": "49058414435",
+  "attempt": "1",
+  "commit": "b879ec9766135070978ec6d687279d4dab62a5d3",
+  "job_outcome": "success",
+  "story_path": "episodes/incursion/story.json",
+  "set": "incursion_sets",
+  "beats": 20,
+  "poses_count": 9,
+  "measured_seconds": 97.8,
+  "alignment_suspicious": [],
+  "technical_qc": {
+    "status": "PASS",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": "30/1",
+    "decoded_frames": 2934,
+    "video_seconds": 97.8
+  },
+  "master_sha256": "51f32f6054c80b8d671f9f2a811078e2238f69e6bc4adf34242ea277cda0a83d",
+  "master_bytes": 22531687,
+  "review_receipt": {
+    "id": "51f32f6054c80b8d671f",
+    "duplicate": false,
+    "review_state": "pending"
+  },
+  "editorial_review": "sampled stills only; full motion and audio not independently reviewed",
+  "public_post_status": "not assessed",
+  "historical_backfill": true,
+  "artifact_id": 16652059914,
+  "observations": [
+    "Repeated mascot-left/object-right composition; lower frame often empty; increase meaningful shot scale variation."
+  ],
+  "lesson_ids": [
+    "L004",
+    "L005",
+    "L006",
+    "L007"
+  ],
+  "poses": {
+    "turn_back": 2,
+    "camera": 1,
+    "look_back": 3,
+    "turn_front": 3,
+    "facepalm": 4,
+    "magnify": 2,
+    "tape": 2,
+    "map": 2,
+    "shiver": 1
+  },
+  "series_id": "fiction",
+  "pose_evidence": "Declared pose41 in story at recorded source commit; not inferred from pixels."
+}

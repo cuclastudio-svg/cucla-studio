@@ -1,0 +1,740 @@
+{
+ "slug": "thoi_loi",
+ "mood": "mystery",
+ "title": "Nếu cá biết leo cây, nó có chết ngạt không?",
+ "quiet33": true,
+ "thoi41": true,
+ "logic41": true,
+ "sources": [
+  {
+   "url": "https://js.vnu.edu.vn/NST/article/download/4871/4411",
+   "locator": "VNU Journal of Science, 2019, Periophthalmodon schlosseri, Tóm tắt và Mở đầu",
+   "finding": "Ở Việt Nam, cá thòi lòi P. schlosseri phân bố từ rừng ngập mặn Cần Giờ đến Mũi Cà Mau."
+  },
+  {
+   "url": "https://utmsi.utexas.edu/?p=844",
+   "locator": "UT Marine Science Institute, Breathing Air",
+   "finding": "Phần lớn cá rời nước quá vài phút sẽ ngạt vì không lấy được ô-xy từ không khí."
+  },
+  {
+   "url": "https://www.kqed.org/science/2001332/this-fish-walks-on-land-and-leaps-for-love",
+   "locator": "KQED Deep Look, This Fish Walks on Land and Leaps for Love",
+   "finding": "Cá thòi lòi không có phổi; chứa nước và một bọt khí trong khoang mang rồi khép kín."
+  },
+  {
+   "url": "https://www.pressreader.com/uk/bbc-wildlife-magazine/20190829/281629601911583",
+   "locator": "BBC Wildlife Magazine, 29/08/2019",
+   "finding": "Thở qua da ẩm nhiều mạch máu như ếch, có lớp nhớt chống khô, và trao đổi khí qua lớp lót miệng và họng."
+  },
+  {
+   "url": "https://en.wikipedia.org/wiki/Mudskipper",
+   "locator": "Wikipedia, Mudskipper, phần mô tả",
+   "finding": "Vây ngực có khớp, hoạt động gần như chi, giúp bò, nhảy và leo lên cành thấp."
+  },
+  {
+   "url": "https://www.aquarium-larochelle.com/?p=5458",
+   "locator": "Aquarium La Rochelle, Periophthalmus barbarus",
+   "finding": "Vây bụng tạo thành giác hút để bám vào bề mặt thẳng đứng."
+  },
+  {
+   "url": "https://doi.org/10.1073/pnas.2220404120",
+   "locator": "Aiello et al., PNAS 120(18), 24/04/2023",
+   "finding": "Cá thòi lòi chớp mắt bằng cách rụt mắt vào hốc; hành vi này được xem là manh mối về nguồn gốc việc chớp mắt khi động vật lên cạn."
+  },
+  {
+   "url": "https://ideas.repec.org/a/nat/nature/v391y1998i6664d10.1038_34560.html",
+   "locator": "Ishimatsu et al., Nature 391, 1998, Mudskippers store air in their burrows",
+   "finding": "Periophthalmodon schlosseri tích không khí trong hang dưới bùn."
+  },
+  {
+   "url": "https://pubmed.ncbi.nlm.nih.gov/17981862/",
+   "locator": "Ishimatsu et al., J Exp Biol 210, 2007, abstract",
+   "finding": "Nước trong hang rất thiếu ô-xy; trứng đẻ trên vách buồng khí; cá đực ngậm khí bổ sung mỗi lần nước ròng, rồi xả khí cho nước tràn vào để trứng nở."
+  }
+ ],
+ "science": {
+  "assumptions": [
+   "Cục Lạ và chuyến đi ở Cà Mau là hư cấu."
+  ],
+  "limits": [
+   "Video gộp đặc điểm của nhiều loài cá thòi lòi: giác hút vây bụng và việc giữ trứng trong túi khí chỉ được ghi nhận ở một số loài.",
+   "Câu về nguồn gốc chớp mắt là giả thuyết của nhóm nghiên cứu, không phải kết luận chắc chắn.",
+   "Không dùng tỷ lệ thời gian sống trên cạn vì các nguồn không thống nhất. Hình mặt cắt hang giản lược, không theo tỷ lệ."
+  ],
+  "review_hash": "8b6741a3e7da8eb6186306defa0eb8c8808a20035557d1b86635eb01228eb906"
+ },
+ "story": {
+  "mode": "what_if",
+  "premise": "Một con cá ngồi trên rễ đước ở Cà Mau.",
+  "goal": "Tìm hiểu vì sao cá lên cạn mà không chết ngạt.",
+  "question": "Nếu cá biết leo cây, nó có chết ngạt không?",
+  "answer": "mang nước theo người",
+  "gag": "thử leo rễ và té bùn",
+  "initial_state": "gặp câu hỏi"
+ },
+ "beats": [
+  {
+   "act": "hook",
+   "move": "startle",
+   "seconds": 4.9,
+   "copy": [
+    "CÁ LEO CÂY",
+    "CÓ NGẠT KHÔNG?"
+   ],
+   "spoken": "Nếu một con cá trèo lên cây ngồi hóng gió, nó có bị chết ngạt không ta?",
+   "caption": "Cá mà lên cây hóng gió?",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "hypothesis"
+   },
+   "cause": "gặp câu hỏi",
+   "result": "CÁ LEO CÂY CÓ NGẠT KHÔNG?",
+   "sound": "air",
+   "reaction": "off",
+   "freeze": "off"
+  },
+  {
+   "act": "problem",
+   "move": "brace",
+   "seconds": 5.1,
+   "copy": [
+    "MỘT CHIỀU",
+    "NƯỚC RÒNG"
+   ],
+   "spoken": "Một buổi chiều nước ròng, Cục Lạ đi dạo trên bãi bùn rừng đước ở Cà Mau.",
+   "caption": "Bãi bùn rừng đước.",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "fiction"
+   },
+   "cause": "CÁ LEO CÂY CÓ NGẠT KHÔNG?",
+   "result": "MỘT CHIỀU NƯỚC RÒNG",
+   "sound": "step",
+   "reaction": "off",
+   "freeze": "off"
+  },
+  {
+   "act": "problem",
+   "move": "notice",
+   "seconds": 5.3,
+   "copy": [
+    "TRÊN RỄ ĐƯỚC",
+    "CÓ AI ĐÓ?"
+   ],
+   "spoken": "Bỗng cậu thấy trên một cái rễ đước, có con gì đó đang ngồi nhìn mình chằm chằm.",
+   "caption": "Ai đang nhìn mình vậy?",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "fiction"
+   },
+   "cause": "MỘT CHIỀU NƯỚC RÒNG",
+   "result": "TRÊN RỄ ĐƯỚC CÓ AI ĐÓ?",
+   "sound": "air",
+   "reaction": "off",
+   "freeze": "off"
+  },
+  {
+   "act": "problem",
+   "move": "inspect",
+   "seconds": 3.4,
+   "copy": [
+    "SOI KỸ",
+    "LÀ CÁ THIỆT!"
+   ],
+   "spoken": "Lấy kính lúp ra soi kỹ… Ủa, là cá thiệt nè!",
+   "caption": "Ủa, là cá thiệt!",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "fiction"
+   },
+   "cause": "TRÊN RỄ ĐƯỚC CÓ AI ĐÓ?",
+   "result": "SOI KỸ LÀ CÁ THIỆT!",
+   "sound": "air",
+   "reaction": "off",
+   "freeze": "off",
+   "pose41": "magnify"
+  },
+  {
+   "act": "explore",
+   "move": "test",
+   "seconds": 2.4,
+   "copy": [
+    "TÊN NÓ LÀ",
+    "CÁ THÒI LÒI"
+   ],
+   "spoken": "Nó tên là cá thòi lòi.",
+   "caption": "Cá thòi lòi.",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "fact",
+    "sources": [
+     0
+    ]
+   },
+   "cause": "SOI KỸ LÀ CÁ THIỆT!",
+   "result": "TÊN NÓ LÀ CÁ THÒI LÒI",
+   "sound": "air",
+   "reaction": "off",
+   "freeze": "off",
+   "step": "attempt"
+  },
+  {
+   "act": "explore",
+   "move": "wait",
+   "seconds": 5.6,
+   "copy": [
+    "TỪ CẦN GIỜ",
+    "ĐẾN MŨI CÀ MAU"
+   ],
+   "spoken": "Ở Việt Nam, loài cá này sống trong rừng ngập mặn từ Cần Giờ tới tận Mũi Cà Mau.",
+   "caption": "Rừng ngập mặn phương Nam.",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "fact",
+    "sources": [
+     0
+    ]
+   },
+   "cause": "TÊN NÓ LÀ CÁ THÒI LÒI",
+   "result": "TỪ CẦN GIỜ ĐẾN MŨI CÀ MAU",
+   "sound": "air",
+   "reaction": "off",
+   "freeze": "off",
+   "step": "attempt",
+   "pose41": "map"
+  },
+  {
+   "act": "explore",
+   "move": "startle",
+   "seconds": 4.0,
+   "copy": [
+    "CÁ RỜI NƯỚC",
+    "LÀ NGẠT THỞ"
+   ],
+   "spoken": "Mà khoan. Cá bình thường rời khỏi nước vài phút là ngạt thở.",
+   "caption": "Cá thường ra khỏi nước là ngạt.",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "fact",
+    "sources": [
+     1
+    ]
+   },
+   "cause": "TỪ CẦN GIỜ ĐẾN MŨI CÀ MAU",
+   "result": "CÁ RỜI NƯỚC LÀ NGẠT THỞ",
+   "sound": "air",
+   "reaction": "off",
+   "freeze": "off",
+   "step": "consequence"
+  },
+  {
+   "act": "explore",
+   "move": "inspect",
+   "seconds": 2.9,
+   "copy": [
+    "SAO NÓ VẪN",
+    "TỈNH BƠ?"
+   ],
+   "spoken": "Vậy sao con này vẫn ngồi đó tỉnh bơ?",
+   "caption": "Vẫn ngồi tỉnh bơ.",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "hypothesis"
+   },
+   "cause": "CÁ RỜI NƯỚC LÀ NGẠT THỞ",
+   "result": "SAO NÓ VẪN TỈNH BƠ?",
+   "sound": "air",
+   "reaction": "off",
+   "freeze": "off",
+   "step": "consequence"
+  },
+  {
+   "act": "explore",
+   "move": "notice",
+   "seconds": 3.1,
+   "copy": [
+    "BÍ MẬT 1",
+    "HAI CÁI MÁ PHỒNG"
+   ],
+   "spoken": "Bí mật đầu tiên nằm ở hai cái má phồng.",
+   "caption": "Nhìn hai cái má kìa.",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "fact",
+    "sources": [
+     2
+    ]
+   },
+   "cause": "SAO NÓ VẪN TỈNH BƠ?",
+   "result": "BÍ MẬT 1 HAI CÁI MÁ PHỒNG",
+   "sound": "air",
+   "reaction": "off",
+   "freeze": "off",
+   "step": "insight"
+  },
+  {
+   "act": "explore",
+   "move": "test",
+   "seconds": 5.6,
+   "copy": [
+    "NƯỚC + BỌT KHÍ",
+    "TRONG KHOANG MANG"
+   ],
+   "spoken": "Trước khi lên bờ, nó ngậm sẵn nước và một bọt khí trong khoang mang, rồi khép chặt lại.",
+   "caption": "Ngậm nước và bọt khí.",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "fact",
+    "sources": [
+     2
+    ]
+   },
+   "cause": "BÍ MẬT 1 HAI CÁI MÁ PHỒNG",
+   "result": "NƯỚC + BỌT KHÍ TRONG KHOANG MANG",
+   "sound": "air",
+   "reaction": "off",
+   "freeze": "off",
+   "step": "insight"
+  },
+  {
+   "act": "explore",
+   "move": "recover",
+   "seconds": 2.4,
+   "copy": [
+    "NHƯ MANG THEO",
+    "BÌNH DƯỠNG KHÍ"
+   ],
+   "spoken": "Giống như mang theo bình dưỡng khí.",
+   "caption": "Bình dưỡng khí mini.",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "inference",
+    "based_on": [
+     "b10"
+    ],
+    "reason": "So sánh minh họa: khoang mang kín chứa nước và khí mang theo khi lên cạn."
+   },
+   "cause": "NƯỚC + BỌT KHÍ TRONG KHOANG MANG",
+   "result": "NHƯ MANG THEO BÌNH DƯỠNG KHÍ",
+   "sound": "air",
+   "reaction": "off",
+   "freeze": "off",
+   "step": "insight"
+  },
+  {
+   "act": "explore",
+   "move": "test",
+   "seconds": 6.2,
+   "copy": [
+    "BÍ MẬT 2",
+    "THỞ QUA DA"
+   ],
+   "spoken": "Bí mật thứ hai: nó thở được qua lớp da ẩm và lớp niêm mạc trong miệng, y như con ếch.",
+   "caption": "Thở qua da, như ếch.",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "fact",
+    "sources": [
+     3
+    ]
+   },
+   "cause": "NHƯ MANG THEO BÌNH DƯỠNG KHÍ",
+   "result": "BÍ MẬT 2 THỞ QUA DA",
+   "sound": "air",
+   "reaction": "off",
+   "freeze": "off",
+   "step": "insight"
+  },
+  {
+   "act": "explore",
+   "move": "inspect",
+   "seconds": 4.2,
+   "copy": [
+    "CÓ PHỔI?",
+    "KHÔNG HỀ"
+   ],
+   "spoken": "Nhiều người tưởng cá thòi lòi có phổi. Thật ra là không có đâu.",
+   "caption": "Không có phổi đâu nha.",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "fact",
+    "sources": [
+     2
+    ]
+   },
+   "cause": "BÍ MẬT 2 THỞ QUA DA",
+   "result": "CÓ PHỔI? KHÔNG HỀ",
+   "sound": "air",
+   "reaction": "off",
+   "freeze": "off",
+   "step": "verify",
+   "pose41": "facepalm"
+  },
+  {
+   "act": "explore",
+   "move": "test",
+   "seconds": 5.9,
+   "copy": [
+    "VÂY NGỰC",
+    "NHƯ ĐÔI NẠNG"
+   ],
+   "spoken": "Còn chuyện leo cây? Hai vây ngực của nó có khớp, chống xuống như đôi nạng để bò và nhảy.",
+   "caption": "Chống vây như đôi nạng.",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "fact",
+    "sources": [
+     4
+    ]
+   },
+   "cause": "CÓ PHỔI? KHÔNG HỀ",
+   "result": "VÂY NGỰC NHƯ ĐÔI NẠNG",
+   "sound": "step",
+   "reaction": "off",
+   "freeze": "off",
+   "step": "insight"
+  },
+  {
+   "act": "explore",
+   "move": "notice",
+   "seconds": 5.6,
+   "copy": [
+    "VÂY BỤNG",
+    "THÀNH GIÁC HÚT"
+   ],
+   "spoken": "Ở một số loài, vây bụng còn làm thành cái giác hút, bám chặt vào rễ cây dựng đứng.",
+   "caption": "Bám chặt bằng giác hút.",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "fact",
+    "sources": [
+     5
+    ]
+   },
+   "cause": "VÂY NGỰC NHƯ ĐÔI NẠNG",
+   "result": "VÂY BỤNG THÀNH GIÁC HÚT",
+   "sound": "air",
+   "reaction": "off",
+   "freeze": "off",
+   "step": "insight",
+   "pose41": "camera"
+  },
+  {
+   "act": "explore",
+   "move": "startle",
+   "seconds": 5.9,
+   "copy": [
+    "CHỚP MẮT",
+    "KIỂU THÒI LÒI"
+   ],
+   "spoken": "Mắt bị khô thì sao? Nó chớp mắt… bằng cách rụt nguyên con mắt xuống hốc rồi bật lên lại.",
+   "caption": "Rụt mắt xuống rồi bật lên.",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "fact",
+    "sources": [
+     6
+    ]
+   },
+   "cause": "VÂY BỤNG THÀNH GIÁC HÚT",
+   "result": "CHỚP MẮT KIỂU THÒI LÒI",
+   "sound": "air",
+   "reaction": "off",
+   "freeze": "off",
+   "step": "insight"
+  },
+  {
+   "act": "explore",
+   "move": "inspect",
+   "seconds": 4.2,
+   "copy": [
+    "NHÀ KHOA HỌC",
+    "CHO RẰNG…"
+   ],
+   "spoken": "Các nhà khoa học cho rằng kiểu chớp mắt này có thể gợi ý",
+   "caption": "Một giả thuyết thú vị.",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "hypothesis",
+    "sources": [
+     6
+    ]
+   },
+   "cause": "CHỚP MẮT KIỂU THÒI LÒI",
+   "result": "NHÀ KHOA HỌC CHO RẰNG…",
+   "sound": "air",
+   "reaction": "off",
+   "freeze": "off",
+   "step": "verify"
+  },
+  {
+   "act": "explore",
+   "move": "wait",
+   "seconds": 4.2,
+   "copy": [
+    "TỔ TIÊN TA",
+    "CŨNG CHỚP MẮT"
+   ],
+   "spoken": "vì sao tổ tiên của chúng ta cũng biết chớp mắt khi lên cạn.",
+   "caption": "Chớp mắt khi lên cạn.",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "hypothesis",
+    "sources": [
+     6
+    ]
+   },
+   "cause": "NHÀ KHOA HỌC CHO RẰNG…",
+   "result": "TỔ TIÊN TA CŨNG CHỚP MẮT",
+   "sound": "air",
+   "reaction": "off",
+   "freeze": "off",
+   "step": "verify"
+  },
+  {
+   "act": "explore",
+   "move": "brace",
+   "seconds": 2.6,
+   "copy": [
+    "CHIÊU LẠ NHẤT",
+    "DƯỚI LỚP BÙN"
+   ],
+   "spoken": "Nhưng chiêu lạ nhất nằm dưới lớp bùn.",
+   "caption": "Đào thử coi.",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "fiction"
+   },
+   "cause": "TỔ TIÊN TA CŨNG CHỚP MẮT",
+   "result": "CHIÊU LẠ NHẤT DƯỚI LỚP BÙN",
+   "sound": "step",
+   "reaction": "off",
+   "freeze": "off",
+   "step": "consequence",
+   "pose41": "shovel"
+  },
+  {
+   "act": "explore",
+   "move": "inspect",
+   "seconds": 4.5,
+   "copy": [
+    "NƯỚC TRONG HANG",
+    "THIẾU Ô-XY"
+   ],
+   "spoken": "Cá thòi lòi đào hang dưới bùn, mà nước trong hang thì rất thiếu ô-xy.",
+   "caption": "Hang sâu, nước thiếu ô-xy.",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "fact",
+    "sources": [
+     8
+    ]
+   },
+   "cause": "CHIÊU LẠ NHẤT DƯỚI LỚP BÙN",
+   "result": "NƯỚC TRONG HANG THIẾU Ô-XY",
+   "sound": "air",
+   "reaction": "off",
+   "freeze": "off",
+   "step": "insight",
+   "pose41": "flashlight"
+  },
+  {
+   "act": "explore",
+   "move": "test",
+   "seconds": 5.1,
+   "copy": [
+    "NGẬM TỪNG NGỤM",
+    "KHÔNG KHÍ"
+   ],
+   "spoken": "Thế là nó ngậm từng ngụm không khí trên mặt bùn, lặn xuống hang rồi nhả ra,",
+   "caption": "Chở khí xuống hang.",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "fact",
+    "sources": [
+     7,
+     8
+    ]
+   },
+   "cause": "NƯỚC TRONG HANG THIẾU Ô-XY",
+   "result": "NGẬM TỪNG NGỤM KHÔNG KHÍ",
+   "sound": "air",
+   "reaction": "off",
+   "freeze": "off",
+   "step": "insight"
+  },
+  {
+   "act": "explore",
+   "move": "notice",
+   "seconds": 2.6,
+   "copy": [
+    "MỘT TÚI KHÍ",
+    "DƯỚI LÒNG ĐẤT"
+   ],
+   "spoken": "gom thành một túi khí dưới lòng đất.",
+   "caption": "Túi khí dưới bùn.",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "fact",
+    "sources": [
+     7
+    ]
+   },
+   "cause": "NGẬM TỪNG NGỤM KHÔNG KHÍ",
+   "result": "MỘT TÚI KHÍ DƯỚI LÒNG ĐẤT",
+   "sound": "air",
+   "reaction": "off",
+   "freeze": "off",
+   "step": "insight"
+  },
+  {
+   "act": "explore",
+   "move": "wait",
+   "seconds": 3.4,
+   "copy": [
+    "TRỨNG NẰM",
+    "TRONG TÚI KHÍ"
+   ],
+   "spoken": "Ở một số loài, trứng nằm trên vách túi khí ấy.",
+   "caption": "Trứng được giữ khô.",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "fact",
+    "sources": [
+     8
+    ]
+   },
+   "cause": "MỘT TÚI KHÍ DƯỚI LÒNG ĐẤT",
+   "result": "TRỨNG NẰM TRONG TÚI KHÍ",
+   "sound": "air",
+   "reaction": "off",
+   "freeze": "off",
+   "step": "insight"
+  },
+  {
+   "act": "explore",
+   "move": "test",
+   "seconds": 4.2,
+   "copy": [
+    "CÁ BỐ XẢ KHÍ",
+    "NƯỚC TRÀN VÀO"
+   ],
+   "spoken": "Tới lúc sắp nở, cá bố mới xả khí ra cho nước tràn vào.",
+   "caption": "Nước vào, trứng nở.",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "fact",
+    "sources": [
+     8
+    ]
+   },
+   "cause": "TRỨNG NẰM TRONG TÚI KHÍ",
+   "result": "CÁ BỐ XẢ KHÍ NƯỚC TRÀN VÀO",
+   "sound": "air",
+   "reaction": "off",
+   "freeze": "off",
+   "step": "insight"
+  },
+  {
+   "act": "conclusion",
+   "move": "recover",
+   "seconds": 3.1,
+   "copy": [
+    "CHẾT NGẠT?",
+    "KHÔNG HỀ!"
+   ],
+   "spoken": "Vậy cá leo cây có chết ngạt không? Không hề.",
+   "caption": "Không hề chết ngạt.",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "inference",
+    "based_on": [
+     "b10",
+     "b12",
+     "b22"
+    ],
+    "reason": "Khoang mang chứa nước và khí, hô hấp qua da và miệng, cùng túi khí trong hang giúp cá thở khi ở trên cạn."
+   },
+   "cause": "CÁ BỐ XẢ KHÍ NƯỚC TRÀN VÀO",
+   "result": "CHẾT NGẠT? KHÔNG HỀ!",
+   "sound": "air",
+   "reaction": "off",
+   "freeze": "off"
+  },
+  {
+   "act": "conclusion",
+   "move": "test",
+   "seconds": 4.5,
+   "copy": [
+    "NƯỚC, DA",
+    "VÀ KHO KHÍ"
+   ],
+   "spoken": "Nó mang nước theo người, thở bằng da, còn tự xây kho không khí riêng.",
+   "caption": "Ba bí kíp sống trên cạn.",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "inference",
+    "based_on": [
+     "b10",
+     "b12",
+     "b22"
+    ],
+    "reason": "Tổng hợp ba cơ chế đã nêu."
+   },
+   "cause": "CHẾT NGẠT? KHÔNG HỀ!",
+   "result": "NƯỚC, DA VÀ KHO KHÍ",
+   "sound": "air",
+   "reaction": "off",
+   "freeze": "off"
+  },
+  {
+   "act": "conclusion",
+   "move": "tug",
+   "seconds": 8.7,
+   "copy": [
+    "THỬ LEO",
+    "…VÀ CÁI KẾT"
+   ],
+   "spoken": "Cục Lạ hào hứng thử leo rễ đước y chang con cá… trượt một cái, ngồi phịch xuống bùn. “Ủa… cá leo được mà sao mình leo không được ta?”",
+   "caption": "Ủa, sao mình leo không được?",
+   "place": "jungle",
+   "level": 0.35,
+   "claim": {
+    "kind": "fiction"
+   },
+   "cause": "NƯỚC, DA VÀ KHO KHÍ",
+   "result": "THỬ LEO …VÀ CÁI KẾT",
+   "sound": "step",
+   "reaction": "off",
+   "freeze": "off",
+   "pose41": "slip_fall",
+   "epilogue": true
+  }
+ ]
+}

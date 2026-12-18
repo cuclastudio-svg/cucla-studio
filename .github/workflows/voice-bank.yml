@@ -1,0 +1,53 @@
+name: Elio · Kho giọng
+on:
+  push:
+    branches: [main]
+    paths: ['approved-voice/incursion/run-free-once.json']
+  workflow_dispatch:
+    inputs:
+      video:
+        description: Approved folder in approved-voice
+        default: vach_da
+        required: true
+        type: string
+      free:
+        description: Create once on miss after checking free quota
+        type: boolean
+        default: false
+concurrency:
+  group: cucla-gemini-project
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  store:
+    if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/cucla-v38-cal-orcko-20261212'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: voice-bank
+          path: voice-bank
+      - name: Verify, reserve, acquire and persist
+        env:
+          VIDEO: ${{ github.event_name == 'push' && 'incursion' || inputs.video }}
+          FREE: ${{ github.event_name == 'push' || inputs.free }}
+          GEMINI_API_KEY: ${{ (github.event_name == 'push' || inputs.free) && secrets.GEMINI_API_KEY || '' }}
+        run: |
+          git -C voice-bank config user.name github-actions
+          git -C voice-bank config user.email github-actions[bot]@users.noreply.github.com
+          python -m engine.voice_job
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: verified-voice
+          path: |
+            delivery
+            recovery
+            voice-bank/report.json
+            voice-bank/usage.jsonl
+          retention-days: 3

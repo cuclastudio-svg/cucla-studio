@@ -1,0 +1,74 @@
+{
+  "ok": true,
+  "status": "partial",
+  "playlists": [
+    {
+      "series": "fiction",
+      "id": "PLCRgPBlDq98o",
+      "status": "created",
+      "privacy": "public"
+    },
+    {
+      "series": "space",
+      "id": "PLWfN3_x3e8bk",
+      "status": "created",
+      "privacy": "public"
+    },
+    {
+      "series": "prehistoric",
+      "id": "PLDPhZ3o9H27w",
+      "status": "created",
+      "privacy": "public"
+    },
+    {
+      "series": "wildlife",
+      "id": "PLJK3FklUC8yI",
+      "status": "created",
+      "privacy": "public"
+    },
+    {
+      "series": "human",
+      "id": "PLPJmx0-ZTmS4",
+      "status": "created",
+      "privacy": "public"
+    },
+    {
+      "series": "earth",
+      "id": "PLPzEf_6G5mCY",
+      "status": "created",
+      "privacy": "public"
+    },
+    {
+      "series": "everyday",
+      "id": "PLJYioOLY3uaY",
+      "status": "created",
+      "privacy": "public"
+    },
+    {
+      "series": "micro",
+      "id": "PLNRtmiDnLUdE",
+      "status": "created",
+      "privacy": "public"
+    },
+    {
+      "series": "future",
+      "id": "PLKzdMAvtr1TM",
+      "status": "created",
+      "privacy": "public"
+    },
+    {
+      "series": "civilization",
+      "status": "create_unconfirmed_hold",
+      "http": 429
+    }
+  ],
+  "videos": [
+    {
+      "episode": "thoi_loi",
+      "version": 42,
+      "series": "wildlife",
+      "playlist_id": "PLJK3FklUC8yI",
+      "status": "inserted"
+    }
+  ]
+}

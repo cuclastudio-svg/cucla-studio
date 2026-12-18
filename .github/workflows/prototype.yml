@@ -1,0 +1,22 @@
+name: Render CUCLA prototype
+on:
+  workflow_dispatch:
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install Pillow
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-dejavu-core
+      - run: python engine/prototype.py --format short --output short.mp4
+      - run: python engine/prototype.py --format long --output long.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cucla-prototype
+          path: |
+            short.mp4
+            long.mp4

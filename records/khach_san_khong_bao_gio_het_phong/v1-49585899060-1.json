@@ -1,0 +1,2478 @@
+{
+  "schema": 1,
+  "episode": "khach_san_khong_bao_gio_het_phong",
+  "version": 1,
+  "title": "Khách sạn không bao giờ hết phòng",
+  "run_id": "49585899060",
+  "attempt": "1",
+  "commit": "15d99fc6a22fa41bb44e182ed46346119dc3f2dc",
+  "job_outcome": "success",
+  "story_path": "episodes/khach_san_khong_bao_gio_het_phong/story.json",
+  "set": "hilbert_sets",
+  "series_id": "paradox",
+  "beats": 22,
+  "poses": {
+    "look_back": 2,
+    "turn_back": 2,
+    "facepalm": 2,
+    "camera": 1,
+    "magnify": 2,
+    "turn_front": 3,
+    "tape": 2,
+    "map": 1
+  },
+  "declared_scene_usage": {
+    "infinite_hotel_lobby": 7,
+    "infinite_hotel_hallway": 3,
+    "infinite_hotel_diagram_room": 11,
+    "urban_transit": 1
+  },
+  "rendered_background_frames": {
+    "infinite_hotel_lobby": 619,
+    "infinite_hotel_hallway": 452,
+    "infinite_hotel_diagram_room": 1214,
+    "urban_transit": 103
+  },
+  "thumbnail": {
+    "template": "bright_v1",
+    "mascot_rig_height": 650,
+    "mascot_pose": "look_back",
+    "mascot_anchor": [
+      380,
+      1595
+    ],
+    "mascot_bounds": [
+      109.0,
+      941.0,
+      586.0,
+      1628.0
+    ],
+    "logo": {
+      "x": 584,
+      "y": 355,
+      "width": 310,
+      "dark": true
+    },
+    "logo_bounds": [
+      586.0,
+      358.0,
+      894.0,
+      420.0
+    ],
+    "title_bounds": [
+      96,
+      473,
+      599,
+      557
+    ],
+    "yellow_panel_bounds": [
+      76,
+      579.5,
+      967,
+      706.5
+    ],
+    "box_text_bounds": [
+      96,
+      592,
+      943,
+      695
+    ],
+    "title_gap_px": 22.5,
+    "title_size": 81,
+    "main_title_backing": "none",
+    "glyph_outline_px": 2,
+    "color": {
+      "mean_luma": 0.6190396547317505,
+      "median_luma": 0.6530823707580566,
+      "mean_saturation": 0.385152131319046
+    },
+    "background_id": null
+  },
+  "sound_usage": {
+    "edition": 34,
+    "rendered_accents": {
+      "air": 21,
+      "comic": 1
+    },
+    "comic_cues": [],
+    "speech_duck_samples": 0
+  },
+  "rendered_pose_usage": {
+    "look_back": 2,
+    "turn_back": 2,
+    "idea": 6,
+    "facepalm": 2,
+    "camera": 1,
+    "magnify": 2,
+    "turn_front": 3,
+    "tape": 2,
+    "idle": 1,
+    "map": 1
+  },
+  "camera_usage": [
+    {
+      "beat_id": "b01",
+      "intent": "pull",
+      "zoom_min": 1.0,
+      "zoom_max": 1.03874,
+      "frames": 82
+    },
+    {
+      "beat_id": "b02",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 63
+    },
+    {
+      "beat_id": "b03",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 149
+    },
+    {
+      "beat_id": "b04",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 102
+    },
+    {
+      "beat_id": "b05",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 90
+    },
+    {
+      "beat_id": "b06",
+      "intent": "pull",
+      "zoom_min": 1.0,
+      "zoom_max": 1.03875,
+      "frames": 156
+    },
+    {
+      "beat_id": "b07",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 66
+    },
+    {
+      "beat_id": "b08",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 160
+    },
+    {
+      "beat_id": "b09",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 140
+    },
+    {
+      "beat_id": "b10",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 60
+    },
+    {
+      "beat_id": "b11",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 80
+    },
+    {
+      "beat_id": "b12",
+      "intent": "pull",
+      "zoom_min": 1.0,
+      "zoom_max": 1.03873,
+      "frames": 103
+    },
+    {
+      "beat_id": "b13",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 53
+    },
+    {
+      "beat_id": "b14",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 96
+    },
+    {
+      "beat_id": "b15",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 98
+    },
+    {
+      "beat_id": "b16",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 99
+    },
+    {
+      "beat_id": "b17",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 118
+    },
+    {
+      "beat_id": "b18",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 144
+    },
+    {
+      "beat_id": "b19",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 51
+    },
+    {
+      "beat_id": "b20",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 182
+    },
+    {
+      "beat_id": "b21",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 166
+    },
+    {
+      "beat_id": "b22",
+      "intent": "pull",
+      "zoom_min": 1.0,
+      "zoom_max": 1.03875,
+      "frames": 130
+    }
+  ],
+  "declared_continuity": [
+    {
+      "world": "hilbert_thought_experiment",
+      "location": "infinite_hotel_lobby",
+      "transition": "open",
+      "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+    },
+    {
+      "world": "hilbert_thought_experiment",
+      "location": "infinite_hotel_lobby",
+      "transition": "same",
+      "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+    },
+    {
+      "world": "hilbert_thought_experiment",
+      "location": "infinite_hotel_lobby",
+      "transition": "same",
+      "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+    },
+    {
+      "world": "hilbert_thought_experiment",
+      "location": "infinite_hotel_lobby",
+      "transition": "same",
+      "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+    },
+    {
+      "world": "hilbert_thought_experiment",
+      "location": "infinite_hotel_lobby",
+      "transition": "same",
+      "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+    },
+    {
+      "world": "hilbert_thought_experiment",
+      "location": "infinite_hotel_hallway",
+      "transition": "cutaway",
+      "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+    },
+    {
+      "world": "hilbert_thought_experiment",
+      "location": "infinite_hotel_diagram_room",
+      "transition": "cutaway",
+      "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+    },
+    {
+      "world": "hilbert_thought_experiment",
+      "location": "infinite_hotel_diagram_room",
+      "transition": "same",
+      "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+    },
+    {
+      "world": "hilbert_thought_experiment",
+      "location": "infinite_hotel_diagram_room",
+      "transition": "same",
+      "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+    },
+    {
+      "world": "hilbert_thought_experiment",
+      "location": "infinite_hotel_diagram_room",
+      "transition": "same",
+      "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+    },
+    {
+      "world": "hilbert_thought_experiment",
+      "location": "infinite_hotel_lobby",
+      "transition": "cutaway",
+      "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+    },
+    {
+      "world": "hilbert_thought_experiment",
+      "location": "urban_transit",
+      "transition": "cutaway",
+      "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+    },
+    {
+      "world": "hilbert_thought_experiment",
+      "location": "infinite_hotel_lobby",
+      "transition": "cutaway",
+      "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+    },
+    {
+      "world": "hilbert_thought_experiment",
+      "location": "infinite_hotel_diagram_room",
+      "transition": "cutaway",
+      "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+    },
+    {
+      "world": "hilbert_thought_experiment",
+      "location": "infinite_hotel_diagram_room",
+      "transition": "same",
+      "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+    },
+    {
+      "world": "hilbert_thought_experiment",
+      "location": "infinite_hotel_diagram_room",
+      "transition": "same",
+      "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+    },
+    {
+      "world": "hilbert_thought_experiment",
+      "location": "infinite_hotel_diagram_room",
+      "transition": "same",
+      "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+    },
+    {
+      "world": "hilbert_thought_experiment",
+      "location": "infinite_hotel_diagram_room",
+      "transition": "same",
+      "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+    },
+    {
+      "world": "hilbert_thought_experiment",
+      "location": "infinite_hotel_diagram_room",
+      "transition": "same",
+      "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+    },
+    {
+      "world": "hilbert_thought_experiment",
+      "location": "infinite_hotel_diagram_room",
+      "transition": "same",
+      "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+    },
+    {
+      "world": "hilbert_thought_experiment",
+      "location": "infinite_hotel_hallway",
+      "transition": "cutaway",
+      "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+    },
+    {
+      "world": "hilbert_thought_experiment",
+      "location": "infinite_hotel_hallway",
+      "transition": "same",
+      "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+    }
+  ],
+  "learning_applied": [
+    "L019",
+    "L020",
+    "L042",
+    "L043",
+    "L046",
+    "L048",
+    "L049",
+    "L050",
+    "L051",
+    "L053",
+    "L054",
+    "L057",
+    "L060",
+    "L061",
+    "L062",
+    "L063",
+    "L064",
+    "L065",
+    "L066",
+    "L067"
+  ],
+  "planned_seconds": 92.1,
+  "measured_seconds": 79.58,
+  "alignment_suspicious": [],
+  "completed_stage_stamps": [
+    "align",
+    "picture",
+    "sound",
+    "mix",
+    "mux",
+    "qc",
+    "export"
+  ],
+  "voice_sha256": "285fbe15d32223b14ca842b9a1f6aff404c517bc885d8366f5a38fecef350178",
+  "technical_qc": {
+    "status": null,
+    "errors": [],
+    "checks": {
+      "decoded_audio_timing": true,
+      "lead_coverage": true,
+      "resolution": true,
+      "streams": true,
+      "frame_count": true,
+      "fps": true,
+      "duration": true,
+      "sync": true,
+      "faststart": true,
+      "no_black": true,
+      "no_freeze": true,
+      "loudness": true,
+      "true_peak": true
+    },
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": "30/1",
+    "decoded_frames": 2388,
+    "video_seconds": 79.6
+  },
+  "master_sha256": "45c6fd4aef2b4fbad2baa339604992fd8f287fa59202fedff48d07200f29c6e9",
+  "master_bytes": 18879059,
+  "review_receipt": {
+    "id": "45c6fd4aef2b4fbad2ba",
+    "duplicate": false,
+    "review_state": "pending"
+  },
+  "creative_review": {
+    "schema": 1,
+    "status": "review_required",
+    "video_sha256": "45c6fd4aef2b4fbad2baa339604992fd8f287fa59202fedff48d07200f29c6e9",
+    "method": "One decoded final-MP4 midpoint per beat; actor bounds measured before encoding on same frame. Heuristic review flags, not ratings.",
+    "samples": [
+      {
+        "beat_id": "b01",
+        "frame": 40,
+        "seconds": 2.73,
+        "actor_center_x": 0.204,
+        "actor_height_fraction": 0.26,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.717,
+        "previous_sample_delta": null,
+        "pose": "look_back",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.0,
+          "zoom_max": 1.03874,
+          "frames": 82
+        }
+      },
+      {
+        "beat_id": "b02",
+        "frame": 113,
+        "seconds": 2.1,
+        "actor_center_x": 0.211,
+        "actor_height_fraction": 0.255,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.713,
+        "previous_sample_delta": 0.0605,
+        "pose": "turn_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 63
+        }
+      },
+      {
+        "beat_id": "b03",
+        "frame": 219,
+        "seconds": 4.97,
+        "actor_center_x": 0.225,
+        "actor_height_fraction": 0.228,
+        "side": "left",
+        "scale": "small",
+        "mean_luma": 0.721,
+        "previous_sample_delta": 0.0564,
+        "pose": "idea",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 149
+        }
+      },
+      {
+        "beat_id": "b04",
+        "frame": 344,
+        "seconds": 3.4,
+        "actor_center_x": 0.215,
+        "actor_height_fraction": 0.245,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.714,
+        "previous_sample_delta": 0.0495,
+        "pose": "facepalm",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 102
+        }
+      },
+      {
+        "beat_id": "b05",
+        "frame": 440,
+        "seconds": 3.0,
+        "actor_center_x": 0.228,
+        "actor_height_fraction": 0.254,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.718,
+        "previous_sample_delta": 0.0605,
+        "pose": "idea",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 90
+        }
+      },
+      {
+        "beat_id": "b06",
+        "frame": 563,
+        "seconds": 5.2,
+        "actor_center_x": 0.206,
+        "actor_height_fraction": 0.244,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.736,
+        "previous_sample_delta": 0.1262,
+        "pose": "camera",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.0,
+          "zoom_max": 1.03875,
+          "frames": 156
+        }
+      },
+      {
+        "beat_id": "b07",
+        "frame": 674,
+        "seconds": 2.2,
+        "actor_center_x": 0.217,
+        "actor_height_fraction": 0.25,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.755,
+        "previous_sample_delta": 0.1509,
+        "pose": "magnify",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 66
+        }
+      },
+      {
+        "beat_id": "b08",
+        "frame": 787,
+        "seconds": 5.33,
+        "actor_center_x": 0.208,
+        "actor_height_fraction": 0.257,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.74,
+        "previous_sample_delta": 0.0628,
+        "pose": "turn_front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 160
+        }
+      },
+      {
+        "beat_id": "b09",
+        "frame": 937,
+        "seconds": 4.67,
+        "actor_center_x": 0.463,
+        "actor_height_fraction": 0.256,
+        "side": "center",
+        "scale": "medium",
+        "mean_luma": 0.741,
+        "previous_sample_delta": 0.0378,
+        "pose": "tape",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 140
+        }
+      },
+      {
+        "beat_id": "b10",
+        "frame": 1037,
+        "seconds": 2.0,
+        "actor_center_x": 0.225,
+        "actor_height_fraction": 0.231,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.748,
+        "previous_sample_delta": 0.0641,
+        "pose": "idea",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 60
+        }
+      },
+      {
+        "beat_id": "b11",
+        "frame": 1107,
+        "seconds": 2.67,
+        "actor_center_x": 0.206,
+        "actor_height_fraction": 0.245,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.714,
+        "previous_sample_delta": 0.1446,
+        "pose": "idle",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 80
+        }
+      },
+      {
+        "beat_id": "b12",
+        "frame": 1199,
+        "seconds": 3.43,
+        "actor_center_x": 0.204,
+        "actor_height_fraction": 0.258,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.526,
+        "previous_sample_delta": 0.2599,
+        "pose": "look_back",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.0,
+          "zoom_max": 1.03873,
+          "frames": 103
+        }
+      },
+      {
+        "beat_id": "b13",
+        "frame": 1277,
+        "seconds": 1.77,
+        "actor_center_x": 0.228,
+        "actor_height_fraction": 0.251,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.716,
+        "previous_sample_delta": 0.2622,
+        "pose": "idea",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 53
+        }
+      },
+      {
+        "beat_id": "b14",
+        "frame": 1351,
+        "seconds": 3.2,
+        "actor_center_x": 0.208,
+        "actor_height_fraction": 0.257,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.749,
+        "previous_sample_delta": 0.1621,
+        "pose": "turn_front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 96
+        }
+      },
+      {
+        "beat_id": "b15",
+        "frame": 1448,
+        "seconds": 3.27,
+        "actor_center_x": 0.218,
+        "actor_height_fraction": 0.251,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.757,
+        "previous_sample_delta": 0.0604,
+        "pose": "magnify",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 98
+        }
+      },
+      {
+        "beat_id": "b16",
+        "frame": 1547,
+        "seconds": 3.3,
+        "actor_center_x": 0.225,
+        "actor_height_fraction": 0.23,
+        "side": "left",
+        "scale": "small",
+        "mean_luma": 0.754,
+        "previous_sample_delta": 0.0528,
+        "pose": "idea",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 99
+        }
+      },
+      {
+        "beat_id": "b17",
+        "frame": 1655,
+        "seconds": 3.93,
+        "actor_center_x": 0.462,
+        "actor_height_fraction": 0.256,
+        "side": "center",
+        "scale": "medium",
+        "mean_luma": 0.745,
+        "previous_sample_delta": 0.0598,
+        "pose": "tape",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 118
+        }
+      },
+      {
+        "beat_id": "b18",
+        "frame": 1786,
+        "seconds": 4.8,
+        "actor_center_x": 0.211,
+        "actor_height_fraction": 0.252,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.74,
+        "previous_sample_delta": 0.0386,
+        "pose": "turn_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 144
+        }
+      },
+      {
+        "beat_id": "b19",
+        "frame": 1884,
+        "seconds": 1.7,
+        "actor_center_x": 0.232,
+        "actor_height_fraction": 0.257,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.749,
+        "previous_sample_delta": 0.0485,
+        "pose": "idea",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 51
+        }
+      },
+      {
+        "beat_id": "b20",
+        "frame": 2000,
+        "seconds": 6.07,
+        "actor_center_x": 0.208,
+        "actor_height_fraction": 0.256,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.743,
+        "previous_sample_delta": 0.0536,
+        "pose": "turn_front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 182
+        }
+      },
+      {
+        "beat_id": "b21",
+        "frame": 2174,
+        "seconds": 5.53,
+        "actor_center_x": 0.319,
+        "actor_height_fraction": 0.237,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.723,
+        "previous_sample_delta": 0.1377,
+        "pose": "map",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 166
+        }
+      },
+      {
+        "beat_id": "b22",
+        "frame": 2322,
+        "seconds": 4.33,
+        "actor_center_x": 0.2,
+        "actor_height_fraction": 0.242,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.725,
+        "previous_sample_delta": 0.0878,
+        "pose": "facepalm",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.0,
+          "zoom_max": 1.03875,
+          "frames": 130
+        }
+      }
+    ],
+    "flags": [
+      {
+        "kind": "repeated_composition",
+        "beats": [
+          "b04",
+          "b05",
+          "b06",
+          "b07"
+        ],
+        "note": "Four consecutive midpoint samples in same actor position/size bucket; inspect intentional continuity versus monotony."
+      },
+      {
+        "kind": "repeated_composition",
+        "beats": [
+          "b10",
+          "b11",
+          "b12",
+          "b13"
+        ],
+        "note": "Four consecutive midpoint samples in same actor position/size bucket; inspect intentional continuity versus monotony."
+      },
+      {
+        "kind": "repeated_composition",
+        "beats": [
+          "b18",
+          "b19",
+          "b20",
+          "b21"
+        ],
+        "note": "Four consecutive midpoint samples in same actor position/size bucket; inspect intentional continuity versus monotony."
+      }
+    ],
+    "summary": {
+      "beats": 22,
+      "actor_sides": {
+        "left": 20,
+        "center": 2
+      },
+      "actor_scales": {
+        "medium": 20,
+        "small": 2
+      },
+      "flag_count": 3
+    },
+    "manual_checks": [
+      "scientific accuracy",
+      "spoken meaning vs visual",
+      "actual motion and continuity",
+      "humor",
+      "voice and music listening",
+      "thumbnail aesthetic"
+    ],
+    "contact_sheet": "creative_contact.jpg"
+  },
+  "preview_review": {
+    "schema": 1,
+    "status": "review_required",
+    "method": "Real renderer at start/mid/end of each planned beat before TTS. Estimated timing, not final MP4.",
+    "beats": [
+      {
+        "beat_id": "b01",
+        "role": "hook",
+        "samples": [
+          {
+            "frame": 0,
+            "actor_box": [
+              53,
+              845,
+              396,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_lobby"
+          },
+          {
+            "frame": 53,
+            "actor_box": [
+              53,
+              838,
+              387,
+              1338
+            ],
+            "zoom": 1.0231249285550983,
+            "background": "infinite_hotel_lobby"
+          },
+          {
+            "frame": 107,
+            "actor_box": [
+              53,
+              843,
+              397,
+              1338
+            ],
+            "zoom": 1.0000115026291725,
+            "background": "infinite_hotel_lobby"
+          }
+        ]
+      },
+      {
+        "beat_id": "b02",
+        "role": "setup",
+        "samples": [
+          {
+            "frame": 108,
+            "actor_box": [
+              53,
+              843,
+              397,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_lobby"
+          },
+          {
+            "frame": 152,
+            "actor_box": [
+              63,
+              854,
+              392,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_lobby"
+          },
+          {
+            "frame": 197,
+            "actor_box": [
+              63,
+              852,
+              390,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_lobby"
+          }
+        ]
+      },
+      {
+        "beat_id": "b03",
+        "role": "setup",
+        "samples": [
+          {
+            "frame": 198,
+            "actor_box": [
+              53,
+              898,
+              434,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_lobby"
+          },
+          {
+            "frame": 286,
+            "actor_box": [
+              53,
+              859,
+              442,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_lobby"
+          },
+          {
+            "frame": 374,
+            "actor_box": [
+              53,
+              853,
+              443,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_lobby"
+          }
+        ]
+      },
+      {
+        "beat_id": "b04",
+        "role": "setup",
+        "samples": [
+          {
+            "frame": 375,
+            "actor_box": [
+              53,
+              842,
+              397,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_lobby"
+          },
+          {
+            "frame": 422,
+            "actor_box": [
+              53,
+              865,
+              411,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_lobby"
+          },
+          {
+            "frame": 470,
+            "actor_box": [
+              53,
+              847,
+              397,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_lobby"
+          }
+        ]
+      },
+      {
+        "beat_id": "b05",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 471,
+            "actor_box": [
+              53,
+              901,
+              434,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_lobby"
+          },
+          {
+            "frame": 499,
+            "actor_box": [
+              53,
+              853,
+              440,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_lobby"
+          },
+          {
+            "frame": 527,
+            "actor_box": [
+              53,
+              854,
+              443,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_lobby"
+          }
+        ]
+      },
+      {
+        "beat_id": "b06",
+        "role": "turn",
+        "samples": [
+          {
+            "frame": 528,
+            "actor_box": [
+              61,
+              882,
+              395,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_hallway"
+          },
+          {
+            "frame": 611,
+            "actor_box": [
+              53,
+              873,
+              392,
+              1338
+            ],
+            "zoom": 1.0229017667334792,
+            "background": "infinite_hotel_hallway"
+          },
+          {
+            "frame": 695,
+            "actor_box": [
+              62,
+              881,
+              396,
+              1338
+            ],
+            "zoom": 1.0000047641824588,
+            "background": "infinite_hotel_hallway"
+          }
+        ]
+      },
+      {
+        "beat_id": "b07",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 696,
+            "actor_box": [
+              53,
+              843,
+              528,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          },
+          {
+            "frame": 740,
+            "actor_box": [
+              53,
+              858,
+              417,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          },
+          {
+            "frame": 785,
+            "actor_box": [
+              53,
+              844,
+              532,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          }
+        ]
+      },
+      {
+        "beat_id": "b08",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 786,
+            "actor_box": [
+              63,
+              851,
+              390,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          },
+          {
+            "frame": 878,
+            "actor_box": [
+              53,
+              847,
+              397,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          },
+          {
+            "frame": 971,
+            "actor_box": [
+              53,
+              842,
+              396,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          }
+        ]
+      },
+      {
+        "beat_id": "b09",
+        "role": "turn",
+        "samples": [
+          {
+            "frame": 972,
+            "actor_box": [
+              53,
+              842,
+              397,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          },
+          {
+            "frame": 1060,
+            "actor_box": [
+              53,
+              849,
+              949,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          },
+          {
+            "frame": 1148,
+            "actor_box": [
+              53,
+              845,
+              397,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          }
+        ]
+      },
+      {
+        "beat_id": "b10",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 1149,
+            "actor_box": [
+              53,
+              899,
+              434,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          },
+          {
+            "frame": 1187,
+            "actor_box": [
+              53,
+              851,
+              447,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          },
+          {
+            "frame": 1226,
+            "actor_box": [
+              53,
+              852,
+              443,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          }
+        ]
+      },
+      {
+        "beat_id": "b11",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 1227,
+            "actor_box": [
+              53,
+              864,
+              393,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_lobby"
+          },
+          {
+            "frame": 1265,
+            "actor_box": [
+              53,
+              873,
+              394,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_lobby"
+          },
+          {
+            "frame": 1304,
+            "actor_box": [
+              53,
+              866,
+              393,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_lobby"
+          }
+        ]
+      },
+      {
+        "beat_id": "b12",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 1305,
+            "actor_box": [
+              53,
+              843,
+              397,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "urban_transit"
+          },
+          {
+            "frame": 1367,
+            "actor_box": [
+              53,
+              838,
+              388,
+              1338
+            ],
+            "zoom": 1.0230356692941727,
+            "background": "urban_transit"
+          },
+          {
+            "frame": 1430,
+            "actor_box": [
+              53,
+              842,
+              396,
+              1338
+            ],
+            "zoom": 1.000008458409819,
+            "background": "urban_transit"
+          }
+        ]
+      },
+      {
+        "beat_id": "b13",
+        "role": "turn",
+        "samples": [
+          {
+            "frame": 1431,
+            "actor_box": [
+              53,
+              895,
+              433,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_lobby"
+          },
+          {
+            "frame": 1459,
+            "actor_box": [
+              53,
+              859,
+              440,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_lobby"
+          },
+          {
+            "frame": 1487,
+            "actor_box": [
+              53,
+              853,
+              443,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_lobby"
+          }
+        ]
+      },
+      {
+        "beat_id": "b14",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 1488,
+            "actor_box": [
+              63,
+              849,
+              390,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          },
+          {
+            "frame": 1556,
+            "actor_box": [
+              53,
+              843,
+              397,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          },
+          {
+            "frame": 1625,
+            "actor_box": [
+              53,
+              842,
+              397,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          }
+        ]
+      },
+      {
+        "beat_id": "b15",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 1626,
+            "actor_box": [
+              53,
+              842,
+              528,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          },
+          {
+            "frame": 1679,
+            "actor_box": [
+              53,
+              854,
+              417,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          },
+          {
+            "frame": 1733,
+            "actor_box": [
+              53,
+              846,
+              531,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          }
+        ]
+      },
+      {
+        "beat_id": "b16",
+        "role": "turn",
+        "samples": [
+          {
+            "frame": 1734,
+            "actor_box": [
+              53,
+              900,
+              434,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          },
+          {
+            "frame": 1787,
+            "actor_box": [
+              53,
+              858,
+              442,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          },
+          {
+            "frame": 1841,
+            "actor_box": [
+              53,
+              857,
+              442,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          }
+        ]
+      },
+      {
+        "beat_id": "b17",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 1842,
+            "actor_box": [
+              53,
+              845,
+              396,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          },
+          {
+            "frame": 1904,
+            "actor_box": [
+              53,
+              844,
+              944,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          },
+          {
+            "frame": 1967,
+            "actor_box": [
+              53,
+              844,
+              397,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          }
+        ]
+      },
+      {
+        "beat_id": "b18",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 1968,
+            "actor_box": [
+              53,
+              844,
+              397,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          },
+          {
+            "frame": 2056,
+            "actor_box": [
+              63,
+              854,
+              392,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          },
+          {
+            "frame": 2144,
+            "actor_box": [
+              62,
+              850,
+              390,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          }
+        ]
+      },
+      {
+        "beat_id": "b19",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 2145,
+            "actor_box": [
+              53,
+              896,
+              434,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          },
+          {
+            "frame": 2177,
+            "actor_box": [
+              53,
+              852,
+              445,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          },
+          {
+            "frame": 2210,
+            "actor_box": [
+              53,
+              853,
+              442,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          }
+        ]
+      },
+      {
+        "beat_id": "b20",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 2211,
+            "actor_box": [
+              63,
+              849,
+              390,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          },
+          {
+            "frame": 2324,
+            "actor_box": [
+              53,
+              847,
+              397,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          },
+          {
+            "frame": 2438,
+            "actor_box": [
+              53,
+              846,
+              397,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_diagram_room"
+          }
+        ]
+      },
+      {
+        "beat_id": "b21",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 2439,
+            "actor_box": [
+              61,
+              883,
+              582,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_hallway"
+          },
+          {
+            "frame": 2527,
+            "actor_box": [
+              61,
+              882,
+              627,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_hallway"
+          },
+          {
+            "frame": 2615,
+            "actor_box": [
+              61,
+              880,
+              577,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_hallway"
+          }
+        ]
+      },
+      {
+        "beat_id": "b22",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 2616,
+            "actor_box": [
+              61,
+              880,
+              379,
+              1338
+            ],
+            "zoom": 1.0,
+            "background": "infinite_hotel_hallway"
+          },
+          {
+            "frame": 2689,
+            "actor_box": [
+              53,
+              889,
+              392,
+              1338
+            ],
+            "zoom": 1.0227295882951264,
+            "background": "infinite_hotel_hallway"
+          },
+          {
+            "frame": 2762,
+            "actor_box": [
+              61,
+              882,
+              379,
+              1338
+            ],
+            "zoom": 1.0000062190640522,
+            "background": "infinite_hotel_hallway"
+          }
+        ]
+      }
+    ],
+    "contact_sheet": "preview_contact.jpg"
+  },
+  "mix_balance": {
+    "schema": 1,
+    "status": "review_required",
+    "method": "Actual gain-adjusted pre-master voice and combined music/Foley stems; 20ms active speech windows. Heuristic masking flags, not listening or post-limiter proof.",
+    "beats": [
+      {
+        "beat_id": "b01",
+        "start_seconds": 0.0,
+        "end_seconds": 2.7333333333333334,
+        "speech_windows": 71,
+        "voice_rms": 0.187943,
+        "bed_rms": 0.025764,
+        "median_voice_over_bed_db": 18.87,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b02",
+        "start_seconds": 2.7333333333333334,
+        "end_seconds": 4.833333333333333,
+        "speech_windows": 42,
+        "voice_rms": 0.141236,
+        "bed_rms": 0.026286,
+        "median_voice_over_bed_db": 16.83,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b03",
+        "start_seconds": 4.833333333333333,
+        "end_seconds": 9.8,
+        "speech_windows": 116,
+        "voice_rms": 0.1427,
+        "bed_rms": 0.022789,
+        "median_voice_over_bed_db": 18.39,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b04",
+        "start_seconds": 9.8,
+        "end_seconds": 13.2,
+        "speech_windows": 75,
+        "voice_rms": 0.147151,
+        "bed_rms": 0.019546,
+        "median_voice_over_bed_db": 20.99,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b05",
+        "start_seconds": 13.2,
+        "end_seconds": 16.2,
+        "speech_windows": 49,
+        "voice_rms": 0.108629,
+        "bed_rms": 0.022763,
+        "median_voice_over_bed_db": 16.26,
+        "windows_below_6db": 1,
+        "review": false
+      },
+      {
+        "beat_id": "b06",
+        "start_seconds": 16.2,
+        "end_seconds": 21.4,
+        "speech_windows": 113,
+        "voice_rms": 0.137713,
+        "bed_rms": 0.025967,
+        "median_voice_over_bed_db": 17.07,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b07",
+        "start_seconds": 21.4,
+        "end_seconds": 23.6,
+        "speech_windows": 43,
+        "voice_rms": 0.114212,
+        "bed_rms": 0.021994,
+        "median_voice_over_bed_db": 15.33,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b08",
+        "start_seconds": 23.6,
+        "end_seconds": 28.933333333333334,
+        "speech_windows": 120,
+        "voice_rms": 0.103173,
+        "bed_rms": 0.025305,
+        "median_voice_over_bed_db": 14.45,
+        "windows_below_6db": 3,
+        "review": false
+      },
+      {
+        "beat_id": "b09",
+        "start_seconds": 28.933333333333334,
+        "end_seconds": 33.6,
+        "speech_windows": 88,
+        "voice_rms": 0.109606,
+        "bed_rms": 0.024304,
+        "median_voice_over_bed_db": 14.39,
+        "windows_below_6db": 1,
+        "review": false
+      },
+      {
+        "beat_id": "b10",
+        "start_seconds": 33.6,
+        "end_seconds": 35.6,
+        "speech_windows": 44,
+        "voice_rms": 0.112725,
+        "bed_rms": 0.021457,
+        "median_voice_over_bed_db": 16.51,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b11",
+        "start_seconds": 35.6,
+        "end_seconds": 38.266666666666666,
+        "speech_windows": 48,
+        "voice_rms": 0.104191,
+        "bed_rms": 0.021434,
+        "median_voice_over_bed_db": 19.61,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b12",
+        "start_seconds": 38.266666666666666,
+        "end_seconds": 41.7,
+        "speech_windows": 82,
+        "voice_rms": 0.135434,
+        "bed_rms": 0.02426,
+        "median_voice_over_bed_db": 16.16,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b13",
+        "start_seconds": 41.7,
+        "end_seconds": 43.46666666666667,
+        "speech_windows": 38,
+        "voice_rms": 0.078894,
+        "bed_rms": 0.026211,
+        "median_voice_over_bed_db": 11.57,
+        "windows_below_6db": 7,
+        "review": false
+      },
+      {
+        "beat_id": "b14",
+        "start_seconds": 43.46666666666667,
+        "end_seconds": 46.666666666666664,
+        "speech_windows": 82,
+        "voice_rms": 0.115707,
+        "bed_rms": 0.02459,
+        "median_voice_over_bed_db": 14.83,
+        "windows_below_6db": 1,
+        "review": false
+      },
+      {
+        "beat_id": "b15",
+        "start_seconds": 46.666666666666664,
+        "end_seconds": 49.93333333333333,
+        "speech_windows": 68,
+        "voice_rms": 0.10403,
+        "bed_rms": 0.022468,
+        "median_voice_over_bed_db": 16.0,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b16",
+        "start_seconds": 49.93333333333333,
+        "end_seconds": 53.233333333333334,
+        "speech_windows": 60,
+        "voice_rms": 0.129064,
+        "bed_rms": 0.024485,
+        "median_voice_over_bed_db": 19.17,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b17",
+        "start_seconds": 53.233333333333334,
+        "end_seconds": 57.166666666666664,
+        "speech_windows": 97,
+        "voice_rms": 0.125995,
+        "bed_rms": 0.020075,
+        "median_voice_over_bed_db": 17.55,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b18",
+        "start_seconds": 57.166666666666664,
+        "end_seconds": 61.96666666666667,
+        "speech_windows": 108,
+        "voice_rms": 0.11576,
+        "bed_rms": 0.023491,
+        "median_voice_over_bed_db": 16.01,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b19",
+        "start_seconds": 61.96666666666667,
+        "end_seconds": 63.666666666666664,
+        "speech_windows": 30,
+        "voice_rms": 0.083446,
+        "bed_rms": 0.025913,
+        "median_voice_over_bed_db": 10.71,
+        "windows_below_6db": 5,
+        "review": false
+      },
+      {
+        "beat_id": "b20",
+        "start_seconds": 63.666666666666664,
+        "end_seconds": 69.73333333333333,
+        "speech_windows": 126,
+        "voice_rms": 0.117565,
+        "bed_rms": 0.026304,
+        "median_voice_over_bed_db": 15.04,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b21",
+        "start_seconds": 69.73333333333333,
+        "end_seconds": 75.26666666666667,
+        "speech_windows": 132,
+        "voice_rms": 0.085515,
+        "bed_rms": 0.024276,
+        "median_voice_over_bed_db": 14.27,
+        "windows_below_6db": 3,
+        "review": false
+      },
+      {
+        "beat_id": "b22",
+        "start_seconds": 75.26666666666667,
+        "end_seconds": 79.6,
+        "speech_windows": 93,
+        "voice_rms": 0.087372,
+        "bed_rms": 0.023612,
+        "median_voice_over_bed_db": 14.05,
+        "windows_below_6db": 2,
+        "review": false
+      }
+    ]
+  },
+  "editorial_review": "unreviewed",
+  "public_post_status": "not assessed by production workflow",
+  "notes": "Technical evidence only; read owner feedback and inspect video before promoting a lesson.",
+  "retention_timeline": {
+    "fps": 30,
+    "frames": 2388,
+    "master_sha256": "45c6fd4aef2b4fbad2baa339604992fd8f287fa59202fedff48d07200f29c6e9",
+    "beats": [
+      {
+        "beat_id": "b01",
+        "start_frame": 0,
+        "end_exclusive": 82,
+        "role": "hook",
+        "action": "ask",
+        "scene_ids": [
+          "infinite_hotel_lobby"
+        ],
+        "rendered_pose": "look_back",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.0,
+          "zoom_max": 1.03874,
+          "frames": 82
+        }
+      },
+      {
+        "beat_id": "b02",
+        "start_frame": 82,
+        "end_exclusive": 145,
+        "role": "setup",
+        "action": "ponder",
+        "scene_ids": [
+          "infinite_hotel_lobby"
+        ],
+        "rendered_pose": "turn_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 63
+        }
+      },
+      {
+        "beat_id": "b03",
+        "start_frame": 145,
+        "end_exclusive": 294,
+        "role": "setup",
+        "action": "discover",
+        "scene_ids": [
+          "infinite_hotel_lobby"
+        ],
+        "rendered_pose": "idea",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 149
+        }
+      },
+      {
+        "beat_id": "b04",
+        "start_frame": 294,
+        "end_exclusive": 396,
+        "role": "setup",
+        "action": "ask",
+        "scene_ids": [
+          "infinite_hotel_lobby"
+        ],
+        "rendered_pose": "facepalm",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 102
+        }
+      },
+      {
+        "beat_id": "b05",
+        "start_frame": 396,
+        "end_exclusive": 486,
+        "role": "detail",
+        "action": "discover",
+        "scene_ids": [
+          "infinite_hotel_lobby"
+        ],
+        "rendered_pose": "idea",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 90
+        }
+      },
+      {
+        "beat_id": "b06",
+        "start_frame": 486,
+        "end_exclusive": 642,
+        "role": "turn",
+        "action": "present",
+        "scene_ids": [
+          "infinite_hotel_hallway"
+        ],
+        "rendered_pose": "camera",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.0,
+          "zoom_max": 1.03875,
+          "frames": 156
+        }
+      },
+      {
+        "beat_id": "b07",
+        "start_frame": 642,
+        "end_exclusive": 708,
+        "role": "explain",
+        "action": "ponder",
+        "scene_ids": [
+          "infinite_hotel_diagram_room"
+        ],
+        "rendered_pose": "magnify",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 66
+        }
+      },
+      {
+        "beat_id": "b08",
+        "start_frame": 708,
+        "end_exclusive": 868,
+        "role": "detail",
+        "action": "present",
+        "scene_ids": [
+          "infinite_hotel_diagram_room"
+        ],
+        "rendered_pose": "turn_front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 160
+        }
+      },
+      {
+        "beat_id": "b09",
+        "start_frame": 868,
+        "end_exclusive": 1008,
+        "role": "turn",
+        "action": "ponder",
+        "scene_ids": [
+          "infinite_hotel_diagram_room"
+        ],
+        "rendered_pose": "tape",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 140
+        }
+      },
+      {
+        "beat_id": "b10",
+        "start_frame": 1008,
+        "end_exclusive": 1068,
+        "role": "explain",
+        "action": "discover",
+        "scene_ids": [
+          "infinite_hotel_diagram_room"
+        ],
+        "rendered_pose": "idea",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 60
+        }
+      },
+      {
+        "beat_id": "b11",
+        "start_frame": 1068,
+        "end_exclusive": 1148,
+        "role": "detail",
+        "action": "ponder",
+        "scene_ids": [
+          "infinite_hotel_lobby"
+        ],
+        "rendered_pose": "idle",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 80
+        }
+      },
+      {
+        "beat_id": "b12",
+        "start_frame": 1148,
+        "end_exclusive": 1251,
+        "role": "detail",
+        "action": "ask",
+        "scene_ids": [
+          "urban_transit"
+        ],
+        "rendered_pose": "look_back",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.0,
+          "zoom_max": 1.03873,
+          "frames": 103
+        }
+      },
+      {
+        "beat_id": "b13",
+        "start_frame": 1251,
+        "end_exclusive": 1304,
+        "role": "turn",
+        "action": "discover",
+        "scene_ids": [
+          "infinite_hotel_lobby"
+        ],
+        "rendered_pose": "idea",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 53
+        }
+      },
+      {
+        "beat_id": "b14",
+        "start_frame": 1304,
+        "end_exclusive": 1400,
+        "role": "explain",
+        "action": "present",
+        "scene_ids": [
+          "infinite_hotel_diagram_room"
+        ],
+        "rendered_pose": "turn_front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 96
+        }
+      },
+      {
+        "beat_id": "b15",
+        "start_frame": 1400,
+        "end_exclusive": 1498,
+        "role": "detail",
+        "action": "ponder",
+        "scene_ids": [
+          "infinite_hotel_diagram_room"
+        ],
+        "rendered_pose": "magnify",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 98
+        }
+      },
+      {
+        "beat_id": "b16",
+        "start_frame": 1498,
+        "end_exclusive": 1597,
+        "role": "turn",
+        "action": "discover",
+        "scene_ids": [
+          "infinite_hotel_diagram_room"
+        ],
+        "rendered_pose": "idea",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 99
+        }
+      },
+      {
+        "beat_id": "b17",
+        "start_frame": 1597,
+        "end_exclusive": 1715,
+        "role": "explain",
+        "action": "present",
+        "scene_ids": [
+          "infinite_hotel_diagram_room"
+        ],
+        "rendered_pose": "tape",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 118
+        }
+      },
+      {
+        "beat_id": "b18",
+        "start_frame": 1715,
+        "end_exclusive": 1859,
+        "role": "detail",
+        "action": "ponder",
+        "scene_ids": [
+          "infinite_hotel_diagram_room"
+        ],
+        "rendered_pose": "turn_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 144
+        }
+      },
+      {
+        "beat_id": "b19",
+        "start_frame": 1859,
+        "end_exclusive": 1910,
+        "role": "payoff",
+        "action": "discover",
+        "scene_ids": [
+          "infinite_hotel_diagram_room"
+        ],
+        "rendered_pose": "idea",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 51
+        }
+      },
+      {
+        "beat_id": "b20",
+        "start_frame": 1910,
+        "end_exclusive": 2092,
+        "role": "payoff",
+        "action": "present",
+        "scene_ids": [
+          "infinite_hotel_diagram_room"
+        ],
+        "rendered_pose": "turn_front",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 182
+        }
+      },
+      {
+        "beat_id": "b21",
+        "start_frame": 2092,
+        "end_exclusive": 2258,
+        "role": "payoff",
+        "action": "ponder",
+        "scene_ids": [
+          "infinite_hotel_hallway"
+        ],
+        "rendered_pose": "map",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 166
+        }
+      },
+      {
+        "beat_id": "b22",
+        "start_frame": 2258,
+        "end_exclusive": 2388,
+        "role": "payoff",
+        "action": "ask",
+        "scene_ids": [
+          "infinite_hotel_hallway"
+        ],
+        "rendered_pose": "facepalm",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.0,
+          "zoom_max": 1.03875,
+          "frames": 130
+        }
+      }
+    ]
+  },
+  "learning_followup": [
+    {
+      "kind": "creative_flags",
+      "evidence": [
+        {
+          "kind": "repeated_composition",
+          "beats": [
+            "b04",
+            "b05",
+            "b06",
+            "b07"
+          ],
+          "note": "Four consecutive midpoint samples in same actor position/size bucket; inspect intentional continuity versus monotony."
+        },
+        {
+          "kind": "repeated_composition",
+          "beats": [
+            "b10",
+            "b11",
+            "b12",
+            "b13"
+          ],
+          "note": "Four consecutive midpoint samples in same actor position/size bucket; inspect intentional continuity versus monotony."
+        },
+        {
+          "kind": "repeated_composition",
+          "beats": [
+            "b18",
+            "b19",
+            "b20",
+            "b21"
+          ],
+          "note": "Four consecutive midpoint samples in same actor position/size bucket; inspect intentional continuity versus monotony."
+        }
+      ],
+      "next_action": "Inspect flagged shots in actual video; no automatic artistic verdict.",
+      "status": "review_required"
+    },
+    {
+      "kind": "editorial_review",
+      "evidence": {
+        "master_sha256": "45c6fd4aef2b4fbad2baa339604992fd8f287fa59202fedff48d07200f29c6e9"
+      },
+      "next_action": "Watch/listen to master; collect owner feedback and write evidence-based lesson if warranted.",
+      "status": "review_required"
+    }
+  ],
+  "paleo_realism": null,
+  "contact_sheet": {
+    "file": "v1-49585899060-1.jpg",
+    "method": "One decoded final-MP4 midpoint per beat; actor bounds measured before encoding on same frame. Heuristic review flags, not ratings."
+  }
+}

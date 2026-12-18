@@ -1,0 +1,370 @@
+{
+  "slug": "loi_mon",
+  "mood": "mystery",
+  "title": "Nếu khủng long vẫn còn sống, ai mới là kẻ chắn đường?",
+  "story": {
+    "mode": "what_if",
+    "premise": "Một thành phố hiện đại mọc giữa hai khoảnh rừng có đàn khủng long cổ dài kiếm ăn.",
+    "goal": "Cục Lạ phải tìm nguyên nhân tắc đường trong ngày thông xe.",
+    "question": "Nếu khủng long còn sống, ai mới là kẻ chắn đường?",
+    "answer": "chính con đường của cậu đã chắn lối",
+    "gag": "Gạch khủng long, ghi con đường vào mục vật cản",
+    "initial_state": "Cục Lạ vừa thiết kế xong tuyến đường"
+  },
+  "sources": [
+    {
+      "url": "https://www.amnh.org/exhibitions/dinosaurs-ancient-fossils/sauropod-biomechanics/cows-of-the-jurassic",
+      "locator": "American Museum of Natural History · Cows of the Jurassic, đoạn mở đầu",
+      "finding": "Một số khủng long cổ dài khổng lồ có thể cần tới hàng trăm kilôgam thực vật mỗi ngày."
+    }
+  ],
+  "science": {
+    "assumptions": [
+      "Đàn cổ dài hư cấu dùng lối mòn liên tục nối hai khu rừng để kiếm ăn.",
+      "Trong phạm vi bản đồ, đường xe nối hai mép trái và phải, lối mòn nối trên và dưới."
+    ],
+    "limits": [
+      "Khẩu phần là ước tính cho một số loài lớn. Dấu chân và bản đồ cũ là chi tiết hư cấu.",
+      "Cầu là phương án minh họa. Đi vòng ra ngoài khu đất vẫn có thể là lựa chọn khác."
+    ],
+    "review_hash": "cc3dd02b7700da5f91f586a4166c160d0e9cd6e7e1e656f4e5115e989b264aa8"
+  },
+  "beats": [
+    {
+      "act": "hook",
+      "move": "startle",
+      "dino": "peek",
+      "seconds": 5,
+      "place": "city",
+      "level": 0.22,
+      "copy": [
+        "ĐƯỜNG MỚI",
+        "VỪA MỞ ĐÃ TẮC"
+      ],
+      "caption": "Ngày đầu thông xe.",
+      "spoken": "Nếu khủng long còn sống, ai mới là kẻ chắn đường?",
+      "cause": "Cục Lạ vừa thiết kế xong tuyến đường",
+      "result": "Đường vừa mở đã tắc",
+      "claim": {
+        "kind": "hypothesis"
+      },
+      "direction33": "Đường vừa mở đã tắc",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "road35": true
+    },
+    {
+      "act": "problem",
+      "move": "inspect",
+      "dino": "eat",
+      "seconds": 5.9,
+      "place": "city",
+      "level": 0.22,
+      "copy": [
+        "BỚT 20 PHÚT",
+        "ĐI LÀM"
+      ],
+      "caption": "Đó là tính toán trên giấy.",
+      "spoken": "Cục Lạ hứa với cả thành phố, đi con đường cậu thiết kế, mỗi sáng sẽ tiết kiệm được hai mươi phút.",
+      "cause": "Đường vừa mở đã tắc",
+      "result": "Cổ dài đứng giữa đường",
+      "claim": {
+        "kind": "fiction"
+      },
+      "direction33": "Cổ dài đứng giữa đường",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "road35": true
+    },
+    {
+      "act": "problem",
+      "move": "wait",
+      "dino": "eat",
+      "seconds": 5.5,
+      "place": "city",
+      "level": 0.22,
+      "copy": [
+        "20 PHÚT SAU",
+        "VẪN Ở ĐÂY"
+      ],
+      "caption": "Chiếc xe đầu tiên chưa qua.",
+      "spoken": "Hai mươi phút sau lễ thông xe, chiếc xe đầu tiên vẫn chưa qua nổi một con cổ dài đang ăn sáng.",
+      "cause": "Cổ dài đứng giữa đường",
+      "result": "Chờ con đầu tiên đi",
+      "claim": {
+        "kind": "fiction"
+      },
+      "direction33": "Chờ con đầu tiên đi",
+      "sound": "leaf",
+      "reaction": "off",
+      "freeze": "off",
+      "road35": true
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "dino": "walk",
+      "seconds": 4.1,
+      "place": "city",
+      "level": 0.22,
+      "copy": [
+        "NÓ ĐI RỒI",
+        "ĐƯỜNG THÔNG?"
+      ],
+      "caption": "Cục Lạ ra hiệu cho xe chạy.",
+      "spoken": "Cuối cùng nó cũng đi. Cục Lạ vừa giơ tay cho xe chạy…",
+      "cause": "Chờ con đầu tiên đi",
+      "result": "Tưởng đường đã thông",
+      "claim": {
+        "kind": "fiction"
+      },
+      "direction33": "Tưởng đường đã thông",
+      "step": "attempt",
+      "sound": "step",
+      "reaction": "off",
+      "freeze": "off",
+      "road35": true
+    },
+    {
+      "act": "explore",
+      "move": "startle",
+      "dino": "peek",
+      "seconds": 5.9,
+      "place": "city",
+      "level": 0.22,
+      "copy": [
+        "SAU LƯNG NÓ",
+        "LÀ CẢ ĐÀN"
+      ],
+      "caption": "Cậu từ từ hạ tay xuống.",
+      "spoken": "…thì một cái cổ nữa vươn ra. Cậu lặng lẽ hạ tay xuống.",
+      "cause": "Tưởng đường đã thông",
+      "result": "Cả đàn băng qua",
+      "claim": {
+        "kind": "fiction"
+      },
+      "direction33": "Cả đàn băng qua",
+      "step": "consequence",
+      "sound": "air",
+      "reaction": "deadpan",
+      "freeze": "on",
+      "hit": 0.29,
+      "road35": true
+    },
+    {
+      "act": "explore",
+      "move": "tug",
+      "dino": "cross",
+      "seconds": 5.4,
+      "place": "city",
+      "level": 0.22,
+      "copy": [
+        "MỞ THÊM",
+        "MỘT LỐI?"
+      ],
+      "caption": "Cậu men theo mép rừng.",
+      "spoken": "Cậu chạy dọc mép rừng, tính tìm chỗ cho xe vòng qua. Đến đó, cậu thấy một vệt đất trũng.",
+      "cause": "Cả đàn băng qua",
+      "result": "Phát hiện vệt đất trũng",
+      "claim": {
+        "kind": "fiction"
+      },
+      "direction33": "Phát hiện vệt đất trũng",
+      "step": "attempt",
+      "sound": "step",
+      "reaction": "off",
+      "freeze": "off",
+      "road35": true
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "dino": "cross",
+      "seconds": 5.5,
+      "place": "jungle",
+      "level": 0.22,
+      "copy": [
+        "DẤU CHÂN",
+        "CHỒNG LÊN NHAU"
+      ],
+      "caption": "Dấu cũ đã mọc cỏ.",
+      "spoken": "Cỏ mọc ngay trong một dấu chân khổng lồ. Ngay cạnh đó là một dấu mới tinh. Đàn này đã đi lối này từ lâu.",
+      "cause": "Phát hiện vệt đất trũng",
+      "result": "Nhận ra đây là lối cũ",
+      "claim": {
+        "kind": "fiction"
+      },
+      "direction33": "Nhận ra đây là lối cũ",
+      "step": "consequence",
+      "sound": "step",
+      "reaction": "off",
+      "freeze": "off",
+      "road35": true
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "dino": "eat",
+      "seconds": 7.2,
+      "place": "jungle",
+      "level": 0.22,
+      "copy": [
+        "MỘT NGÀY",
+        "ĂN BAO NHIÊU?"
+      ],
+      "caption": "Có thể tới hàng trăm kg cây lá.",
+      "spoken": "Một con cổ dài khổng lồ có thể cần hàng trăm ký cây lá mỗi ngày. Cả đàn sẽ ăn ở đâu?",
+      "cause": "Nhận ra đây là lối cũ",
+      "result": "Cần tìm vùng thức ăn",
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "direction33": "Cần tìm vùng thức ăn",
+      "step": "insight",
+      "sound": "leaf",
+      "reaction": "off",
+      "freeze": "off",
+      "road35": true
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "dino": "walk",
+      "seconds": 6.9,
+      "place": "jungle",
+      "level": 0.22,
+      "copy": [
+        "HAI CÁNH RỪNG",
+        "MỘT LỐI MÒN"
+      ],
+      "caption": "Bản đồ trước khi làm đường.",
+      "spoken": "Cục Lạ mở lại bản đồ trước khi thi công. Thì ra lối mòn nối hai cánh rừng. Cả đàn đang sang bên kia kiếm ăn.",
+      "cause": "Cần tìm vùng thức ăn",
+      "result": "Tìm thấy lối mòn trên bản đồ cũ",
+      "claim": {
+        "kind": "fiction"
+      },
+      "direction33": "Tìm thấy lối mòn trên bản đồ cũ",
+      "step": "verify",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "road35": true
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "dino": "cross",
+      "seconds": 7.2,
+      "place": "jungle",
+      "level": 0.22,
+      "copy": [
+        "BẢN VẼ",
+        "CỦA CỤC LẠ"
+      ],
+      "caption": "Một nét bút cắt ngang lối mòn.",
+      "spoken": "Cậu đặt bản vẽ lên trên. Đoạn đường thẳng tắp mà cậu tự hào nhất lại cắt đúng giữa lối mòn.",
+      "cause": "Tìm thấy lối mòn trên bản đồ cũ",
+      "result": "Nhận ra điểm giao cắt",
+      "claim": {
+        "kind": "fiction"
+      },
+      "direction33": "Nhận ra điểm giao cắt",
+      "step": "insight",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "road35": true
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "dino": "cross",
+      "seconds": 5.8,
+      "place": "city",
+      "level": 0.22,
+      "copy": [
+        "DỜI ĐƯỜNG",
+        "VẪN GẶP ĐÀN"
+      ],
+      "caption": "Hai luồng vẫn gặp nhau.",
+      "spoken": "Cậu thử vòng lên phía bắc. Vẫn gặp đàn. Vòng xuống phía nam, chỉ đổi chỗ kẹt xe.",
+      "cause": "Nhận ra điểm giao cắt",
+      "result": "Đổi vị trí vẫn giao nhau",
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b08"
+        ],
+        "reason": "Trong phạm vi bản đồ, đường xe nối hai mép trái và phải, lối mòn nối trên và dưới. Hai tuyến cùng cao độ phải giao nhau. Cầu giả định đủ khoảng trống bên dưới."
+      },
+      "direction33": "Đổi vị trí vẫn giao nhau",
+      "step": "verify",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "road35": true
+    },
+    {
+      "act": "conclusion",
+      "move": "recover",
+      "dino": "walk",
+      "seconds": 6.6,
+      "place": "city",
+      "level": 0.22,
+      "copy": [
+        "NÂNG ĐƯỜNG",
+        "CHO XE QUA"
+      ],
+      "caption": "Giữ lối đi cho đàn ở dưới.",
+      "spoken": "Cậu phác một cây cầu. Xe đi trên, đàn đi dưới. Hóa ra chính con đường của cậu đã chắn lối của chúng.",
+      "cause": "Đổi vị trí vẫn giao nhau",
+      "result": "Tách hai luồng bằng cầu",
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b08"
+        ],
+        "reason": "Trong phạm vi bản đồ, đường xe nối hai mép trái và phải, lối mòn nối trên và dưới. Hai tuyến cùng cao độ phải giao nhau. Cầu giả định đủ khoảng trống bên dưới."
+      },
+      "direction33": "Tách hai luồng bằng cầu",
+      "sound": "step",
+      "reaction": "off",
+      "freeze": "off",
+      "road35": true
+    },
+    {
+      "act": "conclusion",
+      "move": "tug",
+      "dino": "peek",
+      "seconds": 8,
+      "place": "city",
+      "level": 0.22,
+      "copy": [
+        "BIÊN BẢN",
+        "NGÀY THÔNG XE"
+      ],
+      "caption": "Cậu sửa lại đúng hai chữ.",
+      "spoken": "Trong biên bản, mục “Vật cản”, Cục Lạ ghi “khủng long”. Cậu nhìn lại bản vẽ, gạch đi, rồi viết… “con đường”.",
+      "cause": "Tách hai luồng bằng cầu",
+      "result": "Sửa biên bản",
+      "claim": {
+        "kind": "fiction"
+      },
+      "direction33": "Sửa biên bản",
+      "epilogue": true,
+      "sound": "air",
+      "reaction": "waistband",
+      "freeze": "off",
+      "hit": 0.78,
+      "road35": true
+    }
+  ],
+  "quiet33": true,
+  "commute33": true
+}

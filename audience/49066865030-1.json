@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "observed_at": "2026-12-13T04:29:52.261Z",
+  "platforms": {
+    "yt": "ok",
+    "fb": "metrics_unavailable_or_scope_missing",
+    "tt": "ok"
+  },
+  "videos": [
+    {
+      "platform": "fb",
+      "episode": "thoi_loi",
+      "version": 42,
+      "master_sha256": "956d08eea39990f8495585f013c7ddd6b0bc3207a5bf5af31746745dfb6668bc",
+      "published_at": "2026-12-13T02:38:46+0000",
+      "views": null,
+      "view_metric": "total_video_views",
+      "average_watch_ms": null,
+      "watch_metric": "total_video_avg_time_watched",
+      "likes": null,
+      "comments": null
+    },
+    {
+      "platform": "yt",
+      "episode": "thoi_loi",
+      "version": 42,
+      "master_sha256": "956d08eea39990f8495585f013c7ddd6b0bc3207a5bf5af31746745dfb6668bc",
+      "published_at": "2026-12-13T02:39:18Z",
+      "views": 516,
+      "likes": 10,
+      "comments": 0
+    }
+  ],
+  "tiktok": {
+    "channel": {
+      "followers": 0,
+      "following": 1,
+      "likes": 14,
+      "video_count": 1
+    },
+    "public_videos": [
+      {
+        "video_id": "7718435187012488469",
+        "title": "\u1ee6a\u2026 kh\u1ee7ng long n\u1eb7ng h\u00e0ng ch\u1ee5c t\u1ea5n m\u00e0 bi\u1ebft leo t\u01b0\u1eddng \u00e1? \ud83e\udd95 #cuclastudio #whatif #khunglong #khoahoc #suthatthuvi",
+        "published_at": "2026-12-12T15:10:37.000Z",
+        "views": 232,
+        "likes": 14,
+        "comments": 0,
+        "shares": 0,
+        "episode_match": null
+      }
+    ],
+    "video_list_status": "ok",
+    "channel_status": "ok",
+    "coverage": "latest 20 public videos; no assumed episode match",
+    "has_more": false
+  }
+}

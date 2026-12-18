@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "episodes": [
+    {
+      "episode": "thoi_loi",
+      "version": 42,
+      "master_sha256": "956d08eea39990f8495585f013c7ddd6b0bc3207a5bf5af31746745dfb6668bc",
+      "observed_at": "2026-12-13T09:27:07.093000+00:00",
+      "source": "49092667872-1.json",
+      "status": "awaiting_retention"
+    }
+  ],
+  "policy": "Exact master identity and final frame boundaries only; no automatic creative rules or ranking from scene retention."
+}

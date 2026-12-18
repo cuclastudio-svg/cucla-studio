@@ -1,0 +1,6 @@
+render*/
+*.mp4
+*.wav
+*.sha256
+*.timeline.json
+output/

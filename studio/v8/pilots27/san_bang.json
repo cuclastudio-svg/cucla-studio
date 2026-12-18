@@ -1,0 +1,178 @@
+{
+  "slug": "san_bang",
+  "title": "Đang trượt mà nhảy lên, lúc đáp xuống có hết đà không?",
+  "mood": "rush",
+  "sources": [
+    {
+      "url": "https://openstax.org/books/college-physics/pages/3-4-projectile-motion",
+      "locator": "OpenStax College Physics 3.4 · Projectile Motion",
+      "finding": "Bỏ qua lực cản không khí, vận tốc ngang của vật ném không đổi trong thời gian bay."
+    }
+  ],
+  "story": {
+    "mode": "what_if",
+    "premise": "Cục Lạ đang trượt trên sân băng",
+    "goal": "Thử xem nhảy có xóa đà ngang hay không",
+    "question": "Đang trượt mà nhảy lên, lúc đáp xuống có hết đà không?",
+    "answer": "nhảy lên không xóa đà ngang",
+    "gag": "Đà đi trước quần theo sau",
+    "initial_state": "đứng yên"
+  },
+  "beats": [
+    {
+      "place": "ice",
+      "act": "hook",
+      "move": "run",
+      "level": 0.13,
+      "copy": [
+        "ĐANG TRƯỢT",
+        "NHẢY LÊN?"
+      ],
+      "caption": "Liệu có hết đà khi đáp xuống?",
+      "spoken": "Đang trượt mà nhảy lên, lúc đáp xuống có hết đà không?",
+      "cause": "đứng yên",
+      "result": "Liệu có hết đà khi đáp xuống?",
+      "seconds": 2.8,
+      "claim": {
+        "kind": "hypothesis"
+      },
+      "hit": 0.54
+    },
+    {
+      "place": "ice",
+      "act": "problem",
+      "move": "slide",
+      "level": 0.13,
+      "copy": [
+        "CHÂN NGHỈ",
+        "NGƯỜI VẪN ĐI"
+      ],
+      "caption": "Cục Lạ quên mất cái phanh.",
+      "spoken": "Chân nghỉ rồi. Sao người còn đi vậy?",
+      "cause": "Liệu có hết đà khi đáp xuống?",
+      "result": "Cục Lạ quên mất cái phanh.",
+      "seconds": 2.3,
+      "claim": {
+        "kind": "fiction"
+      },
+      "hit": 0.54
+    },
+    {
+      "place": "ice",
+      "act": "explore",
+      "move": "jump",
+      "level": 0.13,
+      "copy": [
+        "BẬT LÊN",
+        "THỬ XEM"
+      ],
+      "caption": "Chỉ bật lên, không đạp ngược.",
+      "spoken": "Thử bật lên, không đạp ngược xem sao.",
+      "cause": "Cục Lạ quên mất cái phanh.",
+      "result": "Chỉ bật lên, không đạp ngược.",
+      "seconds": 2.5,
+      "step": "attempt",
+      "claim": {
+        "kind": "hypothesis"
+      },
+      "hit": 0.54
+    },
+    {
+      "place": "ice",
+      "act": "explore",
+      "move": "fall",
+      "level": 0.13,
+      "copy": [
+        "ỐI!",
+        "QUÁ ĐÍCH"
+      ],
+      "caption": "Suýt đo băng bằng mặt.",
+      "spoken": "Ơ, sao lại đáp tận đây?",
+      "cause": "Chỉ bật lên, không đạp ngược.",
+      "result": "Suýt đo băng bằng mặt.",
+      "seconds": 2.3,
+      "step": "consequence",
+      "claim": {
+        "kind": "fiction"
+      },
+      "hit": 0.54
+    },
+    {
+      "place": "ice",
+      "act": "explore",
+      "move": "notice",
+      "level": 0.13,
+      "copy": [
+        "TRỌNG LỰC",
+        "KÉO XUỐNG"
+      ],
+      "caption": "Bỏ qua lực cản không khí.",
+      "spoken": "Khi đang bay, nếu bỏ qua sức cản không khí, trọng lực chỉ kéo xuống.",
+      "cause": "Suýt đo băng bằng mặt.",
+      "result": "Bỏ qua lực cản không khí.",
+      "seconds": 3.6,
+      "step": "insight",
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      }
+    },
+    {
+      "place": "ice",
+      "act": "explore",
+      "move": "jump",
+      "level": 0.13,
+      "copy": [
+        "NHÌN LẠI",
+        "ĐƯỜNG BAY"
+      ],
+      "caption": "Tốc độ ngang vẫn giữ nguyên.",
+      "spoken": "Nhìn lại nhé. Không có lực ngang nên Cục Lạ vẫn tiến về trước.",
+      "cause": "Bỏ qua lực cản không khí.",
+      "result": "Tốc độ ngang vẫn giữ nguyên.",
+      "seconds": 3.2,
+      "step": "verify",
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b05"
+        ],
+        "reason": "Trong thời gian bay gia tốc ngang bằng không."
+      },
+      "hit": 0.54
+    },
+    {
+      "place": "ice",
+      "act": "conclusion",
+      "move": "tug",
+      "level": 0.13,
+      "copy": [
+        "NHẢY LÊN",
+        "VẪN CÒN ĐÀ"
+      ],
+      "caption": "May mà quần còn theo kịp.",
+      "spoken": "Vậy nhảy lên không xóa đà ngang. May mà quần còn theo kịp!",
+      "cause": "Tốc độ ngang vẫn giữ nguyên.",
+      "result": "May mà quần còn theo kịp.",
+      "seconds": 3.3,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b06"
+        ],
+        "reason": "Vận tốc ngang ngay trước khi chạm đất bằng lúc vừa bật lên."
+      }
+    }
+  ],
+  "science": {
+    "assumptions": [
+      "Cú bật chỉ thêm vận tốc thẳng đứng. Bỏ qua sức cản không khí."
+    ],
+    "limits": [
+      "Nếu đạp ngược lúc rời băng hoặc chịu lực ngang, kết quả có thể khác. Pha tiếp đất chỉ minh họa."
+    ],
+    "review_hash": "642057a41787d74513f4b09c36d228716f77119563c2cbb761510c94a1e43291"
+  }
+}

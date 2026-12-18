@@ -1,0 +1,2410 @@
+{
+  "schema": 1,
+  "episode": "khong_biet_dau",
+  "version": 2,
+  "title": "Nếu con người không còn cảm thấy đau?",
+  "run_id": "49075488597",
+  "attempt": "1",
+  "commit": "b8508c0df42e8490b60078889b746cc0e18188b1",
+  "job_outcome": "success",
+  "story_path": "episodes/khong_biet_dau/story.json",
+  "set": "pain_sets",
+  "series_id": "human",
+  "beats": 22,
+  "poses": {
+    "look_back": 3,
+    "slip_fall": 1,
+    "turn_front": 4,
+    "magnify": 3,
+    "butt_wiggle": 1,
+    "turn_back": 2,
+    "facepalm": 2,
+    "camera": 1,
+    "map": 1,
+    "tape": 1
+  },
+  "declared_scene_usage": {
+    "pain_clinic": 6,
+    "pain_stairs": 1,
+    "pain_office": 1,
+    "pain_hero": 1,
+    "pain_gym": 3,
+    "pain_nerve": 4,
+    "pain_alarm": 2,
+    "pain_injury": 1,
+    "pain_home": 2,
+    "pain_checkout": 1
+  },
+  "rendered_background_frames": {
+    "pain_clinic": 677,
+    "pain_stairs": 120,
+    "pain_office": 101,
+    "pain_hero": 68,
+    "pain_gym": 335,
+    "pain_nerve": 469,
+    "pain_alarm": 251,
+    "pain_injury": 170,
+    "pain_home": 231,
+    "pain_checkout": 200
+  },
+  "thumbnail": {
+    "template": "bright_v1",
+    "mascot_rig_height": 650,
+    "mascot_pose": "turn_front",
+    "mascot_anchor": [
+      350,
+      1595
+    ],
+    "mascot_bounds": [
+      78.0,
+      946.0,
+      559.0,
+      1629.0
+    ],
+    "logo": {
+      "x": 584,
+      "y": 355,
+      "width": 310,
+      "dark": true
+    },
+    "color": {
+      "mean_luma": 0.5447235703468323,
+      "median_luma": 0.6572023630142212,
+      "mean_saturation": 0.351378470659256
+    },
+    "background_id": null
+  },
+  "sound_usage": {
+    "edition": 34,
+    "rendered_accents": {
+      "reveal": 3,
+      "comic": 3,
+      "impact": 1,
+      "step": 3,
+      "chime": 6,
+      "swish": 2,
+      "hush": 3,
+      "air": 1
+    },
+    "comic_cues": [
+      {
+        "beat_id": "b22",
+        "kind": "reversal",
+        "accent": "comic",
+        "at": 83.46666666666667,
+        "music_rms_before": 0.04107148200273514,
+        "music_rms_after": 0.028039800003170967
+      }
+    ],
+    "speech_duck_samples": 0
+  },
+  "rendered_pose_usage": {
+    "shock": 1,
+    "look_back": 3,
+    "slip_fall": 1,
+    "turn_front": 4,
+    "magnify": 3,
+    "butt_wiggle": 1,
+    "turn_back": 2,
+    "facepalm": 2,
+    "camera": 1,
+    "map": 1,
+    "idea": 1,
+    "tape": 1,
+    "idle": 1
+  },
+  "camera_usage": [
+    {
+      "beat_id": "b01",
+      "intent": "push",
+      "zoom_min": 1.0,
+      "zoom_max": 1.04497,
+      "frames": 72
+    },
+    {
+      "beat_id": "b02",
+      "intent": "reaction",
+      "zoom_min": 1.0,
+      "zoom_max": 1.035,
+      "frames": 76
+    },
+    {
+      "beat_id": "b03",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 120
+    },
+    {
+      "beat_id": "b04",
+      "intent": "pull",
+      "zoom_min": 1.00001,
+      "zoom_max": 1.045,
+      "frames": 101
+    },
+    {
+      "beat_id": "b05",
+      "intent": "push",
+      "zoom_min": 1.0,
+      "zoom_max": 1.04499,
+      "frames": 150
+    },
+    {
+      "beat_id": "b06",
+      "intent": "reaction",
+      "zoom_min": 1.0,
+      "zoom_max": 1.035,
+      "frames": 130
+    },
+    {
+      "beat_id": "b07",
+      "intent": "pull",
+      "zoom_min": 1.00003,
+      "zoom_max": 1.045,
+      "frames": 68
+    },
+    {
+      "beat_id": "b08",
+      "intent": "push",
+      "zoom_min": 1.0,
+      "zoom_max": 1.04499,
+      "frames": 153
+    },
+    {
+      "beat_id": "b09",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 82
+    },
+    {
+      "beat_id": "b10",
+      "intent": "push",
+      "zoom_min": 1.0,
+      "zoom_max": 1.04499,
+      "frames": 104
+    },
+    {
+      "beat_id": "b11",
+      "intent": "pull",
+      "zoom_min": 1.00001,
+      "zoom_max": 1.045,
+      "frames": 142
+    },
+    {
+      "beat_id": "b12",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 109
+    },
+    {
+      "beat_id": "b13",
+      "intent": "push",
+      "zoom_min": 1.0,
+      "zoom_max": 1.045,
+      "frames": 167
+    },
+    {
+      "beat_id": "b14",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 160
+    },
+    {
+      "beat_id": "b15",
+      "intent": "pull",
+      "zoom_min": 1.0,
+      "zoom_max": 1.045,
+      "frames": 170
+    },
+    {
+      "beat_id": "b16",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 178
+    },
+    {
+      "beat_id": "b17",
+      "intent": "reaction",
+      "zoom_min": 1.0,
+      "zoom_max": 1.03493,
+      "frames": 53
+    },
+    {
+      "beat_id": "b18",
+      "intent": "pull",
+      "zoom_min": 1.00002,
+      "zoom_max": 1.045,
+      "frames": 84
+    },
+    {
+      "beat_id": "b19",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 98
+    },
+    {
+      "beat_id": "b20",
+      "intent": "locked",
+      "zoom_min": 1.0,
+      "zoom_max": 1.0,
+      "frames": 55
+    },
+    {
+      "beat_id": "b21",
+      "intent": "pull",
+      "zoom_min": 1.00001,
+      "zoom_max": 1.045,
+      "frames": 150
+    },
+    {
+      "beat_id": "b22",
+      "intent": "reaction",
+      "zoom_min": 1.0,
+      "zoom_max": 1.035,
+      "frames": 200
+    }
+  ],
+  "declared_continuity": [
+    {
+      "world": "story",
+      "location": "clinic",
+      "transition": "open",
+      "why": "Chuyển cảnh theo lời đọc, gãy xương"
+    },
+    {
+      "world": "story",
+      "location": "clinic",
+      "transition": "same",
+      "why": "Tiếp tục cùng tình huống"
+    },
+    {
+      "world": "story",
+      "location": "stairs",
+      "transition": "cutaway",
+      "why": "Hồi tưởng sự cố ngày hôm qua"
+    },
+    {
+      "world": "story",
+      "location": "office",
+      "transition": "cutaway",
+      "why": "Chuyển cảnh theo lời đọc, không đau"
+    },
+    {
+      "world": "story",
+      "location": "clinic",
+      "transition": "return",
+      "why": "Chuyển cảnh theo lời đọc, cổ chân"
+    },
+    {
+      "world": "story",
+      "location": "clinic",
+      "transition": "same",
+      "why": "Tiếp tục cùng tình huống"
+    },
+    {
+      "world": "visual_metaphor",
+      "location": "hero",
+      "transition": "cutaway",
+      "why": "Chuyển cảnh theo lời đọc, siêu năng lực"
+    },
+    {
+      "world": "story",
+      "location": "gym",
+      "transition": "cutaway",
+      "why": "Chuyển cảnh theo lời đọc, không sợ"
+    },
+    {
+      "world": "story",
+      "location": "clinic",
+      "transition": "return",
+      "why": "Chuyển cảnh theo lời đọc, tổn thương"
+    },
+    {
+      "world": "visual_metaphor",
+      "location": "nerve",
+      "transition": "cutaway",
+      "why": "Chuyển cảnh theo lời đọc, mất đi"
+    },
+    {
+      "world": "visual_metaphor",
+      "location": "alarm",
+      "transition": "cutaway",
+      "why": "Chuyển cảnh theo lời đọc, chuông"
+    },
+    {
+      "world": "visual_metaphor",
+      "location": "alarm",
+      "transition": "same",
+      "why": "Tiếp tục cùng tình huống"
+    },
+    {
+      "world": "story",
+      "location": "clinic",
+      "transition": "return",
+      "why": "Chuyển cảnh theo lời đọc, ngoài đời"
+    },
+    {
+      "world": "visual_metaphor",
+      "location": "nerve",
+      "transition": "cutaway",
+      "why": "Chuyển cảnh theo lời đọc, biến thể gene"
+    },
+    {
+      "world": "visual_metaphor",
+      "location": "injury",
+      "transition": "cutaway",
+      "why": "Chuyển cảnh theo lời đọc, chấn thương"
+    },
+    {
+      "world": "story",
+      "location": "home",
+      "transition": "cutaway",
+      "why": "Chuyển cảnh theo lời đọc, kiểm tra"
+    },
+    {
+      "world": "story",
+      "location": "home",
+      "transition": "same",
+      "why": "Tiếp tục cùng tình huống"
+    },
+    {
+      "world": "story",
+      "location": "gym",
+      "transition": "cutaway",
+      "why": "Chuyển cảnh theo lời đọc, phòng gym"
+    },
+    {
+      "world": "story",
+      "location": "gym",
+      "transition": "same",
+      "why": "Tiếp tục cùng tình huống"
+    },
+    {
+      "world": "visual_metaphor",
+      "location": "nerve",
+      "transition": "cutaway",
+      "why": "Chuyển cảnh theo lời đọc, trớ trêu"
+    },
+    {
+      "world": "visual_metaphor",
+      "location": "nerve",
+      "transition": "same",
+      "why": "Tiếp tục cùng tình huống"
+    },
+    {
+      "world": "story",
+      "location": "checkout",
+      "transition": "return",
+      "why": "Chuyển cảnh theo lời đọc, hóa đơn"
+    }
+  ],
+  "learning_applied": [
+    "L002",
+    "L006",
+    "L009",
+    "L012",
+    "L015",
+    "L016",
+    "L019",
+    "L020",
+    "L021"
+  ],
+  "planned_seconds": 106.2,
+  "measured_seconds": 87.38,
+  "alignment_suspicious": [],
+  "completed_stage_stamps": [
+    "align",
+    "mux",
+    "qc",
+    "export"
+  ],
+  "voice_sha256": "f0fa9d26a7bcca1a7f9d3ea01f1af2669d3e1e6ace82b01c24e7653926eeb14b",
+  "technical_qc": {
+    "status": null,
+    "errors": [],
+    "checks": {
+      "decoded_audio_timing": true,
+      "lead_coverage": true,
+      "resolution": true,
+      "streams": true,
+      "frame_count": true,
+      "fps": true,
+      "duration": true,
+      "sync": true,
+      "faststart": true,
+      "no_black": true,
+      "no_freeze": true,
+      "loudness": true,
+      "true_peak": true
+    },
+    "resolution": [
+      1080,
+      1920
+    ],
+    "fps": "30/1",
+    "decoded_frames": 2622,
+    "video_seconds": 87.4
+  },
+  "master_sha256": "928617079709d7fde58a3651e7ec3f7b78a234d285a92f09e86a2c3d33f1e428",
+  "master_bytes": 19099085,
+  "review_receipt": {
+    "id": "928617079709d7fde58a",
+    "duplicate": false,
+    "review_state": "pending"
+  },
+  "creative_review": {
+    "schema": 1,
+    "status": "review_required",
+    "video_sha256": "928617079709d7fde58a3651e7ec3f7b78a234d285a92f09e86a2c3d33f1e428",
+    "method": "One decoded final-MP4 midpoint per beat; actor bounds measured before encoding on same frame. Heuristic review flags, not ratings.",
+    "samples": [
+      {
+        "beat_id": "b01",
+        "frame": 35,
+        "seconds": 2.4,
+        "actor_center_x": 0.266,
+        "actor_height_fraction": 0.268,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.614,
+        "previous_sample_delta": null,
+        "pose": "shock",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.04497,
+          "frames": 72
+        }
+      },
+      {
+        "beat_id": "b02",
+        "frame": 109,
+        "seconds": 2.53,
+        "actor_center_x": 0.252,
+        "actor_height_fraction": 0.281,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.587,
+        "previous_sample_delta": 0.099,
+        "pose": "look_back",
+        "camera": {
+          "intent": "reaction",
+          "zoom_min": 1.0,
+          "zoom_max": 1.035,
+          "frames": 76
+        }
+      },
+      {
+        "beat_id": "b03",
+        "frame": 207,
+        "seconds": 4.0,
+        "actor_center_x": 0.49,
+        "actor_height_fraction": 0.209,
+        "side": "center",
+        "scale": "small",
+        "mean_luma": 0.616,
+        "previous_sample_delta": 0.193,
+        "pose": "slip_fall",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 120
+        }
+      },
+      {
+        "beat_id": "b04",
+        "frame": 318,
+        "seconds": 3.37,
+        "actor_center_x": 0.251,
+        "actor_height_fraction": 0.275,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.602,
+        "previous_sample_delta": 0.1235,
+        "pose": "turn_front",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.00001,
+          "zoom_max": 1.045,
+          "frames": 101
+        }
+      },
+      {
+        "beat_id": "b05",
+        "frame": 443,
+        "seconds": 5.0,
+        "actor_center_x": 0.241,
+        "actor_height_fraction": 0.272,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.583,
+        "previous_sample_delta": 0.1699,
+        "pose": "magnify",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.04499,
+          "frames": 150
+        }
+      },
+      {
+        "beat_id": "b06",
+        "frame": 583,
+        "seconds": 4.33,
+        "actor_center_x": 0.229,
+        "actor_height_fraction": 0.281,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.575,
+        "previous_sample_delta": 0.0551,
+        "pose": "turn_front",
+        "camera": {
+          "intent": "reaction",
+          "zoom_min": 1.0,
+          "zoom_max": 1.035,
+          "frames": 130
+        }
+      },
+      {
+        "beat_id": "b07",
+        "frame": 682,
+        "seconds": 2.27,
+        "actor_center_x": 0.425,
+        "actor_height_fraction": 0.298,
+        "side": "center",
+        "scale": "medium",
+        "mean_luma": 0.529,
+        "previous_sample_delta": 0.2164,
+        "pose": "butt_wiggle",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.00003,
+          "zoom_max": 1.045,
+          "frames": 68
+        }
+      },
+      {
+        "beat_id": "b08",
+        "frame": 793,
+        "seconds": 5.1,
+        "actor_center_x": 0.206,
+        "actor_height_fraction": 0.254,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.57,
+        "previous_sample_delta": 0.1666,
+        "pose": "turn_front",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.04499,
+          "frames": 153
+        }
+      },
+      {
+        "beat_id": "b09",
+        "frame": 910,
+        "seconds": 2.73,
+        "actor_center_x": 0.259,
+        "actor_height_fraction": 0.272,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.581,
+        "previous_sample_delta": 0.1795,
+        "pose": "look_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 82
+        }
+      },
+      {
+        "beat_id": "b10",
+        "frame": 1003,
+        "seconds": 3.47,
+        "actor_center_x": 0.236,
+        "actor_height_fraction": 0.247,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.298,
+        "previous_sample_delta": 0.273,
+        "pose": "turn_back",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.04499,
+          "frames": 104
+        }
+      },
+      {
+        "beat_id": "b11",
+        "frame": 1126,
+        "seconds": 4.73,
+        "actor_center_x": 0.236,
+        "actor_height_fraction": 0.265,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.628,
+        "previous_sample_delta": 0.3304,
+        "pose": "magnify",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.00001,
+          "zoom_max": 1.045,
+          "frames": 142
+        }
+      },
+      {
+        "beat_id": "b12",
+        "frame": 1252,
+        "seconds": 3.63,
+        "actor_center_x": 0.239,
+        "actor_height_fraction": 0.254,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.593,
+        "previous_sample_delta": 0.0847,
+        "pose": "facepalm",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 109
+        }
+      },
+      {
+        "beat_id": "b13",
+        "frame": 1390,
+        "seconds": 5.57,
+        "actor_center_x": 0.238,
+        "actor_height_fraction": 0.276,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.601,
+        "previous_sample_delta": 0.1824,
+        "pose": "camera",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.045,
+          "frames": 167
+        }
+      },
+      {
+        "beat_id": "b14",
+        "frame": 1553,
+        "seconds": 5.33,
+        "actor_center_x": 0.229,
+        "actor_height_fraction": 0.239,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.306,
+        "previous_sample_delta": 0.2903,
+        "pose": "magnify",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 160
+        }
+      },
+      {
+        "beat_id": "b15",
+        "frame": 1718,
+        "seconds": 5.67,
+        "actor_center_x": 0.255,
+        "actor_height_fraction": 0.275,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.569,
+        "previous_sample_delta": 0.2503,
+        "pose": "turn_back",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.0,
+          "zoom_max": 1.045,
+          "frames": 170
+        }
+      },
+      {
+        "beat_id": "b16",
+        "frame": 1892,
+        "seconds": 5.93,
+        "actor_center_x": 0.346,
+        "actor_height_fraction": 0.261,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.668,
+        "previous_sample_delta": 0.1882,
+        "pose": "map",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 178
+        }
+      },
+      {
+        "beat_id": "b17",
+        "frame": 2008,
+        "seconds": 1.77,
+        "actor_center_x": 0.237,
+        "actor_height_fraction": 0.265,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.661,
+        "previous_sample_delta": 0.0677,
+        "pose": "idea",
+        "camera": {
+          "intent": "reaction",
+          "zoom_min": 1.0,
+          "zoom_max": 1.03493,
+          "frames": 53
+        }
+      },
+      {
+        "beat_id": "b18",
+        "frame": 2076,
+        "seconds": 2.8,
+        "actor_center_x": 0.454,
+        "actor_height_fraction": 0.255,
+        "side": "center",
+        "scale": "medium",
+        "mean_luma": 0.57,
+        "previous_sample_delta": 0.1485,
+        "pose": "tape",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.00002,
+          "zoom_max": 1.045,
+          "frames": 84
+        }
+      },
+      {
+        "beat_id": "b19",
+        "frame": 2167,
+        "seconds": 3.27,
+        "actor_center_x": 0.227,
+        "actor_height_fraction": 0.248,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.598,
+        "previous_sample_delta": 0.0753,
+        "pose": "look_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 98
+        }
+      },
+      {
+        "beat_id": "b20",
+        "frame": 2244,
+        "seconds": 1.83,
+        "actor_center_x": 0.219,
+        "actor_height_fraction": 0.23,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.279,
+        "previous_sample_delta": 0.3361,
+        "pose": "idle",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 55
+        }
+      },
+      {
+        "beat_id": "b21",
+        "frame": 2346,
+        "seconds": 5.0,
+        "actor_center_x": 0.215,
+        "actor_height_fraction": 0.25,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.301,
+        "previous_sample_delta": 0.0581,
+        "pose": "turn_front",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.00001,
+          "zoom_max": 1.045,
+          "frames": 150
+        }
+      },
+      {
+        "beat_id": "b22",
+        "frame": 2521,
+        "seconds": 6.67,
+        "actor_center_x": 0.26,
+        "actor_height_fraction": 0.296,
+        "side": "left",
+        "scale": "medium",
+        "mean_luma": 0.671,
+        "previous_sample_delta": 0.3685,
+        "pose": "facepalm",
+        "camera": {
+          "intent": "reaction",
+          "zoom_min": 1.0,
+          "zoom_max": 1.035,
+          "frames": 200
+        }
+      }
+    ],
+    "flags": [
+      {
+        "kind": "repeated_composition",
+        "beats": [
+          "b08",
+          "b09",
+          "b10",
+          "b11"
+        ],
+        "note": "Four consecutive midpoint samples in same actor position/size bucket; inspect intentional continuity versus monotony."
+      },
+      {
+        "kind": "repeated_composition",
+        "beats": [
+          "b19",
+          "b20",
+          "b21",
+          "b22"
+        ],
+        "note": "Four consecutive midpoint samples in same actor position/size bucket; inspect intentional continuity versus monotony."
+      }
+    ],
+    "summary": {
+      "beats": 22,
+      "actor_sides": {
+        "left": 19,
+        "center": 3
+      },
+      "actor_scales": {
+        "medium": 21,
+        "small": 1
+      },
+      "flag_count": 2
+    },
+    "manual_checks": [
+      "scientific accuracy",
+      "spoken meaning vs visual",
+      "actual motion and continuity",
+      "humor",
+      "voice and music listening",
+      "thumbnail aesthetic"
+    ],
+    "contact_sheet": "creative_contact.jpg"
+  },
+  "preview_review": {
+    "schema": 1,
+    "status": "review_required",
+    "method": "Real renderer at start/mid/end of each planned beat before TTS. Estimated timing, not final MP4.",
+    "beats": [
+      {
+        "beat_id": "b01",
+        "role": "hook",
+        "samples": [
+          {
+            "frame": 0,
+            "actor_box": [
+              74,
+              784,
+              503,
+              1250
+            ],
+            "zoom": 1.0,
+            "background": "pain_clinic"
+          },
+          {
+            "frame": 49,
+            "actor_box": [
+              63,
+              740,
+              510,
+              1257
+            ],
+            "zoom": 1.022159102503455,
+            "background": "pain_clinic"
+          },
+          {
+            "frame": 98,
+            "actor_box": [
+              53,
+              741,
+              509,
+              1264
+            ],
+            "zoom": 1.0449863186502304,
+            "background": "pain_clinic"
+          }
+        ]
+      },
+      {
+        "beat_id": "b02",
+        "role": "setup",
+        "samples": [
+          {
+            "frame": 99,
+            "actor_box": [
+              73,
+              754,
+              436,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": "pain_clinic"
+          },
+          {
+            "frame": 146,
+            "actor_box": [
+              110,
+              751,
+              434,
+              1286
+            ],
+            "zoom": 1.0349157570783138,
+            "background": "pain_clinic"
+          },
+          {
+            "frame": 194,
+            "actor_box": [
+              74,
+              754,
+              436,
+              1274
+            ],
+            "zoom": 1.0000000360970998,
+            "background": "pain_clinic"
+          }
+        ]
+      },
+      {
+        "beat_id": "b03",
+        "role": "setup",
+        "samples": [
+          {
+            "frame": 195,
+            "actor_box": [
+              150,
+              567,
+              411,
+              971
+            ],
+            "zoom": 1.0,
+            "background": "pain_stairs"
+          },
+          {
+            "frame": 263,
+            "actor_box": [
+              400,
+              637,
+              661,
+              1041
+            ],
+            "zoom": 1.0,
+            "background": "pain_stairs"
+          },
+          {
+            "frame": 332,
+            "actor_box": [
+              649,
+              883,
+              951,
+              1272
+            ],
+            "zoom": 1.0,
+            "background": "pain_stairs"
+          }
+        ]
+      },
+      {
+        "beat_id": "b04",
+        "role": "setup",
+        "samples": [
+          {
+            "frame": 333,
+            "actor_box": [
+              129,
+              753,
+              452,
+              1289
+            ],
+            "zoom": 1.045,
+            "background": "pain_office"
+          },
+          {
+            "frame": 397,
+            "actor_box": [
+              88,
+              757,
+              454,
+              1282
+            ],
+            "zoom": 1.022761622666348,
+            "background": "pain_office"
+          },
+          {
+            "frame": 461,
+            "actor_box": [
+              97,
+              760,
+              455,
+              1274
+            ],
+            "zoom": 1.00000807056821,
+            "background": "pain_office"
+          }
+        ]
+      },
+      {
+        "beat_id": "b05",
+        "role": "setup",
+        "samples": [
+          {
+            "frame": 462,
+            "actor_box": [
+              75,
+              755,
+              571,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": "pain_clinic"
+          },
+          {
+            "frame": 548,
+            "actor_box": [
+              64,
+              765,
+              456,
+              1283
+            ],
+            "zoom": 1.022112086049722,
+            "background": "pain_clinic"
+          },
+          {
+            "frame": 635,
+            "actor_box": [
+              55,
+              744,
+              575,
+              1290
+            ],
+            "zoom": 1.0449955581067967,
+            "background": "pain_clinic"
+          }
+        ]
+      },
+      {
+        "beat_id": "b06",
+        "role": "setup",
+        "samples": [
+          {
+            "frame": 636,
+            "actor_box": [
+              124,
+              752,
+              436,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": "pain_clinic"
+          },
+          {
+            "frame": 697,
+            "actor_box": [
+              62,
+              747,
+              434,
+              1286
+            ],
+            "zoom": 1.0349871587341952,
+            "background": "pain_clinic"
+          },
+          {
+            "frame": 758,
+            "actor_box": [
+              74,
+              754,
+              436,
+              1274
+            ],
+            "zoom": 1.0000000134359752,
+            "background": "pain_clinic"
+          }
+        ]
+      },
+      {
+        "beat_id": "b07",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 759,
+            "actor_box": [
+              225,
+              704,
+              634,
+              1292
+            ],
+            "zoom": 1.045,
+            "background": "pain_hero"
+          },
+          {
+            "frame": 818,
+            "actor_box": [
+              286,
+              710,
+              632,
+              1284
+            ],
+            "zoom": 1.0230624479166666,
+            "background": "pain_hero"
+          },
+          {
+            "frame": 878,
+            "actor_box": [
+              237,
+              716,
+              629,
+              1276
+            ],
+            "zoom": 1.0000093229166667,
+            "background": "pain_hero"
+          }
+        ]
+      },
+      {
+        "beat_id": "b08",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 879,
+            "actor_box": [
+              101,
+              796,
+              389,
+              1272
+            ],
+            "zoom": 1.0,
+            "background": "pain_gym"
+          },
+          {
+            "frame": 967,
+            "actor_box": [
+              53,
+              790,
+              391,
+              1280
+            ],
+            "zoom": 1.022309324062668,
+            "background": "pain_gym"
+          },
+          {
+            "frame": 1055,
+            "actor_box": [
+              53,
+              790,
+              401,
+              1288
+            ],
+            "zoom": 1.044995707123578,
+            "background": "pain_gym"
+          }
+        ]
+      },
+      {
+        "beat_id": "b09",
+        "role": "turn",
+        "samples": [
+          {
+            "frame": 1056,
+            "actor_box": [
+              74,
+              756,
+              436,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": "pain_clinic"
+          },
+          {
+            "frame": 1111,
+            "actor_box": [
+              124,
+              753,
+              436,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": "pain_clinic"
+          },
+          {
+            "frame": 1166,
+            "actor_box": [
+              74,
+              752,
+              436,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": "pain_clinic"
+          }
+        ]
+      },
+      {
+        "beat_id": "b10",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 1167,
+            "actor_box": [
+              75,
+              802,
+              400,
+              1272
+            ],
+            "zoom": 1.0,
+            "background": "pain_nerve"
+          },
+          {
+            "frame": 1220,
+            "actor_box": [
+              110,
+              802,
+              399,
+              1279
+            ],
+            "zoom": 1.0218750714449016,
+            "background": "pain_nerve"
+          },
+          {
+            "frame": 1274,
+            "actor_box": [
+              102,
+              801,
+              395,
+              1287
+            ],
+            "zoom": 1.0449884973708277,
+            "background": "pain_nerve"
+          }
+        ]
+      },
+      {
+        "beat_id": "b11",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 1275,
+            "actor_box": [
+              53,
+              759,
+              563,
+              1289
+            ],
+            "zoom": 1.045,
+            "background": "pain_alarm"
+          },
+          {
+            "frame": 1355,
+            "actor_box": [
+              63,
+              771,
+              447,
+              1282
+            ],
+            "zoom": 1.022916645497807,
+            "background": "pain_alarm"
+          },
+          {
+            "frame": 1436,
+            "actor_box": [
+              74,
+              763,
+              562,
+              1274
+            ],
+            "zoom": 1.000005122864062,
+            "background": "pain_alarm"
+          }
+        ]
+      },
+      {
+        "beat_id": "b12",
+        "role": "turn",
+        "samples": [
+          {
+            "frame": 1437,
+            "actor_box": [
+              74,
+              763,
+              428,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": "pain_alarm"
+          },
+          {
+            "frame": 1507,
+            "actor_box": [
+              73,
+              785,
+              443,
+              1275
+            ],
+            "zoom": 1.0,
+            "background": "pain_alarm"
+          },
+          {
+            "frame": 1577,
+            "actor_box": [
+              73,
+              765,
+              428,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": "pain_alarm"
+          }
+        ]
+      },
+      {
+        "beat_id": "b13",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 1578,
+            "actor_box": [
+              74,
+              755,
+              456,
+              1274
+            ],
+            "zoom": 1.0,
+            "background": "pain_clinic"
+          },
+          {
+            "frame": 1679,
+            "actor_box": [
+              64,
+              750,
+              450,
+              1282
+            ],
+            "zoom": 1.022169128248185,
+            "background": "pain_clinic"
+          },
+          {
+            "frame": 1781,
+            "actor_box": [
+              55,
+              748,
+              460,
+              1290
+            ],
+            "zoom": 1.0449967666564897,
+            "background": "pain_clinic"
+          }
+        ]
+      },
+      {
+        "beat_id": "b14",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 1782,
+            "actor_box": [
+              75,
+              806,
+              519,
+              1272
+            ],
+            "zoom": 1.0,
+            "background": "pain_nerve"
+          },
+          {
+            "frame": 1883,
+            "actor_box": [
+              75,
+              814,
+              419,
+              1273
+            ],
+            "zoom": 1.0,
+            "background": "pain_nerve"
+          },
+          {
+            "frame": 1985,
+            "actor_box": [
+              75,
+              807,
+              519,
+              1272
+            ],
+            "zoom": 1.0,
+            "background": "pain_nerve"
+          }
+        ]
+      },
+      {
+        "beat_id": "b15",
+        "role": "turn",
+        "samples": [
+          {
+            "frame": 1986,
+            "actor_box": [
+              54,
+              749,
+              433,
+              1290
+            ],
+            "zoom": 1.045,
+            "background": "pain_injury"
+          },
+          {
+            "frame": 2077,
+            "actor_box": [
+              114,
+              750,
+              436,
+              1282
+            ],
+            "zoom": 1.0226844243938185,
+            "background": "pain_injury"
+          },
+          {
+            "frame": 2168,
+            "actor_box": [
+              124,
+              755,
+              436,
+              1274
+            ],
+            "zoom": 1.0000040164888984,
+            "background": "pain_injury"
+          }
+        ]
+      },
+      {
+        "beat_id": "b16",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 2169,
+            "actor_box": [
+              62,
+              775,
+              625,
+              1273
+            ],
+            "zoom": 1.0,
+            "background": "pain_home"
+          },
+          {
+            "frame": 2279,
+            "actor_box": [
+              62,
+              772,
+              679,
+              1273
+            ],
+            "zoom": 1.0,
+            "background": "pain_home"
+          },
+          {
+            "frame": 2390,
+            "actor_box": [
+              63,
+              776,
+              630,
+              1273
+            ],
+            "zoom": 1.0,
+            "background": "pain_home"
+          }
+        ]
+      },
+      {
+        "beat_id": "b17",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 2391,
+            "actor_box": [
+              63,
+              807,
+              447,
+              1250
+            ],
+            "zoom": 1.0,
+            "background": "pain_home"
+          },
+          {
+            "frame": 2422,
+            "actor_box": [
+              53,
+              753,
+              457,
+              1261
+            ],
+            "zoom": 1.0349510746657848,
+            "background": "pain_home"
+          },
+          {
+            "frame": 2453,
+            "actor_box": [
+              62,
+              765,
+              456,
+              1250
+            ],
+            "zoom": 1.0000001931999043,
+            "background": "pain_home"
+          }
+        ]
+      },
+      {
+        "beat_id": "b18",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 2454,
+            "actor_box": [
+              53,
+              791,
+              401,
+              1288
+            ],
+            "zoom": 1.045,
+            "background": "pain_gym"
+          },
+          {
+            "frame": 2510,
+            "actor_box": [
+              53,
+              794,
+              936,
+              1280
+            ],
+            "zoom": 1.0230920445157214,
+            "background": "pain_gym"
+          },
+          {
+            "frame": 2567,
+            "actor_box": [
+              56,
+              796,
+              389,
+              1272
+            ],
+            "zoom": 1.0000103270641978,
+            "background": "pain_gym"
+          }
+        ]
+      },
+      {
+        "beat_id": "b19",
+        "role": "explain",
+        "samples": [
+          {
+            "frame": 2568,
+            "actor_box": [
+              56,
+              796,
+              389,
+              1272
+            ],
+            "zoom": 1.0,
+            "background": "pain_gym"
+          },
+          {
+            "frame": 2638,
+            "actor_box": [
+              101,
+              797,
+              389,
+              1272
+            ],
+            "zoom": 1.0,
+            "background": "pain_gym"
+          },
+          {
+            "frame": 2708,
+            "actor_box": [
+              55,
+              797,
+              389,
+              1272
+            ],
+            "zoom": 1.0,
+            "background": "pain_gym"
+          }
+        ]
+      },
+      {
+        "beat_id": "b20",
+        "role": "detail",
+        "samples": [
+          {
+            "frame": 2709,
+            "actor_box": [
+              75,
+              807,
+              398,
+              1250
+            ],
+            "zoom": 1.0,
+            "background": "pain_nerve"
+          },
+          {
+            "frame": 2735,
+            "actor_box": [
+              75,
+              805,
+              396,
+              1250
+            ],
+            "zoom": 1.0,
+            "background": "pain_nerve"
+          },
+          {
+            "frame": 2762,
+            "actor_box": [
+              75,
+              806,
+              397,
+              1250
+            ],
+            "zoom": 1.0,
+            "background": "pain_nerve"
+          }
+        ]
+      },
+      {
+        "beat_id": "b21",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 2763,
+            "actor_box": [
+              102,
+              800,
+              395,
+              1287
+            ],
+            "zoom": 1.045,
+            "background": "pain_nerve"
+          },
+          {
+            "frame": 2863,
+            "actor_box": [
+              67,
+              801,
+              398,
+              1280
+            ],
+            "zoom": 1.0226679090623956,
+            "background": "pain_nerve"
+          },
+          {
+            "frame": 2963,
+            "actor_box": [
+              74,
+              806,
+              400,
+              1272
+            ],
+            "zoom": 1.0000033304185243,
+            "background": "pain_nerve"
+          }
+        ]
+      },
+      {
+        "beat_id": "b22",
+        "role": "payoff",
+        "samples": [
+          {
+            "frame": 2964,
+            "actor_box": [
+              96,
+              726,
+              481,
+              1276
+            ],
+            "zoom": 1.0,
+            "background": "pain_checkout"
+          },
+          {
+            "frame": 3074,
+            "actor_box": [
+              82,
+              738,
+              497,
+              1289
+            ],
+            "zoom": 1.0349842327616248,
+            "background": "pain_checkout"
+          },
+          {
+            "frame": 3185,
+            "actor_box": [
+              98,
+              724,
+              481,
+              1276
+            ],
+            "zoom": 1.00000000127229,
+            "background": "pain_checkout"
+          }
+        ]
+      }
+    ],
+    "contact_sheet": "preview_contact.jpg"
+  },
+  "mix_balance": {
+    "schema": 1,
+    "status": "review_required",
+    "method": "Actual gain-adjusted pre-master voice and combined music/Foley stems; 20ms active speech windows. Heuristic masking flags, not listening or post-limiter proof.",
+    "beats": [
+      {
+        "beat_id": "b01",
+        "start_seconds": 0.0,
+        "end_seconds": 2.4,
+        "speech_windows": 88,
+        "voice_rms": 0.152829,
+        "bed_rms": 0.028341,
+        "median_voice_over_bed_db": 14.29,
+        "windows_below_6db": 2,
+        "review": false
+      },
+      {
+        "beat_id": "b02",
+        "start_seconds": 2.4,
+        "end_seconds": 4.933333333333334,
+        "speech_windows": 73,
+        "voice_rms": 0.13267,
+        "bed_rms": 0.025325,
+        "median_voice_over_bed_db": 15.39,
+        "windows_below_6db": 2,
+        "review": false
+      },
+      {
+        "beat_id": "b03",
+        "start_seconds": 4.933333333333334,
+        "end_seconds": 8.933333333333334,
+        "speech_windows": 80,
+        "voice_rms": 0.138481,
+        "bed_rms": 0.023384,
+        "median_voice_over_bed_db": 19.44,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b04",
+        "start_seconds": 8.933333333333334,
+        "end_seconds": 12.3,
+        "speech_windows": 103,
+        "voice_rms": 0.139074,
+        "bed_rms": 0.022263,
+        "median_voice_over_bed_db": 16.97,
+        "windows_below_6db": 1,
+        "review": false
+      },
+      {
+        "beat_id": "b05",
+        "start_seconds": 12.3,
+        "end_seconds": 17.3,
+        "speech_windows": 132,
+        "voice_rms": 0.12685,
+        "bed_rms": 0.020666,
+        "median_voice_over_bed_db": 16.56,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b06",
+        "start_seconds": 17.3,
+        "end_seconds": 21.633333333333333,
+        "speech_windows": 115,
+        "voice_rms": 0.114838,
+        "bed_rms": 0.023295,
+        "median_voice_over_bed_db": 15.33,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b07",
+        "start_seconds": 21.633333333333333,
+        "end_seconds": 23.9,
+        "speech_windows": 53,
+        "voice_rms": 0.131685,
+        "bed_rms": 0.025554,
+        "median_voice_over_bed_db": 15.5,
+        "windows_below_6db": 1,
+        "review": false
+      },
+      {
+        "beat_id": "b08",
+        "start_seconds": 23.9,
+        "end_seconds": 29.0,
+        "speech_windows": 119,
+        "voice_rms": 0.120276,
+        "bed_rms": 0.025017,
+        "median_voice_over_bed_db": 16.09,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b09",
+        "start_seconds": 29.0,
+        "end_seconds": 31.733333333333334,
+        "speech_windows": 76,
+        "voice_rms": 0.106328,
+        "bed_rms": 0.025531,
+        "median_voice_over_bed_db": 14.02,
+        "windows_below_6db": 1,
+        "review": false
+      },
+      {
+        "beat_id": "b10",
+        "start_seconds": 31.733333333333334,
+        "end_seconds": 35.2,
+        "speech_windows": 63,
+        "voice_rms": 0.10373,
+        "bed_rms": 0.019415,
+        "median_voice_over_bed_db": 17.44,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b11",
+        "start_seconds": 35.2,
+        "end_seconds": 39.93333333333333,
+        "speech_windows": 128,
+        "voice_rms": 0.125646,
+        "bed_rms": 0.021834,
+        "median_voice_over_bed_db": 15.7,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b12",
+        "start_seconds": 39.93333333333333,
+        "end_seconds": 43.56666666666667,
+        "speech_windows": 80,
+        "voice_rms": 0.115313,
+        "bed_rms": 0.027607,
+        "median_voice_over_bed_db": 15.46,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b13",
+        "start_seconds": 43.56666666666667,
+        "end_seconds": 49.13333333333333,
+        "speech_windows": 140,
+        "voice_rms": 0.129847,
+        "bed_rms": 0.02554,
+        "median_voice_over_bed_db": 16.1,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b14",
+        "start_seconds": 49.13333333333333,
+        "end_seconds": 54.46666666666667,
+        "speech_windows": 159,
+        "voice_rms": 0.124902,
+        "bed_rms": 0.020281,
+        "median_voice_over_bed_db": 17.02,
+        "windows_below_6db": 1,
+        "review": false
+      },
+      {
+        "beat_id": "b15",
+        "start_seconds": 54.46666666666667,
+        "end_seconds": 60.13333333333333,
+        "speech_windows": 152,
+        "voice_rms": 0.097834,
+        "bed_rms": 0.024123,
+        "median_voice_over_bed_db": 13.55,
+        "windows_below_6db": 2,
+        "review": false
+      },
+      {
+        "beat_id": "b16",
+        "start_seconds": 60.13333333333333,
+        "end_seconds": 66.06666666666666,
+        "speech_windows": 147,
+        "voice_rms": 0.116484,
+        "bed_rms": 0.025678,
+        "median_voice_over_bed_db": 14.84,
+        "windows_below_6db": 4,
+        "review": false
+      },
+      {
+        "beat_id": "b17",
+        "start_seconds": 66.06666666666666,
+        "end_seconds": 67.83333333333333,
+        "speech_windows": 58,
+        "voice_rms": 0.111523,
+        "bed_rms": 0.024212,
+        "median_voice_over_bed_db": 15.18,
+        "windows_below_6db": 2,
+        "review": false
+      },
+      {
+        "beat_id": "b18",
+        "start_seconds": 67.83333333333333,
+        "end_seconds": 70.63333333333334,
+        "speech_windows": 63,
+        "voice_rms": 0.090968,
+        "bed_rms": 0.02533,
+        "median_voice_over_bed_db": 13.57,
+        "windows_below_6db": 3,
+        "review": false
+      },
+      {
+        "beat_id": "b19",
+        "start_seconds": 70.63333333333334,
+        "end_seconds": 73.9,
+        "speech_windows": 92,
+        "voice_rms": 0.130041,
+        "bed_rms": 0.018944,
+        "median_voice_over_bed_db": 18.45,
+        "windows_below_6db": 0,
+        "review": false
+      },
+      {
+        "beat_id": "b20",
+        "start_seconds": 73.9,
+        "end_seconds": 75.73333333333333,
+        "speech_windows": 23,
+        "voice_rms": 0.075175,
+        "bed_rms": 0.023907,
+        "median_voice_over_bed_db": 15.37,
+        "windows_below_6db": 1,
+        "review": false
+      },
+      {
+        "beat_id": "b21",
+        "start_seconds": 75.73333333333333,
+        "end_seconds": 80.73333333333333,
+        "speech_windows": 153,
+        "voice_rms": 0.130188,
+        "bed_rms": 0.023573,
+        "median_voice_over_bed_db": 17.16,
+        "windows_below_6db": 2,
+        "review": false
+      },
+      {
+        "beat_id": "b22",
+        "start_seconds": 80.73333333333333,
+        "end_seconds": 87.4,
+        "speech_windows": 150,
+        "voice_rms": 0.100152,
+        "bed_rms": 0.026147,
+        "median_voice_over_bed_db": 13.78,
+        "windows_below_6db": 1,
+        "review": false
+      }
+    ]
+  },
+  "editorial_review": "unreviewed",
+  "public_post_status": "not assessed by production workflow",
+  "notes": "Technical evidence only; read owner feedback and inspect video before promoting a lesson.",
+  "retention_timeline": {
+    "fps": 30,
+    "frames": 2622,
+    "master_sha256": "928617079709d7fde58a3651e7ec3f7b78a234d285a92f09e86a2c3d33f1e428",
+    "beats": [
+      {
+        "beat_id": "b01",
+        "start_frame": 0,
+        "end_exclusive": 72,
+        "role": "hook",
+        "action": "ask",
+        "scene_ids": [
+          "pain_clinic"
+        ],
+        "rendered_pose": "shock",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.04497,
+          "frames": 72
+        }
+      },
+      {
+        "beat_id": "b02",
+        "start_frame": 72,
+        "end_exclusive": 148,
+        "role": "setup",
+        "action": "discover",
+        "scene_ids": [
+          "pain_clinic"
+        ],
+        "rendered_pose": "look_back",
+        "camera": {
+          "intent": "reaction",
+          "zoom_min": 1.0,
+          "zoom_max": 1.035,
+          "frames": 76
+        }
+      },
+      {
+        "beat_id": "b03",
+        "start_frame": 148,
+        "end_exclusive": 268,
+        "role": "setup",
+        "action": "ask",
+        "scene_ids": [
+          "pain_stairs"
+        ],
+        "rendered_pose": "slip_fall",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 120
+        }
+      },
+      {
+        "beat_id": "b04",
+        "start_frame": 268,
+        "end_exclusive": 369,
+        "role": "setup",
+        "action": "discover",
+        "scene_ids": [
+          "pain_office"
+        ],
+        "rendered_pose": "turn_front",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.00001,
+          "zoom_max": 1.045,
+          "frames": 101
+        }
+      },
+      {
+        "beat_id": "b05",
+        "start_frame": 369,
+        "end_exclusive": 519,
+        "role": "setup",
+        "action": "ponder",
+        "scene_ids": [
+          "pain_clinic"
+        ],
+        "rendered_pose": "magnify",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.04499,
+          "frames": 150
+        }
+      },
+      {
+        "beat_id": "b06",
+        "start_frame": 519,
+        "end_exclusive": 649,
+        "role": "setup",
+        "action": "discover",
+        "scene_ids": [
+          "pain_clinic"
+        ],
+        "rendered_pose": "turn_front",
+        "camera": {
+          "intent": "reaction",
+          "zoom_min": 1.0,
+          "zoom_max": 1.035,
+          "frames": 130
+        }
+      },
+      {
+        "beat_id": "b07",
+        "start_frame": 649,
+        "end_exclusive": 717,
+        "role": "detail",
+        "action": "discover",
+        "scene_ids": [
+          "pain_hero"
+        ],
+        "rendered_pose": "butt_wiggle",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.00003,
+          "zoom_max": 1.045,
+          "frames": 68
+        }
+      },
+      {
+        "beat_id": "b08",
+        "start_frame": 717,
+        "end_exclusive": 870,
+        "role": "detail",
+        "action": "present",
+        "scene_ids": [
+          "pain_gym"
+        ],
+        "rendered_pose": "turn_front",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.04499,
+          "frames": 153
+        }
+      },
+      {
+        "beat_id": "b09",
+        "start_frame": 870,
+        "end_exclusive": 952,
+        "role": "turn",
+        "action": "ask",
+        "scene_ids": [
+          "pain_clinic"
+        ],
+        "rendered_pose": "look_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 82
+        }
+      },
+      {
+        "beat_id": "b10",
+        "start_frame": 952,
+        "end_exclusive": 1056,
+        "role": "explain",
+        "action": "discover",
+        "scene_ids": [
+          "pain_nerve"
+        ],
+        "rendered_pose": "turn_back",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.04499,
+          "frames": 104
+        }
+      },
+      {
+        "beat_id": "b11",
+        "start_frame": 1056,
+        "end_exclusive": 1198,
+        "role": "detail",
+        "action": "ponder",
+        "scene_ids": [
+          "pain_alarm"
+        ],
+        "rendered_pose": "magnify",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.00001,
+          "zoom_max": 1.045,
+          "frames": 142
+        }
+      },
+      {
+        "beat_id": "b12",
+        "start_frame": 1198,
+        "end_exclusive": 1307,
+        "role": "turn",
+        "action": "ask",
+        "scene_ids": [
+          "pain_alarm"
+        ],
+        "rendered_pose": "facepalm",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 109
+        }
+      },
+      {
+        "beat_id": "b13",
+        "start_frame": 1307,
+        "end_exclusive": 1474,
+        "role": "detail",
+        "action": "discover",
+        "scene_ids": [
+          "pain_clinic"
+        ],
+        "rendered_pose": "camera",
+        "camera": {
+          "intent": "push",
+          "zoom_min": 1.0,
+          "zoom_max": 1.045,
+          "frames": 167
+        }
+      },
+      {
+        "beat_id": "b14",
+        "start_frame": 1474,
+        "end_exclusive": 1634,
+        "role": "explain",
+        "action": "ponder",
+        "scene_ids": [
+          "pain_nerve"
+        ],
+        "rendered_pose": "magnify",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 160
+        }
+      },
+      {
+        "beat_id": "b15",
+        "start_frame": 1634,
+        "end_exclusive": 1804,
+        "role": "turn",
+        "action": "ask",
+        "scene_ids": [
+          "pain_injury"
+        ],
+        "rendered_pose": "turn_back",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.0,
+          "zoom_max": 1.045,
+          "frames": 170
+        }
+      },
+      {
+        "beat_id": "b16",
+        "start_frame": 1804,
+        "end_exclusive": 1982,
+        "role": "detail",
+        "action": "present",
+        "scene_ids": [
+          "pain_home"
+        ],
+        "rendered_pose": "map",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 178
+        }
+      },
+      {
+        "beat_id": "b17",
+        "start_frame": 1982,
+        "end_exclusive": 2035,
+        "role": "detail",
+        "action": "discover",
+        "scene_ids": [
+          "pain_home"
+        ],
+        "rendered_pose": "idea",
+        "camera": {
+          "intent": "reaction",
+          "zoom_min": 1.0,
+          "zoom_max": 1.03493,
+          "frames": 53
+        }
+      },
+      {
+        "beat_id": "b18",
+        "start_frame": 2035,
+        "end_exclusive": 2119,
+        "role": "detail",
+        "action": "ponder",
+        "scene_ids": [
+          "pain_gym"
+        ],
+        "rendered_pose": "tape",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.00002,
+          "zoom_max": 1.045,
+          "frames": 84
+        }
+      },
+      {
+        "beat_id": "b19",
+        "start_frame": 2119,
+        "end_exclusive": 2217,
+        "role": "explain",
+        "action": "ask",
+        "scene_ids": [
+          "pain_gym"
+        ],
+        "rendered_pose": "look_back",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 98
+        }
+      },
+      {
+        "beat_id": "b20",
+        "start_frame": 2217,
+        "end_exclusive": 2272,
+        "role": "detail",
+        "action": "ponder",
+        "scene_ids": [
+          "pain_nerve"
+        ],
+        "rendered_pose": "idle",
+        "camera": {
+          "intent": "locked",
+          "zoom_min": 1.0,
+          "zoom_max": 1.0,
+          "frames": 55
+        }
+      },
+      {
+        "beat_id": "b21",
+        "start_frame": 2272,
+        "end_exclusive": 2422,
+        "role": "payoff",
+        "action": "discover",
+        "scene_ids": [
+          "pain_nerve"
+        ],
+        "rendered_pose": "turn_front",
+        "camera": {
+          "intent": "pull",
+          "zoom_min": 1.00001,
+          "zoom_max": 1.045,
+          "frames": 150
+        }
+      },
+      {
+        "beat_id": "b22",
+        "start_frame": 2422,
+        "end_exclusive": 2622,
+        "role": "payoff",
+        "action": "joke",
+        "scene_ids": [
+          "pain_checkout"
+        ],
+        "rendered_pose": "facepalm",
+        "camera": {
+          "intent": "reaction",
+          "zoom_min": 1.0,
+          "zoom_max": 1.035,
+          "frames": 200
+        }
+      }
+    ]
+  },
+  "contact_sheet": {
+    "file": "v2-49075488597-1.jpg",
+    "method": "One decoded final-MP4 midpoint per beat; actor bounds measured before encoding on same frame. Heuristic review flags, not ratings."
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "slug": "ice_test",
+  "title": "Liệu cú nhảy có dừng được đà trượt?",
+  "mood": "rush",
+  "sources": [
+    "Truyện hư cấu thử chuyển động"
+  ],
+  "story": {
+    "mode": "what_if",
+    "premise": "Cục Lạ đang trượt trên sân băng",
+    "goal": "Dừng trượt",
+    "question": "Liệu cú nhảy có dừng được đà trượt?",
+    "answer": "Vẫn trượt",
+    "gag": "Con lắc báo động",
+    "initial_state": "đứng yên"
+  },
+  "beats": [
+    {
+      "place": "ice",
+      "act": "hook",
+      "move": "run",
+      "level": 0.13,
+      "copy": [
+        "CHẠY ĐÀ",
+        "TRÊN BĂNG"
+      ],
+      "caption": "Chân chạy nhanh hơn não.",
+      "spoken": "Đang chạy mà muốn dừng ngay thì sao?",
+      "cause": "đứng yên",
+      "result": "Chân chạy nhanh hơn não.",
+      "seconds": 2.2
+    },
+    {
+      "place": "ice",
+      "act": "problem",
+      "move": "slide",
+      "level": 0.13,
+      "copy": [
+        "PHANH RỒI",
+        "VẪN TRƯỢT"
+      ],
+      "caption": "Giày không bám nổi.",
+      "spoken": "Chân đã dừng, người vẫn trượt!",
+      "cause": "Chân chạy nhanh hơn não.",
+      "result": "Giày không bám nổi.",
+      "seconds": 2.2
+    },
+    {
+      "place": "ice",
+      "act": "explore",
+      "move": "jump",
+      "level": 0.13,
+      "copy": [
+        "NHẢY LÊN",
+        "THÌ SAO?"
+      ],
+      "caption": "Thử rời mặt băng.",
+      "spoken": "Cục Lạ bật nhảy, hy vọng đáp xuống đúng chỗ.",
+      "cause": "Giày không bám nổi.",
+      "result": "Thử rời mặt băng.",
+      "seconds": 2.2,
+      "step": "attempt"
+    },
+    {
+      "place": "ice",
+      "act": "explore",
+      "move": "fall",
+      "level": 0.13,
+      "copy": [
+        "TRƯỢT CHÂN",
+        "NỮA RỒI"
+      ],
+      "caption": "Suýt úp mặt xuống băng.",
+      "spoken": "Ơ kìa, đáp xuống vẫn chúi về trước!",
+      "cause": "Thử rời mặt băng.",
+      "result": "Suýt úp mặt xuống băng.",
+      "seconds": 2.2,
+      "step": "consequence"
+    },
+    {
+      "place": "ice",
+      "act": "explore",
+      "move": "climb",
+      "level": 0.13,
+      "copy": [
+        "BÁM BẬC",
+        "LÊN BỜ"
+      ],
+      "caption": "Có chỗ tựa rồi.",
+      "spoken": "Phải bước lên bậc có độ bám mới dừng được.",
+      "cause": "Suýt úp mặt xuống băng.",
+      "result": "Có chỗ tựa rồi.",
+      "seconds": 2.2,
+      "step": "insight"
+    },
+    {
+      "place": "ice",
+      "act": "conclusion",
+      "move": "pendulum",
+      "level": 0.13,
+      "copy": [
+        "ĐỨNG YÊN",
+        "CHƯA NHỈ?"
+      ],
+      "caption": "Con lắc còn đung đưa.",
+      "spoken": "Vẫn trượt nếu chỉ nhảy lên. Con lắc chưa chịu nghỉ!",
+      "cause": "Có chỗ tựa rồi.",
+      "result": "Con lắc còn đung đưa.",
+      "seconds": 2.2
+    }
+  ]
+}
