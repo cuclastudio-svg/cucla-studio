@@ -1,0 +1,54 @@
+{
+  "slug": "quen_vi",
+  "title": "Quên gì nữa đây?",
+  "mood": "comedy",
+  "sources": [
+    "Truyện hư cấu của Cục Lạ Studio"
+  ],
+  "beats": [
+    {
+      "role": "hook",
+      "place": "ridge",
+      "seconds": 2.2,
+      "copy": [
+        "ĐÓI QUÁ…",
+        "ĂN GÌ ĐÂY?"
+      ],
+      "caption": "Một ổ bánh mì nha!",
+      "spoken": "Một ổ bánh mì nha!"
+    },
+    {
+      "role": "setup",
+      "place": "tram",
+      "seconds": 2.4,
+      "copy": [
+        "ĐI TÀU",
+        "QUA BA GA"
+      ],
+      "caption": "Quán ruột hơi xa.",
+      "spoken": "Quán ruột hơi xa."
+    },
+    {
+      "role": "turn",
+      "place": "market",
+      "seconds": 2.2,
+      "copy": [
+        "Ơ KÌA!",
+        "QUÊN MANG VÍ"
+      ],
+      "caption": "Sờ túi mới nhớ.",
+      "spoken": "Sờ túi mới nhớ. Quên ví rồi!"
+    },
+    {
+      "role": "payoff",
+      "place": "market",
+      "seconds": 2.4,
+      "copy": [
+        "MAY MÀ",
+        "NHỚ MẶC QUẦN!"
+      ],
+      "caption": "Còn cái quần là còn cái túi.",
+      "spoken": "Còn cái quần là còn cái túi."
+    }
+  ]
+}

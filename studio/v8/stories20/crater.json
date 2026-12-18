@@ -1,0 +1,112 @@
+{
+  "slug": "crater_test",
+  "title": "Nếu núi lửa tắt đèn thì sao?",
+  "mood": "mystery",
+  "sources": [
+    "Thử nghiệm giả tưởng của Cục Lạ Studio"
+  ],
+  "story": {
+    "mode": "what_if",
+    "premise": "Trong thế giới giả tưởng, núi lửa là đèn đường duy nhất",
+    "goal": "Tìm lại ánh sáng",
+    "question": "Nếu núi lửa tắt đèn thì sao?",
+    "answer": "Ánh đỏ mất rồi",
+    "gag": "Quần giữ tro",
+    "initial_state": "đường sáng"
+  },
+  "beats": [
+    {
+      "place": "crater",
+      "act": "hook",
+      "move": "startle",
+      "level": 1,
+      "copy": [
+        "NẾU NÚI LỬA",
+        "TẮT ĐÈN?"
+      ],
+      "caption": "Đèn đường duy nhất của Cục Lạ.",
+      "spoken": "Nếu ngọn núi này bỗng tắt đèn thì sao?",
+      "cause": "đường sáng",
+      "result": "thấy ánh đỏ",
+      "seconds": 2.7
+    },
+    {
+      "place": "crater",
+      "act": "problem",
+      "move": "inspect",
+      "level": 0.8,
+      "copy": [
+        "ĐƯỜNG VỀ",
+        "TỐI DẦN"
+      ],
+      "caption": "Kính cũng bớt đỏ.",
+      "spoken": "Ơ, sao đường về tối dần thế này?",
+      "cause": "thấy ánh đỏ",
+      "result": "ngờ kính bẩn",
+      "seconds": 2.7
+    },
+    {
+      "place": "crater",
+      "act": "explore",
+      "move": "brace",
+      "level": 0.65,
+      "copy": [
+        "TẠI TRO",
+        "HAY TẠI NÚI?"
+      ],
+      "caption": "Thử nghiêng đầu.",
+      "spoken": "Cục Lạ nghiêng đầu, nhìn qua góc kính sạch nhất.",
+      "cause": "ngờ kính bẩn",
+      "result": "đổi góc",
+      "seconds": 3.2,
+      "step": "attempt"
+    },
+    {
+      "place": "crater",
+      "act": "explore",
+      "move": "startle",
+      "level": 0.18,
+      "copy": [
+        "VẪN TỐI",
+        "NHƯ CŨ"
+      ],
+      "caption": "Vệt sáng co lại.",
+      "spoken": "Vẫn tối! Cả vệt sáng trên đá cũng nhỏ đi.",
+      "cause": "đổi góc",
+      "result": "thấy đá tối",
+      "seconds": 3.2,
+      "step": "consequence"
+    },
+    {
+      "place": "crater",
+      "act": "explore",
+      "move": "notice",
+      "level": 0,
+      "copy": [
+        "KHE ĐÁ",
+        "HẾT SÁNG"
+      ],
+      "caption": "Màu đỏ biến mất cùng nguồn sáng.",
+      "spoken": "Thì ra ánh đỏ trên kính hắt lên từ khe đá.",
+      "cause": "thấy đá tối",
+      "result": "biết nguồn sáng",
+      "seconds": 3.2,
+      "step": "insight"
+    },
+    {
+      "place": "crater",
+      "act": "conclusion",
+      "move": "tug",
+      "level": 0,
+      "copy": [
+        "ĐÈN TẮT",
+        "TRO CÒN"
+      ],
+      "caption": "Cái quần nhớ lâu ghê.",
+      "spoken": "Ánh đỏ mất rồi. Còn tro thì quần giữ hết!",
+      "cause": "biết nguồn sáng",
+      "result": "còn tro",
+      "seconds": 2.7
+    }
+  ]
+}

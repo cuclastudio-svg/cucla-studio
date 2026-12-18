@@ -1,0 +1,41 @@
+name: Incursion • Approved Elio chapters
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/incursion-voice.yml']
+permissions:
+  contents: write
+concurrency:
+  group: cucla-gemini-project
+  cancel-in-progress: false
+jobs:
+  record:
+    if: github.repository == 'cuclastudio-svg/cucla-studio' && github.event.repository.private && github.run_attempt == 1 && contains(github.event.head_commit.message, '[incursion-record]')
+    timeout-minutes: 35
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: voice-bank
+          path: voice-bank
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -m pip install numpy==2.3.5 scipy==1.17.0 Pillow==12.2.0 fonttools==4.61.1 cairocffi==1.7.1
+          python studio/v8/tools/setup_fonts.py studio/v8/assets/type38.zip
+          git -C voice-bank config user.name github-actions
+          git -C voice-bank config user.email github-actions[bot]@users.noreply.github.com
+      - run: python -Bu -m longform.incursion.record
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENBLAS_NUM_THREADS: '1'
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rescue-Elio
+          path: voice-bank/takes/*/Elio.wav
+          retention-days: 1

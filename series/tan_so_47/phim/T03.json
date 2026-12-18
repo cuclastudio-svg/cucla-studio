@@ -1,0 +1,41 @@
+{
+ "slug": "ts47_t03",
+ "version": 1,
+ "approved": true,
+ "title": "Tần Số 47 · Tập 3: Con thuyền không người",
+ "cover": [
+  "MẤT TÍCH 30 NĂM",
+  "GIỜ MỚI HIỆN RA?"
+ ],
+ "distribution": {
+  "yt_title": "Con Thuyền Mất Tích 30 Năm Bỗng Hiện Ra? | Tần Số 47 - Tập 3",
+  "yt_desc": "Sáng sớm, anh Dấu phát hiện một con thuyền mắc cạn sau mũi đá, mang miếng vá tròn giống hệt hình vẽ trên trang giấy cũ. Đó là thuyền của bác Khiêm, mất tích từ ba mươi năm trước. Trong khoang thuyền còn một chiếc hộp thiếc. Và khi Cục Lạ lỡ chạm vào trang giấy bên trong, cậu nghe được giọng của cô Hạnh.\n\nTần Số 47 là phim hoạt hình nhiều tập của Cục Lạ Studio. Câu chuyện và nhân vật hư cấu.",
+  "fb": "Một con thuyền mất tích ba mươi năm bỗng hiện ra sau mũi đá. Trong khoang còn một chiếc hộp chưa ai mở.\n\nTần Số 47, tập 3: Con thuyền không người.",
+  "tags": [
+   "Cục Lạ",
+   "Tần Số 47",
+   "phim hoạt hình",
+   "hoạt hình Việt Nam",
+   "bí ẩn",
+   "hải đăng"
+  ]
+ },
+ "music": false,
+ "next": "Rãnh Vọng",
+ "thumb": {
+  "title": [
+   "MẤT TÍCH 30 NĂM",
+   "GIỜ MỚI HIỆN?"
+  ],
+  "hero": "boat_far",
+  "at": [
+   1.0,
+   0.5
+  ],
+  "pose": "surprise"
+ },
+ "hook": [
+  "AI ĐANG GỌI",
+  "TỪ DƯỚI NƯỚC?"
+ ]
+}

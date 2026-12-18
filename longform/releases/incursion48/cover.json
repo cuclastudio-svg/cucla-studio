@@ -1,0 +1,47 @@
+{
+  "background": "sky_ink.png",
+  "pose": "turn_front",
+  "anchor": [
+    342,
+    1264
+  ],
+  "rig_height": 880,
+  "guests": [
+    [
+      0,
+      1010,
+      819,
+      0.87
+    ],
+    [
+      1,
+      645,
+      812,
+      1.03
+    ],
+    [
+      2,
+      824,
+      875,
+      1.19
+    ]
+  ],
+  "titles": [
+    {
+      "text": "2 TRÁI ĐẤT",
+      "x": 67,
+      "y": 77,
+      "width": 760,
+      "size": 180,
+      "tone": "ivory"
+    },
+    {
+      "text": "CÒN 48 TIẾNG",
+      "x": 67,
+      "y": 249,
+      "width": 760,
+      "size": 160,
+      "tone": "amber"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "format": "longform",
+  "slug": "incursion",
+  "legacy_story_contract": true,
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "aspect": "16:9"
+  },
+  "title": "Còn 48 giờ trước khi hai Trái Đất va chạm",
+  "voice": "Elio",
+  "approval": "draft",
+  "publish_targets": [
+    "yt"
+  ],
+  "tiktok_upload": false,
+  "facebook": {
+    "mode": "text_post_then_first_comment",
+    "upload_video": false,
+    "approval": "draft",
+    "body": "Cả hai bên đều nhìn lên trời và thấy một Trái Đất khác. Bên nào đang lao về phía bên nào?"
+  },
+  "duration_seconds": 570,
+  "chapters": [
+    {
+      "id": "c01",
+      "seconds": 60,
+      "title": "Còn 48 giờ",
+      "story_goal": "Hai tiếng bíp và chiếc xe của chú Tư.",
+      "question": "Vì sao tín hiệu về sớm lại đáng sợ?",
+      "payoff": "Hai thế giới tiến lại gần nhau.",
+      "visual_direction": "Núm đài chuyển sang đồng hồ. Ba nhóm khách mời. Nối vòng phép với bánh xe."
+    },
+    {
+      "id": "c02",
+      "seconds": 85,
+      "title": "Trước đó 34 giờ",
+      "story_goal": "Bác thợ điện kể về căn nhà bên kia.",
+      "question": "Tại sao cả hai cùng thấy mình đứng yên?",
+      "payoff": "Hai bên rơi về khối tâm.",
+      "visual_direction": "Mép chảo thu nối với đường viền Trái Đất."
+    },
+    {
+      "id": "c03",
+      "seconds": 95,
+      "title": "Còn 48 giờ đến 36 giờ",
+      "story_goal": "Các đài đối chiếu phép đo và tin địa phương.",
+      "question": "Nước lên bao nhiêu?",
+      "payoff": "Tác động gây triều khác độ cao nước.",
+      "visual_direction": "Dạng sóng chuyển thành cột đo nước."
+    },
+    {
+      "id": "c04",
+      "seconds": 90,
+      "title": "Còn 24 giờ đến 14 giờ 45 phút",
+      "story_goal": "Gia đình hỏi về SpaceX, đồng hồ chạy nhanh hơn dự tính.",
+      "question": "Nửa đường sau mất bao lâu?",
+      "payoff": "Khoảng 14 giờ 45 phút.",
+      "visual_direction": "Bánh xe chuyển sang đĩa hành tinh."
+    },
+    {
+      "id": "c05",
+      "seconds": 80,
+      "title": "Còn 12 giờ đến 6 giờ",
+      "story_goal": "Trẻ em ở trường hỏi về Mặt Trăng.",
+      "question": "Vì sao Mặt Trăng còn trên quỹ đạo?",
+      "payoff": "Vận tốc ngang thay đổi đường đi.",
+      "visual_direction": "Quả bóng nối sang quỹ đạo, nét phấn thành dạng sóng."
+    },
+    {
+      "id": "c06",
+      "seconds": 100,
+      "title": "Còn 4 giờ 32 phút đến 10 phút",
+      "story_goal": "Tách mô hình toán khỏi môi trường thực.",
+      "question": "Chạm nhau rồi sẽ ra sao?",
+      "payoff": "Không xác định được kết cục chỉ từ hai khối cầu.",
+      "visual_direction": "Đá vụn chuyển thành đĩa vật chất. Dùng tiếng rè vào trước cảnh."
+    },
+    {
+      "id": "c07",
+      "seconds": 60,
+      "title": "Bản ghi lúc còn 6 giờ",
+      "story_goal": "Trở lại buổi liên lạc ở lớp học.",
+      "question": "Câu cuối là gì?",
+      "payoff": "Cục Lạ chỉ muốn bác giữ máy.",
+      "visual_direction": "Gắn nhãn bản ghi hồi tưởng. Khép bằng tiếng phòng thu."
+    }
+  ]
+}

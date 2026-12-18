@@ -1,0 +1,132 @@
+{
+  "title": "Nếu Trái Đất có hai Mặt Trăng?",
+  "sources": [
+    "https://science.nasa.gov/moon/tides/",
+    "https://oceanservice.noaa.gov/education/tutorial_tides/lessons/ups_downs.html",
+    "https://oceanservice.noaa.gov/education/tutorial_tides/tides08_othereffects.html"
+  ],
+  "disclaimer": "Giả định có hai vệ tinh tự nhiên. Các sơ đồ không theo tỷ lệ; không giả định hệ hai Mặt Trăng có quỹ đạo ổn định.",
+  "scenes": [
+    {
+      "kind": "hook",
+      "title": "HAI MẶT TRĂNG?",
+      "emotion": "surprised",
+      "music": "curiosity",
+      "lines": [
+        "Tưởng tượng tối nay, bạn ngước lên trời.",
+        "Một Mặt Trăng ở bên trái.",
+        "Một Mặt Trăng nữa vừa ló bên phải.",
+        "Khoan, Trái Đất sẽ ra sao?"
+      ]
+    },
+    {
+      "kind": "orbit",
+      "title": "ĐẶT GIẢ ĐỊNH",
+      "emotion": "curious",
+      "music": "discovery",
+      "lines": [
+        "Hãy tưởng tượng có thêm một vệ tinh.",
+        "Nó có khối lượng bằng Mặt Trăng.",
+        "Nhưng chưa chắc ở cùng khoảng cách.",
+        "Và chưa chắc quay cùng chu kỳ."
+      ]
+    },
+    {
+      "kind": "light",
+      "title": "ĐÊM SÁNG HƠN?",
+      "emotion": "wow",
+      "music": "humor",
+      "lines": [
+        "Khi cả hai cùng sáng trên bầu trời,",
+        "đêm có thể sáng hơn bình thường.",
+        "Nhưng ánh sáng còn tùy vào pha trăng.",
+        "Chẳng phải tối nào cũng sáng gấp đôi."
+      ]
+    },
+    {
+      "kind": "eclipse",
+      "title": "THÊM NHẬT THỰC?",
+      "emotion": "thinking",
+      "music": "discovery",
+      "lines": [
+        "Thêm một vệ tinh, thêm cơ hội che Mặt Trời.",
+        "Nhưng phải đúng vị trí và góc nhìn.",
+        "Quỹ đạo nghiêng cũng làm mọi thứ thay đổi.",
+        "Không phải ngày nào cũng có nhật thực."
+      ]
+    },
+    {
+      "kind": "distance",
+      "title": "KHOẢNG CÁCH RẤT QUAN TRỌNG",
+      "emotion": "excited",
+      "music": "explanation",
+      "lines": [
+        "Điều thú vị nhất lại nằm dưới biển.",
+        "Lực tạo triều phụ thuộc khối lượng,",
+        "và nghịch với lập phương khoảng cách.",
+        "Cùng khối lượng, gần bằng một nửa,",
+        "tác động tạo triều mạnh gấp tám lần."
+      ]
+    },
+    {
+      "kind": "aligned",
+      "title": "KHI CÙNG MỘT TRỤC",
+      "emotion": "wow",
+      "music": "danger",
+      "lines": [
+        "Nếu hai Mặt Trăng nằm cùng một trục,",
+        "tác động tạo triều có thể cộng lại.",
+        "Hình dạng đại dương cũng bị chi phối.",
+        "Không thể suy thẳng ra độ cao thủy triều."
+      ]
+    },
+    {
+      "kind": "cross",
+      "title": "KHI LỆCH GÓC",
+      "emotion": "thinking",
+      "music": "explanation",
+      "lines": [
+        "Nếu chúng nằm theo hai hướng vuông góc,",
+        "tác động tạo triều có thể bù trừ một phần.",
+        "Mặt Trời cũng tham gia vào cuộc chơi.",
+        "Lịch thủy triều sẽ khó dự đoán hơn."
+      ]
+    },
+    {
+      "kind": "coast",
+      "title": "MỘT NGÀY Ở BỜ BIỂN",
+      "emotion": "afraid",
+      "music": "danger",
+      "lines": [
+        "Ở bờ biển, địa hình cũng rất quan trọng.",
+        "Vịnh hẹp có thể khuếch đại biên độ triều.",
+        "Nơi khác lại phản ứng theo cách riêng.",
+        "Không thể kết luận mọi thành phố sẽ ngập."
+      ]
+    },
+    {
+      "kind": "stability",
+      "title": "LIỆU CÓ ỔN ĐỊNH?",
+      "emotion": "confused",
+      "music": "mystery",
+      "lines": [
+        "Hai Mặt Trăng cũng hút lẫn nhau.",
+        "Quỹ đạo có thể thay đổi theo thời gian.",
+        "Cấu hình có ổn định hay không,",
+        "cần biết khối lượng và quỹ đạo cụ thể."
+      ]
+    },
+    {
+      "kind": "ending",
+      "title": "HAI TRĂNG, NHIỀU ẨN SỐ",
+      "emotion": "satisfied",
+      "music": "resolution",
+      "lines": [
+        "Thêm Mặt Trăng không chỉ thêm ánh sáng.",
+        "Đó là thêm cả một bài toán hấp dẫn.",
+        "Đêm, thủy triều và quỹ đạo đều có thể đổi.",
+        "Bạn muốn Cục Lạ thử giả định nào nữa?"
+      ]
+    }
+  ]
+}

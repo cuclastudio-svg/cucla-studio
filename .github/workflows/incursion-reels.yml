@@ -1,0 +1,46 @@
+name: Incursion • 48h approved picture
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/incursion-reels.yml']
+permissions:
+  contents: read
+jobs:
+  chapter:
+    if: github.repository == 'cuclastudio-svg/cucla-studio' && github.event.repository.private && contains(github.event.head_commit.message, '[incursion-picture]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    strategy:
+      fail-fast: false
+      matrix:
+        idx: [0,1,2,3,4,5,6]
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: voice-bank
+          path: voice-bank
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg libcairo2
+          python -m pip install numpy==2.3.5 scipy==1.17.0 Pillow==12.2.0 fonttools==4.61.1 cairocffi==1.7.1
+          python studio/v8/tools/setup_fonts.py studio/v8/assets/type38.zip
+      - run: python -Bu -m longform.incursion.film ${{ matrix.idx }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reel-${{ matrix.idx }}
+          path: |
+            reels/${{ matrix.idx }}/picture.mp4
+            reels/${{ matrix.idx }}/mix.wav
+            reels/${{ matrix.idx }}/timing.json
+          compression-level: 1
+          retention-days: 2
+          if-no-files-found: error

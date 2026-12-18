@@ -1,0 +1,213 @@
+name: Cục Lạ · Sản xuất tập (story → giọng → dựng → Telegram)
+# Một nút duy nhất. Đẩy episodes/<slug>/story.json lên main là tự chạy; hoặc bấm Run với slug.
+# Giọng Elio: lấy từ voice-bank, thiếu thì gọi API một lần (chủ kênh đã duyệt kịch bản trong chat).
+# Kết quả chỉ vào kho duyệt Telegram (HOLD). Không tự đăng công khai.
+on:
+  push:
+    branches: [main]
+    paths: ['episodes/*/story.json', 'production/verification.json']
+  workflow_dispatch:
+    inputs:
+      slug: {description: 'Tên thư mục trong episodes/', required: true, type: string}
+      expected_sha: {description: 'Commit đã qua Preflight (auto-production)', required: false, type: string}
+      stop:
+        type: choice
+        options: [register, pack, export, qc, picture, align, voice, gate]
+        default: register
+concurrency:
+  group: cucla-gemini-project
+  cancel-in-progress: false
+permissions:
+  contents: write
+  actions: read
+jobs:
+  produce:
+    if: github.ref == 'refs/heads/main' && github.repository == 'cuclastudio-svg/cucla-studio'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    env:
+      CUCLA_FONTS: ${{ github.workspace }}/fonts/STAGWARH_Fonts
+      OPENBLAS_NUM_THREADS: '1'
+      PYTHONUNBUFFERED: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: voice-bank
+          path: voice-bank
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Visual V2.2 migration gate (before TTS / render)
+        run: python visual_v22/check.py require-production
+      - name: Chọn tập
+        id: pick
+        env:
+          SLUG: ${{ inputs.slug }}
+          EXPECTED_SHA: ${{ inputs.expected_sha }}
+        run: |
+          if [ -n "$EXPECTED_SHA" ]; then
+            [[ "$EXPECTED_SHA" =~ ^[0-9a-f]{40}$ ]]
+            test "$(git rev-parse HEAD)" = "$EXPECTED_SHA" || { echo "HOLD: main changed after preflight"; exit 1; }
+          fi
+          if [ -n "$SLUG" ]; then list="$SLUG"; else
+            list=$(git diff --name-only HEAD~1 HEAD -- 'episodes/*/story.json' | cut -d/ -f2 | sort -u | tr '\n' ' ')
+          fi
+          verification=false
+          if [ -z "$SLUG" ] && git diff --name-only HEAD~1 HEAD -- production/verification.json | grep -qx production/verification.json; then
+            test -z "$list"  # verification must never mix with new editorial changes
+            list=$(python -c 'import json; d=json.load(open("production/verification.json")); assert d["mode"]=="cached_pack_only"; print(d["slug"])')
+            verification=true
+          fi
+          source_run_id=""
+          if [ "$verification" = true ]; then source_run_id=$(python -c 'import json; print(json.load(open("production/verification.json"))["source_run_id"])'); fi
+          echo "source_run_id=$source_run_id" >> "$GITHUB_OUTPUT"
+          echo "verification=$verification" >> "$GITHUB_OUTPUT"
+          for s in $list; do [[ "$s" =~ ^[a-z][a-z0-9_]{0,55}$ ]] && test -f "episodes/$s/story.json"; done
+          echo "list=$list" >> "$GITHUB_OUTPUT"
+          echo "Tập: $list"
+      - name: Cài công cụ
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg libcairo2
+          python -m pip install numpy==2.3.5 scipy==1.17.0 Pillow==12.2.0 fonttools==4.61.1 cairocffi==1.7.1 opencv-python-headless==4.13.0.92  # cv2: rig cast_v3 (skin_v3) cho nhân vật phụ
+          python studio/v8/tools/setup_fonts.py studio/v8/assets/type38.zip
+          git -C voice-bank config user.name github-actions
+          git -C voice-bank config user.email github-actions[bot]@users.noreply.github.com
+          if [ "${{ steps.pick.outputs.verification }}" = true ]; then gh run download "${{ steps.pick.outputs.source_run_id }}" -n "cucla-produce-${{ steps.pick.outputs.source_run_id }}" -D .; test -f "work/$(echo ${{ steps.pick.outputs.list }})/Cucla-$(echo ${{ steps.pick.outputs.list }}).mp4"; fi
+      - name: Nạp kết quả dở dang của lần chạy trước (chạy lại tiếp từ bước lỗi, không dựng lại phần đã xong)
+        if: steps.pick.outputs.verification != 'true' && steps.pick.outputs.list != ''
+        uses: actions/cache/restore@v4
+        with:
+          path: work
+          key: cucla-work-${{ steps.pick.outputs.list }}-${{ github.run_id }}
+          restore-keys: |
+            cucla-work-${{ steps.pick.outputs.list }}-
+      - name: Kiểm thử bộ dựng
+        working-directory: studio/v8
+        run: python -B -m unittest test_cast41 test_thoi41 test_misegoma test_v22_sets
+      - name: Preflight (gom đủ lỗi một lần trước khi tốn giọng/dựng)
+        if: steps.pick.outputs.verification != 'true' && steps.pick.outputs.list != ''
+        env:
+          LIST: ${{ steps.pick.outputs.list }}
+        run: |
+          for s in $LIST; do python studio/v8/tools/preflight.py "episodes/$s/story.json"; done
+      - name: Sản xuất
+        id: produce
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LIST: ${{ steps.pick.outputs.list }}
+          STOP: ${{ steps.pick.outputs.verification == 'true' && 'register' || inputs.stop || 'register' }}
+          VERIFY_ONLY: ${{ steps.pick.outputs.verification }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          CUCLA_TTS_RPD: ${{ vars.CUCLA_TTS_RPD || '10' }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_OWNER_USER_ID: ${{ secrets.TELEGRAM_OWNER_USER_ID }}
+          TELEGRAM_LONGFORM_ARCHIVE_CHAT_ID: ${{ secrets.TELEGRAM_LONGFORM_ARCHIVE_CHAT_ID }}
+        run: |
+          if [ "$VERIFY_ONLY" = true ]; then
+            unset GEMINI_API_KEY  # cached pack-only: no TTS, no rerender
+            test "$STOP" = register
+          fi
+          mkdir -p .production-outcomes
+          for s in $LIST; do
+            if [ "$VERIFY_ONLY" = true ]; then python -B studio/v8/tools/pack_existing.py "episodes/$s/story.json"; else python -B studio/v8/tools/produce.py "episodes/$s/story.json" "$STOP"; fi
+            if [ $? -eq 0 ]; then
+              echo success > ".production-outcomes/$s"
+            else
+              echo failure > ".production-outcomes/$s"
+              exit 1
+            fi
+          done
+      - name: Lưu kết quả từng bước (kể cả khi lỗi) để lần sau chạy tiếp
+        if: always() && steps.pick.outputs.verification != 'true' && steps.pick.outputs.list != ''
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            work
+            !work/*/source
+            !work/*/longform/**/preview.mp4
+          key: cucla-work-${{ steps.pick.outputs.list }}-${{ github.run_id }}
+      - name: Checkout durable production learning bank
+        if: always() && steps.pick.outputs.list != '' && steps.pick.outputs.verification != 'true'
+        uses: actions/checkout@v4
+        with:
+          ref: learning-bank
+          path: learning-bank
+          sparse-checkout: records
+      - name: Record evidence from each production attempt
+        if: always() && steps.pick.outputs.list != '' && steps.pick.outputs.verification != 'true'
+        env:
+          LIST: ${{ steps.pick.outputs.list }}
+        run: |
+          for s in $LIST; do
+            outcome=skipped
+            if test -f ".production-outcomes/$s"; then outcome=$(cat ".production-outcomes/$s"); fi
+            python learning/record.py --bank learning-bank --slug "$s" --outcome "$outcome"
+          done
+          git -C learning-bank config user.name github-actions
+          git -C learning-bank config user.email github-actions[bot]@users.noreply.github.com
+          git -C learning-bank add -- records
+          if ! git -C learning-bank diff --cached --quiet; then
+            git -C learning-bank commit -m "Production evidence $GITHUB_RUN_ID/$GITHUB_RUN_ATTEMPT [skip ci]"
+            # Audience snapshots can advance this branch during a render.
+            # Reconcile separate immutable evidence files without force-push.
+            for attempt in 1 2 3; do
+              git -C learning-bank pull --rebase origin learning-bank
+              if git -C learning-bank push origin HEAD:learning-bank; then exit 0; fi
+            done
+            exit 1
+          fi
+      - name: Verify cached pack-only delivery (no rerender, no publishing)
+        if: steps.pick.outputs.verification == 'true'
+        env:
+          LIST: ${{ steps.pick.outputs.list }}
+        run: |
+          for s in $LIST; do
+            test "$(cat ".production-outcomes/$s")" = success
+            python - "$s" <<'PY'
+          import json, sys
+          from pathlib import Path
+          b = Path("work") / sys.argv[1] / "bundle"
+          m = json.loads((b / "media_manifest.json").read_text())
+          assert m["media"]["master"]["size_bytes"] <= 23_500_000
+          assert m["source_master_sha256"] and m["review_only"] is True and m["editorial"] == "HOLD"
+          r = json.loads((b / "ingest_receipt.json").read_text())
+          print("DELIVERED", m["delivery_key"], m["media"]["master"]["size_bytes"], "bytes; source master", m["source_master_sha256"], "receipt", r)
+          PY
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cucla-produce-${{ github.run_id }}
+          path: |
+            work/*/Cucla-*.mp4
+            work/*/Cucla-*.srt
+            work/*/cover.jpg
+            work/*/cover_report.json
+            work/*/qc.json
+            work/*/preview_report.json
+            work/*/preview_contact.jpg
+            work/*/mix_balance.json
+            work/*/revision_report.json
+            work/*/reveal_report.json
+            work/*/sound.json
+            work/*/creative_review.json
+            work/*/creative_contact.jpg
+            work/*/align_report.json
+            work/*/bundle/media_manifest.json
+            work/*/bundle/ingest_receipt.json
+            work/*/longform/**/receipt.json
+            work/*/longform/**/index.json
+            verification-bank/records/**/*.json
+            learning-bank/records/*/v*-${{ github.run_id }}-${{ github.run_attempt }}.json
+            learning-bank/records/*/v*-${{ github.run_id }}-${{ github.run_attempt }}.jpg
+            work/*/plan.json
+            work/*/visual.json
+          if-no-files-found: ignore
+          retention-days: 14

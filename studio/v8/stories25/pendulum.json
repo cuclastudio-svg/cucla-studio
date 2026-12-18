@@ -1,0 +1,196 @@
+{
+  "slug": "con_lac",
+  "title": "Dây dài gấp bốn, con lắc cũng mất gấp bốn thời gian à?",
+  "mood": "mystery",
+  "story": {
+    "mode": "what_if",
+    "premise": "Cục Lạ muốn kéo dài một nhịp con lắc.",
+    "goal": "Đo thời gian đi và về",
+    "question": "Dây dài gấp bốn, con lắc cũng mất gấp bốn thời gian à?",
+    "answer": "chỉ lâu gấp đôi",
+    "gag": "Một tay giữ quần, tay kia giữ nhịp",
+    "initial_state": "chưa biết nhịp"
+  },
+  "sources": [
+    {
+      "url": "https://www.isu.edu/physics/outreach/physics-class-demos/oscillation-and-wave-demonstrations/simple-pendulum/",
+      "locator": "PIRA 3A10.10 · Brief Description",
+      "finding": "Ở góc nhỏ, chu kỳ xấp xỉ 2π√(L/g). L tính từ điểm treo đến tâm quả nặng."
+    }
+  ],
+  "science": {
+    "assumptions": [
+      "Hai lần cùng g = 9,81 m/s², thả từ góc 10 độ, điểm treo cố định.",
+      "Dây nhẹ, không giãn, cùng quả nặng coi như chất điểm."
+    ],
+    "limits": [
+      "Đây là mô phỏng bỏ qua ma sát. Góc lớn cần mô hình khác."
+    ],
+    "experiment": {
+      "model": "simple_pendulum",
+      "lengths_m": [
+        0.25,
+        1
+      ],
+      "gravity": 9.81,
+      "degrees": 10,
+      "period_ratio": 2
+    },
+    "review_hash": "9e895b432cf651779b617f1e5544f497ebc61bf41afa9a641e7abcfed2034ab3"
+  },
+  "beats": [
+    {
+      "act": "hook",
+      "move": "inspect",
+      "place": "cave",
+      "level": 0.3,
+      "seconds": 3.2,
+      "copy": [
+        "DÂY DÀI",
+        "GẤP BỐN"
+      ],
+      "caption": "Một nhịp lâu gấp bốn?",
+      "spoken": "Dây dài gấp bốn, con lắc cũng mất gấp bốn thời gian à?",
+      "cause": "chưa biết nhịp",
+      "result": "Một nhịp lâu gấp bốn?",
+      "claim": {
+        "kind": "hypothesis"
+      }
+    },
+    {
+      "act": "problem",
+      "move": "tug",
+      "place": "cave",
+      "level": 0.3,
+      "seconds": 3.4,
+      "copy": [
+        "MỘT TAY",
+        "GIỮ NHỊP"
+      ],
+      "caption": "Tay kia bận giữ quần.",
+      "spoken": "Một tay giữ quần rồi. Tay kia, Cục Lạ phải giữ thật yên.",
+      "cause": "Một nhịp lâu gấp bốn?",
+      "result": "Tay kia bận giữ quần.",
+      "claim": {
+        "kind": "fiction"
+      }
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "place": "cave",
+      "level": 0.3,
+      "seconds": 4.5,
+      "copy": [
+        "THẢ NHẸ",
+        "MƯỜI ĐỘ"
+      ],
+      "caption": "Tính từ lúc thả đến khi trở lại.",
+      "spoken": "Cục Lạ chỉ kéo lệch mười độ. Một nhịp tính từ lúc thả đến khi trở về chỗ cũ.",
+      "cause": "Tay kia bận giữ quần.",
+      "result": "Tính từ lúc thả đến khi trở lại.",
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "pendulum",
+      "place": "cave",
+      "level": 0.3,
+      "seconds": 4.2,
+      "copy": [
+        "DÂY NGẮN",
+        "MỘT NHỊP"
+      ],
+      "caption": "25 cm · ≈ 1,00 giây",
+      "spoken": "Dây dài hai mươi lăm phân. Vừa đếm một giây, nó đã quay về.",
+      "cause": "Tính từ lúc thả đến khi trở lại.",
+      "result": "25 cm · ≈ 1,00 giây",
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b03"
+        ],
+        "reason": "Thay L = 0,25 m vào công thức chu kỳ."
+      },
+      "step": "consequence",
+      "trial": 0,
+      "hit": 0.34
+    },
+    {
+      "act": "explore",
+      "move": "pendulum",
+      "place": "cave",
+      "level": 0.3,
+      "seconds": 4.2,
+      "copy": [
+        "DÂY DÀI",
+        "CÙNG GÓC"
+      ],
+      "caption": "100 cm · ≈ 2,01 giây",
+      "spoken": "Đổi sang dây một mét, vẫn thả như cũ. Một… hai! Về rồi.",
+      "cause": "25 cm · ≈ 1,00 giây",
+      "result": "100 cm · ≈ 2,01 giây",
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b03"
+        ],
+        "reason": "Thay L = 1 m, giữ nguyên g và góc thả."
+      },
+      "step": "verify",
+      "trial": 1,
+      "hit": 0.34
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "place": "cave",
+      "level": 0.3,
+      "seconds": 4.6,
+      "copy": [
+        "CĂN BẬC HAI",
+        "CỦA BỐN"
+      ],
+      "caption": "Hai nhân hai bằng bốn.",
+      "spoken": "Cùng một nơi, chu kỳ tăng theo căn bậc hai của chiều dài. Mà căn bậc hai của bốn là hai.",
+      "cause": "100 cm · ≈ 2,01 giây",
+      "result": "Hai nhân hai bằng bốn.",
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "step": "insight"
+    },
+    {
+      "act": "conclusion",
+      "move": "tug",
+      "place": "cave",
+      "level": 0.3,
+      "seconds": 3.6,
+      "copy": [
+        "DÀI GẤP BỐN",
+        "LÂU GẤP ĐÔI"
+      ],
+      "caption": "Khi con lắc đung đưa góc nhỏ.",
+      "spoken": "Vậy ở góc nhỏ, dây dài gấp bốn mà mỗi nhịp chỉ lâu gấp đôi.",
+      "cause": "Hai nhân hai bằng bốn.",
+      "result": "Khi con lắc đung đưa góc nhỏ.",
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b04",
+          "b05"
+        ],
+        "reason": "Chia hai chu kỳ trước khi làm tròn."
+      }
+    }
+  ]
+}

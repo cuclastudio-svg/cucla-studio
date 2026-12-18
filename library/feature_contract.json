@@ -1,0 +1,214 @@
+{
+  "schema": 1,
+  "policy": "No unused feature. New capabilities must have a production consumer, measurable evidence, regression test, and verified run. Test success is not production adoption.",
+  "features": [
+    {
+      "id": "topic_rotation",
+      "consumer": "library/planner.py topics and editorial selection",
+      "evidence": "series_id, selection rationale, history snapshot",
+      "status": "integrated",
+      "scope": "new episodes"
+    },
+    {
+      "id": "scene_pose_bank",
+      "consumer": "produce.py gate and set renderer",
+      "evidence": "declared scene IDs separately from frame-counted bank_sets backgrounds and actual rendered pose proof",
+      "status": "HOLD_VISUAL_V22_MIGRATION",
+      "scope": "five direct background adapters; other custom sets not yet measured; underwater blocked",
+      "test_run": "49061866987",
+      "artifact_id": "16654570443",
+      "test_evidence": {
+        "actual_frame_backgrounds": [
+          "lab",
+          "micro_world",
+          "future_city",
+          "desert",
+          "snow"
+        ],
+        "lab_frame_count": 12,
+        "lab_zoom": [
+          1,
+          1.04411
+        ],
+        "scope": "test fixture, not published or registered episode"
+      },
+      "production_evidence": "pending next approved episode",
+      "prior_status": "integrated_tested",
+      "visual_setup": "cucla_v22"
+    },
+    {
+      "id": "thumbnail",
+      "consumer": "produce.py gate/export -> cover.make",
+      "evidence": "cover_report.json",
+      "status": "HOLD_VISUAL_V22_MIGRATION",
+      "scope": "new episodes",
+      "prior_status": "integrated_tested",
+      "visual_setup": "cucla_v22"
+    },
+    {
+      "id": "cinematic",
+      "consumer": "director14 -> cinema24 -> stage14.camera -> studio14.visit",
+      "evidence": "per-beat rendered camera measurements",
+      "status": "HOLD_VISUAL_V22_MIGRATION",
+      "test_run": "49061542678",
+      "production_evidence": "pending new episode",
+      "prior_status": "integrated_tested",
+      "visual_setup": "cucla_v22"
+    },
+    {
+      "id": "continuity",
+      "consumer": "director14 -> continuity27",
+      "evidence": "declared continuity and rendered frame evidence",
+      "status": "integrated_tested",
+      "test_run": "49061542678",
+      "production_evidence": "pending new episode"
+    },
+    {
+      "id": "science",
+      "consumer": "science25.review",
+      "evidence": "claim ledger, source review; factual validity needs real source reading",
+      "status": "existing"
+    },
+    {
+      "id": "sound",
+      "consumer": "director14 -> quiet33 via sound14 -> studio14.premix -> audio26 -> produce.py mix",
+      "evidence": "Actual synthesized premix cues and RMS music dip in sound.json; learning/record.py records usage",
+      "status": "integrated_tested",
+      "test_run": "49062754824",
+      "artifact_id": "16654332740",
+      "scope": "Every new schema-1 custom set, legacy audio unchanged",
+      "production_evidence": "pending approved new episode"
+    },
+    {
+      "id": "humor",
+      "consumer": "director14 -> quiet33 via sound14 -> studio14.premix -> audio26 -> produce.py mix",
+      "evidence": "Actual synthesized premix cues and RMS music dip in sound.json; learning/record.py records usage",
+      "status": "integrated_tested",
+      "test_run": "49062754824",
+      "artifact_id": "16654332740",
+      "scope": "Contextual optional fictional humor, not a guarantee of comic quality",
+      "production_evidence": "pending approved new episode"
+    },
+    {
+      "id": "creative_review",
+      "consumer": "studio14.visit -> produce.py creative stage after technical QC -> creative_gate.inspect -> learning/record.py",
+      "evidence": "Final MP4 SHA256, decoded midpoint contact sheet, measured mascot bounds, beat timing and review flags",
+      "status": "HOLD_VISUAL_V22_MIGRATION",
+      "test_run": "49063093338",
+      "production_evidence": "pending approved new episode",
+      "scope": "Schema-1 episodes; aesthetic assessment remains manual; no score or automatic approval",
+      "artifact_id": "16654986318",
+      "test_evidence": "13 regression tests passed, including real renderer -> encoded MP4 -> decoded contact sheet and rejection of mismatched SHA/missing midpoint. Full episode adoption not verified.",
+      "prior_status": "integrated_tested",
+      "visual_setup": "cucla_v22"
+    },
+    {
+      "id": "audience",
+      "consumer": "daily audience.yml -> learning-bank/audience -> learning/audience.py -> planner topics",
+      "evidence": "Actual YouTube read-only snapshot; same-age series cohorts require >=3 matched episodes before recommendation tie-break",
+      "status": "live_three_platform_collection_verified",
+      "production_evidence": "49067823616-1.json: YouTube analytics granted, no processed retention; all three basic platforms ok.",
+      "scope": "Three-platform basic data, FB watch duration; YouTube extended scope verified, retention API returned no_data for new video; no causal interpretation."
+    },
+    {
+      "id": "playlists",
+      "consumer": "audience.yml daily plus temporary two-hour completion cadence -> /v1/playlists-v2 -> verified inventory",
+      "evidence": "49067823616-1: 9 created and thoi_loi inserted; 49068105205-1: 9 verified existing, history 429, civilization still held by prior deployed version; 6 outstanding.",
+      "status": "live_partial_recovery_pending",
+      "scope": "Additive only; daily synchronization, bounded batches; no changes to existing video visibility or deletion."
+    },
+    {
+      "id": "scene_retention",
+      "consumer": "produce -> learning/record.py timeline -> daily audience.yml -> learning/retention.py -> planner topics",
+      "evidence": "Exact master SHA, verified frame boundaries and complete YouTube 100-bin curve; no interpolated points or causal claims",
+      "status": "integrated_tested",
+      "production_evidence": "49069255994: full legacy Incursion V44 cached pack verified 2934 frames, same master timeline; no registration/publication. 49069256011: real MP4 fixture + synthetic retention test PASS. No live curve yet.",
+      "scope": "New successful production records; manual editorial review only",
+      "test_run": "49069005848"
+    },
+    {
+      "id": "preflight_quality",
+      "consumer": "produce.py gate -> creative_gate.preview; mix -> audio26.balance_report -> learning/record.py",
+      "evidence": "Three real render samples per planned beat before TTS; actual gain-adjusted stem balance per beat; no automatic artistic approval",
+      "status": "HOLD_VISUAL_V22_MIGRATION",
+      "scope": "preview schema 1, audio balance all production; no voice/style or existing master changes",
+      "test_run": "49069851589",
+      "production_evidence": "Incursion V45 run 49070397278 initiated, final evidence pending. Preview/balance regression passed 49069851589. V45 CI 49070397324 failed due to inherited mutable audio test fixture, corrected independently of production story.",
+      "prior_status": "integrated_tested",
+      "visual_setup": "cucla_v22"
+    },
+    {
+      "id": "coastal_environment_v2",
+      "consumer": "incursion_sets.back -> house -> coastal_road/coastal_water; selected by environment_style",
+      "evidence": "Road/flood real renderer regression and V46 production artifacts; deterministic road grain, moving wave crest, advancing foam edge, dry platform",
+      "status": "HOLD_VISUAL_V22_MIGRATION",
+      "scope": "Opt-in coastal shots only; V45 unrelated shots and script unchanged",
+      "prior_status": "integrated_pending_tests",
+      "visual_setup": "cucla_v22"
+    },
+    {
+      "id": "recurring_cast",
+      "consumer": "longform.plan -> story_director.validate_story -> cast_selector.validate_cast",
+      "evidence": "cast_plan mode, bounded recurring roster, per-character story_job and why_this_character, guest lead contract",
+      "status": "integrated_tested",
+      "scope": "new narrative-contract-v2 longform plans; character visual rigs are produced only when selected by an approved episode",
+      "test_run": "49096971281",
+      "test_evidence": "16 local regressions passed; GitHub longform gate passed cast selection, story contract, plan, archive and master tests before rendering the smoke master.",
+      "production_evidence": "pending first approved episode"
+    },
+    {
+      "id": "learning_followup",
+      "consumer": "learning/record.py -> learning/followup.py -> library/planner.py topics",
+      "evidence": "Immutable record follow-up flags and review queue; human/AI analysis on takeover",
+      "status": "integrated_pending_tests",
+      "scope": "New production records; legacy records read on demand; no autonomous lesson promotion or artistic approval"
+    },
+    {
+      "id": "paleo_realism",
+      "consumer": "library/planner.py validate_story -> library/paleo.py -> produce gate",
+      "evidence": "L047, paleo_realism visual brief, source URLs, preview and real clip review",
+      "status": "integrated_pending_tests",
+      "scope": "Future prehistoric and explicitly ancient_life episodes; existing Arthropleura V5 preserved; aesthetic verification pending"
+    },
+    {
+      "id": "smooth_short_editing",
+      "consumer": "director14 -> stage14 -> road35.ui / cinema24 / cache32",
+      "evidence": "film clock progress, neutral camera endpoints, world-only 6-frame transition; real boundary samples; final aesthetic review pending",
+      "status": "HOLD_VISUAL_V22_MIGRATION",
+      "prior_status": "integrated_pending_tests",
+      "visual_setup": "cucla_v22"
+    },
+    {
+      "id": "cover_safe_text",
+      "consumer": "cover.bright_make",
+      "evidence": "actual glyph bounds, title gap, logo and mascot clearance, 1:1 crop",
+      "status": "HOLD_VISUAL_V22_MIGRATION",
+      "prior_status": "integrated_pending_tests",
+      "visual_setup": "cucla_v22"
+    },
+    {
+      "id": "approved_preflight_autoproduction",
+      "consumer": "preflight.yml -> fast-forward main -> workflow_dispatch produce.yml expected_sha",
+      "evidence": "approved branch, PASS, exact story diff, preview, SHA, dispatch/run",
+      "status": "HOLD_VISUAL_V22_MIGRATION",
+      "prior_status": "integrated_pending_tests",
+      "visual_setup": "cucla_v22"
+    },
+    {
+      "id": "cinematic_background_bank",
+      "consumer": "cinematic_bank -> bank_sets -> stage14; planner backgrounds/topics",
+      "evidence": "30 recipes, bilingual aliases, layer export, actual renderer/alpha tests; production scene approval pending",
+      "status": "HOLD_VISUAL_V22_MIGRATION",
+      "scope": "All 15 series, portrait; supported grounded narrator subset, other illustration plates only",
+      "prior_status": "integrated_pending_tests",
+      "visual_setup": "cucla_v22"
+    },
+    {
+      "id": "visual_v22",
+      "consumer": "visual_v22/check.py; new renderer integration pending",
+      "status": "owner_approved_visual_direction_assets_verified_preview_only",
+      "evidence": "visual_v22/manifest.json, 12 pose previews, 4 background plates, owner reviewed 30s demo",
+      "production_evidence": "HOLD; no new production yet"
+    }
+  ]
+}

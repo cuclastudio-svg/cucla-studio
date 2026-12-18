@@ -1,0 +1,3216 @@
+{
+  "slug": "horizon3_black_hole",
+  "title": "Nếu Cục Lạ chỉ mất 6 giờ gần hố đen thì sao?",
+  "cover_title": "Nếu Cục Lạ chỉ mất 6 giờ gần hố đen?",
+  "mood": "mystery",
+  "set": "incursion_sets",
+  "logic41": true,
+  "version": 2,
+  "format": "longform",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "aspect": "16:9"
+  },
+  "voice": "Elio",
+  "approval": "owner_approved",
+  "publish_targets": [
+    "yt"
+  ],
+  "tiktok_upload": false,
+  "duration_seconds": 600,
+  "narrative_contract_version": 2,
+  "cast_plan": {
+    "mode": "direct_adventure",
+    "recurring": [
+      "cucla",
+      "bip",
+      "lam"
+    ],
+    "assignments": [
+      {
+        "id": "cucla",
+        "story_job": "kỹ thuật viên trực tiếp mắc kẹt gần hố đen và phải tự chọn đường sống",
+        "why_this_character": "Cục Lạ là nhân vật neo, biến kiến thức thành hành động và lựa chọn"
+      },
+      {
+        "id": "bip",
+        "story_job": "cảm nhận rung động vật lý để gieo dấu hiệu và giúp Cục Lạ kiểm tra thân tàu",
+        "why_this_character": "Bíp tạo tương tác hình khối tiết kiệm token mà không giải quyết cao trào"
+      },
+      {
+        "id": "lam",
+        "story_job": "điều phối Horizon-3, đo quỹ đạo và truyền lại đường về",
+        "why_this_character": "Chị Lam biến hiện tượng thời gian thành mục tiêu có thể kiểm chứng"
+      }
+    ],
+    "guests": [],
+    "story_lead": "cucla",
+    "cucla_presence": "primary",
+    "pet_power": "reaction_foreshadow_only",
+    "interactions": [
+      {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      {
+        "with": "lam",
+        "cue": "shared_test"
+      }
+    ]
+  },
+  "story_contract": {
+    "engine": "countdown",
+    "protagonist": "Cục Lạ dẫn người xem qua một nhiệm vụ sửa chữa có đồng hồ sáu giờ.",
+    "want": "Sửa phao số 3 và trở về Horizon-3.",
+    "need": "Hiểu rằng cứu hộ là một chuỗi việc được truyền qua nhiều người, không phải quyền kiểm soát của riêng Cục Lạ.",
+    "urgency": "Phao mất tín hiệu, tàu rơi vào quỹ đạo thấp và cửa sổ thoát đang đóng.",
+    "personal_stakes": "Cục Lạ có thể không gặp lại Chị Lam và Bíp có thể mất cùng con tàu.",
+    "world_stakes": "Horizon-3 cùng toàn bộ dữ liệu nghiên cứu có thể không thoát khỏi vùng nguy hiểm.",
+    "false_belief": "Cục Lạ tin rằng hiểu đúng máy móc là đủ để tự kiểm soát đường về.",
+    "dramatic_question": "Cục Lạ có thể đưa mình và Horizon-3 trở về trước khi quỹ đạo rơi không?",
+    "midpoint_truth": "Sáu giờ của Cục Lạ tương ứng với nhiều năm bên ngoài, nên kế hoạch không thể dựa vào việc Chị Lam chờ nguyên vẹn.",
+    "climax_choice": "Dùng xung năng lượng cuối để đưa Horizon-3 thoát trước, chấp nhận làm mất đường về của chính mình.",
+    "ending_answer": "Cục Lạ trở về nhờ dữ liệu và đường phản hồi Chị Lam đã gieo từ trước.",
+    "meaning": "Một chuyến trở về có thể được hoàn thành bởi nhiều người qua nhiều thế hệ.",
+    "opening_image": "Cục Lạ và Bíp rời Horizon-3, hố đen quay phía sau và phao số 3 tắt sáng.",
+    "final_image": "Cục Lạ và Bíp đứng trước trạm mới, phao số 3 sáng lên bên cạnh hố đen."
+  },
+  "chapters": [
+    {
+      "id": "c01",
+      "seconds": 75,
+      "title": "Mở cửa sổ gần hố đen",
+      "story_goal": "Đặt câu hỏi What If và cho thấy Horizon-3 cần ba phao định vị.",
+      "question": "Tại sao Cục Lạ phải ra ngoài trạm ngay hôm nay?",
+      "payoff": "Phao số 3 mất tín hiệu, nhưng còn một cơ hội sửa chữa.",
+      "visual_direction": "Hố đen và trạm 2D nhiều chi tiết, Cục Lạ-Bíp rời khoang."
+    },
+    {
+      "id": "c02",
+      "seconds": 75,
+      "title": "Phao số 3",
+      "story_goal": "Cục Lạ và Bíp kiểm tra rung động và tìm nguyên nhân cơ khí.",
+      "question": "Vì sao một tiếng gõ nhỏ lại quan trọng?",
+      "payoff": "Bíp phát hiện khớp nối lệch, mở đường cho cú sửa chữa.",
+      "visual_direction": "Khoang sửa chữa, dây neo, bảng mạch, đĩa bồi tụ ngoài cửa."
+    },
+    {
+      "id": "c03",
+      "seconds": 75,
+      "title": "Cú va chạm",
+      "story_goal": "Cục Lạ hoàn thành kết nối nhưng bị đẩy xuống quỹ đạo thấp.",
+      "question": "Tại sao sửa xong lại không thể quay về?",
+      "payoff": "Động cơ phụ hỏng, đồng hồ nhiệm vụ còn sáu giờ.",
+      "visual_direction": "Mảnh vật chất quét qua, tàu rung, card thời gian tắt nhạc."
+    },
+    {
+      "id": "c04",
+      "seconds": 75,
+      "title": "Hai chiếc đồng hồ",
+      "story_goal": "Giải thích giãn nở thời gian bằng hai đồng hồ và vật thể di chuyển.",
+      "question": "Vì sao Cục Lạ và Chị Lam không còn cùng một nhịp?",
+      "payoff": "Tín hiệu mất mười bảy phút dù Cục Lạ chỉ chờ vài giây.",
+      "visual_direction": "Cận cảnh hai đồng hồ, đường quỹ đạo và tín hiệu bị ngắt."
+    },
+    {
+      "id": "c05",
+      "seconds": 75,
+      "title": "Mười tám năm bên ngoài",
+      "story_goal": "Chị Lam duy trì trạm qua nhiều năm trong khi Cục Lạ mới trải qua vài giờ.",
+      "question": "Chị Lam đang chờ hay đang làm gì?",
+      "payoff": "Trạm sống sót nhờ các thế hệ tiếp tục phép tính.",
+      "visual_direction": "Phòng điều khiển đổi lớp thiết bị, Chị Lam già đi bằng chuyển cảnh."
+    },
+    {
+      "id": "c06",
+      "seconds": 75,
+      "title": "Khoảng trống chỉ đường",
+      "story_goal": "Bíp và Cục Lạ dùng nhịp rung bị mất để ổn định tàu.",
+      "question": "Vì sao phần không có tín hiệu lại hữu ích?",
+      "payoff": "Cục Lạ nhận ra đường về nằm trong khoảng trống giữa các lần phát.",
+      "visual_direction": "Tàu sửa chữa nghiêng, Bíp bám bốn chân, đồ thị tín hiệu."
+    },
+    {
+      "id": "c07",
+      "seconds": 75,
+      "title": "Xung năng lượng cuối",
+      "story_goal": "Horizon-3 và Cục Lạ cùng cần một nguồn năng lượng duy nhất.",
+      "question": "Cục Lạ sẽ cứu mình hay cứu cả trạm?",
+      "payoff": "Cục Lạ chọn mở đường cho Horizon-3.",
+      "visual_direction": "Bản đồ hai nhánh năng lượng, phao số 3 sáng, trạm đổi quỹ đạo."
+    },
+    {
+      "id": "c08",
+      "seconds": 75,
+      "title": "Đường về của Chị Lam",
+      "story_goal": "Kế hoạch gieo từ đầu được trả lại, Cục Lạ được đưa về sau nhiều thập kỷ.",
+      "question": "Ai thật sự đưa Cục Lạ trở về?",
+      "payoff": "Chị Lam đã để lại đường phản hồi, và không ai trở về một mình.",
+      "visual_direction": "Cửa khoang mở, trạm mới, bản ghi cũ và phao sáng cạnh hố đen."
+    }
+  ],
+  "reveal_ladder": [
+    {
+      "setup": "Bíp nghe tiếng gõ bên trong phao số 3.",
+      "setup_chapter": "c02",
+      "payoff": "Nhịp gõ là dữ liệu cơ khí của phao, không phải dự báo.",
+      "payoff_chapter": "c08",
+      "changes": "Biến dấu hiệu nhỏ thành bằng chứng cứu hộ.",
+      "kind": "plot"
+    },
+    {
+      "setup": "Chị Lam yêu cầu Cục Lạ nhìn khoảng trống giữa các tín hiệu.",
+      "setup_chapter": "c05",
+      "payoff": "Khoảng trống chứa đường phản hồi giúp Cục Lạ quay về.",
+      "payoff_chapter": "c08",
+      "changes": "Đảo cách hiểu về dữ liệu bị mất.",
+      "kind": "both"
+    }
+  ],
+  "story_director_review": {
+    "status": "ready_for_script",
+    "chapter_order_swappable": false,
+    "lecture_only_chapters": [],
+    "unearned_payoffs": [],
+    "causal_chain": [
+      "c01: phao mất tín hiệu nên Cục Lạ ra ngoài",
+      "c02: rung động bất thường nên sửa chữa khẩn",
+      "c03: va chạm làm tàu rơi",
+      "c04: giãn nở thời gian làm liên lạc lệch",
+      "c05: trạm phải tiếp tục sống qua nhiều năm",
+      "c06: khoảng trống tín hiệu cho biết quỹ đạo",
+      "c07: xung cuối buộc lựa chọn",
+      "c08: dữ liệu cũ hoàn thành đường về"
+    ],
+    "emotional_arc": "tự tin kiểm soát → hoang mang vì thời gian lệch → chấp nhận trao quyền cho người khác → trở về với món nợ ký ức",
+    "payoff_check": "Bíp, phao số 3 và khoảng trống tín hiệu đều được gieo trước cao trào."
+  },
+  "sources": [
+    {
+      "url": "https://science.nasa.gov/universe/black-holes/",
+      "locator": "NASA Black Holes",
+      "finding": "Hố đen là vùng có hấp dẫn cực mạnh; mô tả trong tập là hư cấu hóa."
+    },
+    {
+      "url": "https://science.nasa.gov/learn/basics-of-space-time/",
+      "locator": "NASA Space Time",
+      "finding": "Thời gian và không gian chịu ảnh hưởng của hấp dẫn và chuyển động."
+    }
+  ],
+  "science": {
+    "assumptions": [
+      "Horizon-3 và nhiệm vụ gần hố đen là bối cảnh hư cấu tương lai.",
+      "Tỉ lệ sáu giờ và nhiều thập kỷ được dùng cho kịch tính, không phải dự báo nhiệm vụ hiện tại."
+    ],
+    "limits": [
+      "NASA trong hình là trung tâm hư cấu lấy cảm hứng từ khoa học không gian, không phải mô tả nhiệm vụ đang tồn tại.",
+      "Không có con người hiện nay có thể đặt trạm gần hố đen như trong câu chuyện.",
+      "Giãn nở thời gian được giải thích định tính; các con số quỹ đạo là giả định điện ảnh."
+    ],
+    "review_hash": "51321f438fe982d56b5086b67293a8ee375a1f52b4f473a52b11433aa3d60ead"
+  },
+  "cover": {
+    "top": "6 GIỜ",
+    "box": "GẦN HỐ ĐEN?!",
+    "template": "bright_v1",
+    "mascot": {
+      "pose": "turn_front",
+      "x": 340,
+      "y": 1590,
+      "u": 0.94
+    }
+  },
+  "distribution": {
+    "fb": "Nếu Cục Lạ chỉ mất 6 giờ gần hố đen nhưng Trái Đất đã trôi qua cả một đời, Cục Lạ có còn đường về không?",
+    "yt_title": "Nếu Cục Lạ chỉ mất 6 giờ gần hố đen thì sao?",
+    "yt_desc": "Một nhiệm vụ sửa trạm gần hố đen biến thành cuộc chạy đua với thời gian. Cục Lạ, Bíp và Chị Lam phải tìm đường về khi sáu giờ của họ tương ứng với hàng chục năm bên ngoài. Đây là câu chuyện What If hư cấu, dùng giãn nở thời gian và tín hiệu quỹ đạo để kể về một chuyến trở về được hoàn thành qua nhiều thế hệ.",
+    "tiktok": "Cục Lạ mất 6 giờ gần hố đen, nhưng bên ngoài đã qua cả một đời."
+  },
+  "facebook": {
+    "mode": "text_post_then_first_comment",
+    "upload_video": false,
+    "approval": "draft",
+    "body": "Nếu Cục Lạ chỉ mất 6 giờ gần hố đen nhưng bên ngoài đã trôi qua cả một đời, đường về sẽ còn tồn tại không?"
+  },
+  "library_schema": 1,
+  "series_id": "space",
+  "learning_applied": [
+    "L019",
+    "L020",
+    "L002"
+  ],
+  "beats": [
+    {
+      "beat_id": "b01",
+      "act": "hook",
+      "move": "startle",
+      "seconds": 3,
+      "copy": [
+        "NẾU...",
+        "6 GIỜ GẦN HỐ ĐEN"
+      ],
+      "spoken": "Nếu Cục Lạ mất sáu giờ, trở về thì mọi người đã già cả đời?",
+      "caption": "NẾU... · 6 GIỜ GẦN HỐ ĐEN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "opening",
+      "result": "beat_1",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "turn_back",
+      "shot": "opening",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "space_stars",
+        "globe"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "planet_collision",
+        "transition": "open",
+        "why": "Mở bằng trạm và hố đen để đặt câu hỏi What If"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "epilogue": false
+    },
+    {
+      "beat_id": "b02",
+      "act": "problem",
+      "move": "inspect",
+      "seconds": 7.4,
+      "copy": [
+        "HORIZON-3",
+        "TÍN HIỆU"
+      ],
+      "spoken": "Horizon-3 không phải căn cứ quân sự, cũng không phải cỗ máy du hành thời gian; đây là trạm đo đạc hư cấu đặt ở rìa vùng hấp dẫn cực mạnh.",
+      "caption": "HORIZON-3 · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_1",
+      "result": "beat_2",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "shiver",
+      "shot": "opening",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "news",
+        "space_stars"
+      ],
+      "pose_intent": "quan sát vật thể và đổi hướng bằng hình khối",
+      "continuity": {
+        "world": "horizon3",
+        "location": "repair_bay",
+        "transition": "time_jump",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "epilogue": false
+    },
+    {
+      "beat_id": "b03",
+      "act": "problem",
+      "move": "test",
+      "seconds": 7.4,
+      "copy": [
+        "HORIZON-3",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Trạm có ba phao định vị, liên tục đo vị trí, vận tốc và độ lệch thời gian để tìm một đường thoát có thể kiểm chứng.",
+      "caption": "HORIZON-3 · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_2",
+      "result": "beat_3",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "map",
+      "shot": "opening",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "space_stars"
+      ],
+      "pose_intent": "quan sát vật thể và đổi hướng bằng hình khối",
+      "continuity": {
+        "world": "horizon3",
+        "location": "repair_bay",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "epilogue": false
+    },
+    {
+      "beat_id": "b04",
+      "act": "problem",
+      "move": "brace",
+      "seconds": 7.4,
+      "copy": [
+        "HORIZON-3",
+        "TÍN HIỆU"
+      ],
+      "spoken": "Phao số 3 đã mất tín hiệu, và nếu không khởi động lại hôm nay, Horizon-3 sẽ không còn cửa sổ rời quỹ đạo.",
+      "caption": "HORIZON-3 · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_3",
+      "result": "beat_4",
+      "sound": "swish",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "shiver",
+      "shot": "opening",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "globe"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "repair_bay",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "impact",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "epilogue": false
+    },
+    {
+      "beat_id": "b05",
+      "act": "problem",
+      "move": "notice",
+      "seconds": 7.4,
+      "copy": [
+        "HORIZON-3",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Vậy để Cục Lạ đi sửa, rồi Bíp lập tức chỉ vào hộp dụng cụ như thể đã chuẩn bị từ trước.",
+      "caption": "HORIZON-3 · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_4",
+      "result": "beat_5",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "camera",
+      "shot": "opening",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "meeting",
+        "news"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "repair_bay",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "epilogue": false
+    },
+    {
+      "beat_id": "b06",
+      "act": "problem",
+      "move": "wait",
+      "seconds": 7.4,
+      "copy": [
+        "HORIZON-3",
+        "TÍN HIỆU"
+      ],
+      "spoken": "Chị Lam nói nhiệm vụ chỉ kéo dài bốn mươi tám phút, nhưng mọi chỉ số bức xạ tăng lên đều phải khiến Cục Lạ quay về ngay.",
+      "caption": "HORIZON-3 · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_5",
+      "result": "beat_6",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "look_back",
+      "shot": "opening",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "planet_collision"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "repair_bay",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "epilogue": false
+    },
+    {
+      "beat_id": "b07",
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 7.4,
+      "copy": [
+        "PHAO SỐ 3",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Cục Lạ bay đến phao số 3 theo dây dẫn an toàn, trong khi Chị Lam giữ quỹ đạo của tàu sửa chữa trên màn hình.",
+      "caption": "PHAO SỐ 3 · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_6",
+      "result": "beat_7",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "facepalm",
+      "shot": "repair",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "space_stars",
+        "globe"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "repair_bay",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "step": "insight",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b08",
+      "act": "explore",
+      "move": "test",
+      "seconds": 7.4,
+      "copy": [
+        "PHAO SỐ 3",
+        "TÍN HIỆU"
+      ],
+      "spoken": "Bíp nghiêng người, bốn chân vây giữ cùng mặt phẳng, rồi phát hiện bên trong phao có một nhịp rung lặp lại.",
+      "caption": "PHAO SỐ 3 · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_7",
+      "result": "beat_8",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "turn_front",
+      "shot": "repair",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "news",
+        "space_stars"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "repair_bay",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "step": "verify",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b09",
+      "act": "explore",
+      "move": "brace",
+      "seconds": 7.4,
+      "copy": [
+        "PHAO SỐ 3",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Bíp bảo bên trong đang có thứ gì đó gõ, nhưng Chị Lam đáp rằng không bộ phận nào được phép gõ cả.",
+      "caption": "PHAO SỐ 3 · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_8",
+      "result": "beat_9",
+      "sound": "swish",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "camera",
+      "shot": "repair",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "space_stars"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "repair_bay",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "impact",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "step": "attempt",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b10",
+      "act": "explore",
+      "move": "notice",
+      "seconds": 7.4,
+      "copy": [
+        "PHAO SỐ 3",
+        "TÍN HIỆU"
+      ],
+      "spoken": "những rung động nhỏ thường báo hiệu khớp nối lệch, bánh răng kẹt hoặc một tấm chắn đang chịu lực bất thường.",
+      "caption": "PHAO SỐ 3 · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_9",
+      "result": "beat_10",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "turn_back",
+      "shot": "repair",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "globe"
+      ],
+      "pose_intent": "quan sát vật thể và đổi hướng bằng hình khối",
+      "continuity": {
+        "world": "horizon3",
+        "location": "repair_bay",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "step": "consequence",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b11",
+      "act": "explore",
+      "move": "wait",
+      "seconds": 7.4,
+      "copy": [
+        "PHAO SỐ 3",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Cục Lạ mở nắp phao, tìm thấy một dây nguồn cháy sém và một bánh khóa bị ép lệch bởi cú va chạm cũ.",
+      "caption": "PHAO SỐ 3 · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_10",
+      "result": "beat_11",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "shiver",
+      "shot": "repair",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "meeting",
+        "news"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "repair_bay",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "step": "insight",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b12",
+      "act": "explore",
+      "move": "tug",
+      "seconds": 7.4,
+      "copy": [
+        "PHAO SỐ 3",
+        "TÍN HIỆU"
+      ],
+      "spoken": "Chị Lam yêu cầu dừng lại để đo nhiệt, nhưng Cục Lạ dùng thước gập và kiểm tra từng điểm tiếp xúc trước khi quyết định.",
+      "caption": "PHAO SỐ 3 · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_11",
+      "result": "beat_12",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "map",
+      "shot": "repair",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "planet_collision"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "repair_bay",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "step": "verify",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b13",
+      "act": "explore",
+      "move": "test",
+      "seconds": 7.4,
+      "copy": [
+        "CÒN 6 GIỜ",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Một mảnh vật chất nóng đang cắt ngang đường về, còn phao số 3 chỉ cần thêm một kết nối nữa để phát tín hiệu.",
+      "caption": "CÒN 6 GIỜ · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_12",
+      "result": "beat_13",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "tape",
+      "shot": "impact",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "space_stars",
+        "globe"
+      ],
+      "pose_intent": "quan sát vật thể và đổi hướng bằng hình khối",
+      "continuity": {
+        "world": "horizon3",
+        "location": "repair_bay",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "step": "attempt",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b14",
+      "act": "explore",
+      "move": "brace",
+      "seconds": 7.4,
+      "copy": [
+        "CÒN 6 GIỜ",
+        "TÍN HIỆU"
+      ],
+      "spoken": "Bỏ phao và quay về ngay. Cục Lạ nhìn màn hình Horizon-3 đang mất dần đường dẫn rồi không trả lời.",
+      "caption": "CÒN 6 GIỜ · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_13",
+      "result": "beat_14",
+      "sound": "swish",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "map",
+      "shot": "impact",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "news",
+        "space_stars"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "repair_bay",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "impact",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "step": "consequence",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b15",
+      "act": "explore",
+      "move": "notice",
+      "seconds": 7.4,
+      "copy": [
+        "CÒN 6 GIỜ",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Nếu bỏ phao, cả trạm cũng mất đường về. Bíp đặt chân lên dây neo như đồng ý, dù chỉ đang giữ thăng bằng.",
+      "caption": "CÒN 6 GIỜ · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_14",
+      "result": "beat_15",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "magnify",
+      "shot": "impact",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "space_stars"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "repair_bay",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "step": "insight",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b16",
+      "act": "explore",
+      "move": "wait",
+      "seconds": 7.4,
+      "copy": [
+        "CÒN 6 GIỜ",
+        "TÍN HIỆU"
+      ],
+      "spoken": "trong vùng này, một sai số nhỏ về vị trí có thể biến quỹ đạo thoát thành quỹ đạo rơi.",
+      "caption": "CÒN 6 GIỜ · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_15",
+      "result": "beat_16",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "facepalm",
+      "shot": "impact",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "globe"
+      ],
+      "pose_intent": "quan sát vật thể và đổi hướng bằng hình khối",
+      "continuity": {
+        "world": "horizon3",
+        "location": "repair_bay",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "step": "verify",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b17",
+      "act": "explore",
+      "move": "tug",
+      "seconds": 7.4,
+      "copy": [
+        "CÒN 6 GIỜ",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Cục Lạ cắm dây cuối cùng, phao số 3 sáng lên, và trong vài giây toàn bộ bản đồ thoát của Horizon-3 hiện trở lại.",
+      "caption": "CÒN 6 GIỜ · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_16",
+      "result": "beat_17",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "turn_front",
+      "shot": "impact",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "meeting",
+        "news"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "repair_bay",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "step": "attempt",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b18",
+      "act": "explore",
+      "move": "recover",
+      "seconds": 7.4,
+      "copy": [
+        "CÒN 6 GIỜ",
+        "TÍN HIỆU"
+      ],
+      "spoken": "Ngay sau đó, mảnh vật chất va vào tàu sửa chữa, làm động cơ phụ tắt và đẩy con tàu xuống một quỹ đạo thấp hơn.",
+      "caption": "CÒN 6 GIỜ · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_17",
+      "result": "beat_18",
+      "sound": "swish",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "camera",
+      "shot": "impact",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "planet_collision"
+      ],
+      "pose_intent": "quan sát vật thể và đổi hướng bằng hình khối",
+      "continuity": {
+        "world": "horizon3",
+        "location": "repair_bay",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "impact",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "step": "consequence",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b19",
+      "act": "explore",
+      "move": "brace",
+      "seconds": 7.4,
+      "copy": [
+        "THỜI GIAN LỆCH",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Cục Lạ nhìn hai chiếc đồng hồ: một chiếc trên tàu sửa chữa, một chiếc ở Horizon-3, rồi nhận ra chúng không còn chạy cùng nhịp.",
+      "caption": "THỜI GIAN LỆCH · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "beat_18",
+      "result": "beat_19",
+      "sound": "swish",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "shiver",
+      "shot": "clock",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "space_stars",
+        "globe"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "orbital_corridor",
+        "transition": "time_jump",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "impact",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "step": "insight",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b20",
+      "act": "explore",
+      "move": "notice",
+      "seconds": 7.4,
+      "copy": [
+        "THỜI GIAN LỆCH",
+        "TÍN HIỆU"
+      ],
+      "spoken": "gần vật thể có hấp dẫn cực mạnh, đồng hồ ở gần sẽ trôi chậm hơn đồng hồ ở xa.",
+      "caption": "THỜI GIAN LỆCH · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "beat_19",
+      "result": "beat_20",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "camera",
+      "shot": "clock",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "news",
+        "space_stars"
+      ],
+      "pose_intent": "quan sát vật thể và đổi hướng bằng hình khối",
+      "continuity": {
+        "world": "horizon3",
+        "location": "orbital_corridor",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "step": "verify",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b21",
+      "act": "explore",
+      "move": "wait",
+      "seconds": 7.4,
+      "copy": [
+        "THỜI GIAN LỆCH",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Đây không phải lối tắt để vượt ánh sáng; nó chỉ khiến hai người cùng nhìn một khoảng thời gian theo hai tốc độ khác nhau.",
+      "caption": "THỜI GIAN LỆCH · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "beat_20",
+      "result": "beat_21",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "look_back",
+      "shot": "clock",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "space_stars"
+      ],
+      "pose_intent": "quan sát vật thể và đổi hướng bằng hình khối",
+      "continuity": {
+        "world": "horizon3",
+        "location": "orbital_corridor",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "step": "attempt",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b22",
+      "act": "explore",
+      "move": "tug",
+      "seconds": 7.4,
+      "copy": [
+        "THỜI GIAN LỆCH",
+        "TÍN HIỆU"
+      ],
+      "spoken": "Chị Lam gọi lại sau vài giây, nhưng với Horizon-3 tín hiệu vừa mất mười bảy phút mới quay về.",
+      "caption": "THỜI GIAN LỆCH · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "beat_21",
+      "result": "beat_22",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "tape",
+      "shot": "clock",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "globe"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "orbital_corridor",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "step": "consequence",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b23",
+      "act": "explore",
+      "move": "recover",
+      "seconds": 7.4,
+      "copy": [
+        "THỜI GIAN LỆCH",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Vì sao Chị Lam nói chuyện như đã chờ rất lâu? Chị Lam không trả lời ngay, chỉ yêu cầu kiểm tra pin.",
+      "caption": "THỜI GIAN LỆCH · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "beat_22",
+      "result": "beat_23",
+      "sound": "swish",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "map",
+      "shot": "clock",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "meeting",
+        "news"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "orbital_corridor",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "impact",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "step": "insight",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b24",
+      "act": "explore",
+      "move": "startle",
+      "seconds": 7.4,
+      "copy": [
+        "THỜI GIAN LỆCH",
+        "TÍN HIỆU"
+      ],
+      "spoken": "Bíp áp thân vào vách tàu, cảm nhận nhịp rung thay đổi mỗi khi con tàu tiến gần vùng quỹ đạo thấp hơn.",
+      "caption": "THỜI GIAN LỆCH · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "beat_23",
+      "result": "beat_24",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "magnify",
+      "shot": "clock",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "planet_collision"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "orbital_corridor",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "step": "verify",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b25",
+      "act": "explore",
+      "move": "notice",
+      "seconds": 7.4,
+      "copy": [
+        "18 NĂM",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Mỗi lần liên lạc trở lại, giọng Chị Lam chậm hơn một chút, còn bản đồ Horizon-3 đã thay đổi thêm nhiều lớp sửa chữa.",
+      "caption": "18 NĂM · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_24",
+      "result": "beat_25",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "turn_back",
+      "shot": "time_jump",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "space_stars",
+        "globe"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "control_room",
+        "transition": "time_jump",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "step": "attempt",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b26",
+      "act": "explore",
+      "move": "wait",
+      "seconds": 7.4,
+      "copy": [
+        "18 NĂM",
+        "TÍN HIỆU"
+      ],
+      "spoken": "Chị Lam không chỉ ngồi chờ; trạm vẫn cần năng lượng, tấm chắn bức xạ và người trực qua từng năm.",
+      "caption": "18 NĂM · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_25",
+      "result": "beat_26",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "shiver",
+      "shot": "time_jump",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "news",
+        "space_stars"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "control_room",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "step": "consequence",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b27",
+      "act": "explore",
+      "move": "tug",
+      "seconds": 7.4,
+      "copy": [
+        "18 NĂM",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Hai phương án quỹ đạo đã thất bại, phương án thứ ba đưa được Cục Lạ về nhưng sẽ làm trạm mất nguồn.",
+      "caption": "18 NĂM · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_26",
+      "result": "beat_27",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "map",
+      "shot": "time_jump",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "space_stars"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "control_room",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "step": "insight",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b28",
+      "act": "explore",
+      "move": "recover",
+      "seconds": 7.4,
+      "copy": [
+        "18 NĂM",
+        "TÍN HIỆU"
+      ],
+      "spoken": "Chị Lam đã chờ bao lâu rồi? Đủ lâu để không còn gọi đó là chờ nữa.",
+      "caption": "18 NĂM · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_27",
+      "result": "beat_28",
+      "sound": "swish",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "shiver",
+      "shot": "time_jump",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "globe"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "control_room",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "impact",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "step": "verify",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b29",
+      "act": "explore",
+      "move": "startle",
+      "seconds": 7.4,
+      "copy": [
+        "18 NĂM",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Bíp phát hiện một rung động mới ở cánh tàu, buộc Cục Lạ xoay người, chèn chân vào khung và sửa bộ điều hướng thủ công.",
+      "caption": "18 NĂM · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_28",
+      "result": "beat_29",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "camera",
+      "shot": "time_jump",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "meeting",
+        "news"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "control_room",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "step": "attempt",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b30",
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 7.4,
+      "copy": [
+        "18 NĂM",
+        "TÍN HIỆU"
+      ],
+      "spoken": "Bíp không dự báo tương lai; nó chỉ phản ứng với rung động thật đang truyền qua kim loại.",
+      "caption": "18 NĂM · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_29",
+      "result": "beat_30",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "look_back",
+      "shot": "time_jump",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "planet_collision"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "control_room",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "step": "consequence",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b31",
+      "act": "explore",
+      "move": "wait",
+      "seconds": 7.4,
+      "copy": [
+        "KHOẢNG TRỐNG",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Chị Lam không còn là người duy nhất đọc dữ liệu; nhiều thế hệ kỹ thuật viên đã học cách tiếp tục những phép tính chưa hoàn thành.",
+      "caption": "KHOẢNG TRỐNG · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "beat_30",
+      "result": "beat_31",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "facepalm",
+      "shot": "news",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "space_stars",
+        "globe"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "control_room",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "step": "insight",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b32",
+      "act": "explore",
+      "move": "tug",
+      "seconds": 7.4,
+      "copy": [
+        "KHOẢNG TRỐNG",
+        "TÍN HIỆU"
+      ],
+      "spoken": "một trạm không gian không được duy trì bởi một người chờ đợi, mà bởi nhiều người nối tiếp nhau giữ cùng một mục tiêu.",
+      "caption": "KHOẢNG TRỐNG · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "beat_31",
+      "result": "beat_32",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "turn_front",
+      "shot": "news",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "news",
+        "space_stars"
+      ],
+      "pose_intent": "quan sát vật thể và đổi hướng bằng hình khối",
+      "continuity": {
+        "world": "horizon3",
+        "location": "control_room",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "step": "verify",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b33",
+      "act": "explore",
+      "move": "recover",
+      "seconds": 7.4,
+      "copy": [
+        "KHOẢNG TRỐNG",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Cục Lạ, nếu tín hiệu này đến được, hãy kiểm tra khoảng trống giữa hai lần phát, đừng chỉ nhìn đường sáng.",
+      "caption": "KHOẢNG TRỐNG · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "beat_32",
+      "result": "beat_33",
+      "sound": "swish",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "camera",
+      "shot": "news",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "space_stars"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "control_room",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "impact",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "step": "attempt",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b34",
+      "act": "explore",
+      "move": "startle",
+      "seconds": 7.4,
+      "copy": [
+        "KHOẢNG TRỐNG",
+        "TÍN HIỆU"
+      ],
+      "spoken": "Khoảng trống cũng có thể chỉ đường sao? Đôi khi thứ không xuất hiện mới cho biết vị trí chính xác.",
+      "caption": "KHOẢNG TRỐNG · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "beat_33",
+      "result": "beat_34",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "turn_back",
+      "shot": "news",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "globe"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "control_room",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "step": "consequence",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b35",
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 7.4,
+      "copy": [
+        "KHOẢNG TRỐNG",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Bíp phát hiện các nhịp rung bị mất đều đặn, và Cục Lạ nhận ra đó chính là dấu hiệu của quỹ đạo đang lệch.",
+      "caption": "KHOẢNG TRỐNG · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "beat_34",
+      "result": "beat_35",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "shiver",
+      "shot": "news",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "meeting",
+        "news"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "control_room",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "step": "insight",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b36",
+      "act": "explore",
+      "move": "test",
+      "seconds": 7.4,
+      "copy": [
+        "KHOẢNG TRỐNG",
+        "TÍN HIỆU"
+      ],
+      "spoken": "Cục Lạ điều chỉnh tàu theo khoảng trống, không theo tín hiệu mạnh nhất, rồi đưa con tàu trở lại một hành lang ổn định.",
+      "caption": "KHOẢNG TRỐNG · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "beat_35",
+      "result": "beat_36",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "map",
+      "shot": "news",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "planet_collision"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "control_room",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "step": "verify",
+      "epilogue": false
+    },
+    {
+      "beat_id": "b37",
+      "act": "conclusion",
+      "move": "tug",
+      "seconds": 7.4,
+      "copy": [
+        "LỰA CHỌN CUỐI",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Cục Lạ nhận ra mình có thể trở về nhờ dữ liệu từ phao số 3 và đường phản hồi Chị Lam để lại.",
+      "caption": "LỰA CHỌN CUỐI · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b20"
+        ],
+        "reason": "Dữ liệu phao và khoảng trống tín hiệu cho phép suy ra đường phản hồi về vùng an toàn."
+      },
+      "cause": "beat_36",
+      "result": "beat_37",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "tape",
+      "shot": "choice",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "space_stars",
+        "globe"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "control_room",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "epilogue": false
+    },
+    {
+      "beat_id": "b38",
+      "act": "conclusion",
+      "move": "recover",
+      "seconds": 7.4,
+      "copy": [
+        "LỰA CHỌN CUỐI",
+        "TÍN HIỆU"
+      ],
+      "spoken": "Nếu dùng cho Horizon-3 thì sao? Trạm thoát được, còn Cục Lạ có thể không bao giờ quay về.",
+      "caption": "LỰA CHỌN CUỐI · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_37",
+      "result": "beat_38",
+      "sound": "swish",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "map",
+      "shot": "choice",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "news",
+        "space_stars"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "control_room",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "impact",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "epilogue": true
+    },
+    {
+      "beat_id": "b39",
+      "act": "conclusion",
+      "move": "startle",
+      "seconds": 7.4,
+      "copy": [
+        "LỰA CHỌN CUỐI",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Bíp phát ra một tiếng bíp ngắn, rồi bốn chân vây lại trên sàn tàu để giữ thân không trượt khi con tàu rung.",
+      "caption": "LỰA CHỌN CUỐI · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_38",
+      "result": "beat_39",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "magnify",
+      "shot": "choice",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "space_stars"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "control_room",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "epilogue": true
+    },
+    {
+      "beat_id": "b40",
+      "act": "conclusion",
+      "move": "inspect",
+      "seconds": 7.4,
+      "copy": [
+        "LỰA CHỌN CUỐI",
+        "TÍN HIỆU"
+      ],
+      "spoken": "Chị Lam đã chờ lâu như vậy rồi. Hãy dùng xung cho Horizon-3.",
+      "caption": "LỰA CHỌN CUỐI · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_39",
+      "result": "beat_40",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "facepalm",
+      "shot": "choice",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "globe"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "control_room",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "epilogue": true
+    },
+    {
+      "beat_id": "b41",
+      "act": "conclusion",
+      "move": "test",
+      "seconds": 7.4,
+      "copy": [
+        "LỰA CHỌN CUỐI",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Chị Lam hỏi Cục Lạ có chắc không. Cục Lạ trả lời rằng không chắc, nhưng Chị Lam đã chuẩn bị đường về quá lâu.",
+      "caption": "LỰA CHỌN CUỐI · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_40",
+      "result": "beat_41",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "turn_front",
+      "shot": "choice",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "meeting",
+        "news"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "control_room",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "epilogue": true
+    },
+    {
+      "beat_id": "b42",
+      "act": "conclusion",
+      "move": "brace",
+      "seconds": 7.4,
+      "copy": [
+        "LỰA CHỌN CUỐI",
+        "TÍN HIỆU"
+      ],
+      "spoken": "lựa chọn này không phá định luật vật lý; nó chỉ ưu tiên năng lượng cho trạm trước khi cứu tàu.",
+      "caption": "LỰA CHỌN CUỐI · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_41",
+      "result": "beat_42",
+      "sound": "swish",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "camera",
+      "shot": "choice",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "planet_collision"
+      ],
+      "pose_intent": "quan sát vật thể và đổi hướng bằng hình khối",
+      "continuity": {
+        "world": "horizon3",
+        "location": "control_room",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "impact",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "epilogue": true
+    },
+    {
+      "beat_id": "b43",
+      "act": "conclusion",
+      "move": "recover",
+      "seconds": 7.4,
+      "copy": [
+        "ĐƯỜNG VỀ",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Cục Lạ nhận ra mình có thể trở về nhờ dữ liệu từ phao số 3 và đường phản hồi Chị Lam đã để lại.",
+      "caption": "ĐƯỜNG VỀ · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_42",
+      "result": "beat_43",
+      "sound": "swish",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "shiver",
+      "shot": "return",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "space_stars",
+        "globe"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "return_dock",
+        "transition": "time_jump",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "impact",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "epilogue": true
+    },
+    {
+      "beat_id": "b44",
+      "act": "conclusion",
+      "move": "startle",
+      "seconds": 7.4,
+      "copy": [
+        "ĐƯỜNG VỀ",
+        "TÍN HIỆU"
+      ],
+      "spoken": "Chị Lam đã để lại một đường phản hồi, dùng dữ liệu Cục Lạ gửi để tính ngược vị trí con tàu.",
+      "caption": "ĐƯỜNG VỀ · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_43",
+      "result": "beat_44",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "camera",
+      "shot": "return",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "news",
+        "space_stars"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "return_dock",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "epilogue": true
+    },
+    {
+      "beat_id": "b45",
+      "act": "conclusion",
+      "move": "inspect",
+      "seconds": 7.4,
+      "copy": [
+        "ĐƯỜNG VỀ",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Đây là cú lật đã được gieo từ đầu: tiếng gõ của Bíp không phải lời tiên tri, mà là nhịp cơ khí của phao đang ghi dữ liệu.",
+      "caption": "ĐƯỜNG VỀ · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_44",
+      "result": "beat_45",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "look_back",
+      "shot": "return",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "space_stars"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "return_dock",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "epilogue": true
+    },
+    {
+      "beat_id": "b46",
+      "act": "conclusion",
+      "move": "test",
+      "seconds": 7.4,
+      "copy": [
+        "ĐƯỜNG VỀ",
+        "TÍN HIỆU"
+      ],
+      "spoken": "Cục Lạ dùng đúng khoảng trống giữa các tín hiệu, điều chỉnh từng xung nhỏ và đưa tàu ra khỏi quỹ đạo rơi.",
+      "caption": "ĐƯỜNG VỀ · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_45",
+      "result": "beat_46",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "tape",
+      "shot": "return",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "globe"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "return_dock",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "epilogue": true
+    },
+    {
+      "beat_id": "b47",
+      "act": "conclusion",
+      "move": "brace",
+      "seconds": 7.4,
+      "copy": [
+        "ĐƯỜNG VỀ",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Trong trung tâm điều khiển mới, một kỹ thuật viên đọc lại những dòng tính toán cũ của Chị Lam và hoàn thành phép tính cuối.",
+      "caption": "ĐƯỜNG VỀ · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_46",
+      "result": "beat_47",
+      "sound": "swish",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "map",
+      "shot": "return",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "meeting",
+        "news"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "return_dock",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "impact",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "epilogue": true
+    },
+    {
+      "beat_id": "b48",
+      "act": "conclusion",
+      "move": "notice",
+      "seconds": 7.4,
+      "copy": [
+        "ĐƯỜNG VỀ",
+        "TÍN HIỆU"
+      ],
+      "spoken": "Chị Lam đã qua đời mười một năm trước khi Cục Lạ trở về, nhưng kế hoạch của Chị Lam vẫn đang hoạt động.",
+      "caption": "ĐƯỜNG VỀ · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_47",
+      "result": "beat_48",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "magnify",
+      "shot": "return",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "planet_collision"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "return_dock",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "epilogue": true
+    },
+    {
+      "beat_id": "b49",
+      "act": "conclusion",
+      "move": "startle",
+      "seconds": 7.4,
+      "copy": [
+        "ĐƯỜNG VỀ",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Cục Lạ đứng trước trạm mới, nghe Bíp phát một tiếng bíp nhỏ rồi nhìn phao số 3 sáng lên ở phía hố đen.",
+      "caption": "ĐƯỜNG VỀ · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_48",
+      "result": "beat_49",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "turn_back",
+      "shot": "return",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "space_stars",
+        "globe"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "return_dock",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "epilogue": true
+    },
+    {
+      "beat_id": "b50",
+      "act": "conclusion",
+      "move": "inspect",
+      "seconds": 7.4,
+      "copy": [
+        "ĐƯỜNG VỀ",
+        "TÍN HIỆU"
+      ],
+      "spoken": "Cục Lạ chỉ mất gần sáu giờ, còn Chị Lam đã dùng gần cả đời để giữ một đường về tồn tại.",
+      "caption": "ĐƯỜNG VỀ · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_49",
+      "result": "beat_50",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "shiver",
+      "shot": "return",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "news",
+        "space_stars"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "return_dock",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "epilogue": true
+    },
+    {
+      "beat_id": "b51",
+      "act": "conclusion",
+      "move": "test",
+      "seconds": 7.4,
+      "copy": [
+        "ĐƯỜNG VỀ",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Một người bắt đầu phép tính, người khác sửa một bộ phận, và nhiều năm sau một thế hệ mới hoàn thành phần còn lại.",
+      "caption": "ĐƯỜNG VỀ · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_50",
+      "result": "beat_51",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "map",
+      "shot": "return",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "space_stars"
+      ],
+      "pose_intent": "quan sát vật thể và đổi hướng bằng hình khối",
+      "continuity": {
+        "world": "horizon3",
+        "location": "return_dock",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "epilogue": true
+    },
+    {
+      "beat_id": "b52",
+      "act": "conclusion",
+      "move": "brace",
+      "seconds": 7.4,
+      "copy": [
+        "ĐƯỜNG VỀ",
+        "TÍN HIỆU"
+      ],
+      "spoken": "Điều đưa Cục Lạ trở về không phải phép màu, cũng không phải động cơ mạnh hơn, mà là dữ liệu được truyền qua thời gian.",
+      "caption": "ĐƯỜNG VỀ · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_51",
+      "result": "beat_52",
+      "sound": "swish",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "shiver",
+      "shot": "return",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "globe"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "return_dock",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "impact",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "epilogue": true
+    },
+    {
+      "beat_id": "b53",
+      "act": "conclusion",
+      "move": "notice",
+      "seconds": 7.4,
+      "copy": [
+        "ĐƯỜNG VỀ",
+        "NHIỆM VỤ"
+      ],
+      "spoken": "Bíp bảo lần sau không sửa gì gần hố đen nữa. Bíp quay mặt đi, như thể không muốn nhận trách nhiệm.",
+      "caption": "ĐƯỜNG VỀ · NHIỆM VỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_52",
+      "result": "beat_53",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "camera",
+      "shot": "return",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "meeting",
+        "news"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "return_dock",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "lam",
+        "cue": "shared_test"
+      },
+      "epilogue": true
+    },
+    {
+      "beat_id": "b54",
+      "act": "conclusion",
+      "move": "wait",
+      "seconds": 7.4,
+      "copy": [
+        "ĐƯỜNG VỀ",
+        "TÍN HIỆU"
+      ],
+      "spoken": "Cục Lạ hỏi lại: Bíp cũng nghĩ vậy đúng không? Bíp phát ra một tiếng bíp ngắn, còn đèn phao chớp thêm một lần.",
+      "caption": "ĐƯỜNG VỀ · TÍN HIỆU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "beat_53",
+      "result": "beat_54",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "look_back",
+      "shot": "return",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "grounded_turn_or_lean",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "planet_collision"
+      ],
+      "pose_intent": "quay/nghiêng thân theo người đối thoại, giữ chân bám cùng mặt phẳng",
+      "continuity": {
+        "world": "horizon3",
+        "location": "return_dock",
+        "transition": "same",
+        "why": "Hậu quả cảnh trước buộc nhân vật đổi mục tiêu hoặc vị trí"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ quan hệ giữa nhân vật, mặt sàn và đường quỹ đạo",
+      "audio_intent": "air",
+      "interaction": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "stance": "natural_quadruped"
+      },
+      "epilogue": true
+    }
+  ],
+  "story": {
+    "mode": "what_if",
+    "premise": "Một kỹ thuật viên sửa trạm gần hố đen và chỉ có sáu giờ để tìm đường về.",
+    "goal": "Đưa Cục Lạ và Horizon-3 ra khỏi quỹ đạo rơi bằng dữ liệu phao số 3.",
+    "question": "Nếu sáu giờ của Cục Lạ tương ứng với cả một đời bên ngoài thì sao?",
+    "answer": "Cục Lạ nhận ra mình có thể trở về.",
+    "gag": "Bíp không muốn sửa gì gần hố đen lần nữa.",
+    "initial_state": "opening"
+  },
+  "packaging_revision": 2
+}

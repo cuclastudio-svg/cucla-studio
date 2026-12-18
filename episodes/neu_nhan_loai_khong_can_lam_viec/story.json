@@ -1,0 +1,1113 @@
+{
+  "slug": "neu_nhan_loai_khong_can_lam_viec",
+  "title": "Nếu nhân loại không cần làm việc?",
+  "version": 1,
+  "format": "short",
+  "mood": "mystery",
+  "set": "automation_sets",
+  "quiet33": true,
+  "library_schema": 1,
+  "series_id": "civilization",
+  "editing_standard": "smooth_v2",
+  "learning_applied": [
+    "L019",
+    "L020",
+    "L042",
+    "L043",
+    "L046",
+    "L048",
+    "L049",
+    "L050",
+    "L051",
+    "L053",
+    "L054",
+    "L057",
+    "L060",
+    "L061",
+    "L062",
+    "L063",
+    "L064",
+    "L065",
+    "L066",
+    "L067",
+    "L068"
+  ],
+  "voice_tone": "short_comedy",
+  "sources": [
+    {
+      "url": "https://www.ilo.org/publications/generative-ai-and-jobs-2025-update",
+      "locator": "ILO, Generative AI and jobs: A 2025 update (May 2025)",
+      "finding": "Một phần tư lao động có mức tiếp xúc GenAI; biến đổi công việc có khả năng cao hơn thay thế hoàn toàn."
+    },
+    {
+      "url": "https://www.imf.org/en/Publications/Staff-Discussion-Notes/Issues/2024/01/14/Gen-AI-Artificial-Intelligence-and-the-Future-of-Work-542379",
+      "locator": "IMF SDN 2024/001, Gen-AI: Artificial Intelligence and the Future of Work",
+      "finding": "Tác động năng suất, thay thế/bổ trợ lao động, thu nhập vốn và rủi ro bất bình đẳng."
+    },
+    {
+      "url": "https://www.imf.org/en/Publications/WP/Issues/2025/04/04/AI-Adoption-and-Inequality-565729",
+      "locator": "IMF WP 2025/068, AI Adoption and Inequality (April 2025)",
+      "finding": "Thu nhập vốn, dịch chuyển việc làm và năng suất là các kênh riêng biệt; tác động bất bình đẳng phụ thuộc giả định."
+    }
+  ],
+  "science": {
+    "assumptions": [
+      "Thí nghiệm tư duy, không mốc dự báo. Giả định AI và robot có khả năng tự động hóa phần lớn sản xuất và dịch vụ, vẫn tồn tại năng lượng, nguyên liệu, bảo trì, quản trị và quyền sở hữu.",
+      "Trong kịch bản trao đổi bằng tiền, mất thu nhập lao động đặt vấn đề sức mua."
+    ],
+    "limits": [
+      "ILO 2025 không kết luận mọi việc làm biến mất; phần lớn việc làm tiếp xúc GenAI có khả năng biến đổi.",
+      "Thu nhập cơ bản, cổ tức tài sản chung chỉ là lựa chọn thể chế có điều kiện, cần nguồn tài chính, năng suất và phân phối, không tự phát sinh. Không khẳng định mọi tài sản chung hay mọi hình thức phân phối đều hiệu quả.",
+      "Robot sáu múi là gag: tấm ốp hình sáu múi, không phải mô cơ tăng trưởng sinh học. Không ngụ ý thể dục có thể chuyển lợi ích sang người khác."
+    ],
+    "review_hash": "68c3df448c7f1e3ebf082b29e42155f7c0dd6893473aeb67021e3581fcd32aef"
+  },
+  "story": {
+    "mode": "what_if",
+    "premise": "AI và robot tự động hóa phần lớn lao động bắt buộc trong một nền kinh tế giả định.",
+    "goal": "Cục Lạ tìm cách sống khi lương biến mất.",
+    "question": "Nếu nhân loại không cần làm việc, thu nhập đến từ đâu?",
+    "answer": "AI có thể giải phóng con người khỏi lao động bắt buộc, nhưng không tự quyết định cách chia sẻ của cải.",
+    "gag": "Ba tháng sau, robot có sáu múi. Còn Cục Lạ vẫn một múi!",
+    "initial_state": "Cục Lạ sống trong kịch bản giả định tương lai khi AI và robot đảm nhiệm phần lớn lao động."
+  },
+  "cover": {
+    "template": "bright_v1",
+    "top": "KHÔNG CẦN",
+    "box": "ĐI LÀM?",
+    "mascot": {
+      "pose": "look_back",
+      "x": 380,
+      "y": 1595,
+      "u": 0.94
+    }
+  },
+  "cover_title": "KHÔNG CẦN ĐI LÀM?",
+  "distribution": {
+    "fb": "Nếu AI làm thay mọi việc, con người sẽ sống bằng gì? Một kịch bản giả định về quyền sở hữu và phân phối của cải.",
+    "yt_title": "Nếu nhân loại không cần làm việc khi AI phát triển?",
+    "yt_desc": "Một thí nghiệm tư duy về AI, robot, thu nhập và sở hữu tài sản. Tham khảo ILO 2025, IMF 2024 và IMF 2025. Không phải dự báo toàn bộ việc làm biến mất.",
+    "tiktok": "AI làm hết việc, con người sống bằng gì?"
+  },
+  "mise_goma": {
+    "enabled": false,
+    "reason": "Giữ dòng nguyên nhân và hiệu ứng hé lộ liên tục."
+  },
+  "beats": [
+    {
+      "act": "hook",
+      "move": "startle",
+      "seconds": 2.6,
+      "copy": [
+        "BỊ ĐUỔI",
+        "VIỆC"
+      ],
+      "spoken": "Sáng nay, Cục Lạ bị đuổi việc.",
+      "caption": "BỊ ĐUỔI · VIỆC",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "Cục Lạ sống trong kịch bản giả định tương lai khi AI và robot đảm nhiệm phần lớn lao động.",
+      "result": "b01",
+      "hit": "surprise",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "fired",
+      "scene_ids": [
+        "automation_office"
+      ],
+      "pose_intent": "Mascot đúng rig, đứng trên mặt tiếp xúc. Robot riêng biệt, chuyển động máy liên tục theo khớp; vật phẩm có điểm tựa.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "automation_hypothesis",
+        "location": "automation_office",
+        "transition": "open",
+        "why": "Chuyển cảnh theo hành trình từ văn phòng đến sản xuất, tiêu dùng, phân phối và đời sống."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ robot, mascot, hệ thống sản xuất và sơ đồ dễ đọc.",
+      "audio_intent": "air",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "problem",
+      "move": "recover",
+      "seconds": 4,
+      "copy": [
+        "MỞ TIỆC",
+        "ĂN MỪNG"
+      ],
+      "spoken": "Nhưng thay vì buồn, Cục Lạ lại mở tiệc ăn mừng!",
+      "caption": "MỞ TIỆC · ĂN MỪNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b01",
+      "result": "b02",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "party",
+      "scene_ids": [
+        "automation_office"
+      ],
+      "pose_intent": "Mascot đúng rig, đứng trên mặt tiếp xúc. Robot riêng biệt, chuyển động máy liên tục theo khớp; vật phẩm có điểm tựa.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "automation_hypothesis",
+        "location": "automation_office",
+        "transition": "same",
+        "why": "Chuyển cảnh theo hành trình từ văn phòng đến sản xuất, tiêu dùng, phân phối và đời sống."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ robot, mascot, hệ thống sản xuất và sơ đồ dễ đọc.",
+      "audio_intent": "air",
+      "pose41": "butt_wiggle",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "problem",
+      "move": "notice",
+      "seconds": 4.2,
+      "copy": [
+        "KHÔNG AI",
+        "PHẢI ĐI LÀM"
+      ],
+      "spoken": "Bởi vì trong thế giới này, chẳng còn ai phải đi làm.",
+      "caption": "KHÔNG AI · PHẢI ĐI LÀM",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b02",
+      "result": "b03",
+      "hit": "wow",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "city",
+      "scene_ids": [
+        "future_city"
+      ],
+      "pose_intent": "Mascot đúng rig, đứng trên mặt tiếp xúc. Robot riêng biệt, chuyển động máy liên tục theo khớp; vật phẩm có điểm tựa.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "automation_hypothesis",
+        "location": "future_city",
+        "transition": "cutaway",
+        "why": "Chuyển cảnh theo hành trình từ văn phòng đến sản xuất, tiêu dùng, phân phối và đời sống."
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Giữ robot, mascot, hệ thống sản xuất và sơ đồ dễ đọc.",
+      "audio_intent": "air",
+      "pose41": "turn_back",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 5.9,
+      "copy": [
+        "AI ĐIỀU PHỐI",
+        "NỀN KINH TẾ"
+      ],
+      "spoken": "Hãy tưởng tượng AI đã phát triển đến mức có thể điều khiển cả nền kinh tế.",
+      "caption": "AI ĐIỀU PHỐI · NỀN KINH TẾ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b03",
+      "result": "b04",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "network",
+      "scene_ids": [
+        "automation_factory"
+      ],
+      "pose_intent": "Mascot đúng rig, đứng trên mặt tiếp xúc. Robot riêng biệt, chuyển động máy liên tục theo khớp; vật phẩm có điểm tựa.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "automation_hypothesis",
+        "location": "automation_factory",
+        "transition": "cutaway",
+        "why": "Chuyển cảnh theo hành trình từ văn phòng đến sản xuất, tiêu dùng, phân phối và đời sống."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ robot, mascot, hệ thống sản xuất và sơ đồ dễ đọc.",
+      "audio_intent": "air",
+      "pose41": "camera",
+      "turn_style": "grounded_quarter",
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 4.9,
+      "copy": [
+        "ROBOT LÀM",
+        "MỌI VIỆC"
+      ],
+      "spoken": "Robot trồng rau, xây nhà, sản xuất quần áo và vận chuyển hàng hóa.",
+      "caption": "ROBOT LÀM · MỌI VIỆC",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b04",
+      "result": "b05",
+      "hit": "wow",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "factory",
+      "scene_ids": [
+        "automation_factory"
+      ],
+      "pose_intent": "Mascot đúng rig, đứng trên mặt tiếp xúc. Robot riêng biệt, chuyển động máy liên tục theo khớp; vật phẩm có điểm tựa.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "automation_hypothesis",
+        "location": "automation_factory",
+        "transition": "same",
+        "why": "Chuyển cảnh theo hành trình từ văn phòng đến sản xuất, tiêu dùng, phân phối và đời sống."
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Giữ robot, mascot, hệ thống sản xuất và sơ đồ dễ đọc.",
+      "audio_intent": "air",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter",
+      "step": "consequence"
+    },
+    {
+      "act": "explore",
+      "move": "wait",
+      "seconds": 4.6,
+      "copy": [
+        "THỨC DẬY",
+        "ĐI CHƠI"
+      ],
+      "spoken": "Cục Lạ chỉ cần thức dậy, ăn uống, đi chơi rồi về ngủ.",
+      "caption": "THỨC DẬY · ĐI CHƠI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b05",
+      "result": "b06",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "leisure",
+      "scene_ids": [
+        "living_room"
+      ],
+      "pose_intent": "Mascot đúng rig, đứng trên mặt tiếp xúc. Robot riêng biệt, chuyển động máy liên tục theo khớp; vật phẩm có điểm tựa.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "automation_hypothesis",
+        "location": "living_room",
+        "transition": "cutaway",
+        "why": "Chuyển cảnh theo hành trình từ văn phòng đến sản xuất, tiêu dùng, phân phối và đời sống."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ robot, mascot, hệ thống sản xuất và sơ đồ dễ đọc.",
+      "audio_intent": "air",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 4.2,
+      "copy": [
+        "MỘT VẤN ĐỀ",
+        "XUẤT HIỆN"
+      ],
+      "spoken": "Nhưng ngay ngày hôm sau, Cục Lạ phát hiện một vấn đề.",
+      "caption": "MỘT VẤN ĐỀ · XUẤT HIỆN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b06",
+      "result": "b07",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "shop",
+      "scene_ids": [
+        "automation_market"
+      ],
+      "pose_intent": "Mascot đúng rig, đứng trên mặt tiếp xúc. Robot riêng biệt, chuyển động máy liên tục theo khớp; vật phẩm có điểm tựa.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "automation_hypothesis",
+        "location": "automation_market",
+        "transition": "cutaway",
+        "why": "Chuyển cảnh theo hành trình từ văn phòng đến sản xuất, tiêu dùng, phân phối và đời sống."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ robot, mascot, hệ thống sản xuất và sơ đồ dễ đọc.",
+      "audio_intent": "air",
+      "pose41": "magnify",
+      "turn_style": "grounded_quarter",
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 4.6,
+      "copy": [
+        "THỨC ĂN",
+        "ĐẦY ẮP"
+      ],
+      "spoken": "Robot làm ra thức ăn, nhưng Cục Lạ lấy tiền đâu để mua?",
+      "caption": "THỨC ĂN · ĐẦY ẮP",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b07",
+      "result": "b08",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "payment",
+      "scene_ids": [
+        "automation_market"
+      ],
+      "pose_intent": "Mascot đúng rig, đứng trên mặt tiếp xúc. Robot riêng biệt, chuyển động máy liên tục theo khớp; vật phẩm có điểm tựa.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "automation_hypothesis",
+        "location": "automation_market",
+        "transition": "same",
+        "why": "Chuyển cảnh theo hành trình từ văn phòng đến sản xuất, tiêu dùng, phân phối và đời sống."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ robot, mascot, hệ thống sản xuất và sơ đồ dễ đọc.",
+      "audio_intent": "air",
+      "pose41": "facepalm",
+      "turn_style": "grounded_quarter",
+      "step": "consequence",
+      "protected_reveal": "Cục Lạ lấy tiền đâu để mua?",
+      "reveal_copy": [
+        "THANH TOÁN",
+        "KHÔNG CÓ TIỀN"
+      ]
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 4.9,
+      "copy": [
+        "KHÔNG CÓ LƯƠNG",
+        "THU NHẬP?"
+      ],
+      "spoken": "Nếu con người không còn nhận lương, nguồn thu nhập sẽ đến từ đâu?",
+      "caption": "KHÔNG CÓ LƯƠNG · THU NHẬP?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b08",
+      "result": "b09",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "wages",
+      "scene_ids": [
+        "automation_market"
+      ],
+      "pose_intent": "Mascot đúng rig, đứng trên mặt tiếp xúc. Robot riêng biệt, chuyển động máy liên tục theo khớp; vật phẩm có điểm tựa.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "automation_hypothesis",
+        "location": "automation_market",
+        "transition": "same",
+        "why": "Chuyển cảnh theo hành trình từ văn phòng đến sản xuất, tiêu dùng, phân phối và đời sống."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ robot, mascot, hệ thống sản xuất và sơ đồ dễ đọc.",
+      "audio_intent": "air",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 4.2,
+      "copy": [
+        "AI SỞ HỮU",
+        "ROBOT?"
+      ],
+      "spoken": "Mọi chuyện phụ thuộc vào việc ai sở hữu những cỗ máy.",
+      "caption": "AI SỞ HỮU · ROBOT?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      "cause": "b09",
+      "result": "b10",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "owner",
+      "scene_ids": [
+        "automation_distribution"
+      ],
+      "pose_intent": "Mascot đúng rig, đứng trên mặt tiếp xúc. Robot riêng biệt, chuyển động máy liên tục theo khớp; vật phẩm có điểm tựa.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "automation_hypothesis",
+        "location": "automation_distribution",
+        "transition": "cutaway",
+        "why": "Chuyển cảnh theo hành trình từ văn phòng đến sản xuất, tiêu dùng, phân phối và đời sống."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ robot, mascot, hệ thống sản xuất và sơ đồ dễ đọc.",
+      "audio_intent": "air",
+      "pose41": "turn_back",
+      "turn_style": "grounded_quarter",
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 6.6,
+      "copy": [
+        "TÀI SẢN",
+        "TẬP TRUNG"
+      ],
+      "spoken": "Nếu tài sản chỉ thuộc về một nhóm nhỏ, phần lớn nhân loại có thể mất nguồn thu nhập.",
+      "caption": "TÀI SẢN · TẬP TRUNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b10"
+        ],
+        "reason": "Trong giả định tự động hóa, sở hữu và cơ chế phân phối quyết định dòng thu nhập; đây là khả năng có điều kiện, không dự báo chắc chắn.",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      "cause": "b10",
+      "result": "b11",
+      "hit": "wow",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "concentrated",
+      "scene_ids": [
+        "automation_distribution"
+      ],
+      "pose_intent": "Mascot đúng rig, đứng trên mặt tiếp xúc. Robot riêng biệt, chuyển động máy liên tục theo khớp; vật phẩm có điểm tựa.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "automation_hypothesis",
+        "location": "automation_distribution",
+        "transition": "same",
+        "why": "Chuyển cảnh theo hành trình từ văn phòng đến sản xuất, tiêu dùng, phân phối và đời sống."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ robot, mascot, hệ thống sản xuất và sơ đồ dễ đọc.",
+      "audio_intent": "air",
+      "pose41": "tape",
+      "turn_style": "grounded_quarter",
+      "step": "consequence"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 5.9,
+      "copy": [
+        "CHIA SẺ",
+        "LỢI ÍCH"
+      ],
+      "spoken": "Nhưng nếu lợi ích từ AI được chia sẻ rộng rãi, câu chuyện sẽ hoàn toàn khác.",
+      "caption": "CHIA SẺ · LỢI ÍCH",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b10"
+        ],
+        "reason": "Trong giả định tự động hóa, sở hữu và cơ chế phân phối quyết định dòng thu nhập; đây là khả năng có điều kiện, không dự báo chắc chắn.",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      "cause": "b11",
+      "result": "b12",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "shared",
+      "scene_ids": [
+        "automation_distribution"
+      ],
+      "pose_intent": "Mascot đúng rig, đứng trên mặt tiếp xúc. Robot riêng biệt, chuyển động máy liên tục theo khớp; vật phẩm có điểm tựa.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "automation_hypothesis",
+        "location": "automation_distribution",
+        "transition": "same",
+        "why": "Chuyển cảnh theo hành trình từ văn phòng đến sản xuất, tiêu dùng, phân phối và đời sống."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ robot, mascot, hệ thống sản xuất và sơ đồ dễ đọc.",
+      "audio_intent": "air",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 5.6,
+      "copy": [
+        "THU NHẬP",
+        "TỪ TÀI SẢN"
+      ],
+      "spoken": "Con người có thể nhận thu nhập cơ bản hoặc hưởng lợi từ tài sản chung.",
+      "caption": "THU NHẬP · TỪ TÀI SẢN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b10"
+        ],
+        "reason": "Trong giả định tự động hóa, sở hữu và cơ chế phân phối quyết định dòng thu nhập; đây là khả năng có điều kiện, không dự báo chắc chắn.",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      "cause": "b12",
+      "result": "b13",
+      "hit": "explain",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "income",
+      "scene_ids": [
+        "automation_distribution"
+      ],
+      "pose_intent": "Mascot đúng rig, đứng trên mặt tiếp xúc. Robot riêng biệt, chuyển động máy liên tục theo khớp; vật phẩm có điểm tựa.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "automation_hypothesis",
+        "location": "automation_distribution",
+        "transition": "same",
+        "why": "Chuyển cảnh theo hành trình từ văn phòng đến sản xuất, tiêu dùng, phân phối và đời sống."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ robot, mascot, hệ thống sản xuất và sơ đồ dễ đọc.",
+      "audio_intent": "air",
+      "pose41": "map",
+      "turn_style": "grounded_quarter",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "recover",
+      "seconds": 4.9,
+      "copy": [
+        "LÀM VIỆC",
+        "TỰ NGUYỆN"
+      ],
+      "spoken": "Khi ấy, làm việc không còn là điều kiện bắt buộc để sinh tồn.",
+      "caption": "LÀM VIỆC · TỰ NGUYỆN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b10"
+        ],
+        "reason": "Trong giả định tự động hóa, sở hữu và cơ chế phân phối quyết định dòng thu nhập; đây là khả năng có điều kiện, không dự báo chắc chắn.",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      "cause": "b13",
+      "result": "b14",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "clock",
+      "scene_ids": [
+        "automation_office"
+      ],
+      "pose_intent": "Mascot đúng rig, đứng trên mặt tiếp xúc. Robot riêng biệt, chuyển động máy liên tục theo khớp; vật phẩm có điểm tựa.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "automation_hypothesis",
+        "location": "automation_office",
+        "transition": "cutaway",
+        "why": "Chuyển cảnh theo hành trình từ văn phòng đến sản xuất, tiêu dùng, phân phối và đời sống."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ robot, mascot, hệ thống sản xuất và sơ đồ dễ đọc.",
+      "audio_intent": "air",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 6.9,
+      "copy": [
+        "NGHỆ THUẬT",
+        "KHOA HỌC"
+      ],
+      "spoken": "Con người có thể dành thời gian cho nghệ thuật, khoa học, gia đình và những sở thích cá nhân.",
+      "caption": "NGHỆ THUẬT · KHOA HỌC",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b10"
+        ],
+        "reason": "Trong giả định tự động hóa, sở hữu và cơ chế phân phối quyết định dòng thu nhập; đây là khả năng có điều kiện, không dự báo chắc chắn.",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      "cause": "b14",
+      "result": "b15",
+      "hit": "wow",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "culture",
+      "scene_ids": [
+        "future_city"
+      ],
+      "pose_intent": "Mascot đúng rig, đứng trên mặt tiếp xúc. Robot riêng biệt, chuyển động máy liên tục theo khớp; vật phẩm có điểm tựa.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "automation_hypothesis",
+        "location": "future_city",
+        "transition": "cutaway",
+        "why": "Chuyển cảnh theo hành trình từ văn phòng đến sản xuất, tiêu dùng, phân phối và đời sống."
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Giữ robot, mascot, hệ thống sản xuất và sơ đồ dễ đọc.",
+      "audio_intent": "air",
+      "pose41": "camera",
+      "turn_style": "grounded_quarter",
+      "step": "verify"
+    },
+    {
+      "act": "conclusion",
+      "move": "test",
+      "seconds": 7.6,
+      "copy": [
+        "CÔNG NGHỆ",
+        "VÀ PHÂN PHỐI"
+      ],
+      "spoken": "AI có thể giải phóng con người khỏi lao động bắt buộc, nhưng không tự quyết định cách chia sẻ của cải.",
+      "caption": "CÔNG NGHỆ · VÀ PHÂN PHỐI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b10"
+        ],
+        "reason": "Trong giả định tự động hóa, sở hữu và cơ chế phân phối quyết định dòng thu nhập; đây là khả năng có điều kiện, không dự báo chắc chắn.",
+        "sources": [
+          1,
+          2
+        ]
+      },
+      "cause": "b15",
+      "result": "b16",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "answer",
+      "scene_ids": [
+        "automation_distribution"
+      ],
+      "pose_intent": "Mascot đúng rig, đứng trên mặt tiếp xúc. Robot riêng biệt, chuyển động máy liên tục theo khớp; vật phẩm có điểm tựa.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "automation_hypothesis",
+        "location": "automation_distribution",
+        "transition": "cutaway",
+        "why": "Chuyển cảnh theo hành trình từ văn phòng đến sản xuất, tiêu dùng, phân phối và đời sống."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ robot, mascot, hệ thống sản xuất và sơ đồ dễ đọc.",
+      "audio_intent": "air",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter",
+      "protected_reveal": "không tự quyết định cách chia sẻ của cải.",
+      "reveal_copy": [
+        "CỦA CẢI",
+        "AI ĐƯỢC HƯỞNG?"
+      ]
+    },
+    {
+      "act": "conclusion",
+      "move": "notice",
+      "seconds": 3.6,
+      "copy": [
+        "VIỆC NHÀ",
+        "ROBOT LO"
+      ],
+      "spoken": "Cục Lạ vui vẻ giao hết việc nhà cho robot.",
+      "caption": "VIỆC NHÀ · ROBOT LO",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b16",
+      "result": "b17",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "chores",
+      "scene_ids": [
+        "living_room"
+      ],
+      "pose_intent": "Mascot đúng rig, đứng trên mặt tiếp xúc. Robot riêng biệt, chuyển động máy liên tục theo khớp; vật phẩm có điểm tựa.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "automation_hypothesis",
+        "location": "living_room",
+        "transition": "cutaway",
+        "why": "Chuyển cảnh theo hành trình từ văn phòng đến sản xuất, tiêu dùng, phân phối và đời sống."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ robot, mascot, hệ thống sản xuất và sơ đồ dễ đọc.",
+      "audio_intent": "air",
+      "epilogue": true
+    },
+    {
+      "act": "conclusion",
+      "move": "inspect",
+      "seconds": 3.9,
+      "copy": [
+        "TẬP THỂ DỤC",
+        "ROBOT CŨNG LO"
+      ],
+      "spoken": "Riêng việc tập thể dục, robot cũng chạy bộ thay luôn.",
+      "caption": "TẬP THỂ DỤC · ROBOT CŨNG LO",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b17",
+      "result": "b18",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "gym",
+      "scene_ids": [
+        "automation_gym"
+      ],
+      "pose_intent": "Mascot đúng rig, đứng trên mặt tiếp xúc. Robot riêng biệt, chuyển động máy liên tục theo khớp; vật phẩm có điểm tựa.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "automation_hypothesis",
+        "location": "automation_gym",
+        "transition": "cutaway",
+        "why": "Chuyển cảnh theo hành trình từ văn phòng đến sản xuất, tiêu dùng, phân phối và đời sống."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ robot, mascot, hệ thống sản xuất và sơ đồ dễ đọc.",
+      "audio_intent": "air",
+      "pose41": "turn_back",
+      "turn_style": "grounded_quarter",
+      "epilogue": true
+    },
+    {
+      "act": "conclusion",
+      "move": "brace",
+      "seconds": 4.6,
+      "copy": [
+        "BA THÁNG",
+        "SAU..."
+      ],
+      "spoken": "Ba tháng sau, robot có sáu múi. Còn Cục Lạ vẫn một múi!",
+      "caption": "BA THÁNG · SAU...",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b18",
+      "result": "b19",
+      "hit": "gag",
+      "sound": "comic",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "gag",
+      "scene_ids": [
+        "automation_gym"
+      ],
+      "pose_intent": "Mascot đúng rig, đứng trên mặt tiếp xúc. Robot riêng biệt, chuyển động máy liên tục theo khớp; vật phẩm có điểm tựa.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "automation_hypothesis",
+        "location": "automation_gym",
+        "transition": "same",
+        "why": "Chuyển cảnh theo hành trình từ văn phòng đến sản xuất, tiêu dùng, phân phối và đời sống."
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Giữ robot, mascot, hệ thống sản xuất và sơ đồ dễ đọc.",
+      "audio_intent": "comic",
+      "pose41": "facepalm",
+      "turn_style": "grounded_quarter",
+      "epilogue": true,
+      "protected_reveal": "Còn Cục Lạ vẫn một múi!",
+      "reveal_copy": [
+        "ROBOT SÁU MÚI",
+        "CỤC LẠ MỘT MÚI!"
+      ]
+    }
+  ]
+}

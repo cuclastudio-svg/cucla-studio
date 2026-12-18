@@ -1,0 +1,1089 @@
+{
+  "slug": "cua_than_ky",
+  "title": "Nếu cánh cửa thần kỳ của Doraemon có thật?",
+  "version": 1,
+  "mood": "mystery",
+  "set": "portal_sets",
+  "quiet33": true,
+  "library_schema": 1,
+  "series_id": "fiction",
+  "editing_standard": "smooth_v2",
+  "learning_applied": [
+    "L019",
+    "L020",
+    "L046",
+    "L049",
+    "L050",
+    "L051",
+    "L052",
+    "L053",
+    "L054",
+    "L057"
+  ],
+  "voice_tone": "short_comedy",
+  "voice_style_note": "Hài nhẹ, tò mò, nói tự nhiên, nhấn đối lập áp suất; không bắt chước giọng Doraemon.",
+  "sources": [
+    {
+      "url": "https://glossary.ametsoc.org/wiki/icao-standard-atmosphere/",
+      "locator": "AMS Glossary, standard atmosphere",
+      "finding": "Áp suất khí quyển tiêu chuẩn mực nước biển 101,325 kPa."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6863078/",
+      "locator": "West et al. 1983, J Appl Physiol, đo đỉnh Everest",
+      "finding": "253 Torr tại đỉnh, khoảng 33,7 kPa; biến động theo mùa."
+    },
+    {
+      "url": "https://www.grc.nasa.gov/www/BGH/mflchk.html",
+      "locator": "NASA Glenn, Mass Flow Choking",
+      "finding": "Dòng khí nén qua lỗ phụ thuộc điều kiện áp suất, nhiệt độ, tiết diện; không định lượng vận tốc cho cánh cửa giả tưởng."
+    },
+    {
+      "url": "https://oceanservice.noaa.gov/facts/pressure.html",
+      "locator": "NOAA Ocean Service, How does pressure change with ocean depth?",
+      "finding": "Áp suất tăng khoảng một khí quyển mỗi 10 m nước."
+    }
+  ],
+  "science": {
+    "assumptions": [
+      "Giả định cánh cửa thông tự do giữa hai môi trường, không có màng ngăn hoặc cân bằng áp suất.",
+      "Phòng gần mực nước biển có áp suất ban đầu xấp xỉ 101 kPa. Cánh cửa và Doraemon là nhân vật/bảo bối hư cấu, minh họa độc lập, không khẳng định nguyên tác.",
+      "Dòng khí và nước là mô phỏng 2D minh họa, không phải CFD; Cục Lạ đứng trên bục khô phía phòng."
+    ],
+    "limits": [
+      "Không khí có thể chảy mạnh lúc đầu, giảm khi áp suất phòng thay đổi nếu phòng kín. Không khẳng định tất cả đồ vật bay.",
+      "Áp suất Everest thay đổi theo thời tiết; dùng giá trị gần đúng 33,7 kPa. Không khí không phải bị hút bởi chân không.",
+      "Độ sâu đại dương không định lượng trong lời; dòng nước phụ thuộc áp suất, tiết diện cửa, thể tích và kết cấu phòng. Không khẳng định an toàn thật."
+    ],
+    "review_hash": "5782c3412c66f1393bb24f865bd9d6d7f1ade3b34a6c069b065d6ff92550cd41"
+  },
+  "story": {
+    "mode": "what_if",
+    "premise": "Doraemon cho Cục Lạ mượn cánh cửa thần kỳ, dép bay ra Everest trước khi người bước qua.",
+    "goal": "Tìm cơ chế chênh lệch áp suất qua hai lần thử đối lập.",
+    "question": "Nếu cánh cửa thần kỳ của Doraemon có thật?",
+    "answer": "một cơ chế ngăn chênh lệch áp suất và kiểm soát môi trường",
+    "gag": "Có bảo hành chống ngập nước không?",
+    "initial_state": "Doraemon xuất hiện trong phòng cùng bảo bối."
+  },
+  "cover": {
+    "template": "bright_v1",
+    "top": "CỬA THẦN KỲ",
+    "box": "NGUY HIỂM?!",
+    "mascot": {
+      "x": 350,
+      "y": 1595,
+      "pose": "look_back",
+      "u": 0.94
+    }
+  },
+  "cover_title": "Nếu cánh cửa thần kỳ của Doraemon có thật?",
+  "distribution": {
+    "fb": "Nếu cánh cửa thần kỳ mở thẳng ra Everest và đáy biển, chuyện gì xảy ra? Cùng Cục Lạ thử hai môi trường áp suất khác nhau.",
+    "yt_title": "Nếu cánh cửa thần kỳ của Doraemon có thật?",
+    "yt_desc": "Thí nghiệm tưởng tượng về chênh lệch áp suất, Everest và đáy đại dương. Minh họa nguyên bản phục vụ bình luận khoa học; không khẳng định cơ chế trong nguyên tác. Nguồn: AMS standard atmosphere, West et al. 1983, NASA Glenn và NOAA.",
+    "tiktok": "Mượn cánh cửa thần kỳ của Doraemon, Cục Lạ chưa đi du lịch mà dép đã đi trước."
+  },
+  "beats": [
+    {
+      "act": "hook",
+      "move": "startle",
+      "seconds": 3.7,
+      "copy": [
+        "MƯỢN BẢO BỐI",
+        "CỬA THẦN KỲ"
+      ],
+      "spoken": "Doraemon vừa cho Cục Lạ mượn cánh cửa thần kỳ.",
+      "caption": "MƯỢN BẢO BỐI · CỬA THẦN KỲ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "Doraemon xuất hiện trong phòng cùng bảo bối.",
+      "result": "b01 MƯỢN BẢO BỐI CỬA THẦN KỲ",
+      "hit": "surprise",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "loan",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "portal_room"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng, quan sát bảo bối và phản ứng theo lời; không bước qua cửa.",
+      "continuity": {
+        "world": "portal_story",
+        "location": "room",
+        "transition": "open",
+        "why": "Cùng căn phòng, chỉ đổi khung nhìn cửa và trạng thái thí nghiệm."
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ ngưỡng cửa và nhân vật trong khung; nhấn phản ứng khi cần.",
+      "audio_intent": "air",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "problem",
+      "move": "inspect",
+      "seconds": 5.5,
+      "copy": [
+        "ĐI NGẮM TUYẾT",
+        "KHÔNG CẦN VÉ"
+      ],
+      "spoken": "Chẳng cần mua vé máy bay, Cục Lạ quyết định lên đỉnh Everest ngắm tuyết.",
+      "caption": "ĐI NGẮM TUYẾT · KHÔNG CẦN VÉ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b01 MƯỢN BẢO BỐI CỬA THẦN KỲ",
+      "result": "b02 ĐI NGẮM TUYẾT KHÔNG CẦN VÉ",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "plan",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "portal_room"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng, quan sát bảo bối và phản ứng theo lời; không bước qua cửa.",
+      "continuity": {
+        "world": "portal_story",
+        "location": "room",
+        "transition": "same",
+        "why": "Cùng căn phòng, chỉ đổi khung nhìn cửa và trạng thái thí nghiệm."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ ngưỡng cửa và nhân vật trong khung; nhấn phản ứng khi cần.",
+      "audio_intent": "air",
+      "pose41": "map",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "problem",
+      "move": "brace",
+      "seconds": 4.4,
+      "copy": [
+        "VỪA MỞ CỬA",
+        "CHUYỆN GÌ VẬY?"
+      ],
+      "spoken": "Nhưng vừa mở cửa, chiếc dép đã bay thẳng sang bên kia!",
+      "caption": "VỪA MỞ CỬA · CHUYỆN GÌ VẬY?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b02 ĐI NGẮM TUYẾT KHÔNG CẦN VÉ",
+      "result": "b03 VỪA MỞ CỬA CHUYỆN GÌ VẬY?",
+      "hit": "wow",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "wind",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "brace",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "portal_peak"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng, quan sát bảo bối và phản ứng theo lời; không bước qua cửa.",
+      "continuity": {
+        "world": "portal_story",
+        "location": "room",
+        "transition": "same",
+        "why": "Cùng căn phòng, chỉ đổi khung nhìn cửa và trạng thái thí nghiệm."
+      },
+      "camera_intent": "reaction",
+      "camera_reason": "Giữ ngưỡng cửa và nhân vật trong khung; nhấn phản ứng khi cần.",
+      "audio_intent": "swish",
+      "pose41": "shiver",
+      "turn_style": "grounded_quarter",
+      "protected_reveal": "chiếc dép đã bay thẳng sang bên kia!",
+      "reveal_phrase": "chiếc dép đã bay thẳng sang bên kia!",
+      "reveal_copy": [
+        "CHIẾC DÉP",
+        "BAY QUA CỬA!"
+      ]
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 5.5,
+      "copy": [
+        "CHƯA BƯỚC QUA",
+        "ĐỒ ĐÃ ĐI TRƯỚC"
+      ],
+      "spoken": "Khoan đã. Sao chưa bước qua mà đồ đạc đã đi du lịch trước rồi?",
+      "caption": "CHƯA BƯỚC QUA · ĐỒ ĐÃ ĐI TRƯỚC",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b03 VỪA MỞ CỬA CHUYỆN GÌ VẬY?",
+      "result": "b04 CHƯA BƯỚC QUA ĐỒ ĐÃ ĐI TRƯỚC",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "wind",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "portal_peak"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng, quan sát bảo bối và phản ứng theo lời; không bước qua cửa.",
+      "continuity": {
+        "world": "portal_story",
+        "location": "room",
+        "transition": "same",
+        "why": "Cùng căn phòng, chỉ đổi khung nhìn cửa và trạng thái thí nghiệm."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ ngưỡng cửa và nhân vật trong khung; nhấn phản ứng khi cần.",
+      "audio_intent": "swish",
+      "pose41": "facepalm",
+      "turn_style": "grounded_quarter",
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 7,
+      "copy": [
+        "BÍ MẬT VẬT LÝ",
+        "ĐẰNG SAU CỬA"
+      ],
+      "spoken": "Hóa ra, có một vấn đề vật lý mà bộ truyện ít khi đề cập: chênh lệch áp suất.",
+      "caption": "BÍ MẬT VẬT LÝ · ĐẰNG SAU CỬA",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          2
+        ]
+      },
+      "cause": "b04 CHƯA BƯỚC QUA ĐỒ ĐÃ ĐI TRƯỚC",
+      "result": "b05 BÍ MẬT VẬT LÝ ĐẰNG SAU CỬA",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "pressure",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "portal_pressure"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng, quan sát bảo bối và phản ứng theo lời; không bước qua cửa.",
+      "continuity": {
+        "world": "portal_story",
+        "location": "room",
+        "transition": "same",
+        "why": "Cùng căn phòng, chỉ đổi khung nhìn cửa và trạng thái thí nghiệm."
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ ngưỡng cửa và nhân vật trong khung; nhấn phản ứng khi cần.",
+      "audio_intent": "air",
+      "pose41": "magnify",
+      "turn_style": "grounded_quarter",
+      "step": "consequence",
+      "protected_reveal": "chênh lệch áp suất.",
+      "reveal_phrase": "chênh lệch áp suất.",
+      "reveal_copy": [
+        "CHÊNH LỆCH",
+        "ÁP SUẤT"
+      ]
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 4,
+      "copy": [
+        "MỰC NƯỚC BIỂN",
+        "101 KILOPASCAL"
+      ],
+      "spoken": "Ở mực nước biển, áp suất khí quyển khoảng 101 kilopascal.",
+      "caption": "MỰC NƯỚC BIỂN · 101 KILOPASCAL",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "b05 BÍ MẬT VẬT LÝ ĐẰNG SAU CỬA",
+      "result": "b06 MỰC NƯỚC BIỂN 101 KILOPASCAL",
+      "hit": "explain",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "gauge_room",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "portal_pressure"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng, quan sát bảo bối và phản ứng theo lời; không bước qua cửa.",
+      "continuity": {
+        "world": "portal_story",
+        "location": "room",
+        "transition": "same",
+        "why": "Cùng căn phòng, chỉ đổi khung nhìn cửa và trạng thái thí nghiệm."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ ngưỡng cửa và nhân vật trong khung; nhấn phản ứng khi cần.",
+      "audio_intent": "air",
+      "pose41": "tape",
+      "turn_style": "grounded_quarter",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 4.4,
+      "copy": [
+        "ĐỈNH EVEREST",
+        "CHỈ CÒN 1/3"
+      ],
+      "spoken": "Trên đỉnh Everest, con số này chỉ còn khoảng một phần ba.",
+      "caption": "ĐỈNH EVEREST · CHỈ CÒN 1/3",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "b06 MỰC NƯỚC BIỂN 101 KILOPASCAL",
+      "result": "b07 ĐỈNH EVEREST CHỈ CÒN 1/3",
+      "hit": "wow",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "gauge_peak",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "portal_pressure"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng, quan sát bảo bối và phản ứng theo lời; không bước qua cửa.",
+      "continuity": {
+        "world": "portal_story",
+        "location": "room",
+        "transition": "same",
+        "why": "Cùng căn phòng, chỉ đổi khung nhìn cửa và trạng thái thí nghiệm."
+      },
+      "camera_intent": "reaction",
+      "camera_reason": "Giữ ngưỡng cửa và nhân vật trong khung; nhấn phản ứng khi cần.",
+      "audio_intent": "reveal",
+      "pose41": "camera",
+      "turn_style": "grounded_quarter",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 4,
+      "copy": [
+        "GIẢ ĐỊNH",
+        "KHÍ ĐI QUA CỬA"
+      ],
+      "spoken": "Nếu cánh cửa cho phép không khí tự do đi qua,",
+      "caption": "GIẢ ĐỊNH · KHÍ ĐI QUA CỬA",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis"
+      },
+      "cause": "b07 ĐỈNH EVEREST CHỈ CÒN 1/3",
+      "result": "b08 GIẢ ĐỊNH KHÍ ĐI QUA CỬA",
+      "hit": "explain",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "peak",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "portal_peak"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng, quan sát bảo bối và phản ứng theo lời; không bước qua cửa.",
+      "continuity": {
+        "world": "portal_story",
+        "location": "room",
+        "transition": "same",
+        "why": "Cùng căn phòng, chỉ đổi khung nhìn cửa và trạng thái thí nghiệm."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ ngưỡng cửa và nhân vật trong khung; nhấn phản ứng khi cần.",
+      "audio_intent": "air",
+      "pose41": "turn_back",
+      "turn_style": "grounded_quarter",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 4.8,
+      "copy": [
+        "TỪ PHÒNG",
+        "RA ĐỈNH NÚI"
+      ],
+      "spoken": "luồng khí sẽ di chuyển mạnh từ căn phòng về phía đỉnh núi.",
+      "caption": "TỪ PHÒNG · RA ĐỈNH NÚI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b06",
+          "b07"
+        ],
+        "reason": "Áp suất phòng cao hơn đỉnh núi; dòng khí ban đầu đi về vùng thấp áp nếu cửa không có màng ngăn."
+      },
+      "cause": "b08 GIẢ ĐỊNH KHÍ ĐI QUA CỬA",
+      "result": "b09 TỪ PHÒNG RA ĐỈNH NÚI",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "wind",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "portal_peak"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng, quan sát bảo bối và phản ứng theo lời; không bước qua cửa.",
+      "continuity": {
+        "world": "portal_story",
+        "location": "room",
+        "transition": "same",
+        "why": "Cùng căn phòng, chỉ đổi khung nhìn cửa và trạng thái thí nghiệm."
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ ngưỡng cửa và nhân vật trong khung; nhấn phản ứng khi cần.",
+      "audio_intent": "swish",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 4.8,
+      "copy": [
+        "VẬT NHẸ",
+        "CÓ THỂ BAY THEO"
+      ],
+      "spoken": "Giấy tờ, đồ ăn và những vật nhẹ có thể bị cuốn theo.",
+      "caption": "VẬT NHẸ · CÓ THỂ BAY THEO",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b09"
+        ],
+        "reason": "Dòng khí truyền động lượng cho vật nhẹ; quỹ đạo và cường độ chỉ minh họa."
+      },
+      "cause": "b09 TỪ PHÒNG RA ĐỈNH NÚI",
+      "result": "b10 VẬT NHẸ CÓ THỂ BAY THEO",
+      "hit": "twist",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "wind",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "portal_peak"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng, quan sát bảo bối và phản ứng theo lời; không bước qua cửa.",
+      "continuity": {
+        "world": "portal_story",
+        "location": "room",
+        "transition": "same",
+        "why": "Cùng căn phòng, chỉ đổi khung nhìn cửa và trạng thái thí nghiệm."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ ngưỡng cửa và nhân vật trong khung; nhấn phản ứng khi cần.",
+      "audio_intent": "swish",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "recover",
+      "seconds": 5.1,
+      "copy": [
+        "ĐÓNG CỬA",
+        "THỬ NƠI KHÁC"
+      ],
+      "spoken": "Cục Lạ vội đóng cửa. Nhưng rồi cậu nảy ra một ý tưởng khác:",
+      "caption": "ĐÓNG CỬA · THỬ NƠI KHÁC",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b10 VẬT NHẸ CÓ THỂ BAY THEO",
+      "result": "b11 ĐÓNG CỬA THỬ NƠI KHÁC",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "close",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "portal_room"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng, quan sát bảo bối và phản ứng theo lời; không bước qua cửa.",
+      "continuity": {
+        "world": "portal_story",
+        "location": "room",
+        "transition": "same",
+        "why": "Cùng căn phòng, chỉ đổi khung nhìn cửa và trạng thái thí nghiệm."
+      },
+      "camera_intent": "reaction",
+      "camera_reason": "Giữ ngưỡng cửa và nhân vật trong khung; nhấn phản ứng khi cần.",
+      "audio_intent": "air",
+      "pose41": "facepalm",
+      "turn_style": "grounded_quarter",
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 3.3,
+      "copy": [
+        "ĐIỂM ĐẾN MỚI",
+        "ĐÁY ĐẠI DƯƠNG"
+      ],
+      "spoken": "mở cửa xuống đáy đại dương!",
+      "caption": "ĐIỂM ĐẾN MỚI · ĐÁY ĐẠI DƯƠNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b11 ĐÓNG CỬA THỬ NƠI KHÁC",
+      "result": "b12 ĐIỂM ĐẾN MỚI ĐÁY ĐẠI DƯƠNG",
+      "hit": "wow",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "ocean",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "portal_ocean"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng, quan sát bảo bối và phản ứng theo lời; không bước qua cửa.",
+      "continuity": {
+        "world": "portal_story",
+        "location": "room",
+        "transition": "same",
+        "why": "Cùng căn phòng, chỉ đổi khung nhìn cửa và trạng thái thí nghiệm."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ ngưỡng cửa và nhân vật trong khung; nhấn phản ứng khi cần.",
+      "audio_intent": "reveal",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter",
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 4,
+      "copy": [
+        "DƯỚI ĐẠI DƯƠNG",
+        "ÁP SUẤT CAO"
+      ],
+      "spoken": "Lần này, áp suất bên ngoài lại lớn hơn rất nhiều.",
+      "caption": "DƯỚI ĐẠI DƯƠNG · ÁP SUẤT CAO",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          3
+        ]
+      },
+      "cause": "b12 ĐIỂM ĐẾN MỚI ĐÁY ĐẠI DƯƠNG",
+      "result": "b13 DƯỚI ĐẠI DƯƠNG ÁP SUẤT CAO",
+      "hit": "explain",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "gauge_ocean",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "portal_ocean"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng, quan sát bảo bối và phản ứng theo lời; không bước qua cửa.",
+      "continuity": {
+        "world": "portal_story",
+        "location": "room",
+        "transition": "same",
+        "why": "Cùng căn phòng, chỉ đổi khung nhìn cửa và trạng thái thí nghiệm."
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ ngưỡng cửa và nhân vật trong khung; nhấn phản ứng khi cần.",
+      "audio_intent": "air",
+      "pose41": "magnify",
+      "turn_style": "grounded_quarter",
+      "step": "consequence"
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 3.3,
+      "copy": [
+        "LẦN NÀY",
+        "ĐIỀU GÌ XẢY RA?"
+      ],
+      "spoken": "Nước biển có thể tràn ngược vào căn phòng.",
+      "caption": "LẦN NÀY · ĐIỀU GÌ XẢY RA?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b06",
+          "b13"
+        ],
+        "reason": "Áp suất thủy tĩnh ở độ sâu cao hơn áp suất phòng ban đầu; nếu cửa mở tự do, nước có thể chảy vào."
+      },
+      "cause": "b13 DƯỚI ĐẠI DƯƠNG ÁP SUẤT CAO",
+      "result": "b14 LẦN NÀY ĐIỀU GÌ XẢY RA?",
+      "hit": "twist",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "flood",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "brace",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "portal_ocean"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng, quan sát bảo bối và phản ứng theo lời; không bước qua cửa.",
+      "continuity": {
+        "world": "portal_story",
+        "location": "room",
+        "transition": "same",
+        "why": "Cùng căn phòng, chỉ đổi khung nhìn cửa và trạng thái thí nghiệm."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ ngưỡng cửa và nhân vật trong khung; nhấn phản ứng khi cần.",
+      "audio_intent": "impact",
+      "pose41": "turn_back",
+      "turn_style": "grounded_quarter",
+      "step": "consequence",
+      "protected_reveal": "tràn ngược vào căn phòng.",
+      "reveal_phrase": "tràn ngược vào căn phòng.",
+      "reveal_copy": [
+        "NƯỚC BIỂN",
+        "TRÀN VÀO PHÒNG"
+      ]
+    },
+    {
+      "act": "conclusion",
+      "move": "inspect",
+      "seconds": 4,
+      "copy": [
+        "MUỐN AN TOÀN",
+        "CẦN THÊM GÌ?"
+      ],
+      "spoken": "Vậy nên, để cánh cửa thần kỳ hoạt động an toàn,",
+      "caption": "MUỐN AN TOÀN · CẦN THÊM GÌ?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b09",
+          "b14"
+        ],
+        "reason": "Cần kiểm soát sự trao đổi giữa hai môi trường."
+      },
+      "cause": "b14 LẦN NÀY ĐIỀU GÌ XẢY RA?",
+      "result": "b15 MUỐN AN TOÀN CẦN THÊM GÌ?",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "safe",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "portal_room"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng, quan sát bảo bối và phản ứng theo lời; không bước qua cửa.",
+      "continuity": {
+        "world": "portal_story",
+        "location": "room",
+        "transition": "same",
+        "why": "Cùng căn phòng, chỉ đổi khung nhìn cửa và trạng thái thí nghiệm."
+      },
+      "camera_intent": "reaction",
+      "camera_reason": "Giữ ngưỡng cửa và nhân vật trong khung; nhấn phản ứng khi cần.",
+      "audio_intent": "air",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "conclusion",
+      "move": "test",
+      "seconds": 7.3,
+      "copy": [
+        "BẢO BỐI CẦN",
+        "MỘT CƠ CHẾ NỮA"
+      ],
+      "spoken": "Doraemon có lẽ phải trang bị thêm một cơ chế ngăn chênh lệch áp suất và kiểm soát môi trường.",
+      "caption": "BẢO BỐI CẦN · MỘT CƠ CHẾ NỮA",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b09",
+          "b14"
+        ],
+        "reason": "Giải pháp giả định cần cách ly hoặc cân bằng áp suất có kiểm soát, không khẳng định nguyên tác."
+      },
+      "cause": "b15 MUỐN AN TOÀN CẦN THÊM GÌ?",
+      "result": "b16 BẢO BỐI CẦN MỘT CƠ CHẾ NỮA",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "safe",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "portal_room"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng, quan sát bảo bối và phản ứng theo lời; không bước qua cửa.",
+      "continuity": {
+        "world": "portal_story",
+        "location": "room",
+        "transition": "same",
+        "why": "Cùng căn phòng, chỉ đổi khung nhìn cửa và trạng thái thí nghiệm."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ ngưỡng cửa và nhân vật trong khung; nhấn phản ứng khi cần.",
+      "audio_intent": "air",
+      "pose41": "tape",
+      "turn_style": "grounded_quarter",
+      "protected_reveal": "một cơ chế ngăn chênh lệch áp suất và kiểm soát môi trường.",
+      "reveal_phrase": "một cơ chế ngăn chênh lệch áp suất và kiểm soát môi trường.",
+      "reveal_copy": [
+        "NGĂN CHÊNH LỆCH",
+        "KIỂM SOÁT MÔI TRƯỜNG"
+      ]
+    },
+    {
+      "act": "conclusion",
+      "move": "notice",
+      "seconds": 5.1,
+      "copy": [
+        "DỊCH CHUYỂN",
+        "VẪN CHƯA ĐỦ"
+      ],
+      "spoken": "Một công nghệ còn khó hiểu không kém khả năng dịch chuyển tức thời.",
+      "caption": "DỊCH CHUYỂN · VẪN CHƯA ĐỦ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b16"
+        ],
+        "reason": "Nhận xét về giả định công nghệ, không định lượng độ khó."
+      },
+      "cause": "b16 BẢO BỐI CẦN MỘT CƠ CHẾ NỮA",
+      "result": "b17 DỊCH CHUYỂN VẪN CHƯA ĐỦ",
+      "hit": "explain",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "safe",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "portal_room"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng, quan sát bảo bối và phản ứng theo lời; không bước qua cửa.",
+      "continuity": {
+        "world": "portal_story",
+        "location": "room",
+        "transition": "same",
+        "why": "Cùng căn phòng, chỉ đổi khung nhìn cửa và trạng thái thí nghiệm."
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ ngưỡng cửa và nhân vật trong khung; nhấn phản ứng khi cần.",
+      "audio_intent": "air",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "conclusion",
+      "move": "inspect",
+      "seconds": 4.8,
+      "copy": [
+        "CỤC LẠ HỎI",
+        "MỘT CÂU CUỐI"
+      ],
+      "spoken": "Cục Lạ quay sang hỏi Doraemon: “Có bảo hành chống ngập nước không?”",
+      "caption": "CỤC LẠ HỎI · MỘT CÂU CUỐI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b17 DỊCH CHUYỂN VẪN CHƯA ĐỦ",
+      "result": "b18 CỤC LẠ HỎI MỘT CÂU CUỐI",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "gag",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "portal_room"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng, quan sát bảo bối và phản ứng theo lời; không bước qua cửa.",
+      "continuity": {
+        "world": "portal_story",
+        "location": "room",
+        "transition": "same",
+        "why": "Cùng căn phòng, chỉ đổi khung nhìn cửa và trạng thái thí nghiệm."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ ngưỡng cửa và nhân vật trong khung; nhấn phản ứng khi cần.",
+      "audio_intent": "air",
+      "pose41": "facepalm",
+      "turn_style": "grounded_quarter",
+      "epilogue": true,
+      "protected_reveal": "“Có bảo hành chống ngập nước không?”",
+      "reveal_phrase": "“Có bảo hành chống ngập nước không?”",
+      "reveal_copy": [
+        "CÓ BẢO HÀNH",
+        "CHỐNG NGẬP KHÔNG?"
+      ]
+    },
+    {
+      "act": "conclusion",
+      "move": "tug",
+      "seconds": 3.7,
+      "copy": [
+        "DORAEMON",
+        "THU HỒI BẢO BỐI"
+      ],
+      "spoken": "Doraemon lặng lẽ cất cánh cửa vào túi thần kỳ.",
+      "caption": "DORAEMON · THU HỒI BẢO BỐI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b18 CỤC LẠ HỎI MỘT CÂU CUỐI",
+      "result": "b19 DORAEMON THU HỒI BẢO BỐI",
+      "hit": "gag",
+      "sound": "comic",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "return",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "portal_room"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng, quan sát bảo bối và phản ứng theo lời; không bước qua cửa.",
+      "continuity": {
+        "world": "portal_story",
+        "location": "room",
+        "transition": "same",
+        "why": "Cùng căn phòng, chỉ đổi khung nhìn cửa và trạng thái thí nghiệm."
+      },
+      "camera_intent": "reaction",
+      "camera_reason": "Giữ ngưỡng cửa và nhân vật trong khung; nhấn phản ứng khi cần.",
+      "audio_intent": "comic",
+      "pose41": "turn_back",
+      "turn_style": "grounded_quarter",
+      "epilogue": true
+    }
+  ],
+  "mise_goma": {
+    "enabled": false,
+    "reason": "Một căn phòng, giữ liên tục không gian và timing cue."
+  }
+}

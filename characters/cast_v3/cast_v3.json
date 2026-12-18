@@ -1,0 +1,241 @@
+{
+  "schema": 1,
+  "version": 3,
+  "cucla_height_cm": 110,
+  "rules": "PNG khóa: chỉ dịch, scale đồng tỷ lệ, xoay nhẹ, lật ngang, che khuất, bóng tiếp xúc",
+  "actions": [
+    "idle",
+    "walk",
+    "run",
+    "talk",
+    "nod",
+    "lean_in",
+    "surprise",
+    "jump",
+    "celebrate",
+    "turn",
+    "think",
+    "shiver",
+    "sniff",
+    "follow_vibration",
+    "alert",
+    "scamper"
+  ],
+  "per_character": {
+    "mam": [
+      "idle",
+      "talk",
+      "nod",
+      "walk",
+      "surprise",
+      "happy",
+      "think",
+      "use_prop",
+      "turn",
+      "shiver",
+      "tap_cane",
+      "peer"
+    ],
+    "dau": [
+      "idle",
+      "talk",
+      "nod",
+      "walk",
+      "surprise",
+      "happy",
+      "think",
+      "use_prop",
+      "turn",
+      "shiver",
+      "note"
+    ],
+    "nhip": [
+      "idle",
+      "talk",
+      "nod",
+      "walk",
+      "surprise",
+      "happy",
+      "think",
+      "use_prop",
+      "turn",
+      "shiver",
+      "check_vital",
+      "ready"
+    ],
+    "vien": [
+      "idle",
+      "talk",
+      "nod",
+      "walk",
+      "surprise",
+      "happy",
+      "think",
+      "use_prop",
+      "turn",
+      "shiver",
+      "scope_look"
+    ],
+    "lam": [
+      "idle",
+      "talk",
+      "nod",
+      "walk",
+      "surprise",
+      "happy",
+      "think",
+      "use_prop",
+      "turn",
+      "shiver",
+      "scan"
+    ],
+    "tin": [
+      "idle",
+      "talk",
+      "nod",
+      "walk",
+      "surprise",
+      "happy",
+      "think",
+      "use_prop",
+      "turn",
+      "shiver",
+      "radio_call"
+    ],
+    "bip": [
+      "idle",
+      "walk",
+      "scamper",
+      "sniff",
+      "follow_vibration",
+      "alert",
+      "surprise",
+      "jump",
+      "celebrate",
+      "turn",
+      "shiver"
+    ]
+  },
+  "characters": {
+    "bip": {
+      "name": "Bíp",
+      "file": "bip.png",
+      "height_cm": 40,
+      "kind": "quadruped",
+      "shadow": true,
+      "anchor_x": 0.5,
+      "note": "miệng đã sửa thành nét cong lên (chủ kênh yêu cầu 2026-12-13); source giữ bản gốc",
+      "rig": "skin_v3",
+      "persona": "phản ứng bằng rung động, gieo dấu hiệu, không giải cao trào"
+    },
+    "mam": {
+      "name": "Cụ Mầm",
+      "file": "mam.png",
+      "height_cm": 148,
+      "kind": "biped",
+      "shadow": true,
+      "anchor_x": 0.5,
+      "persona": "hiền, chậm, quan sát sự sống nhỏ",
+      "prop": "gậy gỗ + kính lúp đồng",
+      "signature": [
+        "tap_cane",
+        "peer"
+      ],
+      "tempo": 0.65,
+      "energy": 0.6,
+      "rig": "skin_v3"
+    },
+    "dau": {
+      "name": "Anh Dấu",
+      "file": "dau.png",
+      "height_cm": 165,
+      "kind": "biped",
+      "shadow": true,
+      "anchor_x": 0.5,
+      "persona": "thận trọng, đánh số mọi dấu vết",
+      "prop": "sổ ô vuông + bút chì",
+      "signature": [
+        "think",
+        "note"
+      ],
+      "tempo": 0.9,
+      "energy": 0.8,
+      "rig": "skin_v3"
+    },
+    "nhip": {
+      "name": "Bé Nhịp",
+      "file": "nhip.png",
+      "height_cm": 157,
+      "kind": "biped",
+      "shadow": true,
+      "anchor_x": 0.5,
+      "persona": "nhanh, ấm, đọc tín hiệu cơ thể",
+      "prop": "vòng đo sinh hiệu ở cổ tay",
+      "signature": [
+        "check_vital",
+        "ready"
+      ],
+      "tempo": 1.35,
+      "energy": 1.2,
+      "rig": "skin_v3"
+    },
+    "vien": {
+      "name": "Anh Viễn",
+      "file": "vien.png",
+      "height_cm": 182,
+      "kind": "biped",
+      "shadow": true,
+      "anchor_x": 0.5,
+      "persona": "điềm tĩnh, nhìn khung lớn",
+      "prop": "ống quan sát gập",
+      "signature": [
+        "scope_look"
+      ],
+      "tempo": 0.75,
+      "energy": 0.7,
+      "rig": "skin_v3"
+    },
+    "lam": {
+      "name": "Chị Lam",
+      "file": "lam.png",
+      "height_cm": 168,
+      "kind": "biped",
+      "shadow": false,
+      "anchor_x": 0.5,
+      "persona": "chính xác, đo trước khi làm",
+      "prop": "bảng đo / máy quét",
+      "signature": [
+        "scan"
+      ],
+      "tempo": 1.0,
+      "energy": 0.85,
+      "rig": "skin_v3"
+    },
+    "tin": {
+      "name": "Bác Tín",
+      "file": "tin.png",
+      "height_cm": 155,
+      "kind": "biped",
+      "shadow": false,
+      "anchor_x": 0.5,
+      "note": "bản v2 chủ kênh gửi lại (đủ tay); nguồn 293x511 nên chỉ dùng ở cỡ trung/xa",
+      "persona": "cộc nhưng tốt bụng, giữ lời",
+      "prop": "bộ đàm cũ",
+      "signature": [
+        "radio_call"
+      ],
+      "tempo": 0.85,
+      "energy": 0.9,
+      "rig": "skin_v3"
+    }
+  },
+  "engine": "studio/v8/skin_v3.py draw(c, id, action, u, x, y, height_px, facing, t) — 'use_prop' = động tác đạo cụ đặc trưng",
+  "views": {
+    "available": [
+      "three_quarter"
+    ],
+    "turn": "lật ngang đồng tỷ lệ lúc nhún, không bóp ngang",
+    "side_back": "HOLD — cần bản vẽ được duyệt hoặc che khuất/cắt cảnh"
+  },
+  "duet": "studio/v8/duet_v3.py — nhìn nhau, khoảng cách giao tiếp, Cục Lạ quay về bạn diễn"
+}

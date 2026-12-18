@@ -1,0 +1,87 @@
+{
+  "status": "NEW_2D_VECTOR_CANDIDATE",
+  "pivots": {
+    "tail": [
+      151,
+      378
+    ],
+    "body": [
+      223,
+      444
+    ],
+    "head": [
+      220,
+      340
+    ],
+    "eye": [
+      245,
+      232
+    ],
+    "pupil": [
+      245,
+      230
+    ],
+    "goggles": [
+      215,
+      115
+    ]
+  },
+  "emotions": [
+    "excited",
+    "curious",
+    "surprised",
+    "happy",
+    "determined",
+    "thinking",
+    "skeptical",
+    "wow",
+    "tired",
+    "idea",
+    "panic",
+    "afraid",
+    "dizzy",
+    "cold",
+    "hot",
+    "exhausted",
+    "confused",
+    "thrilled",
+    "calm",
+    "satisfied",
+    "shocked",
+    "eureka",
+    "laughing",
+    "crying",
+    "nervous",
+    "proud",
+    "angry",
+    "embarrassed",
+    "thinking_hard",
+    "sleepy"
+  ],
+  "props": [
+    "magnifier",
+    "book",
+    "laptop",
+    "map",
+    "remote",
+    "binoculars",
+    "telescope",
+    "board",
+    "flask",
+    "earth"
+  ],
+  "scene_modes": [
+    "research",
+    "reading",
+    "data",
+    "experiment",
+    "space",
+    "explain",
+    "zero_gravity",
+    "wind",
+    "impact",
+    "water",
+    "gravity",
+    "ending"
+  ]
+}

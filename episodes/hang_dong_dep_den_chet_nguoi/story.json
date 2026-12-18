@@ -1,0 +1,1093 @@
+{
+  "slug": "hang_dong_dep_den_chet_nguoi",
+  "title": "Hang động đẹp đến chết người",
+  "version": 1,
+  "format": "short",
+  "mood": "mystery",
+  "set": "naica_sets",
+  "quiet33": true,
+  "library_schema": 1,
+  "series_id": "extreme",
+  "editing_standard": "smooth_v2",
+  "learning_applied": [
+    "L019",
+    "L020",
+    "L042",
+    "L043",
+    "L046",
+    "L048",
+    "L049",
+    "L050",
+    "L051",
+    "L053",
+    "L054",
+    "L057",
+    "L060",
+    "L061",
+    "L062",
+    "L063",
+    "L064",
+    "L065",
+    "L066"
+  ],
+  "voice_tone": "short_comedy",
+  "sources": [
+    {
+      "url": "https://pubs.geoscienceworld.org/gsa/geology/article-abstract/35/4/327/129804/Formation-of-natural-gypsum-megacrystals-in-Naica",
+      "locator": "García-Ruiz et al., Geology 35(4), 327–330 (2007)",
+      "finding": "Gypsum dài tới 11 m; dung dịch khoảng 54°C, gần cân bằng anhydrit–gypsum."
+    },
+    {
+      "url": "https://pubs.rsc.org/en/content/articlelanding/2014/cs/c3cs60320b",
+      "locator": "Otálora & García-Ruiz, Chem. Soc. Rev. 43, 2013–2026 (2014)",
+      "finding": "Cơ chế tạo mầm và tăng trưởng rất chậm gần cân bằng; dầm gypsum khổng lồ."
+    },
+    {
+      "url": "https://www.nature.com/articles/446739b",
+      "locator": "Nature 446, 739 (2007), Crystal-clear ideas",
+      "finding": "Hang ở độ sâu 300 m, tinh thể dài 11 m; anhydrit hòa tan, dung dịch hơi quá bão hòa gypsum."
+    },
+    {
+      "url": "https://pubs.acs.org/acscii/article/4/12/1596/733781/Naica-s-Crystal-Cave-Captivates-ChemistsGiant",
+      "locator": "ACS Central Science 4(12), 1596 (2018)",
+      "finding": "Khoảng 50°C, độ ẩm >90%; mồ hôi không làm mát hiệu quả; điều kiện thám hiểm cần làm mát."
+    }
+  ],
+  "science": {
+    "assumptions": [
+      "Tái hiện điều kiện Naica ghi nhận 2007–2018, không tuyên bố tình trạng mở cửa/ngập nước hiện tại. Mascot hư cấu; mô hình chỉ minh họa sinh lý người.",
+      "Xe buýt là vật chuẩn chiều dài 11 m; không ở trong hang. Mô hình địa chất ở khung quan sát; time-lapse không theo thời gian thật."
+    ],
+    "limits": [
+      "Nước tăng trưởng khoảng 54°C không đồng nhất với nhiệt độ không khí đo ở hang; nhiệt độ và RH thay đổi. Không khẳng định thời gian tử vong cố định hoặc khuyến khích vào hang.",
+      "Gypsum (CaSO4·2H2O) là thạch cao; tấm trần là sản phẩm chế biến. Tăng trưởng do kết tinh từ dung dịch gần cân bằng, không phải anhydrit hóa đá tức thì."
+    ],
+    "review_hash": "3e4f56c09f39518c1a6bdb5629995884abc430a7de21c478d64d3b51a7b346e7"
+  },
+  "story": {
+    "mode": "storytelling",
+    "premise": "Vẻ đẹp tinh thể Naica và nhiệt ẩm nguy hiểm có chung bối cảnh địa chất.",
+    "goal": "Tìm lý do không thể đứng lâu và tinh thể lớn lên ra sao.",
+    "question": "Kho báu này là gì và vì sao môi trường nguy hiểm?",
+    "answer": "chính là thạch cao",
+    "gag": "Ủa? Kho báu này tính theo mét vuông à!",
+    "initial_state": "Cục Lạ quan sát hang tinh thể hư cấu; lối thoát phía sau."
+  },
+  "cover": {
+    "template": "bright_v1",
+    "top": "THIÊN ĐƯỜNG",
+    "box": "CHẾT NGƯỜI",
+    "mascot": {
+      "pose": "look_back",
+      "x": 380,
+      "y": 1595,
+      "u": 0.94
+    }
+  },
+  "cover_title": "THIÊN ĐƯỜNG CHẾT NGƯỜI",
+  "distribution": {
+    "fb": "Những tinh thể dài ngang xe buýt, nhưng con người rất khó tồn tại trong môi trường đã tạo ra chúng.",
+    "yt_title": "Hang động đẹp đến chết người – Bí mật của Naica",
+    "yt_desc": "Khám phá hang tinh thể Naica tại Mexico, cơ chế hình thành tinh thể khổng lồ và giới hạn giải nhiệt. Nguồn: García-Ruiz et al. (2007), Otálora & García-Ruiz (2014), ACS Central Science (2018).",
+    "tiktok": "Hang động càng đẹp, càng nguy hiểm"
+  },
+  "mise_goma": {
+    "enabled": false,
+    "reason": "Bảo toàn chuyển động địa chất và cue chốt."
+  },
+  "beats": [
+    {
+      "act": "hook",
+      "move": "startle",
+      "seconds": 4.5,
+      "copy": [
+        "KHO BÁU?",
+        "LÙI NGAY!"
+      ],
+      "spoken": "Cục Lạ vừa thấy kho báu, đã phải lùi ngay!",
+      "caption": "KHO BÁU? · LÙI NGAY!",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "Cục Lạ quan sát hang tinh thể hư cấu; lối thoát phía sau.",
+      "result": "b01",
+      "hit": "surprise",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "hook",
+      "scene_ids": [
+        "naica_crystal_cavern"
+      ],
+      "pose_intent": "Quét đèn rồi lùi trên lối đá khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "rock",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "naica_reconstruction",
+        "location": "naica_crystal_cavern",
+        "transition": "open",
+        "why": "Tái dựng hang, cắt lớp khoa học hoặc trở về nhà."
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Giữ chân và đạo cụ trong vùng an toàn, nhấn tỷ lệ hang.",
+      "audio_intent": "air",
+      "pose41": "flashlight",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "problem",
+      "move": "inspect",
+      "seconds": 4,
+      "copy": [
+        "KHÔNG QUÁI VẬT",
+        "KHÔNG CÓ BẪY"
+      ],
+      "spoken": "Không có quái vật, cũng chẳng có chiếc bẫy nào.",
+      "caption": "KHÔNG QUÁI VẬT · KHÔNG CÓ BẪY",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b01",
+      "result": "b02",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "scan",
+      "scene_ids": [
+        "naica_crystal_cavern"
+      ],
+      "pose_intent": "Đứng trên nền chắc, không chạm tinh thể.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "rock",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "naica_reconstruction",
+        "location": "naica_crystal_cavern",
+        "transition": "same",
+        "why": "Tái dựng hang, cắt lớp khoa học hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân và đạo cụ trong vùng an toàn, nhấn tỷ lệ hang.",
+      "audio_intent": "air",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "problem",
+      "move": "notice",
+      "seconds": 5.3,
+      "copy": [
+        "HANG NAICA",
+        "DƯỚI LÒNG ĐẤT"
+      ],
+      "spoken": "Đây là hang tinh thể Naica, nằm sâu khoảng ba trăm mét dưới đất.",
+      "caption": "HANG NAICA · DƯỚI LÒNG ĐẤT",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          2
+        ]
+      },
+      "cause": "b02",
+      "result": "b03",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "depth",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Đứng trên nền chắc, không chạm tinh thể.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "naica_reconstruction",
+        "location": "optics_lab",
+        "transition": "cutaway",
+        "why": "Tái dựng hang, cắt lớp khoa học hoặc trở về nhà."
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Giữ chân và đạo cụ trong vùng an toàn, nhấn tỷ lệ hang.",
+      "audio_intent": "air",
+      "pose41": "map",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 5,
+      "copy": [
+        "TINH THỂ",
+        "DÀI ĐẾN ĐÂU?"
+      ],
+      "spoken": "Có tinh thể dài tới mười một mét, ngang một chiếc xe buýt.",
+      "caption": "TINH THỂ · DÀI ĐẾN ĐÂU?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "b03",
+      "result": "b04",
+      "hit": "wow",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "scale",
+      "scene_ids": [
+        "naica_crystal_cavern"
+      ],
+      "pose_intent": "Đứng trên nền chắc, không chạm tinh thể.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "rock",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "naica_reconstruction",
+        "location": "naica_crystal_cavern",
+        "transition": "cutaway",
+        "why": "Tái dựng hang, cắt lớp khoa học hoặc trở về nhà."
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Giữ chân và đạo cụ trong vùng an toàn, nhấn tỷ lệ hang.",
+      "audio_intent": "air",
+      "pose41": "tape",
+      "turn_style": "grounded_quarter",
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 5.5,
+      "copy": [
+        "NHIỆT ĐỘ",
+        "ĐỘ ẨM"
+      ],
+      "spoken": "Nhưng nhiệt độ khoảng năm mươi độ, độ ẩm trên chín mươi phần trăm!",
+      "caption": "NHIỆT ĐỘ · ĐỘ ẨM",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          3
+        ]
+      },
+      "cause": "b04",
+      "result": "b05",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "heat",
+      "scene_ids": [
+        "naica_crystal_cavern"
+      ],
+      "pose_intent": "Đứng trên nền chắc, không chạm tinh thể.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "rock",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "naica_reconstruction",
+        "location": "naica_crystal_cavern",
+        "transition": "same",
+        "why": "Tái dựng hang, cắt lớp khoa học hoặc trở về nhà."
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ chân và đạo cụ trong vùng an toàn, nhấn tỷ lệ hang.",
+      "audio_intent": "air",
+      "pose41": "turn_back",
+      "turn_style": "grounded_quarter",
+      "step": "consequence",
+      "protected_reveal": "nhiệt độ khoảng năm mươi độ, độ ẩm trên chín mươi phần trăm!",
+      "reveal_copy": [
+        "≈ 50°C",
+        "> 90% ĐỘ ẨM"
+      ]
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 3.8,
+      "copy": [
+        "VẤN ĐỀ",
+        "NGUY HIỂM"
+      ],
+      "spoken": "Cục Lạ chợt nhận ra một vấn đề nguy hiểm.",
+      "caption": "VẤN ĐỀ · NGUY HIỂM",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b05",
+      "result": "b06",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "alarm",
+      "scene_ids": [
+        "naica_crystal_cavern"
+      ],
+      "pose_intent": "Đứng trên nền chắc, không chạm tinh thể.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "rock",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "naica_reconstruction",
+        "location": "naica_crystal_cavern",
+        "transition": "same",
+        "why": "Tái dựng hang, cắt lớp khoa học hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân và đạo cụ trong vùng an toàn, nhấn tỷ lệ hang.",
+      "audio_intent": "air",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 4.5,
+      "copy": [
+        "MỒ HÔI",
+        "GIẢI NHIỆT"
+      ],
+      "spoken": "Bình thường, mồ hôi bay hơi, giúp cơ thể giải nhiệt.",
+      "caption": "MỒ HÔI · GIẢI NHIỆT",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          3
+        ]
+      },
+      "cause": "b06",
+      "result": "b07",
+      "hit": "explain",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "evaporate",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Đứng trên nền chắc, không chạm tinh thể.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "naica_reconstruction",
+        "location": "optics_lab",
+        "transition": "cutaway",
+        "why": "Tái dựng hang, cắt lớp khoa học hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân và đạo cụ trong vùng an toàn, nhấn tỷ lệ hang.",
+      "audio_intent": "air",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter",
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 5.5,
+      "copy": [
+        "KHÔNG KHÍ",
+        "GẦN BÃO HÒA"
+      ],
+      "spoken": "Nhưng không khí ở đây nóng hơn da và gần bão hòa hơi nước.",
+      "caption": "KHÔNG KHÍ · GẦN BÃO HÒA",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          3
+        ]
+      },
+      "cause": "b07",
+      "result": "b08",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "humidity",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Đứng trên nền chắc, không chạm tinh thể.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "naica_reconstruction",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Tái dựng hang, cắt lớp khoa học hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân và đạo cụ trong vùng an toàn, nhấn tỷ lệ hang.",
+      "audio_intent": "air",
+      "pose41": "magnify",
+      "turn_style": "grounded_quarter",
+      "step": "consequence"
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 4.7,
+      "copy": [
+        "NHIỆT",
+        "TÍCH TỤ"
+      ],
+      "spoken": "Mồ hôi khó bay hơi, nhiệt trong cơ thể tích tụ nhanh.",
+      "caption": "NHIỆT · TÍCH TỤ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          3
+        ]
+      },
+      "cause": "b08",
+      "result": "b09",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "overheat",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Đứng trên nền chắc, không chạm tinh thể.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "naica_reconstruction",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Tái dựng hang, cắt lớp khoa học hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân và đạo cụ trong vùng an toàn, nhấn tỷ lệ hang.",
+      "audio_intent": "air",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 4.6,
+      "copy": [
+        "TRANG PHỤC",
+        "LÀM MÁT"
+      ],
+      "spoken": "Các nhà thám hiểm phải sử dụng cả trang phục làm mát.",
+      "caption": "TRANG PHỤC · LÀM MÁT",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          3
+        ]
+      },
+      "cause": "b09",
+      "result": "b10",
+      "hit": "wow",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "suit",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Đứng trên nền chắc, không chạm tinh thể.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "naica_reconstruction",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Tái dựng hang, cắt lớp khoa học hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân và đạo cụ trong vùng an toàn, nhấn tỷ lệ hang.",
+      "audio_intent": "air",
+      "pose41": "camera",
+      "turn_style": "grounded_quarter",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 5.5,
+      "copy": [
+        "TRỚ TRÊU",
+        "NHIỆT ĐỘ CAO"
+      ],
+      "spoken": "Trớ trêu thay, nhiệt độ cao lại góp phần tạo nên kho báu này.",
+      "caption": "TRỚ TRÊU · NHIỆT ĐỘ CAO",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b10",
+      "result": "b11",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "past",
+      "scene_ids": [
+        "naica_flooded_observation"
+      ],
+      "pose_intent": "Quan sát mô hình địa chất sau khung kính, đứng trên bục khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "naica_reconstruction",
+        "location": "naica_flooded_observation",
+        "transition": "cutaway",
+        "why": "Tái dựng hang, cắt lớp khoa học hoặc trở về nhà."
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Giữ chân và đạo cụ trong vùng an toàn, nhấn tỷ lệ hang.",
+      "audio_intent": "air",
+      "pose41": "turn_back",
+      "turn_style": "grounded_quarter",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 5.1,
+      "copy": [
+        "QUÁ KHỨ",
+        "DƯỚI NƯỚC"
+      ],
+      "spoken": "Ngày xưa, hang động ngập trong nước ấm chứa khoáng chất hòa tan.",
+      "caption": "QUÁ KHỨ · DƯỚI NƯỚC",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b11",
+      "result": "b12",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "flood",
+      "scene_ids": [
+        "naica_flooded_observation"
+      ],
+      "pose_intent": "Quan sát mô hình địa chất sau khung kính, đứng trên bục khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "naica_reconstruction",
+        "location": "naica_flooded_observation",
+        "transition": "same",
+        "why": "Tái dựng hang, cắt lớp khoa học hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân và đạo cụ trong vùng an toàn, nhấn tỷ lệ hang.",
+      "audio_intent": "air",
+      "pose41": "map",
+      "turn_style": "grounded_quarter",
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 4.6,
+      "copy": [
+        "NƯỚC NGUỘI",
+        "ANHYDRIT TAN"
+      ],
+      "spoken": "Khi nước nguội rất chậm, khoáng chất anhydrit dần hòa tan.",
+      "caption": "NƯỚC NGUỘI · ANHYDRIT TAN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b12",
+      "result": "b13",
+      "hit": "explain",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "dissolve",
+      "scene_ids": [
+        "naica_flooded_observation"
+      ],
+      "pose_intent": "Quan sát mô hình địa chất sau khung kính, đứng trên bục khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "naica_reconstruction",
+        "location": "naica_flooded_observation",
+        "transition": "same",
+        "why": "Tái dựng hang, cắt lớp khoa học hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân và đạo cụ trong vùng an toàn, nhấn tỷ lệ hang.",
+      "audio_intent": "air",
+      "pose41": "magnify",
+      "turn_style": "grounded_quarter",
+      "step": "consequence"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 5.2,
+      "copy": [
+        "NGUYÊN LIỆU",
+        "TINH THỂ"
+      ],
+      "spoken": "Quá trình đó cung cấp nguyên liệu cho tinh thể thạch cao lớn lên.",
+      "caption": "NGUYÊN LIỆU · TINH THỂ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b13",
+      "result": "b14",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "seed",
+      "scene_ids": [
+        "naica_flooded_observation"
+      ],
+      "pose_intent": "Quan sát mô hình địa chất sau khung kính, đứng trên bục khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "naica_reconstruction",
+        "location": "naica_flooded_observation",
+        "transition": "same",
+        "why": "Tái dựng hang, cắt lớp khoa học hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân và đạo cụ trong vùng an toàn, nhấn tỷ lệ hang.",
+      "audio_intent": "air",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 5.2,
+      "copy": [
+        "ÍT MẦM",
+        "TĂNG TRƯỞNG LÂU"
+      ],
+      "spoken": "Chỉ ít mầm tinh thể hình thành, nhưng được nuôi suốt thời gian dài.",
+      "caption": "ÍT MẦM · TĂNG TRƯỞNG LÂU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b14",
+      "result": "b15",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "grow",
+      "scene_ids": [
+        "naica_flooded_observation"
+      ],
+      "pose_intent": "Quan sát mô hình địa chất sau khung kính, đứng trên bục khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "naica_reconstruction",
+        "location": "naica_flooded_observation",
+        "transition": "same",
+        "why": "Tái dựng hang, cắt lớp khoa học hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân và đạo cụ trong vùng an toàn, nhấn tỷ lệ hang.",
+      "audio_intent": "air",
+      "pose41": "tape",
+      "turn_style": "grounded_quarter",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "recover",
+      "seconds": 5.2,
+      "copy": [
+        "ĐIỀU KIỆN",
+        "ỔN ĐỊNH"
+      ],
+      "spoken": "Nhờ điều kiện ổn định, chúng lớn thành những cột tinh thể khổng lồ.",
+      "caption": "ĐIỀU KIỆN · ỔN ĐỊNH",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b15",
+      "result": "b16",
+      "hit": "wow",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "giants",
+      "scene_ids": [
+        "naica_crystal_cavern"
+      ],
+      "pose_intent": "Đứng trên nền chắc, không chạm tinh thể.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "rock",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "naica_reconstruction",
+        "location": "naica_crystal_cavern",
+        "transition": "cutaway",
+        "why": "Tái dựng hang, cắt lớp khoa học hoặc trở về nhà."
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Giữ chân và đạo cụ trong vùng an toàn, nhấn tỷ lệ hang.",
+      "audio_intent": "air",
+      "pose41": "camera",
+      "turn_style": "grounded_quarter",
+      "step": "consequence"
+    },
+    {
+      "act": "conclusion",
+      "move": "test",
+      "seconds": 4.6,
+      "copy": [
+        "KHÔNG PHẢI",
+        "KIM CƯƠNG"
+      ],
+      "spoken": "Kho báu này không phải kim cương, mà chính là thạch cao!",
+      "caption": "KHÔNG PHẢI · KIM CƯƠNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b16",
+      "result": "b17",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "answer",
+      "scene_ids": [
+        "naica_crystal_cavern"
+      ],
+      "pose_intent": "Đứng trên nền chắc, không chạm tinh thể.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "rock",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "naica_reconstruction",
+        "location": "naica_crystal_cavern",
+        "transition": "same",
+        "why": "Tái dựng hang, cắt lớp khoa học hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân và đạo cụ trong vùng an toàn, nhấn tỷ lệ hang.",
+      "audio_intent": "air",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter",
+      "protected_reveal": "chính là thạch cao!",
+      "reveal_copy": [
+        "THẠCH CAO",
+        "SELENITE"
+      ]
+    },
+    {
+      "act": "conclusion",
+      "move": "inspect",
+      "seconds": 3.8,
+      "copy": [
+        "VỀ NHÀ",
+        "NHÌN LÊN"
+      ],
+      "spoken": "Cục Lạ nhìn lên tấm trần thạch cao ở nhà.",
+      "caption": "VỀ NHÀ · NHÌN LÊN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b17",
+      "result": "b18",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "ceiling",
+      "scene_ids": [
+        "living_room"
+      ],
+      "pose_intent": "Đứng trên nền chắc, không chạm tinh thể.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "naica_reconstruction",
+        "location": "living_room",
+        "transition": "cutaway",
+        "why": "Tái dựng hang, cắt lớp khoa học hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân và đạo cụ trong vùng an toàn, nhấn tỷ lệ hang.",
+      "audio_intent": "air",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter",
+      "epilogue": true
+    },
+    {
+      "act": "conclusion",
+      "move": "brace",
+      "seconds": 4.7,
+      "copy": [
+        "ỦA?",
+        "KHO BÁU NÀY..."
+      ],
+      "spoken": "Ủa? Kho báu này tính theo mét vuông à!",
+      "caption": "ỦA? · KHO BÁU NÀY...",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b18",
+      "result": "b19",
+      "hit": "gag",
+      "sound": "comic",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "gag",
+      "scene_ids": [
+        "living_room"
+      ],
+      "pose_intent": "Đứng trên nền chắc, không chạm tinh thể.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "naica_reconstruction",
+        "location": "living_room",
+        "transition": "same",
+        "why": "Tái dựng hang, cắt lớp khoa học hoặc trở về nhà."
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Giữ chân và đạo cụ trong vùng an toàn, nhấn tỷ lệ hang.",
+      "audio_intent": "comic",
+      "pose41": "facepalm",
+      "turn_style": "grounded_quarter",
+      "epilogue": true,
+      "protected_reveal": "tính theo mét vuông à!",
+      "reveal_copy": [
+        "TÍNH THEO",
+        "MÉT VUÔNG?"
+      ]
+    }
+  ]
+}

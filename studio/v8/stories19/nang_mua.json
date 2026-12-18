@@ -1,0 +1,135 @@
+{
+  "slug": "nang_mua",
+  "title": "Kéo cạp quần có đổi được thời tiết?",
+  "mood": "comedy",
+  "sources": [
+    "Truyện giả tưởng của Cục Lạ Studio"
+  ],
+  "story": {
+    "mode": "storytelling",
+    "premise": "Thời tiết đổi mỗi khi Cục Lạ kéo cạp",
+    "goal": "Hạ nhiệt",
+    "question": "Kéo cạp quần có đổi được thời tiết?",
+    "answer": "Kéo một lần là đổi trời",
+    "gag": "Nín kéo cạp",
+    "initial_state": "nóng"
+  },
+  "beats": [
+    {
+      "place": "ridge",
+      "act": "hook",
+      "move": "tug",
+      "seconds": 2.8,
+      "weather": "heat",
+      "intensity": 1,
+      "copy": [
+        "NÓNG QUÁ",
+        "KÉO MỘT CÁI"
+      ],
+      "caption": "Cục Lạ chỉnh lại cạp quần.",
+      "spoken": "Nóng quá! Cục Lạ vừa kéo cạp quần thì…",
+      "cause": "nóng",
+      "result": "kéo lần đầu"
+    },
+    {
+      "place": "ridge",
+      "act": "problem",
+      "move": "startle",
+      "seconds": 2.6,
+      "weather": "rain",
+      "intensity": 1,
+      "copy": [
+        "MƯA ÀO",
+        "XUỐNG!"
+      ],
+      "caption": "Trùng hợp thôi mà?",
+      "spoken": "Mưa xối xả! Chắc trùng hợp thôi.",
+      "cause": "kéo lần đầu",
+      "result": "ướt"
+    },
+    {
+      "place": "ridge",
+      "act": "explore",
+      "move": "tug",
+      "seconds": 2.5,
+      "weather": "rain",
+      "intensity": 0.85,
+      "copy": [
+        "THỬ KÉO",
+        "LẦN NỮA"
+      ],
+      "caption": "Lần này nhìn kỹ nhé.",
+      "spoken": "Thử kéo thêm một cái xem.",
+      "cause": "ướt",
+      "result": "kéo lần hai",
+      "step": "attempt"
+    },
+    {
+      "place": "ridge",
+      "act": "explore",
+      "move": "brace",
+      "seconds": 3,
+      "weather": "heat",
+      "intensity": 1,
+      "copy": [
+        "NẮNG LẠI",
+        "CHAN CHÁT"
+      ],
+      "caption": "Nóng cả gọng kính.",
+      "spoken": "Nắng lại hầm hập. Kính nóng ran rồi!",
+      "cause": "kéo lần hai",
+      "result": "nóng trở lại",
+      "step": "consequence"
+    },
+    {
+      "place": "ridge",
+      "act": "explore",
+      "move": "tug",
+      "seconds": 2.4,
+      "weather": "heat",
+      "intensity": 0.9,
+      "copy": [
+        "THÊM",
+        "MỘT LẦN"
+      ],
+      "caption": "Đoán xem chuyện gì tới.",
+      "spoken": "Kéo nữa thì sao nhỉ?",
+      "cause": "nóng trở lại",
+      "result": "kéo lần ba",
+      "step": "verify"
+    },
+    {
+      "place": "ridge",
+      "act": "explore",
+      "move": "notice",
+      "seconds": 3.5,
+      "weather": "rain",
+      "intensity": 0.85,
+      "copy": [
+        "LẠI MƯA!",
+        "HIỂU RỒI"
+      ],
+      "caption": "Nắng rồi mưa, mưa rồi nắng.",
+      "spoken": "Lại mưa! Hóa ra cái cạp là công tắc thời tiết.",
+      "cause": "kéo lần ba",
+      "result": "tìm ra công tắc",
+      "step": "insight"
+    },
+    {
+      "place": "ridge",
+      "act": "conclusion",
+      "move": "wait",
+      "seconds": 3.6,
+      "weather": "rain",
+      "intensity": 0.55,
+      "copy": [
+        "THÔI",
+        "GIỮ NGUYÊN"
+      ],
+      "caption": "Ướt còn hơn nóng.",
+      "spoken": "Kéo một lần là đổi trời. Thôi, ướt còn hơn nóng.",
+      "cause": "tìm ra công tắc",
+      "result": "chọn mưa"
+    }
+  ]
+}

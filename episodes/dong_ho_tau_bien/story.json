@@ -1,0 +1,984 @@
+{
+  "slug": "dong_ho_tau_bien",
+  "title": "Nếu đồng hồ trên tàu chạy sai 4 phút?",
+  "version": 1,
+  "format": "short",
+  "mood": "mystery",
+  "set": "navigation_sets",
+  "quiet33": true,
+  "library_schema": 1,
+  "series_id": "history",
+  "editing_standard": "smooth_v2",
+  "learning_applied": [
+    "L019",
+    "L020",
+    "L046",
+    "L049",
+    "L050",
+    "L051",
+    "L053",
+    "L054",
+    "L059",
+    "L060"
+  ],
+  "voice_tone": "short_comedy",
+  "voice_style_note": "Nhịp tò mò, hài nhẹ, nhấn 4 phút, 1 độ, 111 km; ngắt nhịp trước câu chốt.",
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/facts/longitude.html",
+      "locator": "NOAA Ocean Service, What is longitude?",
+      "finding": "Chênh một giờ tương ứng 15 độ kinh độ; 1 độ kinh độ khoảng 111 km ở xích đạo."
+    },
+    {
+      "url": "https://science.nasa.gov/learn/basics-of-space-flight/chapter2-1/",
+      "locator": "NASA Basics of Space Flight, Reference Systems",
+      "finding": "Kinh tuyến hội tụ ở cực; vĩ độ tương đối dễ xác định bằng thiên văn, kinh độ cần thời gian tham chiếu."
+    },
+    {
+      "url": "https://atlas.watchmuseum.org/academy/longitude-and-the-chronometer",
+      "locator": "Horology Atlas, Longitude and the marine chronometer",
+      "finding": "Đồng hồ hàng hải giữ giờ tham chiếu; so với thời gian địa phương để tính kinh độ, 4 phút cho mỗi độ."
+    }
+  ],
+  "science": {
+    "assumptions": [
+      "Chuyến săn kho báu và hai cảng là hư cấu. Điều hướng theo đồng hồ hàng hải kết hợp quan sát thiên văn, giả định sai số đồng hồ không được phát hiện và các yếu tố khác chính xác.",
+      "Trái Đất quay xấp xỉ 360 độ mỗi ngày mặt trời trung bình; minh họa kinh tuyến ở gần xích đạo."
+    ],
+    "limits": [
+      "111 km là độ lệch đông–tây gần xích đạo, giảm theo cos vĩ độ; sai số vị trí không tự động làm tàu chuyển hướng hoặc chắc chắn cập nhầm bến.",
+      "Hình minh họa đồng hồ, tuyến đường và cảng không tái dựng một sự kiện lịch sử cụ thể. Đồng hồ chính xác vẫn cần quan sát thiên văn và bản đồ."
+    ],
+    "review_hash": "3f48247933772c9889f8f98333ea0d84c516514f947d152e03204f2e18eb14d4"
+  },
+  "story": {
+    "mode": "what_if",
+    "premise": "Cục Lạ săn kho báu nhưng cập nhầm cảng khi đồng hồ tham chiếu lệch bốn phút.",
+    "goal": "Tìm hiểu sai số kinh độ theo thời gian và vai trò đồng hồ hàng hải.",
+    "question": "Nếu đồng hồ trên tàu chạy sai 4 phút?",
+    "answer": "đồng hồ hàng hải đủ chính xác",
+    "gag": "Tìm thấy tiệm sửa đồng hồ thay vì kho báu.",
+    "initial_state": "Cục Lạ lên tàu để tìm kho báu."
+  },
+  "cover": {
+    "template": "bright_v1",
+    "top": "SAI 4 PHÚT",
+    "box": "LẠC 111 KM?",
+    "mascot": {
+      "pose": "look_back",
+      "x": 350,
+      "y": 1595,
+      "u": 0.94
+    }
+  },
+  "cover_title": "Nếu đồng hồ trên tàu chạy sai 4 phút?",
+  "distribution": {
+    "fb": "Chỉ sai 4 phút trên đồng hồ, con tàu ngày xưa có thể lệch tới hơn 100 km gần xích đạo. Vì sao xác định kinh độ từng là bài toán cực khó của hàng hải?",
+    "yt_title": "Nếu đồng hồ trên tàu chạy sai 4 phút?",
+    "yt_desc": "Sai số 4 phút tương ứng 1 độ kinh độ, khoảng 111 km tại xích đạo khi định vị bằng giờ tham chiếu. Nguồn NOAA Ocean Service và NASA.",
+    "tiktok": "Chỉ sai 4 phút trên đồng hồ, tàu có thể lạc hơn 100 km?"
+  },
+  "mise_goma": {
+    "enabled": false,
+    "reason": "Không ép cảnh tạo đà; cú WOW được diễn bằng khoảng cách trực quan, giữ đồng hồ lời thật."
+  },
+  "beats": [
+    {
+      "act": "hook",
+      "move": "startle",
+      "seconds": 3.8,
+      "copy": [
+        "LÊN TÀU",
+        "SĂN KHO BÁU"
+      ],
+      "spoken": "Cục Lạ vừa nhảy xuống tàu đi săn kho báu.",
+      "caption": "LÊN TÀU · SĂN KHO BÁU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "Cục Lạ lên tàu để tìm kho báu.",
+      "result": "b01 LÊN TÀU SĂN KHO BÁU",
+      "hit": "surprise",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "depart",
+      "scene_ids": [
+        "nav_ship_deck"
+      ],
+      "pose_intent": "Cục Lạ vừa đáp xuống boong, chân trụ trên ván tàu; không đi trên mặt nước.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "vehicle",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "marine_longitude",
+        "location": "ship_deck",
+        "transition": "open",
+        "why": "Cắt sang minh họa tại bàn hàng hải hoặc trở về bến."
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ bàn chân và hình khoa học trong vùng an toàn; chuyển động máy nhấn phát hiện.",
+      "audio_intent": "air",
+      "pose41": "turn_back",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "problem",
+      "move": "notice",
+      "seconds": 4.5,
+      "copy": [
+        "BA NGÀY SAU",
+        "NHẦM BẾN?!"
+      ],
+      "spoken": "Đi ba ngày, cập bến… và nhận ra mình tới nhầm chỗ.",
+      "caption": "BA NGÀY SAU · NHẦM BẾN?!",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b01 LÊN TÀU SĂN KHO BÁU",
+      "result": "b02 BA NGÀY SAU NHẦM BẾN?!",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "wrong",
+      "scene_ids": [
+        "nav_wrong_port"
+      ],
+      "pose_intent": "Cục Lạ đứng trên cầu cảng khô, nhìn biển hiệu; chân không dịch trên nước.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "marine_longitude",
+        "location": "wrong_port",
+        "transition": "time_jump",
+        "why": "Cắt thời gian sang lúc cập bến hoặc quan sát sao; nhân vật đã đứng đúng bề mặt."
+      },
+      "camera_intent": "reaction",
+      "camera_reason": "Giữ bàn chân và hình khoa học trong vùng an toàn; chuyển động máy nhấn phát hiện.",
+      "audio_intent": "air",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "problem",
+      "move": "inspect",
+      "seconds": 4.1,
+      "copy": [
+        "KHÔNG PHẢI",
+        "BẢN ĐỒ GIẢ"
+      ],
+      "spoken": "Không phải vì biển động. Không phải vì bản đồ giả.",
+      "caption": "KHÔNG PHẢI · BẢN ĐỒ GIẢ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b02 BA NGÀY SAU NHẦM BẾN?!",
+      "result": "b03 KHÔNG PHẢI BẢN ĐỒ GIẢ",
+      "hit": "explain",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "deck",
+      "scene_ids": [
+        "nav_ship_deck"
+      ],
+      "pose_intent": "Cục Lạ kiểm tra bản đồ ngay trên boong khô; giữ chân trên ván tàu.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "vehicle",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "marine_longitude",
+        "location": "ship_deck",
+        "transition": "cutaway",
+        "why": "Cắt sang minh họa tại bàn hàng hải hoặc trở về bến."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ bàn chân và hình khoa học trong vùng an toàn; chuyển động máy nhấn phát hiện.",
+      "audio_intent": "air",
+      "pose41": "map",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 4.5,
+      "copy": [
+        "CHIẾC ĐỒNG HỒ",
+        "CÓ VẤN ĐỀ"
+      ],
+      "spoken": "Mà vì cái đồng hồ trên tàu chạy sai đúng 4 phút.",
+      "caption": "CHIẾC ĐỒNG HỒ · CÓ VẤN ĐỀ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b03 KHÔNG PHẢI BẢN ĐỒ GIẢ",
+      "result": "b04 CHIẾC ĐỒNG HỒ CÓ VẤN ĐỀ",
+      "hit": "reveal",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "clock",
+      "scene_ids": [
+        "nav_chart_table"
+      ],
+      "pose_intent": "Cục Lạ chỉ vào đồng hồ trên bảng, giữ chân trên boong; dùng pose point chuẩn.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "vehicle",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "marine_longitude",
+        "location": "ship_navigation_station",
+        "transition": "cutaway",
+        "why": "Cắt sang minh họa tại bàn hàng hải hoặc trở về bến."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ bàn chân và hình khoa học trong vùng an toàn; chuyển động máy nhấn phát hiện.",
+      "audio_intent": "reveal",
+      "step": "attempt",
+      "protected_reveal": "4 phút.",
+      "reveal_copy": [
+        "ĐỒNG HỒ LỆCH",
+        "4 PHÚT"
+      ]
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 6,
+      "copy": [
+        "NHỎ MÀ",
+        "KHÔNG NHỎ"
+      ],
+      "spoken": "Nghe ít đúng không? Nhưng trên biển ngày xưa, đó là một vấn đề cực to.",
+      "caption": "NHỎ MÀ · KHÔNG NHỎ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis"
+      },
+      "cause": "b04 CHIẾC ĐỒNG HỒ CÓ VẤN ĐỀ",
+      "result": "b05 NHỎ MÀ KHÔNG NHỎ",
+      "hit": "wow",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "gap",
+      "scene_ids": [
+        "nav_chart_table"
+      ],
+      "pose_intent": "Cục Lạ run nhẹ vì lo khi phát hiện độ lệch vị trí, không dịch chân khỏi boong.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "vehicle",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "marine_longitude",
+        "location": "ship_navigation_station",
+        "transition": "same",
+        "why": "Giữ cùng mặt trụ và vị trí."
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ bàn chân và hình khoa học trong vùng an toàn; chuyển động máy nhấn phát hiện.",
+      "audio_intent": "reveal",
+      "pose41": "shiver",
+      "turn_style": "grounded_quarter",
+      "step": "consequence"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 6,
+      "copy": [
+        "ĐÔNG HAY TÂY?",
+        "TÌM KINH ĐỘ"
+      ],
+      "spoken": "Muốn biết tàu đang ở đâu theo đông hay tây, người ta phải đo kinh độ.",
+      "caption": "ĐÔNG HAY TÂY? · TÌM KINH ĐỘ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b05 NHỎ MÀ KHÔNG NHỎ",
+      "result": "b06 ĐÔNG HAY TÂY? TÌM KINH ĐỘ",
+      "hit": "explain",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "globe",
+      "scene_ids": [
+        "nav_chart_table"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn boong tàu và quan sát đồng hồ, bảng sơ đồ hoặc bầu trời.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "vehicle",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "marine_longitude",
+        "location": "ship_navigation_station",
+        "transition": "same",
+        "why": "Giữ cùng mặt trụ và vị trí."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ bàn chân và hình khoa học trong vùng an toàn; chuyển động máy nhấn phát hiện.",
+      "audio_intent": "air",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 6.3,
+      "copy": [
+        "TRÁI ĐẤT QUAY",
+        "MỖI NGÀY"
+      ],
+      "spoken": "Mà Trái Đất quay 360 độ trong 24 giờ. Tức là 1 giờ tương đương 15 độ.",
+      "caption": "TRÁI ĐẤT QUAY · MỖI NGÀY",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b06 ĐÔNG HAY TÂY? TÌM KINH ĐỘ",
+      "result": "b07 TRÁI ĐẤT QUAY MỖI NGÀY",
+      "hit": "reveal",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "rotation",
+      "scene_ids": [
+        "nav_chart_table"
+      ],
+      "pose_intent": "Cục Lạ chỉ vào sơ đồ Trái Đất, pose point chuẩn; không che kinh tuyến.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "vehicle",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "marine_longitude",
+        "location": "ship_navigation_station",
+        "transition": "same",
+        "why": "Giữ cùng mặt trụ và vị trí."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ bàn chân và hình khoa học trong vùng an toàn; chuyển động máy nhấn phát hiện.",
+      "audio_intent": "reveal",
+      "step": "verify",
+      "protected_reveal": "15 độ.",
+      "reveal_copy": [
+        "1 GIỜ",
+        "15 ĐỘ"
+      ]
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 4.9,
+      "copy": [
+        "SAI 4 PHÚT",
+        "LỆCH BAO XA?"
+      ],
+      "spoken": "Và chỉ cần lệch 4 phút… là lệch luôn 1 độ kinh độ.",
+      "caption": "SAI 4 PHÚT · LỆCH BAO XA?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b07 TRÁI ĐẤT QUAY MỖI NGÀY",
+      "result": "b08 SAI 4 PHÚT LỆCH BAO XA?",
+      "hit": "wow",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "degree",
+      "scene_ids": [
+        "nav_chart_table"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn boong tàu và quan sát đồng hồ, bảng sơ đồ hoặc bầu trời.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "vehicle",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "marine_longitude",
+        "location": "ship_navigation_station",
+        "transition": "same",
+        "why": "Giữ cùng mặt trụ và vị trí."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ bàn chân và hình khoa học trong vùng an toàn; chuyển động máy nhấn phát hiện.",
+      "audio_intent": "reveal",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter",
+      "step": "consequence",
+      "protected_reveal": "1 độ kinh độ.",
+      "reveal_copy": [
+        "4 PHÚT",
+        "LỆCH 1 ĐỘ"
+      ]
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 4.1,
+      "copy": [
+        "GẦN XÍCH ĐẠO",
+        "1 ĐỘ KINH ĐỘ"
+      ],
+      "spoken": "1 độ đó, gần xích đạo, dài khoảng 111 cây số.",
+      "caption": "GẦN XÍCH ĐẠO · 1 ĐỘ KINH ĐỘ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b08 SAI 4 PHÚT LỆCH BAO XA?",
+      "result": "b09 GẦN XÍCH ĐẠO 1 ĐỘ KINH ĐỘ",
+      "hit": "wow",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "distance",
+      "scene_ids": [
+        "nav_chart_table"
+      ],
+      "pose_intent": "Cục Lạ chợt hiểu độ lệch, dùng pose idea chuẩn, đứng nguyên trên boong.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "vehicle",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "marine_longitude",
+        "location": "ship_navigation_station",
+        "transition": "same",
+        "why": "Giữ cùng mặt trụ và vị trí."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ bàn chân và hình khoa học trong vùng an toàn; chuyển động máy nhấn phát hiện.",
+      "audio_intent": "reveal",
+      "step": "insight",
+      "protected_reveal": "111 cây số.",
+      "reveal_copy": [
+        "GẦN XÍCH ĐẠO",
+        "111 KM"
+      ]
+    },
+    {
+      "act": "explore",
+      "move": "recover",
+      "seconds": 7.1,
+      "copy": [
+        "CẬP NHẦM",
+        "BẾN KHÁC"
+      ],
+      "spoken": "Tức là chỉ sai một chút trên đồng hồ, con tàu có thể cập nhầm hẳn sang nơi khác.",
+      "caption": "CẬP NHẦM · BẾN KHÁC",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b08",
+          "b09"
+        ],
+        "reason": "Sai số tọa độ có thể dẫn đến quyết định điều hướng sai; không phải đồng hồ trực tiếp làm tàu đổi hướng."
+      },
+      "cause": "b09 GẦN XÍCH ĐẠO 1 ĐỘ KINH ĐỘ",
+      "result": "b10 CẬP NHẦM BẾN KHÁC",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "wrong",
+      "scene_ids": [
+        "nav_wrong_port"
+      ],
+      "pose_intent": "Cục Lạ ôm trán bất lực khi nhận ra nhầm bến, đứng trên cầu cảng khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "marine_longitude",
+        "location": "wrong_port",
+        "transition": "return",
+        "why": "Cắt sang minh họa tại bàn hàng hải hoặc trở về bến."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ bàn chân và hình khoa học trong vùng an toàn; chuyển động máy nhấn phát hiện.",
+      "audio_intent": "air",
+      "pose41": "facepalm",
+      "turn_style": "grounded_quarter",
+      "step": "consequence"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 6,
+      "copy": [
+        "NHÌN SAO",
+        "TÌM VĨ ĐỘ"
+      ],
+      "spoken": "Vĩ độ thì còn nhìn sao trời tương đối dễ. Nhưng kinh độ khó hơn nhiều.",
+      "caption": "NHÌN SAO · TÌM VĨ ĐỘ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b10 CẬP NHẦM BẾN KHÁC",
+      "result": "b11 NHÌN SAO TÌM VĨ ĐỘ",
+      "hit": "explain",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "stars",
+      "scene_ids": [
+        "nav_night_deck"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn boong tàu và quan sát đồng hồ, bảng sơ đồ hoặc bầu trời.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "vehicle",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "marine_longitude",
+        "location": "night_deck",
+        "transition": "time_jump",
+        "why": "Cắt thời gian sang lúc cập bến hoặc quan sát sao; nhân vật đã đứng đúng bề mặt."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ bàn chân và hình khoa học trong vùng an toàn; chuyển động máy nhấn phát hiện.",
+      "audio_intent": "air",
+      "pose41": "turn_back",
+      "turn_style": "grounded_quarter",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 6.7,
+      "copy": [
+        "SO SÁNH GIỜ",
+        "Ở ĐÂU?"
+      ],
+      "spoken": "Vì nó cần biết chính xác thời gian của một mốc cố định, như giờ ở cảng gốc.",
+      "caption": "SO SÁNH GIỜ · Ở ĐÂU?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b11 NHÌN SAO TÌM VĨ ĐỘ",
+      "result": "b12 SO SÁNH GIỜ Ở ĐÂU?",
+      "hit": "reveal",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "reference",
+      "scene_ids": [
+        "nav_chart_table"
+      ],
+      "pose_intent": "Cục Lạ quay về người xem giải thích hai đồng hồ, chân giữ trên boong.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "vehicle",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "marine_longitude",
+        "location": "ship_navigation_station",
+        "transition": "cutaway",
+        "why": "Cắt sang minh họa tại bàn hàng hải hoặc trở về bến."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ bàn chân và hình khoa học trong vùng an toàn; chuyển động máy nhấn phát hiện.",
+      "audio_intent": "reveal",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter",
+      "step": "insight",
+      "protected_reveal": "giờ ở cảng gốc.",
+      "reveal_copy": [
+        "GIỜ ĐỊA PHƯƠNG",
+        "GIỜ CẢNG GỐC"
+      ]
+    },
+    {
+      "act": "conclusion",
+      "move": "notice",
+      "seconds": 4.9,
+      "copy": [
+        "PHÁT MINH",
+        "HÀNG HẢI"
+      ],
+      "spoken": "Nên ngày xưa, ai làm được đồng hồ hàng hải đủ chính xác…",
+      "caption": "PHÁT MINH · HÀNG HẢI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b12 SO SÁNH GIỜ Ở ĐÂU?",
+      "result": "b13 PHÁT MINH HÀNG HẢI",
+      "hit": "reveal",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "hero",
+      "scene_ids": [
+        "nav_chart_table"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn boong tàu và quan sát đồng hồ, bảng sơ đồ hoặc bầu trời.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "vehicle",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "marine_longitude",
+        "location": "ship_navigation_station",
+        "transition": "same",
+        "why": "Giữ cùng mặt trụ và vị trí."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ bàn chân và hình khoa học trong vùng an toàn; chuyển động máy nhấn phát hiện.",
+      "audio_intent": "reveal",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "conclusion",
+      "move": "recover",
+      "seconds": 4.5,
+      "copy": [
+        "ĐỊNH VỊ",
+        "CHÍNH XÁC HƠN"
+      ],
+      "spoken": "gần như đang bán siêu năng lực cho cả ngành đi biển.",
+      "caption": "ĐỊNH VỊ · CHÍNH XÁC HƠN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b12",
+          "b13"
+        ],
+        "reason": "Đồng hồ chuẩn giúp xác định kinh độ khi kết hợp quan sát thiên văn."
+      },
+      "cause": "b13 PHÁT MINH HÀNG HẢI",
+      "result": "b14 ĐỊNH VỊ CHÍNH XÁC HƠN",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "hero",
+      "scene_ids": [
+        "nav_chart_table"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn boong tàu và quan sát đồng hồ, bảng sơ đồ hoặc bầu trời.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "vehicle",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "marine_longitude",
+        "location": "ship_navigation_station",
+        "transition": "same",
+        "why": "Giữ cùng mặt trụ và vị trí."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ bàn chân và hình khoa học trong vùng an toàn; chuyển động máy nhấn phát hiện.",
+      "audio_intent": "air",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "conclusion",
+      "move": "inspect",
+      "seconds": 4.5,
+      "copy": [
+        "CỤC LẠ",
+        "RÚT KINH NGHIỆM"
+      ],
+      "spoken": "Còn Cục Lạ thì sau chuyến này rút ra bài học lớn:",
+      "caption": "CỤC LẠ · RÚT KINH NGHIỆM",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b14 ĐỊNH VỊ CHÍNH XÁC HƠN",
+      "result": "b15 CỤC LẠ RÚT KINH NGHIỆM",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "return",
+      "scene_ids": [
+        "nav_wrong_port"
+      ],
+      "pose_intent": "Cục Lạ đứng trên cầu cảng khô, nhìn biển hiệu; chân không dịch trên nước.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "marine_longitude",
+        "location": "wrong_port",
+        "transition": "return",
+        "why": "Cắt sang minh họa tại bàn hàng hải hoặc trở về bến."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ bàn chân và hình khoa học trong vùng an toàn; chuyển động máy nhấn phát hiện.",
+      "audio_intent": "air",
+      "pose41": "map",
+      "turn_style": "grounded_quarter",
+      "epilogue": true
+    },
+    {
+      "act": "conclusion",
+      "move": "test",
+      "seconds": 3.4,
+      "copy": [
+        "LẦN SAU",
+        "KIỂM TRA GIỜ"
+      ],
+      "spoken": "trước khi ra khơi, nhớ kiểm tra đồng hồ.",
+      "caption": "LẦN SAU · KIỂM TRA GIỜ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b15 CỤC LẠ RÚT KINH NGHIỆM",
+      "result": "b16 LẦN SAU KIỂM TRA GIỜ",
+      "hit": "reveal",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "clock",
+      "scene_ids": [
+        "nav_chart_table"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn boong tàu và quan sát đồng hồ, bảng sơ đồ hoặc bầu trời.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "vehicle",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "marine_longitude",
+        "location": "ship_navigation_station",
+        "transition": "cutaway",
+        "why": "Cắt sang minh họa tại bàn hàng hải hoặc trở về bến."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ bàn chân và hình khoa học trong vùng an toàn; chuyển động máy nhấn phát hiện.",
+      "audio_intent": "reveal",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter",
+      "epilogue": true
+    },
+    {
+      "act": "conclusion",
+      "move": "tug",
+      "seconds": 5.6,
+      "copy": [
+        "KHO BÁU",
+        "Ở ĐÂU?"
+      ],
+      "spoken": "Không là kho báu chưa thấy đâu… đã thấy tiệm sửa đồng hồ trước rồi.",
+      "caption": "KHO BÁU · Ở ĐÂU?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b16 LẦN SAU KIỂM TRA GIỜ",
+      "result": "b17 KHO BÁU Ở ĐÂU?",
+      "hit": "gag",
+      "sound": "comic",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "repair",
+      "scene_ids": [
+        "nav_wrong_port"
+      ],
+      "pose_intent": "Cục Lạ ngoái nhìn biển tiệm sửa đồng hồ; chỉ hiện biển ở cue câu chốt.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "marine_longitude",
+        "location": "wrong_port",
+        "transition": "cutaway",
+        "why": "Cắt sang minh họa tại bàn hàng hải hoặc trở về bến."
+      },
+      "camera_intent": "reaction",
+      "camera_reason": "Giữ bàn chân và hình khoa học trong vùng an toàn; chuyển động máy nhấn phát hiện.",
+      "audio_intent": "comic",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter",
+      "epilogue": true,
+      "protected_reveal": "đã thấy tiệm sửa đồng hồ trước rồi.",
+      "reveal_copy": [
+        "TÌM THẤY",
+        "TIỆM SỬA ĐỒNG HỒ"
+      ]
+    }
+  ]
+}

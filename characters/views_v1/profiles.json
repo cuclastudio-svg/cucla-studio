@@ -1,0 +1,44 @@
+{
+  "schema": 1,
+  "shorts": {
+    "format": "9:16",
+    "width": 1080,
+    "height": 1920,
+    "default_actor": "cucla",
+    "optional_partner": "bip",
+    "use_partner_when_story_requires": true,
+    "existing_renderer_default": "HOLD_no_legacy_fallback",
+    "new_angles": "visual_v22/manifest.json",
+    "templates": [
+      "solo_hook",
+      "solo_explain",
+      "duet_reaction",
+      "over_shoulder",
+      "rear_observe",
+      "close_detail"
+    ],
+    "rules": [
+      "Preserve existing voice, typography, timing, subtitle, brand and safe-area settings",
+      "Keep actual height ratio 110:40 and perspective-aware ground anchors",
+      "No false face on rear view; no horizontal squeeze or unreviewed mirror",
+      "Do not automatically insert Bíp into every short"
+    ]
+  },
+  "longform": {
+    "format": "16:9",
+    "cast": [
+      "cucla",
+      "bip",
+      "tin",
+      "lam",
+      "dau",
+      "nhip",
+      "mam",
+      "vien"
+    ],
+    "source": "visual_v22/manifest.json",
+    "foreground_midground_background": true,
+    "dialogue": "speaker-linked quote box; narrator has no visible subtitle",
+    "status": "HOLD_ASSET_MIGRATION"
+  }
+}

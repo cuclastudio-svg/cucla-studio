@@ -1,0 +1,747 @@
+{
+  "schema": 1,
+  "visual_setup": "cucla_v22",
+  "policy": "Sinh từ visual_v22/manifest.json bằng art/build.py. Dùng trong story: beat.v22.actors[].pose. No old V41 fallback.",
+  "poses": [
+    {
+      "id": "v22_front",
+      "tags": [
+        "front",
+        "front",
+        "front",
+        "Cục Lạ"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/cucla/front.png",
+      "contact": "ground_center",
+      "view": "front"
+    },
+    {
+      "id": "v22_three",
+      "tags": [
+        "three",
+        "three",
+        "three_quarter_right",
+        "Cục Lạ"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/cucla/three.png",
+      "contact": "ground_center",
+      "view": "three_quarter_right"
+    },
+    {
+      "id": "v22_idle",
+      "tags": [
+        "idle",
+        "idle",
+        "front",
+        "Cục Lạ"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/cucla/idle.png",
+      "contact": "ground_center",
+      "view": "front"
+    },
+    {
+      "id": "v22_sit",
+      "tags": [
+        "sit",
+        "sit",
+        "three_quarter_right",
+        "Cục Lạ"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/cucla/sit.png",
+      "contact": "ground_center",
+      "view": "three_quarter_right"
+    },
+    {
+      "id": "v22_crouch",
+      "tags": [
+        "crouch",
+        "crouch",
+        "three_quarter_right",
+        "Cục Lạ"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/cucla/crouch.png",
+      "contact": "ground_center",
+      "view": "three_quarter_right"
+    },
+    {
+      "id": "v22_walk",
+      "tags": [
+        "walk",
+        "walk",
+        "three_quarter_right",
+        "Cục Lạ"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/cucla/walk.png",
+      "contact": "ground_center",
+      "view": "three_quarter_right"
+    },
+    {
+      "id": "v22_run",
+      "tags": [
+        "run",
+        "run",
+        "three_quarter_right",
+        "Cục Lạ"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/cucla/run.png",
+      "contact": "ground_center",
+      "view": "three_quarter_right"
+    },
+    {
+      "id": "v22_point",
+      "tags": [
+        "point",
+        "point",
+        "three_quarter_right",
+        "Cục Lạ"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/cucla/point.png",
+      "contact": "ground_center",
+      "view": "three_quarter_right"
+    },
+    {
+      "id": "v22_explain",
+      "tags": [
+        "explain",
+        "explain",
+        "three_quarter_right",
+        "Cục Lạ"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/cucla/explain.png",
+      "contact": "ground_center",
+      "view": "three_quarter_right"
+    },
+    {
+      "id": "v22_think",
+      "tags": [
+        "think",
+        "think",
+        "three_quarter_right",
+        "Cục Lạ"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/cucla/think.png",
+      "contact": "ground_center",
+      "view": "three_quarter_right"
+    },
+    {
+      "id": "v22_surprise",
+      "tags": [
+        "surprise",
+        "surprise",
+        "front",
+        "Cục Lạ"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/cucla/surprise.png",
+      "contact": "ground_center",
+      "view": "front"
+    },
+    {
+      "id": "v22_front_half",
+      "tags": [
+        "front_half",
+        "front_half",
+        "front",
+        "Cục Lạ"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/cucla/front_half.png",
+      "contact": "ground_center",
+      "view": "front"
+    },
+    {
+      "id": "v22_strain",
+      "tags": [
+        "strain",
+        "strain",
+        "three_quarter_right",
+        "Cục Lạ"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/cucla/strain.png",
+      "contact": "ground_center",
+      "view": "three_quarter_right"
+    },
+    {
+      "id": "v22_briefs",
+      "tags": [
+        "briefs",
+        "briefs",
+        "front",
+        "Cục Lạ"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/cucla/briefs.png",
+      "contact": "ground_center",
+      "view": "front"
+    },
+    {
+      "id": "v22_recline",
+      "tags": [
+        "recline",
+        "recline",
+        "three_quarter_right",
+        "Cục Lạ"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/cucla/recline.png",
+      "contact": "body_ground_contact",
+      "view": "three_quarter_right"
+    },
+    {
+      "id": "v22_backlie",
+      "tags": [
+        "backlie",
+        "backlie",
+        "three_quarter_right",
+        "Cục Lạ"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/cucla/backlie.png",
+      "contact": "body_ground_contact",
+      "view": "three_quarter_right"
+    },
+    {
+      "id": "v22_sleep",
+      "tags": [
+        "sleep",
+        "sleep",
+        "three_quarter_right",
+        "Cục Lạ"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/cucla/sleep.png",
+      "contact": "body_ground_contact",
+      "view": "three_quarter_right"
+    },
+    {
+      "id": "v22_side",
+      "tags": [
+        "side",
+        "side",
+        "left_90",
+        "Cục Lạ"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/cucla/side.png",
+      "contact": "ground_center",
+      "view": "left_90"
+    },
+    {
+      "id": "v22_three_left",
+      "tags": [
+        "three_left",
+        "three_left",
+        "three_quarter_left",
+        "Cục Lạ"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/cucla/three_left.png",
+      "contact": "ground_center",
+      "view": "three_quarter_left"
+    },
+    {
+      "id": "v22_right90",
+      "tags": [
+        "right90",
+        "right90",
+        "right_90",
+        "Cục Lạ"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/cucla/right90.png",
+      "contact": "ground_center",
+      "view": "right_90"
+    },
+    {
+      "id": "v22_rear135",
+      "tags": [
+        "rear135",
+        "rear135",
+        "rear_135",
+        "Cục Lạ"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/cucla/rear135.png",
+      "contact": "ground_center",
+      "view": "rear_135"
+    },
+    {
+      "id": "v22_rear180",
+      "tags": [
+        "rear180",
+        "rear180",
+        "rear_180",
+        "Cục Lạ"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/cucla/rear180.png",
+      "contact": "ground_center",
+      "view": "rear_180"
+    },
+    {
+      "id": "v22_high",
+      "tags": [
+        "high",
+        "high",
+        "front_high",
+        "Cục Lạ"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/cucla/high.png",
+      "contact": "ground_center",
+      "view": "front_high"
+    },
+    {
+      "id": "v22_low",
+      "tags": [
+        "low",
+        "low",
+        "front_low",
+        "Cục Lạ"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/cucla/low.png",
+      "contact": "ground_center",
+      "view": "front_low"
+    },
+    {
+      "id": "v22_top",
+      "tags": [
+        "top",
+        "top",
+        "top_down",
+        "Cục Lạ"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/cucla/top.png",
+      "contact": "top_view_body_center",
+      "view": "top_down"
+    },
+    {
+      "id": "v22_bip_stand",
+      "tags": [
+        "bip_stand",
+        "stand",
+        "three_quarter_left",
+        "Bíp"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/bip/bip_stand.png",
+      "contact": "ground_center",
+      "view": "three_quarter_left"
+    },
+    {
+      "id": "v22_bip_walk",
+      "tags": [
+        "bip_walk",
+        "walk",
+        "three_quarter_left",
+        "Bíp"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/bip/bip_walk.png",
+      "contact": "ground_center",
+      "view": "three_quarter_left"
+    },
+    {
+      "id": "v22_bip_run",
+      "tags": [
+        "bip_run",
+        "run",
+        "three_quarter_left",
+        "Bíp"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/bip/bip_run.png",
+      "contact": "ground_center",
+      "view": "three_quarter_left"
+    },
+    {
+      "id": "v22_bip_alert",
+      "tags": [
+        "bip_alert",
+        "alert",
+        "three_quarter_left",
+        "Bíp"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/bip/bip_alert.png",
+      "contact": "ground_center",
+      "view": "three_quarter_left"
+    },
+    {
+      "id": "v22_bip_sniff",
+      "tags": [
+        "bip_sniff",
+        "sniff",
+        "three_quarter_left",
+        "Bíp"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/bip/bip_sniff.png",
+      "contact": "ground_center",
+      "view": "three_quarter_left"
+    },
+    {
+      "id": "v22_bip_look_up",
+      "tags": [
+        "bip_look_up",
+        "look_up",
+        "three_quarter_left",
+        "Bíp"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/bip/bip_look_up.png",
+      "contact": "ground_center",
+      "view": "three_quarter_left"
+    },
+    {
+      "id": "v22_bip_happy",
+      "tags": [
+        "bip_happy",
+        "happy",
+        "three_quarter_left",
+        "Bíp"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/bip/bip_happy.png",
+      "contact": "ground_center",
+      "view": "three_quarter_left"
+    },
+    {
+      "id": "v22_bip_stomp",
+      "tags": [
+        "bip_stomp",
+        "stomp",
+        "three_quarter_left",
+        "Bíp"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/bip/bip_stomp.png",
+      "contact": "ground_center",
+      "view": "three_quarter_left"
+    },
+    {
+      "id": "v22_bip_pull",
+      "tags": [
+        "bip_pull",
+        "pull",
+        "three_quarter_left",
+        "Bíp"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/bip/bip_pull.png",
+      "contact": "ground_center",
+      "view": "three_quarter_left"
+    },
+    {
+      "id": "v22_bip_sit",
+      "tags": [
+        "bip_sit",
+        "sit",
+        "three_quarter_left",
+        "Bíp"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/bip/bip_sit.png",
+      "contact": "ground_center",
+      "view": "three_quarter_left"
+    },
+    {
+      "id": "v22_bip_sleep",
+      "tags": [
+        "bip_sleep",
+        "sleep",
+        "three_quarter_left",
+        "Bíp"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/bip/bip_sleep.png",
+      "contact": "body_ground_contact",
+      "view": "three_quarter_left"
+    },
+    {
+      "id": "v22_bip_back",
+      "tags": [
+        "bip_back",
+        "back",
+        "rear_180",
+        "Bíp"
+      ],
+      "surfaces": [
+        "ground",
+        "rock",
+        "indoor",
+        "sand"
+      ],
+      "min_seconds": 0.25,
+      "status": "owner_approved_2026_12_16",
+      "asset": "visual_v22/poses/bip/bip_back.png",
+      "contact": "ground_center",
+      "view": "rear_180"
+    }
+  ]
+}

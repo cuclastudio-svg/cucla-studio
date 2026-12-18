@@ -1,0 +1,27 @@
+name: Cục Lạ · Kiểm kho mỹ thuật V2.2 (migration)
+on:
+  push:
+    branches: [main]
+    paths: ['visual_v22/**', 'characters/**', 'library/**', 'studio/v8/tools/produce.py', 'studio/v8/tools/preflight.py', '.github/workflows/library-checks.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  visual-v22:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify pose, background hashes and preserved cast (no TTS/render)
+        run: python visual_v22/check.py verify
+      - name: Verify fail-closed migration guard
+        run: |
+          if python visual_v22/check.py story episodes/thoi_loi/story.json; then
+            echo "Unexpected legacy production unlock"; exit 1
+          fi
+          python library/atlas.py --check

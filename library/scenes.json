@@ -1,0 +1,392 @@
+{
+  "schema": 1,
+  "visual_setup": "cucla_v22",
+  "legacy_fallback": false,
+  "status": "HOLD_ASSET_MIGRATION",
+  "assets": [
+    {
+      "id": "v22_shore_wide",
+      "type": "background",
+      "name": "Toàn cảnh bãi đá ven biển",
+      "tags": [
+        "Toàn cảnh bãi đá ven biển",
+        "bãi đá",
+        "hải đăng",
+        "biển",
+        "shore",
+        "lighthouse",
+        "coastal",
+        "V2.2",
+        "wide"
+      ],
+      "surfaces": [
+        "rock",
+        "ground"
+      ],
+      "series": [
+        "fiction",
+        "earth",
+        "everyday"
+      ],
+      "camera": [
+        "wide"
+      ],
+      "world": "v22_shore_lighthouse",
+      "style": "cinematic_2d_v22",
+      "selection_status": "preview_only",
+      "status": "style_approved_reference_plate",
+      "source": "visual_v22/backgrounds/shore_wide.jpg",
+      "thumb": "visual_v22/backgrounds/shore_wide.jpg",
+      "module": null,
+      "fn": null,
+      "call": null,
+      "limits": "Nền độc lập mẫu; dùng xem trước; HOLD production: adapter mới/native 16:9 và QA đang chờ."
+    },
+    {
+      "id": "v22_shore_ground",
+      "type": "background",
+      "name": "Góc sát mặt đá",
+      "tags": [
+        "Góc sát mặt đá",
+        "bãi đá",
+        "hải đăng",
+        "biển",
+        "shore",
+        "lighthouse",
+        "coastal",
+        "V2.2",
+        "ground_low"
+      ],
+      "surfaces": [
+        "rock",
+        "ground"
+      ],
+      "series": [
+        "fiction",
+        "earth",
+        "everyday"
+      ],
+      "camera": [
+        "ground_low"
+      ],
+      "world": "v22_shore_lighthouse",
+      "style": "cinematic_2d_v22",
+      "selection_status": "preview_only",
+      "status": "style_approved_reference_plate",
+      "source": "visual_v22/backgrounds/shore_ground.jpg",
+      "thumb": "visual_v22/backgrounds/shore_ground.jpg",
+      "module": null,
+      "fn": null,
+      "call": null,
+      "limits": "Nền độc lập mẫu; dùng xem trước; HOLD production: adapter mới/native 16:9 và QA đang chờ."
+    },
+    {
+      "id": "v22_shore_high",
+      "type": "background",
+      "name": "Góc cao từ trên xuống",
+      "tags": [
+        "Góc cao từ trên xuống",
+        "bãi đá",
+        "hải đăng",
+        "biển",
+        "shore",
+        "lighthouse",
+        "coastal",
+        "V2.2",
+        "high"
+      ],
+      "surfaces": [
+        "rock",
+        "ground"
+      ],
+      "series": [
+        "fiction",
+        "earth",
+        "everyday"
+      ],
+      "camera": [
+        "high"
+      ],
+      "world": "v22_shore_lighthouse",
+      "style": "cinematic_2d_v22",
+      "selection_status": "preview_only",
+      "status": "style_approved_reference_plate",
+      "source": "visual_v22/backgrounds/shore_high.jpg",
+      "thumb": "visual_v22/backgrounds/shore_high.jpg",
+      "module": null,
+      "fn": null,
+      "call": null,
+      "limits": "Nền độc lập mẫu; dùng xem trước; HOLD production: adapter mới/native 16:9 và QA đang chờ."
+    },
+    {
+      "id": "v22_shore_reverse",
+      "type": "background",
+      "name": "Góc nhìn về hải đăng",
+      "tags": [
+        "Góc nhìn về hải đăng",
+        "bãi đá",
+        "hải đăng",
+        "biển",
+        "shore",
+        "lighthouse",
+        "coastal",
+        "V2.2",
+        "reverse"
+      ],
+      "surfaces": [
+        "rock",
+        "ground"
+      ],
+      "series": [
+        "fiction",
+        "earth",
+        "everyday"
+      ],
+      "camera": [
+        "reverse"
+      ],
+      "world": "v22_shore_lighthouse",
+      "style": "cinematic_2d_v22",
+      "selection_status": "preview_only",
+      "status": "style_approved_reference_plate",
+      "source": "visual_v22/backgrounds/shore_reverse.jpg",
+      "thumb": "visual_v22/backgrounds/shore_reverse.jpg",
+      "module": null,
+      "fn": null,
+      "call": null,
+      "limits": "Nền độc lập mẫu; dùng xem trước; HOLD production: adapter mới/native 16:9 và QA đang chờ."
+    },
+    {
+      "id": "v22_beach_flat",
+      "type": "background",
+      "name": "Bãi cát ven biển, ngày",
+      "tags": [
+        "Bãi cát ven biển, ngày",
+        "bãi biển",
+        "bãi cát",
+        "hải đăng",
+        "beach",
+        "tidal flat",
+        "V2.2"
+      ],
+      "surfaces": [
+        "ground",
+        "sand"
+      ],
+      "series": [
+        "fiction",
+        "earth",
+        "everyday",
+        "micro",
+        "physics",
+        "extreme"
+      ],
+      "camera": [
+        "wide"
+      ],
+      "world": "v22_shore",
+      "style": "cinematic_2d_v22",
+      "selection_status": "active",
+      "status": "owner_approved_2026_12_16",
+      "source": "visual_v22/backgrounds/v22_beach_flat.jpg",
+      "thumb": "visual_v22/backgrounds/v22_beach_flat.jpg",
+      "module": "visual_v22.art.scenes",
+      "fn": "beach",
+      "call": null,
+      "limits": "Native 9:16; không kéo giãn sang khổ khác."
+    },
+    {
+      "id": "v22_beach_dusk",
+      "type": "background",
+      "name": "Bãi cát ven biển, chiều",
+      "tags": [
+        "Bãi cát ven biển, chiều",
+        "bãi biển",
+        "hoàng hôn",
+        "thủy triều",
+        "beach",
+        "dusk",
+        "tide",
+        "V2.2"
+      ],
+      "surfaces": [
+        "ground",
+        "sand"
+      ],
+      "series": [
+        "fiction",
+        "earth",
+        "everyday",
+        "micro",
+        "physics",
+        "extreme"
+      ],
+      "camera": [
+        "wide"
+      ],
+      "world": "v22_shore",
+      "style": "cinematic_2d_v22",
+      "selection_status": "active",
+      "status": "owner_approved_2026_12_16",
+      "source": "visual_v22/backgrounds/v22_beach_dusk.jpg",
+      "thumb": "visual_v22/backgrounds/v22_beach_dusk.jpg",
+      "module": "visual_v22.art.scenes",
+      "fn": "<lambda>",
+      "call": null,
+      "limits": "Native 9:16; không kéo giãn sang khổ khác."
+    },
+    {
+      "id": "v22_quicksand_pit",
+      "type": "background",
+      "name": "Hố cát lún, cận",
+      "tags": [
+        "Hố cát lún, cận",
+        "cát lún",
+        "hố cát",
+        "quicksand",
+        "pit",
+        "V2.2"
+      ],
+      "surfaces": [
+        "ground",
+        "sand"
+      ],
+      "series": [
+        "fiction",
+        "earth",
+        "everyday",
+        "micro",
+        "physics",
+        "extreme"
+      ],
+      "camera": [
+        "wide"
+      ],
+      "world": "v22_shore",
+      "style": "cinematic_2d_v22",
+      "selection_status": "active",
+      "status": "owner_approved_2026_12_16",
+      "source": "visual_v22/backgrounds/v22_quicksand_pit.jpg",
+      "thumb": "visual_v22/backgrounds/v22_quicksand_pit.jpg",
+      "module": "visual_v22.art.scenes",
+      "fn": "pit_",
+      "call": null,
+      "limits": "Native 9:16; không kéo giãn sang khổ khác."
+    },
+    {
+      "id": "v22_lab",
+      "type": "background",
+      "name": "Phòng thí nghiệm",
+      "tags": [
+        "Phòng thí nghiệm",
+        "phòng thí nghiệm",
+        "bàn",
+        "lab",
+        "indoor",
+        "V2.2"
+      ],
+      "surfaces": [
+        "indoor",
+        "ground"
+      ],
+      "series": [
+        "fiction",
+        "earth",
+        "everyday",
+        "micro",
+        "physics",
+        "extreme"
+      ],
+      "camera": [
+        "wide"
+      ],
+      "world": "v22_lab",
+      "style": "cinematic_2d_v22",
+      "selection_status": "active",
+      "status": "owner_approved_2026_12_16",
+      "source": "visual_v22/backgrounds/v22_lab.jpg",
+      "thumb": "visual_v22/backgrounds/v22_lab.jpg",
+      "module": "visual_v22.art.scenes",
+      "fn": "lab",
+      "call": null,
+      "limits": "Native 9:16; không kéo giãn sang khổ khác."
+    },
+    {
+      "id": "v22_cinema",
+      "type": "background",
+      "name": "Rạp chiếu phim",
+      "tags": [
+        "Rạp chiếu phim",
+        "rạp phim",
+        "màn ảnh",
+        "cinema",
+        "movie",
+        "V2.2"
+      ],
+      "surfaces": [
+        "indoor",
+        "ground"
+      ],
+      "series": [
+        "fiction",
+        "earth",
+        "everyday",
+        "micro",
+        "physics",
+        "extreme"
+      ],
+      "camera": [
+        "wide"
+      ],
+      "world": "v22_cinema",
+      "style": "cinematic_2d_v22",
+      "selection_status": "active",
+      "status": "owner_approved_2026_12_16",
+      "source": "visual_v22/backgrounds/v22_cinema.jpg",
+      "thumb": "visual_v22/backgrounds/v22_cinema.jpg",
+      "module": "visual_v22.art.scenes",
+      "fn": "cinema",
+      "call": null,
+      "limits": "Native 9:16; không kéo giãn sang khổ khác."
+    },
+    {
+      "id": "v22_sand_section",
+      "type": "background",
+      "name": "Mặt cắt lòng cát",
+      "tags": [
+        "Mặt cắt lòng cát",
+        "mặt cắt",
+        "lòng đất",
+        "hạt cát",
+        "cross section",
+        "underground",
+        "V2.2"
+      ],
+      "surfaces": [
+        "ground",
+        "sand"
+      ],
+      "series": [
+        "fiction",
+        "earth",
+        "everyday",
+        "micro",
+        "physics",
+        "extreme"
+      ],
+      "camera": [
+        "wide"
+      ],
+      "world": "v22_shore",
+      "style": "cinematic_2d_v22",
+      "selection_status": "active",
+      "status": "owner_approved_2026_12_16",
+      "source": "visual_v22/backgrounds/v22_sand_section.jpg",
+      "thumb": "visual_v22/backgrounds/v22_sand_section.jpg",
+      "module": "visual_v22.art.scenes",
+      "fn": "section",
+      "call": null,
+      "limits": "Native 9:16; không kéo giãn sang khổ khác."
+    }
+  ]
+}

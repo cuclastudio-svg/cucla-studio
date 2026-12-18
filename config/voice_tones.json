@@ -1,0 +1,23 @@
+{
+  "_doc": "Giọng Elio theo loại clip (chủ kênh 14/12/2026). Nối vào cuối style gốc approved-voice/vach_da/style.txt. Story khai báo voice_tone; video dài thiếu khai báo dùng long_serious. voice_style_note (≤ 240 ký tự) là thái độ riêng của kịch bản, nối sau preset. Tập cũ không khai báo giữ nguyên giọng đã thu.",
+  "short_comedy": "Short-video delivery: keep the same Elio identity but lean into playful comic timing. Give a tiny pause before the punchline and land it with a light smile in the voice; stress the surprising word in each sentence; vary pace between fast curiosity and slower reveals. Never shout, never cartoonish.",
+  "long_serious": "Long-form narration: keep the same Elio identity but calmer and more serious, like a documentary storyteller. Measured pace, longer pauses between ideas, low-key warmth, minimal jokes; let tension and silence carry the story. Light humor only where the script marks it.",
+  "_identity_lock": {
+    "revision": "elio_short_identity_v1",
+    "legacy_short_versions": {
+      "arthropleura": 7,
+      "ca_phat_dien": 3,
+      "cay_tu_suoi": 1,
+      "cua_than_ky": 1,
+      "dong_ho_tau_bien": 1,
+      "incursion": 46,
+      "khong_biet_dau": 2,
+      "luoc_nguoc_qua_trung": 1,
+      "ngay_mat_ma_sat": 1,
+      "thoi_loi": 42,
+      "thuy_tinh_bat_tu": 1,
+      "vanh_dai_trai_dat": 1
+    },
+    "instruction": "Voice identity lock: speak as one consistent young adult male Southern Vietnamese narrator, with the same conversational register, timbre, resonance, accent and pronunciation throughout. Keep the familiar relaxed, warm and lightly mischievous delivery; do not switch persona, age, regional accent, vocal register or character voices. Use natural timing and restrained emphasis from punctuation only. Do not imitate exaggerated cartoon voices, shout, or force a higher or lower pitch. Read only the supplied narration."
+  }
+}

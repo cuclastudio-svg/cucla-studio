@@ -1,0 +1,148 @@
+# Tần Số 47 · Tập 3 | Con thuyền không người
+# Cú pháp như T01.txt. Hình nâng cấp 5 lớp (visual_v22/look.py) bật mặc định.
+
+== lookout dusk | cast=dau tag=Rạng sáng
+~ 2.4 [insert=dawn sfx=gulls]
+N [insert=dawn]: Sáng sớm, anh Dấu lên đồi chụp chim. Ống kính vừa lia xuống mũi đá thì khựng lại.
+N [insert=boat_far sfx=wave]: Mũi đá che khuất bãi đá này. Đứng dưới bến, không ai nhìn thấy được.
+dau [cam=close mood.dau=surprise]: Miếng vá tròn... giống hệt hình vẽ trên trang giấy.
+dau>lam [cam=close pose.dau=hold mood.dau=worry sfx=static_up]: Chị Lam! Em thấy một con thuyền mắc cạn dưới mũi đá.
+lam [insert=boat_far sfx=static]: Em đứng yên trên đó. Đừng có xuống.
+
+== black night | cast=
+~ 7.2 [insert=title sfx=beam,song]
+
+== station day | cast=tin,cucla,bip,lam,dau,nhip tag=Buổi sáng
+cucla>lam [insert=photos2 sfx=paper]: Hai vòng giống y nhau luôn!
+lam>cucla [cam=close mood.lam=neutral]: Giống thì chưa chắc đã là cùng một chiếc đâu em.
+~ 2.2 [cam=close focus=tin mood.tin=surprise]
+tin>cucla [cam=close mood.tin=worry]: Thuyền anh Khiêm có một miếng vá tròn. Bác nhớ, vì chính bác đưa miếng gỗ cho anh ấy.
+cucla>tin [cam=ots pose.cucla=explain pose.bip=bip_happy]: Vậy mình ra xem đi bác!
+nhip [cam=close mood.nhip=neutral pose.cucla=-]: Bãi đó chỉ lộ ra khi nước ròng. Hôm nay nước rút trễ hơn hôm qua, tầm hai giờ chiều.
+N [insert=tide_in sfx=wave]: Mỗi ngày, nước rút muộn hơn hôm trước gần một tiếng. Muốn ra bãi đá, phải chờ tới chiều.
+tin [cam=two mood.tin=neutral]: Trong lúc chờ, đi hỏi bà Mầm trước. Bác không muốn đoán bừa.
+lam [insert=safe sfx=key]: Giấy cũ từ giờ khóa trong tủ. Ra ngoài chỉ mang ảnh thôi.
+N [cam=close focus=lam mood.lam=worry]: Chị Lam chưa biết vì sao Cục Lạ quên. Nên chị không để cậu đứng gần giấy cũ nữa.
+
+== pier day | cast=mam,cucla,tin,bip map=pier note=Gần trưa
+cucla>mam [cam=ots pose.cucla=explain]: Bà ơi, bà xem giúp con cái này.
+N [insert=fish_drop sfx=net mood.mam=surprise pose.cucla=-]: Vừa thấy miếng vá, tay bà Mầm buông rơi con cá.
+mam>tin [cam=close mood.mam=worry]: Thuyền của thằng Khiêm. Mạn bên kia có khắc chữ K. Ra đó thì nhìn coi.
+tin>mam [cam=ots mood.tin=neutral]: Dạ. Chiều nay nước rút, con dẫn tụi nhỏ ra.
+mam [cam=close]: Nó đi trên chiếc thuyền đó đêm ấy, rồi không thấy về.
+mam>tin [insert=wrist pose.mam=hold]: Gỗ ngâm nước ba mươi năm, mục hết rồi. Đừng có leo lên. Đừng chui vào khoang.
+cucla>mam [cam=ots pose.cucla=explain]: Con chỉ muốn biết nó có liên quan gì tới con không.
+~ 1.4 [cam=close focus=mam mood.mam=closed pose.cucla=-]
+mam>cucla [cam=close mood.mam=worry]: Còn nữa. Ở ngoài đó, nếu nghe tiếng người quen gọi... thì cũng đừng đi theo tiếng ấy.
+N [cam=two focus=mam mood.mam=neutral]: Bà không nói vì sao. Bà quay về với rổ cá, như chưa nói gì cả.
+
+== shoal day | cast=tin,cucla,bip,lam,dau map=shoal note=Hai giờ chiều, nước ròng
+N [cam=wide walk=right sfx=steps,wave]: Nước ròng. Bác Tín dẫn cả nhóm men theo những tảng đá khô, vòng ra sau mũi đá.
+tin [cam=close mood.tin=worry]: Đứng hết trên tảng đá này. Không ai bước xuống cát.
+lam>dau [cam=ots pose.lam=hold]: Dấu, chụp lại mọi thứ trước khi mình đụng vào.
+dau>tin [insert=hull_k sfx=shutter]: Bác ơi, có chữ K!
+tin [cam=close mood.tin=surprise]: Đúng rồi. Thuyền anh Khiêm.
+N [cam=close focus=tin mood.tin=worry]: Bác Tín nói rất nhỏ. Ba mươi năm rồi, bác mới đứng gần chiếc thuyền này lần nữa.
+cucla>tin [cam=ots pose.cucla=think]: Ba mươi năm... sao giờ nó mới hiện ra vậy bác?
+lam>cucla [cam=close mood.lam=neutral pose.lam=- pose.cucla=-]: Có thể bão đêm qua đẩy nó lên. Chị chưa biết chắc.
+~ 2 [cam=close focus=bip pose.bip=bip_sniff sfx=sneeze,bip1]
+
+== shoal day | cast=tin,cucla,bip,lam,dau
+cucla [insert=gap sfx=glint]: Có cái hộp dưới ghế kìa!
+dau>cucla [cam=close pose.dau=hold mood.dau=surprise]: Khoan, để anh chụp trước.
+N [insert=hook sfx=net]: Bác Tín không bước xuống. Bác dùng cây móc dài, kéo chiếc hộp ra qua khe ván.
+lam [insert=tin_sand sfx=hit_soft]: Hộp còn kín. Đừng mở ở đây, mang về trạm.
+cucla>lam [cam=ots pose.cucla=explain pose.dau=-]: Có khi nào trong đó còn trang giấy khác không chị?
+N [insert=pano sfx=shutter]: Anh Dấu chụp thêm một tấm toàn cảnh. Anh chưa thấy, trong tấm ảnh còn một thứ khác.
+nhip [insert=walkie2 sfx=static_up]: Nước bắt đầu lên rồi! Mọi người về đi!
+tin [cam=close mood.tin=worry pose.cucla=-]: Về thôi. Đi đúng lối cũ.
+~ 2.2 [insert=tide_in sfx=wave_big]
+
+== station dusk | cast=tin,cucla,bip tag=Chiều muộn
+N [cam=two mood.tin=smile]: Trong lúc chờ mở hộp, bác Tín gọi Cục Lạ ra một góc. Bác đưa cậu một tấm ảnh nhỏ.
+tin>cucla [insert=gift sfx=paper]: Bác nhờ Dấu in thêm một tấm. Tấm trong sổ để ở nhà. Tấm này con mang theo người.
+N [insert=photo_back sfx=paper]: Mặt sau tấm ảnh, bác Tín viết một dòng: “Đi đâu cũng được. Nhớ đường về.”
+cucla>tin [cam=close pose.cucla=explain mood.tin=smile]: Con cũng có ảnh nhà mình rồi nè.
+~ 1.6 [insert=pocket_pat sfx=cloth]
+N [cam=close focus=tin mood.tin=closed pose.cucla=-]: Cục Lạ cười tít mắt. Còn bác Tín quay đi, giả vờ lau bàn cho cậu khỏi thấy mắt bác đỏ lên.
+
+== station night | cast=lam,tin,cucla,bip,dau tag=Tối
+N [insert=open_tin sfx=key,paper]: Trong hộp là một trang giấy nữa. Góc trên đánh số năm.
+lam>cucla [insert=tape sfx=paper]: Trang năm. Cục Lạ, em đứng sau vạch này nha.
+cucla>lam [cam=close pose.cucla=front]: Em nhớ rồi. Không chạm.
+N [insert=slip sfx=paper]: Trang giấy tuột khỏi nhíp, rơi ngay trước mặt Cục Lạ.
+cucla [insert=touch3 sfx=motif]: Mấy nốt này giống...
+lam [insert=touch4 sfx=touch]: Khoan, đừng chạm!
+
+== memory night | cast=
+~ 2.8 [insert=mem_wave2 sfx=mem_in]
+N [insert=mem_boat sfx=sea_night]: Cục Lạ đang đứng trên con thuyền ấy. Nhưng đây là con thuyền của ba mươi năm trước.
+hanhxua [insert=mem_box sfx=sea_night]: Anh lại mang giấy ra thuyền hả? Cất kỹ nha, nước bắn ướt hết bây giờ.
+khiemxua [insert=mem_box sfx=sea_night]: Anh cất rồi. Em hát lại đoạn cuối cho anh nghe đi.
+~ 3.4 [insert=mem_sing sfx=motif]
+hanhxua [insert=mem_sing sfx=sea_night]: Đoạn cuối để dành. Hôm nào anh về sớm, em hát hết.
+N [insert=mem_sing]: Cô hát ba nốt, rồi dừng lại. Đoạn cuối của bài hát, cô chưa hát bao giờ.
+cucla [insert=mem_turn sfx=sea_night]: Cô Hạnh?
+
+== station night | cast=lam,tin,cucla,bip,dau mood.lam=surprise mood.tin=surprise
+~ 2.2 [insert=frozen2 sfx=mem_hum]
+N [insert=pull2 sfx=mem_out]: Lần này, bác Tín tự tay kéo cậu ra.
+~ 4.4 [insert=forget_gift sfx=mem_out]
+N [insert=forget_gift]: Và thêm một ký ức nữa, lặng lẽ đi mất.
+
+== station night | cast=lam,tin,cucla,bip,dau mood.lam=worry mood.tin=worry pose.cucla=sit
+cucla>tin [insert=photo_who sfx=paper]: Con nghe được giọng cô Hạnh! Cô hát ba nốt rồi dừng. Mà... tấm ảnh này ở đâu ra vậy bác?
+tin>cucla [cam=close mood.tin=surprise]: Bác vừa đưa con, hồi chiều. Ở bàn ăn.
+cucla>tin [cam=close pose.cucla=surprise]: Con... không nhớ.
+N [cam=close focus=cucla pose.cucla=-]: Cậu nhớ đường ra bãi đá, nhớ chiếc hộp, nhớ cả giọng cô Hạnh. Chỉ quên đúng lúc bác Tín đưa ảnh.
+cucla>tin [insert=photo_back]: Bác viết cho con hả?
+tin>cucla [cam=close mood.tin=smile]: Ừ. Lúc đó con còn nói, con cũng có ảnh nhà mình rồi.
+cucla>tin [cam=ots pose.cucla=think]: Con tin bác. Nhưng nghe kể lại khác lắm. Nó không ấm như lúc mình nhớ thật.
+tin>cucla [cam=close pose.cucla=- mood.tin=worry]: Không nhớ cũng không sao. Ảnh vẫn là của con.
+N [insert=labnote2 sfx=pencil]: Chị Lam ghi thêm một dòng vào sổ. Đây là lần thứ hai.
+lam [cam=close mood.lam=worry]: Hai lần, đều quên đúng chuyện vừa xảy ra trước khi chạm. Lần nào cũng là chuyện vui.
+~ 4 [insert=diary2 sfx=pencil]
+
+== pier dusk | cast=mam,cucla,tin,bip map=pier note=Chiều tối, bến dọn hàng
+cucla>mam [cam=ots pose.cucla=explain]: Bà ơi! Con nghe một cô hát bài này, ở trên thuyền.
+~ 2.4 [cam=close focus=cucla sfx=motif pose.cucla=-]
+N [insert=basket_drop sfx=books mood.mam=surprise]: Chiếc rổ trên tay bà Mầm rơi xuống. Bà đã ba mươi năm không nghe ai hát bài này.
+mam>cucla [cam=close mood.mam=worry]: Đó là bài con Hạnh hay hát. Ở cái bến này, chỉ có nó hát bài đó cho con nít nghe.
+cucla>mam [cam=ots pose.cucla=explain mood.mam=neutral]: Vậy đúng là cô Hạnh rồi!
+mam>cucla [cam=close mood.mam=smile pose.cucla=-]: Nó hát ru. Hát tới đó là dừng, chừa đoạn cuối. Nó nói đoạn cuối để dành cho người đi biển về.
+~ 1.4 [cam=close focus=tin mood.tin=worry]
+cucla>mam [cam=ots pose.cucla=think]: Mà sao con lại biết bài đó hả bà?
+mam>cucla [cam=close mood.mam=worry pose.cucla=-]: Bà không biết, con à.
+mam>cucla [cam=close mood.mam=neutral]: Còn cái tên Cục Lạ... bà cứ thấy quen quen. Mà nghĩ hoài không ra.
+~ 2.6 [insert=mam_alone sfx=motif_tin]
+mam [insert=mam_alone sfx=wave]: Hạnh à...
+
+== station night | cast=lam,dau,cucla,bip pose.dau=hold
+N [insert=screen_cap sfx=key]: Phóng to tấm ảnh bãi đá, anh Dấu thấy một chiếc nắp nhựa, còn mới hơn con thuyền rất nhiều.
+dau>lam [cam=ots mood.dau=worry]: Chị Lam, cái nắp này... ai làm rơi ở đó vậy?
+cucla>dau [cam=close pose.cucla=point]: Nắp có chữ V. Giống nắp ống kính của anh Viễn!
+lam>cucla [cam=close mood.lam=worry pose.cucla=-]: Nắp giống nhau thì chưa nói được gì. Cứ lưu ảnh lại đã.
+
+== station night | cast=lam,dau,cucla,bip,vien mood.vien=neutral
+N [cam=wide enter=vien:phải sfx=key,steps]: Đúng lúc đó, anh Viễn bước vào. Anh Dấu vội thu nhỏ tấm ảnh lại.
+vien>lam [cam=close]: Nghe nói mọi người tìm được thuyền của bác Khiêm. Có gì trong đó không?
+lam>vien [cam=ots]: Một trang giấy. Chị khóa trong tủ rồi.
+vien>lam [cam=close mood.vien=smile]: Trang số mấy vậy?
+~ 1.6 [cam=two focus=lam mood.lam=surprise mood.dau=surprise]
+N [cam=close focus=dau mood.dau=worry]: Chưa ai nói với anh Viễn rằng các trang giấy có đánh số.
+cucla>vien [cam=ots pose.cucla=explain]: Trang năm đó anh!
+vien [cam=close mood.vien=neutral pose.cucla=-]: Vậy à. Thôi, mọi người nghỉ đi.
+~ 2.2 [insert=safe_look sfx=steps]
+
+== station night | cast=lam,tin,cucla,bip,dau tag=Khuya
+N [insert=page5_zoom sfx=paper]: Trên trang năm, bác Khiêm vẽ một thứ giống chiếc tai đặt dưới nước, nối dây lên bờ. Mũi tên chỉ thẳng về phía hải đăng.
+dau>lam [cam=ots mood.dau=worry]: Chị Lam, cái này giống máy nghe dưới nước đúng không?
+lam>dau [cam=close mood.lam=neutral]: Giống. Mai chị mang đầu thu của chị ra bờ, thả xuống thử.
+N [insert=meter47 sfx=tone47]: Trên đồi, ánh đèn ở cửa sổ đài quan sát nhấp lên một lần. Và máy đo của chị Lam bắt đầu kêu.
+~ 1.6 [cam=close focus=bip pose.bip=bip_alert sfx=mem_hum]
+lam [cam=close mood.lam=surprise]: Lại là nó. Bốn mươi bảy.
+cucla [cam=close pose.cucla=think mood.tin=worry]: Nếu tiếng hát ở dưới biển... thì có phải còn ai đó đang ở dưới đó không?
+~ 2 [cam=close focus=tin mood.tin=worry pose.cucla=-]
+
+== black night | cast=
+~ 9 [insert=end_q sfx=end_boat]

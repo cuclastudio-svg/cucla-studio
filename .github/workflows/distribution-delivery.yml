@@ -1,0 +1,23 @@
+name: Cục Lạ · Đối soát một tác vụ
+on:
+  workflow_dispatch:
+    inputs:
+      job_id: {type: string, required: true, description: '20 ký tự ID + -fb, -yt, -tt hoặc -review'}
+permissions:
+  contents: read
+jobs:
+  reconcile:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    environment: cucla-control
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: distribution
+      - env:
+          JOB_ID: ${{ inputs.job_id }}
+          CUCLA_BACKEND_URL: https://cucla-review.cucla-studio.workers.dev
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python3 distribution/bootstrap.py reconcile

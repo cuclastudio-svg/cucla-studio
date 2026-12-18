@@ -1,0 +1,357 @@
+{
+  "slug": "khung_long",
+  "mood": "mystery",
+  "title": "Nếu khủng long vẫn tồn tại, ai phải nhường đường?",
+  "story": {
+    "mode": "what_if",
+    "premise": "Một thành phố hiện đại mọc giữa hai khoảnh rừng có đàn khủng long cổ dài kiếm ăn.",
+    "goal": "Cục Lạ phải tới công ty trước tám giờ.",
+    "question": "Nếu khủng long cổ dài vẫn còn sống, bạn nghĩ đi làm trễ thì đổ thừa ai?",
+    "answer": "chừa lối cho cả đàn",
+    "gag": "Sếp đứng bên kia đàn khủng long",
+    "initial_state": "còn năm phút"
+  },
+  "sources": [
+    {
+      "url": "https://www.amnh.org/exhibitions/dinosaurs-ancient-fossils/sauropod-biomechanics/cows-of-the-jurassic",
+      "locator": "American Museum of Natural History · Cows of the Jurassic, đoạn mở đầu",
+      "finding": "Một số khủng long cổ dài khổng lồ có thể cần tới hàng trăm kilôgam thực vật mỗi ngày."
+    }
+  ],
+  "science": {
+    "assumptions": [
+      "Giả định khủng long cổ dài và người cùng tồn tại. Đàn này đi giữa hai khoảnh rừng theo một lối có trước thành phố.",
+      "Hai lối đi của Cục Lạ cắt cùng đường kiếm ăn, ở hai vị trí khác nhau."
+    ],
+    "limits": [
+      "Câu chuyện hư cấu. Nhu cầu thức ăn là ước tính, không dự đoán tập tính của một loài còn sống.",
+      "Cầu vượt là ý tưởng trong truyện. Chưa đánh giá tính khả thi kỹ thuật."
+    ],
+    "review_hash": "ec575bd5c3bc8955a6784eb36d91f91f985c771155b6fd9b71446f500caf8236"
+  },
+  "beats": [
+    {
+      "act": "hook",
+      "move": "startle",
+      "dino": "peek",
+      "seconds": 5,
+      "place": "city",
+      "level": 0.22,
+      "copy": [
+        "KHỦNG LONG",
+        "CÒN SỐNG?"
+      ],
+      "caption": "7 giờ 55. Còn đúng 5 phút.",
+      "spoken": "Nếu khủng long cổ dài vẫn còn sống, bạn nghĩ đi làm trễ thì đổ thừa ai?",
+      "cause": "còn năm phút",
+      "result": "nhìn thấy vật cản",
+      "claim": {
+        "kind": "hypothesis"
+      },
+      "direction33": "Mở thẳng ở ngã tư. Cục Lạ nhìn đồng hồ rồi ngước lên. Một cái đầu to bằng cả người cậu cúi xuống.",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off"
+    },
+    {
+      "act": "problem",
+      "move": "inspect",
+      "dino": "eat",
+      "seconds": 5.9,
+      "place": "city",
+      "level": 0.22,
+      "copy": [
+        "KẸT XE?",
+        "KHÔNG."
+      ],
+      "caption": "Có người đang ăn sáng.",
+      "spoken": "Bảy giờ năm mươi lăm. Cục Lạ chỉ cần băng qua đường là tới công ty. Có điều… đường đang bận.",
+      "cause": "nhìn thấy vật cản",
+      "result": "cổ dài chắn lối",
+      "claim": {
+        "kind": "fiction"
+      },
+      "direction33": "Máy lùi để lộ thân con vật chắn ngang đường. Qua bên kia là biển công ty.",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off"
+    },
+    {
+      "act": "problem",
+      "move": "wait",
+      "dino": "eat",
+      "seconds": 5.5,
+      "place": "city",
+      "level": 0.22,
+      "copy": [
+        "CHỜ XÍU",
+        "LÀ XONG"
+      ],
+      "caption": "Còn đúng một nhánh lá.",
+      "spoken": "Một con cổ dài đang ăn sáng. Cục Lạ nghĩ bụng, còn đúng một nhánh lá, chắc nhanh thôi.",
+      "cause": "cổ dài chắn lối",
+      "result": "đợi nhánh cuối",
+      "claim": {
+        "kind": "fiction"
+      },
+      "direction33": "Nhìn theo chiếc lá cuối. Mắt Cục Lạ liếc từ lá sang đồng hồ.",
+      "sound": "leaf",
+      "reaction": "off",
+      "freeze": "off"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "dino": "walk",
+      "seconds": 4.1,
+      "place": "city",
+      "level": 0.22,
+      "copy": [
+        "ĂN XONG",
+        "RỒI KÌA"
+      ],
+      "caption": "Tới lượt mình rồi!",
+      "spoken": "Quả nhiên, nó nuốt cái ực rồi bước sang một bên.",
+      "cause": "đợi nhánh cuối",
+      "result": "đường hé mở",
+      "claim": {
+        "kind": "fiction"
+      },
+      "direction33": "Cục Lạ nhón chân định đi. Tiếng bước chân xa dần.",
+      "step": "attempt",
+      "sound": "step",
+      "reaction": "off",
+      "freeze": "off"
+    },
+    {
+      "act": "explore",
+      "move": "startle",
+      "dino": "peek",
+      "seconds": 5.9,
+      "place": "city",
+      "level": 0.22,
+      "copy": [
+        "ỦA?",
+        "CÒN NỮA?"
+      ],
+      "caption": "Con thứ hai vừa tới.",
+      "spoken": "Cục Lạ vừa nhấc chân… thì cái cổ thứ hai thò ra. Rồi cái thứ ba.",
+      "cause": "đường hé mở",
+      "result": "con thứ hai đến",
+      "claim": {
+        "kind": "fiction"
+      },
+      "direction33": "Hai cái đầu lần lượt ló ra từ phía sau. Dừng hình xám 0,83 giây đúng lúc hai bên nhìn nhau. Ngắt nhạc, giữ tiếng phố thật nhỏ.",
+      "step": "consequence",
+      "sound": "air",
+      "reaction": "deadpan",
+      "freeze": "on",
+      "hit": 0.29
+    },
+    {
+      "act": "explore",
+      "move": "tug",
+      "dino": "cross",
+      "seconds": 5.4,
+      "place": "city",
+      "level": 0.22,
+      "copy": [
+        "ĐI TẮT",
+        "QUA RỪNG"
+      ],
+      "caption": "Cổng sau ở ngay kia.",
+      "spoken": "Thôi, vòng ra cổng sau! Cục Lạ xách quần chạy tắt qua khoảnh rừng cạnh công ty.",
+      "cause": "con thứ hai đến",
+      "result": "vòng về cổng sau",
+      "claim": {
+        "kind": "fiction"
+      },
+      "direction33": "Bám theo Cục Lạ rẽ sang lối cây xanh. Một tay giữ cạp. Nối hướng di chuyển sang cảnh rừng.",
+      "step": "attempt",
+      "sound": "step",
+      "reaction": "off",
+      "freeze": "off"
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "dino": "cross",
+      "seconds": 5.5,
+      "place": "jungle",
+      "level": 0.22,
+      "copy": [
+        "LẠI KẸT!",
+        "VẪN ĐÀN ĐÓ"
+      ],
+      "caption": "Lần này là phía đuôi.",
+      "spoken": "Tới nơi, cậu gặp nguyên một hàng đuôi. Hóa ra cậu vừa chạy từ đầu đàn xuống cuối đàn.",
+      "cause": "vòng về cổng sau",
+      "result": "thấy đuôi đàn",
+      "claim": {
+        "kind": "fiction"
+      },
+      "direction33": "Cho thấy mảng đốm quen thuộc trên lưng con cuối đàn. Máy hạ xuống ngang mắt Cục Lạ.",
+      "step": "consequence",
+      "sound": "step",
+      "reaction": "off",
+      "freeze": "off"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "dino": "eat",
+      "seconds": 7.2,
+      "place": "jungle",
+      "level": 0.22,
+      "copy": [
+        "MỘT NGÀY",
+        "ĂN BAO NHIÊU?"
+      ],
+      "caption": "Có thể tới hàng trăm ký cây lá.",
+      "spoken": "Sao chúng cứ đi mãi vậy? Một con cổ dài khổng lồ có thể ăn tới hàng trăm ký cây lá mỗi ngày.",
+      "cause": "thấy đuôi đàn",
+      "result": "hiểu nhu cầu ăn",
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "direction33": "Chuyển từ một nhánh sang nhiều bó lá bên cạnh cùng một con. Giữ chữ “có thể” suốt cảnh.",
+      "step": "insight",
+      "sound": "leaf",
+      "reaction": "off",
+      "freeze": "off"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "dino": "walk",
+      "seconds": 6.9,
+      "place": "jungle",
+      "level": 0.22,
+      "copy": [
+        "HAI MẢNG RỪNG",
+        "MỘT LỐI ĐI"
+      ],
+      "caption": "Cả hai cổng đều cắt ngang lối ấy.",
+      "spoken": "Một hàng cây ven đường sao đủ? Cục Lạ mở bản đồ. Cả đàn đang sang cánh rừng bên kia kiếm ăn.",
+      "cause": "hiểu nhu cầu ăn",
+      "result": "nhìn ra hai điểm giao",
+      "claim": {
+        "kind": "fiction"
+      },
+      "direction33": "Vẽ một đường vàng giữa hai mảng rừng. Hiện lần lượt hai cổng đúng nơi đường vàng cắt đường phố.",
+      "step": "verify",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "dino": "cross",
+      "seconds": 7.2,
+      "place": "jungle",
+      "level": 0.22,
+      "copy": [
+        "AI CHẮN",
+        "ĐƯỜNG AI?"
+      ],
+      "caption": "Lối đi này có trước thành phố.",
+      "spoken": "Cổng trước, cổng sau, đều cắt ngang lối ấy. Khoan… vậy là công ty mình mới là bên chắn đường tụi nó hả?",
+      "cause": "nhìn ra hai điểm giao",
+      "result": "thấy lối đi có trước",
+      "claim": {
+        "kind": "fiction"
+      },
+      "direction33": "Giữ nguyên đường vàng. Làm mờ lớp phố và công ty để lộ lối xuyên rừng liền mạch.",
+      "step": "insight",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "dino": "cross",
+      "seconds": 5.8,
+      "place": "city",
+      "level": 0.22,
+      "copy": [
+        "THỬ NÂNG",
+        "ĐƯỜNG LÊN"
+      ],
+      "caption": "Người đi trên, đàn đi dưới.",
+      "spoken": "Cậu vẽ thử một cây cầu đi bộ bắc qua lối ấy. Mình đi trên, cả đàn đi dưới.",
+      "cause": "thấy lối đi có trước",
+      "result": "vẽ cầu vượt",
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b08"
+        ],
+        "reason": "Trong giả định này, đàn phải tiếp cận hai vùng thức ăn. Tách hai luồng di chuyển có thể giảm giao cắt."
+      },
+      "direction33": "Nét vẽ của Cục Lạ uốn thành cầu. Hai luồng cùng chuyển động. Ghi rõ đây là ý tưởng.",
+      "step": "verify",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off"
+    },
+    {
+      "act": "conclusion",
+      "move": "recover",
+      "dino": "walk",
+      "seconds": 6.6,
+      "place": "city",
+      "level": 0.22,
+      "copy": [
+        "CHỪA LỐI",
+        "CHO CẢ ĐÀN"
+      ],
+      "caption": "Đỡ phải chờ từng con ăn xong.",
+      "spoken": "Nếu sống chung với khủng long cổ dài, có lẽ thành phố phải chừa lối cho cả đàn ngay từ đầu.",
+      "cause": "vẽ cầu vượt",
+      "result": "hình dung đường chung",
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b08"
+        ],
+        "reason": "Trong giả định này, đàn phải tiếp cận hai vùng thức ăn. Tách hai luồng di chuyển có thể giảm giao cắt."
+      },
+      "direction33": "Trở về góc rộng trước công ty. Hình cầu phác thảo tan đi và ta trở lại ngã tư thật.",
+      "sound": "step",
+      "reaction": "off",
+      "freeze": "off"
+    },
+    {
+      "act": "conclusion",
+      "move": "tug",
+      "dino": "peek",
+      "seconds": 8,
+      "place": "city",
+      "level": 0.22,
+      "copy": [
+        "8 GIỜ ĐÚNG",
+        "SẾP GỌI"
+      ],
+      "caption": "“Anh kẹt ở đầu đàn!”",
+      "spoken": "Đúng tám giờ, sếp gọi. “Em tới công ty chưa?” “Dạ, em còn kẹt ở đuôi đàn.” “Vậy họp qua điện thoại đi. Anh kẹt ở đầu đàn!”",
+      "cause": "hình dung đường chung",
+      "result": "sếp cũng bị kẹt",
+      "claim": {
+        "kind": "fiction"
+      },
+      "direction33": "Hạ nhạc khi điện thoại reo. Cắt sang góc nhìn từ cuối đàn. Chỉ hiện câu cuối khi sếp nói. Cục Lạ nhìn dọc theo hàng đuôi, thở phào rồi kéo cạp quần.",
+      "epilogue": true,
+      "sound": "air",
+      "reaction": "waistband",
+      "freeze": "off",
+      "hit": 0.78
+    }
+  ],
+  "quiet33": true,
+  "commute33": true
+}

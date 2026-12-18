@@ -1,0 +1,35 @@
+name: Incursion · Voice cache preflight
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/incursion-preflight.yml', 'approved-voice/incursion/**']
+permissions:
+  contents: read
+jobs:
+  preflight:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: voice-bank
+          path: voice-bank
+          persist-credentials: false
+      - name: Check approved input and existing WAV without API calls
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          from engine.voice_store import read_profile, identity, valid
+          p=read_profile(Path('approved-voice/incursion'))
+          k=identity(p)
+          print('Voice identity:', k)
+          print('Cached WAV:', valid(Path('voice-bank/takes')/k,p))
+          Path('incursion-voice-identity.txt').write_text(k+'\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: incursion-voice-identity
+          path: incursion-voice-identity.txt

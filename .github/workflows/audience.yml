@@ -1,0 +1,129 @@
+name: Cục Lạ · Audience snapshot
+on:
+  schedule:
+    - cron: '27 2 * * *'
+    - cron: '17 */2 * * *'
+  workflow_dispatch:
+  workflow_run:
+    workflows: ['Cục Lạ · Cài bot và Worker']
+    types: [completed]
+    branches: [main]
+  push:
+    branches: [main]
+    paths: ['.github/workflows/audience.yml']
+permissions:
+  contents: write
+concurrency:
+  group: cucla-audience-read
+  cancel-in-progress: false
+jobs:
+  snapshot:
+    if: github.repository == 'cuclastudio-svg/cucla-studio' && github.ref == 'refs/heads/main' && (github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success')
+    runs-on: ubuntu-24.04
+    environment: cucla-control
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: learning-bank
+          path: learning-bank
+      - name: Check if temporary playlist completion cadence is still needed
+        id: remaining
+        env:
+          EVENT: ${{ github.event_name }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          python3 - <<'PY'
+          import json,os
+          from pathlib import Path
+          expected={s['id'] for s in json.loads(Path('library/topics.json').read_text())['series']}
+          files=sorted(Path('learning-bank/playlists').glob('*.json'),key=lambda p:tuple(int(n) for n in p.stem.split('-')),reverse=True)
+          complete=False
+          if files:
+              d=json.loads(files[0].read_text())
+              done={r['series'] for r in d.get('playlists',[]) if r.get('status') in ('created','existing') and r.get('id')}
+              complete=done==expected
+          extra=os.environ['EVENT']=='schedule' and os.environ['SCHEDULE']=='17 */2 * * *'
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f:
+              print('extra='+str(extra).lower(),file=f)
+              print('sync='+str(not extra or not complete).lower(),file=f)
+          print('Playlist inventory complete:',complete,'Extra cadence:',extra)
+          PY
+      - name: Fetch authorized public statistics
+        if: steps.remaining.outputs.extra != 'true'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import sys,json,os
+          from pathlib import Path
+          sys.path.insert(0,'distribution')
+          import bootstrap
+          r=bootstrap.call('https://cucla-review.cucla-studio.workers.dev/v1/audience',{},bootstrap.internal('job'))
+          assert r.get('ok') and r['schema']==1
+          if r.get('platforms',{}).get('yt')=='ok':
+              assert 'youtube_analytics' in r and 'youtube_playlist_scope' in r, 'Worker has not served extended YouTube version'
+          p=Path('learning-bank/audience')/(os.environ['GITHUB_RUN_ID']+'-'+os.environ['GITHUB_RUN_ATTEMPT']+'.json')
+          p.parent.mkdir(exist_ok=True)
+          p.write_text(json.dumps({k:r[k] for k in ('schema','observed_at','platforms','videos','tiktok','youtube_analytics','youtube_playlist_scope') if k in r},indent=2)+'\n')
+          print('Audience:',r['platforms'],'matched public videos:',len(r['videos']),'TikTok public videos:',len(r.get('tiktok',{}).get('public_videos',[])))
+          PY
+      - name: Reconcile live playlist inventory through v2 (respect cooldown)
+        if: steps.remaining.outputs.sync == 'true'
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import sys,json,os
+          from pathlib import Path
+          sys.path.insert(0,'distribution')
+          import bootstrap
+          cfg=json.loads(Path('library/topics.json').read_text())
+          records={}
+          for p in Path('learning-bank/records').glob('*/*.json'):
+              r=json.loads(p.read_text())
+              if r.get('job_outcome')=='success' and r.get('master_sha256') and r.get('series_id'):
+                  k=(r['episode'],r['version'],r['master_sha256'],r['series_id'])
+                  records[k]={x:r[x] for x in ('episode','version','master_sha256','series_id')}
+          payload={'series':[{k:s[k] for k in ('id','name','scope')} for s in cfg['series']], 'legacy':cfg['legacy'],'records':list(records.values())[-300:]}
+          p=Path('learning-bank/playlists')/(os.environ['GITHUB_RUN_ID']+'-'+os.environ['GITHUB_RUN_ATTEMPT']+'.json')
+          p.parent.mkdir(exist_ok=True)
+          try:
+              result=bootstrap.call('https://cucla-review.cucla-studio.workers.dev/v1/playlists-v2',payload,bootstrap.internal('job'))
+          except SystemExit as exc:
+              result={'status':'unavailable_or_deploy_pending','playlists':[],'videos':[],'diagnostic':str(exc)}
+          p.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
+          print('Playlist sync:',result.get('status'),'playlists:',len(result.get('playlists',[])),'video placements:',len(result.get('videos',[])))
+          PY
+      - name: Map retention to verified final MP4 beat boundaries
+        if: steps.remaining.outputs.extra != 'true'
+        run: python3 -m learning.retention --bank learning-bank --out learning-bank/retention/${{ github.run_id }}-${{ github.run_attempt }}.json
+      - name: Preserve snapshot without overwriting production records
+        if: steps.remaining.outputs.sync == 'true'
+        run: |
+          git -C learning-bank config user.name github-actions
+          git -C learning-bank config user.email github-actions[bot]@users.noreply.github.com
+          git -C learning-bank add -A -- audience playlists
+          if test -d learning-bank/retention; then git -C learning-bank add retention; fi
+          git -C learning-bank commit -m "Audience snapshot $GITHUB_RUN_ID/$GITHUB_RUN_ATTEMPT [skip ci]"
+          for attempt in 1 2 3; do
+            git -C learning-bank pull --rebase origin learning-bank
+            if git -C learning-bank push origin HEAD:learning-bank; then exit 0; fi
+          done
+          exit 1
+      - name: Verify playlist endpoint availability after evidence is saved
+        if: steps.remaining.outputs.sync == 'true'
+        run: |
+          python3 - <<'PY'
+          import json,os
+          from pathlib import Path
+          p=Path('learning-bank/playlists')/(os.environ['GITHUB_RUN_ID']+'-'+os.environ['GITHUB_RUN_ATTEMPT']+'.json')
+          d=json.loads(p.read_text())
+          if d.get('status')=='unavailable_or_deploy_pending':
+              raise SystemExit('Playlist endpoint unavailable; no creation verified. '+d.get('diagnostic',''))
+          done=sum(x.get('status') in ('existing','created') and bool(x.get('id')) for x in d.get('playlists',[]))
+          print('Verified playlists:',done,'/ 15; status:',d.get('status'))
+          PY

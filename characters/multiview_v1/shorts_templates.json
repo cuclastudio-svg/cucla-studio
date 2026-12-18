@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "status": "authoring_reference_only_not_runtime",
+  "format": "9:16",
+  "characters": [
+    "cucla",
+    "bip"
+  ],
+  "policy": "Use existing rig until individually approved view sprites and renderer adapter pass QA; do not automatically insert Bíp into every story.",
+  "height_ratio_bip_to_cucla": 0.36363636363636365,
+  "patterns": [
+    {
+      "id": "solo_hook",
+      "actor": "cucla",
+      "shot": "medium_close",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "id": "duo_discovery",
+      "shot": "medium",
+      "duet": {
+        "with": "bip",
+        "cue": "ground_check",
+        "side": "left"
+      }
+    },
+    {
+      "id": "duo_signal",
+      "shot": "medium",
+      "duet": {
+        "with": "bip",
+        "cue": "follow_vibration",
+        "side": "right"
+      }
+    },
+    {
+      "id": "duo_reaction",
+      "shot": "medium",
+      "duet": {
+        "with": "bip",
+        "cue": "false_signal",
+        "side": "left"
+      }
+    },
+    {
+      "id": "outro",
+      "actor": "cucla",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter"
+    }
+  ],
+  "rules": [
+    "Choose by story motivation; existing subtitle policy unchanged for science Shorts.",
+    "Bíp never speaks or uses human hands; no gender labels.",
+    "Foreground/midground/background and contact shadows; no lineup.",
+    "New exact view requested but not approved: choose a valid alternative shot or HOLD; no silent mirror/stretch."
+  ]
+}

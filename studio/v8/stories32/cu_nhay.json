@@ -1,0 +1,488 @@
+{
+  "slug": "cu_nhay",
+  "title": "Đang trượt trên băng, nhảy lên có giúp Cục Lạ dừng đúng vạch không?",
+  "mood": "rush",
+  "sources": [
+    {
+      "url": "https://openstax.org/books/college-physics/pages/3-4-projectile-motion",
+      "locator": "OpenStax College Physics 3.4 · Projectile Motion",
+      "finding": "Bỏ qua lực cản không khí, vận tốc ngang của vật ném không đổi trong thời gian bay. Độ dời ngang bằng tốc độ ngang nhân thời gian bay. Chuyển động thẳng đứng độc lập với chuyển động ngang."
+    }
+  ],
+  "story": {
+    "mode": "what_if",
+    "premise": "Cục Lạ đang trượt trên sân băng",
+    "goal": "Đáp trúng dấu vàng",
+    "question": "Đang trượt trên băng, nhảy lên có giúp Cục Lạ dừng đúng vạch không?",
+    "answer": "nhảy lên không xóa đà ngang",
+    "gag": "Giữ được quần nhưng không giữ được chỗ",
+    "initial_state": "đứng yên"
+  },
+  "beats": [
+    {
+      "place": "ice",
+      "level": 0.22,
+      "act": "hook",
+      "move": "slide",
+      "expression29": "panic",
+      "shot": "chase",
+      "seconds": 3.5,
+      "copy": [
+        "TRƯỢT RỒI!",
+        "NHẢY LÊN?"
+      ],
+      "caption": "Liệu đáp đúng dấu vàng?",
+      "spoken": "Đang trượt trên băng, nhảy lên có giúp Cục Lạ dừng đúng vạch không?",
+      "claim": {
+        "kind": "hypothesis"
+      },
+      "cause": "đứng yên",
+      "result": "Liệu đáp đúng dấu vàng?"
+    },
+    {
+      "place": "ice",
+      "level": 0.22,
+      "act": "problem",
+      "move": "inspect",
+      "expression29": "doubt",
+      "shot": "reverse",
+      "seconds": 3.1,
+      "copy": [
+        "PHANH ĐÂU",
+        "RỒI TA?"
+      ],
+      "caption": "Chân nghỉ rồi. Người vẫn đi.",
+      "spoken": "Hai chân nghỉ làm rồi mà sao người vẫn cứ trôi vậy ta?",
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "Liệu đáp đúng dấu vàng?",
+      "result": "Chân nghỉ rồi. Người vẫn đi."
+    },
+    {
+      "place": "ice",
+      "level": 0.22,
+      "act": "problem",
+      "move": "tug",
+      "expression29": "smug",
+      "shot": "close",
+      "seconds": 3.2,
+      "copy": [
+        "CÓ CÁCH",
+        "RỒI!"
+      ],
+      "caption": "Rời mặt băng là hết trượt?",
+      "spoken": "À, chỉ cần chân không chạm băng thì sao mà trượt được nữa?",
+      "claim": {
+        "kind": "hypothesis"
+      },
+      "cause": "Chân nghỉ rồi. Người vẫn đi.",
+      "result": "Rời mặt băng là hết trượt?"
+    },
+    {
+      "place": "ice",
+      "level": 0.22,
+      "act": "explore",
+      "move": "run",
+      "expression29": "focus",
+      "shot": "chase",
+      "seconds": 2.5,
+      "copy": [
+        "LẤY ĐÀ",
+        "LẦN MỘT"
+      ],
+      "caption": "Nhắm vào dấu vàng.",
+      "spoken": "Cục Lạ lấy đà. Nhớ nhìn chỗ bật lên nha.",
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "Rời mặt băng là hết trượt?",
+      "result": "Nhắm vào dấu vàng.",
+      "step": "attempt"
+    },
+    {
+      "place": "ice",
+      "level": 0.22,
+      "act": "explore",
+      "move": "jump",
+      "expression29": "focus",
+      "shot": "proof",
+      "seconds": 3.4,
+      "copy": [
+        "BẬT LÊN",
+        "NGAY ĐÂY"
+      ],
+      "caption": "Chỉ bật lên, không đạp ngược.",
+      "spoken": "Tới dấu vàng, bật thẳng lên. Rồi... đáp xuống!",
+      "claim": {
+        "kind": "hypothesis"
+      },
+      "cause": "Nhắm vào dấu vàng.",
+      "result": "Chỉ bật lên, không đạp ngược.",
+      "step": "attempt",
+      "diagram": "start",
+      "trial_speed": 1,
+      "hit": 0.59
+    },
+    {
+      "place": "ice",
+      "level": 0.22,
+      "act": "explore",
+      "move": "fall",
+      "expression29": "panic",
+      "shot": "wide",
+      "seconds": 2.6,
+      "copy": [
+        "ÔI THÔI!",
+        "LỐ RỒI"
+      ],
+      "caption": "Suýt đo băng bằng mặt.",
+      "spoken": "Ủa, sao lại đáp tuốt bên này?",
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "Chỉ bật lên, không đạp ngược.",
+      "result": "Suýt đo băng bằng mặt.",
+      "step": "consequence"
+    },
+    {
+      "place": "ice",
+      "level": 0.22,
+      "act": "explore",
+      "move": "startle",
+      "expression29": "doubt",
+      "shot": "close",
+      "seconds": 2.9,
+      "copy": [
+        "AI ĐẨY",
+        "VẬY?"
+      ],
+      "caption": "Ở đây có mỗi mình mà.",
+      "spoken": "Khoan. Có ai vừa đẩy mình không vậy?",
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "Suýt đo băng bằng mặt.",
+      "result": "Ở đây có mỗi mình mà.",
+      "step": "consequence",
+      "reaction": "deadpan",
+      "freeze": "on"
+    },
+    {
+      "place": "ice",
+      "level": 0.22,
+      "act": "explore",
+      "move": "test",
+      "expression29": "focus",
+      "shot": "proof",
+      "seconds": 4.2,
+      "copy": [
+        "NHÌN LẠI",
+        "CÚ NHẢY"
+      ],
+      "caption": "Bỏ qua lực cản không khí.",
+      "spoken": "Mình tua lại nha. Thử tách cú nhảy ra làm hai chuyển động.",
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "Ở đây có mỗi mình mà.",
+      "result": "Bỏ qua lực cản không khí.",
+      "step": "insight",
+      "diagram": "drop"
+    },
+    {
+      "place": "ice",
+      "level": 0.22,
+      "act": "explore",
+      "move": "inspect",
+      "expression29": "doubt",
+      "shot": "proof",
+      "seconds": 4.1,
+      "copy": [
+        "CHIỀU DỌC",
+        "LÊN RỒI XUỐNG"
+      ],
+      "caption": "Trọng lực kéo xuống cả lúc bay lên.",
+      "spoken": "Theo chiều dọc, trọng lực vẫn kéo xuống, kể cả khi Cục Lạ bay lên.",
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "Bỏ qua lực cản không khí.",
+      "result": "Trọng lực kéo xuống cả lúc bay lên.",
+      "step": "insight",
+      "diagram": "vertical"
+    },
+    {
+      "place": "ice",
+      "level": 0.22,
+      "act": "explore",
+      "move": "notice",
+      "expression29": "focus",
+      "shot": "proof",
+      "seconds": 4.1,
+      "copy": [
+        "CHIỀU NGANG",
+        "VẪN TIẾN"
+      ],
+      "caption": "Không có lực ngang khi đang bay.",
+      "spoken": "Còn theo chiều ngang, đâu có lực nào kéo Cục Lạ chậm lại.",
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "Trọng lực kéo xuống cả lúc bay lên.",
+      "result": "Không có lực ngang khi đang bay.",
+      "step": "insight",
+      "diagram": "horizontal"
+    },
+    {
+      "place": "ice",
+      "level": 0.22,
+      "act": "explore",
+      "move": "jump",
+      "expression29": "focus",
+      "shot": "proof",
+      "seconds": 3.4,
+      "copy": [
+        "TUA LẠI",
+        "LẦN MỘT"
+      ],
+      "caption": "Vàng là chỗ bật. Xanh là chỗ đáp.",
+      "spoken": "Nhìn dấu vàng. Vừa rời băng, Cục Lạ vẫn tiến về trước.",
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b10"
+        ],
+        "reason": "Vận tốc ngang ban đầu khác không và không đổi trong thời gian bay."
+      },
+      "cause": "Không có lực ngang khi đang bay.",
+      "result": "Vàng là chỗ bật. Xanh là chỗ đáp.",
+      "step": "verify",
+      "diagram": "arc",
+      "trial_speed": 1,
+      "hit": 0.59
+    },
+    {
+      "place": "ice",
+      "level": 0.22,
+      "act": "explore",
+      "move": "test",
+      "expression29": "smug",
+      "shot": "proof",
+      "seconds": 4.2,
+      "copy": [
+        "THỜI GIAN",
+        "BẰNG NHAU"
+      ],
+      "caption": "Các chấm cách đều theo chiều ngang.",
+      "spoken": "Cứ sau cùng một khoảng thời gian, Cục Lạ lại tiến thêm một đoạn bằng nhau.",
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b10"
+        ],
+        "reason": "Độ dời ngang bằng vận tốc ngang nhân thời gian."
+      },
+      "cause": "Vàng là chỗ bật. Xanh là chỗ đáp.",
+      "result": "Các chấm cách đều theo chiều ngang.",
+      "step": "insight",
+      "diagram": "equal"
+    },
+    {
+      "place": "ice",
+      "level": 0.22,
+      "act": "explore",
+      "move": "inspect",
+      "expression29": "doubt",
+      "shot": "reverse",
+      "seconds": 3.8,
+      "copy": [
+        "TRƯỢT NHANH",
+        "GẤP ĐÔI"
+      ],
+      "caption": "Vẫn bật cao như cũ thì sao?",
+      "spoken": "Giờ trượt nhanh gấp đôi, nhưng bật cao như cũ. Liệu có bay lâu hơn?",
+      "claim": {
+        "kind": "hypothesis"
+      },
+      "cause": "Các chấm cách đều theo chiều ngang.",
+      "result": "Vẫn bật cao như cũ thì sao?",
+      "step": "attempt"
+    },
+    {
+      "place": "ice",
+      "level": 0.22,
+      "act": "explore",
+      "move": "run",
+      "expression29": "smug",
+      "shot": "chase",
+      "seconds": 2.5,
+      "copy": [
+        "LẦN HAI",
+        "TĂNG TỐC"
+      ],
+      "caption": "Giữ quần cho chắc.",
+      "spoken": "Lần này phải giữ quần cho chắc đã.",
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "Vẫn bật cao như cũ thì sao?",
+      "result": "Giữ quần cho chắc.",
+      "step": "attempt"
+    },
+    {
+      "place": "ice",
+      "level": 0.22,
+      "act": "explore",
+      "move": "jump",
+      "expression29": "panic",
+      "shot": "proof",
+      "seconds": 3.6,
+      "copy": [
+        "CÙNG ĐỘ CAO",
+        "XA HƠN"
+      ],
+      "caption": "Cùng một chỗ bật, điểm đáp đã đổi.",
+      "spoken": "Vẫn bật từ dấu vàng. Nhưng lần này, nhìn chỗ đáp kìa!",
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b09",
+          "b10"
+        ],
+        "reason": "Giữ nguyên chuyển động dọc và tăng gấp đôi vận tốc ngang."
+      },
+      "cause": "Giữ quần cho chắc.",
+      "result": "Cùng một chỗ bật, điểm đáp đã đổi.",
+      "step": "consequence",
+      "diagram": "arc",
+      "trial_speed": 2,
+      "hit": 0.59
+    },
+    {
+      "place": "ice",
+      "level": 0.22,
+      "act": "explore",
+      "move": "notice",
+      "expression29": "focus",
+      "shot": "proof",
+      "seconds": 4.3,
+      "copy": [
+        "THỜI GIAN BAY",
+        "KHÔNG ĐỔI"
+      ],
+      "caption": "Cùng tốc độ bật lên, cùng độ cao đáp.",
+      "spoken": "Cùng tốc độ bật lên và cùng độ cao lúc đáp, nên hai lần bay lâu như nhau.",
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b09"
+        ],
+        "reason": "Hai chuyển động dọc có cùng điều kiện ban đầu và gia tốc."
+      },
+      "cause": "Cùng một chỗ bật, điểm đáp đã đổi.",
+      "result": "Cùng lực hút, cùng độ cao bật và đáp.",
+      "step": "insight",
+      "diagram": "vertical"
+    },
+    {
+      "place": "ice",
+      "level": 0.22,
+      "act": "explore",
+      "move": "test",
+      "expression29": "relief",
+      "shot": "proof",
+      "seconds": 4.2,
+      "copy": [
+        "QUÃNG NGANG",
+        "GẤP ĐÔI"
+      ],
+      "caption": "Tốc độ ngang nhân thời gian bay.",
+      "spoken": "Thời gian như nhau, tốc độ ngang gấp đôi. Vậy là đi xa gấp đôi.",
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b11",
+          "b12",
+          "b15",
+          "b16"
+        ],
+        "reason": "Tỉ số quãng ngang là hai khi thời gian bằng nhau."
+      },
+      "cause": "Cùng lực hút, cùng độ cao bật và đáp.",
+      "result": "Tốc độ ngang nhân thời gian bay.",
+      "step": "verify",
+      "diagram": "compare"
+    },
+    {
+      "place": "ice",
+      "level": 0.22,
+      "act": "conclusion",
+      "move": "recover",
+      "expression29": "relief",
+      "shot": "wide",
+      "seconds": 3.8,
+      "copy": [
+        "NHẢY LÊN",
+        "VẪN CÒN ĐÀ"
+      ],
+      "caption": "Muốn giảm đà phải có lực hãm ngang.",
+      "spoken": "Vậy là nhảy lên không xóa đà ngang. Muốn chậm lại phải có lực hãm.",
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b10",
+          "b17"
+        ],
+        "reason": "Cú bật chỉ theo phương thẳng đứng không tạo xung lực ngang."
+      },
+      "cause": "Tốc độ ngang nhân thời gian bay.",
+      "result": "Muốn giảm đà phải có lực hãm ngang."
+    },
+    {
+      "place": "ice",
+      "level": 0.22,
+      "act": "conclusion",
+      "move": "tug",
+      "expression29": "smug",
+      "shot": "close",
+      "seconds": 3.4,
+      "copy": [
+        "GIỮ ĐƯỢC",
+        "MỘT THỨ"
+      ],
+      "caption": "Quần còn đây. Dấu vàng đâu rồi?",
+      "spoken": "Không giữ được chỗ, nhưng ít ra còn giữ được cái quần!",
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b11",
+          "b15"
+        ],
+        "reason": "Cả hai lần đều đáp xa dấu bật. Câu về quần là lời đùa."
+      },
+      "cause": "Muốn giảm đà phải có lực hãm ngang.",
+      "result": "Quần còn đây. Dấu vàng đâu rồi?"
+    }
+  ],
+  "science": {
+    "assumptions": [
+      "Cú bật chỉ thêm vận tốc thẳng đứng. Bỏ qua sức cản không khí.",
+      "Hai lượt có cùng tốc độ bật thẳng đứng, rơi về cùng độ cao. Lượt hai có vận tốc ngang gấp đôi. Mốc vàng đo theo tâm hai chân."
+    ],
+    "limits": [
+      "Nếu đạp ngược lúc rời băng hoặc chịu lực ngang, kết quả có thể khác. Pha tiếp đất chỉ minh họa."
+    ],
+    "review_hash": "b97175be937375ce57f20bc1a631cdf45397cab48ee2655045ceaea833374fb7"
+  },
+  "edition32": true
+}

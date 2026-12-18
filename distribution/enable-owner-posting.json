@@ -1,0 +1,19 @@
+{
+  "mode": "live",
+  "policy": "owner-confirms-each-video",
+  "publish_now": false,
+  "default_targets": [
+    "fb",
+    "yt",
+    "tt"
+  ],
+  "tiktok": "upload only; Inbox delivery, no Direct Post",
+  "ui": "single-click",
+  "defaults": {
+    "youtube": "public",
+    "made_for_kids": false,
+    "ai_disclosure": "automatic where supported",
+    "commercial": false
+  },
+  "revision": "tiktok-caption-legacy-card-refresh-20261215"
+}

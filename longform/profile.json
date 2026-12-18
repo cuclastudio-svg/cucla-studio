@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "mode": "longform",
+  "narrative_contract_version": 2,
+  "character_roster_version": 2,
+  "interaction_contract_version": 1,
+  "legacy_story_slugs": [
+    "incursion"
+  ],
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "aspect": "16:9"
+  },
+  "duration_seconds": {
+    "min": 540,
+    "max": 1200
+  },
+  "voice": "Elio",
+  "chapter_seconds": {
+    "min": 45,
+    "max": 150
+  },
+  "publish_targets": [
+    "yt"
+  ],
+  "facebook": {
+    "mode": "photo_with_youtube_link_last_line",
+    "requires_verified_unlisted_youtube": true,
+    "approval": "combined_owner_button",
+    "upload_video": false
+  },
+  "tiktok": {
+    "upload_video": false
+  },
+  "review": {
+    "telegram": "existing owner bot",
+    "master": "telegram_private_archive_chunks",
+    "preview": "proxy_or_chapter_previews",
+    "master_max_bytes": null,
+    "short_worker_limit_bytes": 23500000,
+    "require_master_sha256": true,
+    "storage_transport": {
+      "state": "requires_private_archive_channel_roundtrip",
+      "chunk_bytes": 16777216,
+      "private_archive": true,
+      "verify_chunk_and_master_sha256": true,
+      "no_reencode": true,
+      "require_verified_roundtrip_before_release": true,
+      "master_backup": "owner_copy_or_drive",
+      "preview_max_bytes": 48000000,
+      "fallback": "owner_backup_or_google_drive_if_needed"
+    }
+  },
+  "release_state": "owner_button_only",
+  "layout": "longform_full_v1",
+  "youtube": {
+    "privacy": "unlisted"
+  }
+}

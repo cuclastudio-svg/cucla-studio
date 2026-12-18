@@ -1,0 +1,184 @@
+[
+  {
+    "id": "wave_crest",
+    "name": "Đỉnh sóng cong và bọt trắng",
+    "kind": "wave",
+    "aliases": [
+      "wave crest",
+      "sóng cong",
+      "bọt trắng",
+      "sóng biển"
+    ],
+    "series": [
+      "earth",
+      "extreme",
+      "wildlife"
+    ]
+  },
+  {
+    "id": "rock_cluster",
+    "name": "Cụm đá có mặt sáng tối",
+    "kind": "rock",
+    "aliases": [
+      "rock cluster",
+      "cụm đá",
+      "đá",
+      "tảng đá"
+    ],
+    "series": [
+      "earth",
+      "prehistoric",
+      "extreme"
+    ]
+  },
+  {
+    "id": "fern_frond",
+    "name": "Tàu lá dương xỉ cong",
+    "kind": "fern",
+    "aliases": [
+      "fern frond",
+      "dương xỉ",
+      "lá cong"
+    ],
+    "series": [
+      "prehistoric",
+      "wildlife",
+      "evolution"
+    ]
+  },
+  {
+    "id": "mist_ribbon",
+    "name": "Dải sương mỏng",
+    "kind": "mist",
+    "aliases": [
+      "mist ribbon",
+      "sương mù",
+      "sương"
+    ],
+    "series": [
+      "wildlife",
+      "extreme",
+      "earth"
+    ]
+  },
+  {
+    "id": "cloud_cluster",
+    "name": "Cụm mây nhiều khối",
+    "kind": "cloud",
+    "aliases": [
+      "cloud cluster",
+      "mây",
+      "mây nổi"
+    ],
+    "series": [
+      "earth",
+      "space",
+      "everyday"
+    ]
+  },
+  {
+    "id": "lab_vials",
+    "name": "Bộ lọ thí nghiệm trong suốt",
+    "kind": "vials",
+    "aliases": [
+      "lab vials",
+      "lọ thí nghiệm",
+      "ống nghiệm"
+    ],
+    "series": [
+      "micro",
+      "human",
+      "everyday",
+      "physics"
+    ]
+  },
+  {
+    "id": "industrial_robot_arm",
+    "name": "Tay robot công nghiệp",
+    "kind": "robot",
+    "aliases": [
+      "robot arm",
+      "tay robot",
+      "cánh tay máy"
+    ],
+    "series": [
+      "future",
+      "fiction",
+      "civilization"
+    ]
+  },
+  {
+    "id": "ancient_amphora",
+    "name": "Bình gốm cổ",
+    "kind": "pot",
+    "aliases": [
+      "ancient amphora",
+      "bình gốm",
+      "đồ cổ"
+    ],
+    "series": [
+      "history",
+      "civilization"
+    ]
+  },
+  {
+    "id": "ship_sail",
+    "name": "Thuyền buồm gỗ",
+    "kind": "ship",
+    "aliases": [
+      "ship sail",
+      "thuyền buồm",
+      "tàu cổ"
+    ],
+    "series": [
+      "history",
+      "civilization",
+      "earth"
+    ]
+  },
+  {
+    "id": "ice_crystal",
+    "name": "Tảng băng mặt cắt",
+    "kind": "ice",
+    "aliases": [
+      "ice crystal",
+      "tảng băng",
+      "băng cực"
+    ],
+    "series": [
+      "extreme",
+      "earth"
+    ]
+  },
+  {
+    "id": "light_beam",
+    "name": "Tia sáng xuyên sương",
+    "kind": "beam",
+    "aliases": [
+      "light beam",
+      "tia sáng",
+      "tia nắng"
+    ],
+    "series": [
+      "micro",
+      "space",
+      "wildlife",
+      "physics"
+    ]
+  },
+  {
+    "id": "lava_crust",
+    "name": "Khối dung nham có khe sáng",
+    "kind": "lava",
+    "aliases": [
+      "lava crust",
+      "dung nham",
+      "đá núi lửa"
+    ],
+    "series": [
+      "earth",
+      "extreme",
+      "prehistoric"
+    ]
+  }
+]

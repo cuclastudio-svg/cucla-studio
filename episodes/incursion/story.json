@@ -1,0 +1,1098 @@
+{
+  "slug": "incursion",
+  "title": "Nếu hai Trái Đất va chạm?",
+  "mood": "mystery",
+  "set": "incursion_sets",
+  "logic41": true,
+  "version": 46,
+  "sources": [
+    {
+      "url": "https://oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html",
+      "locator": "NOAA, What Causes Tides",
+      "finding": "Tidal forcing scales inversely with distance cubed."
+    },
+    {
+      "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2014JE004755",
+      "locator": "Williams et al., 2014, Earth–Moon mass ratio",
+      "finding": "Mass ratio approximately 81.3."
+    },
+    {
+      "url": "https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2019JE006042",
+      "locator": "The Energy Budgets of Giant Impacts",
+      "finding": "Giant impacts produce enormous internal energy increases and possible vaporization."
+    },
+    {
+      "url": "https://www.usgs.gov/media/videos/two-planets-merging-giant-impact",
+      "locator": "USGS, giant impact simulation",
+      "finding": "A merger is one possible outcome, conditional on impact parameters."
+    },
+    {
+      "url": "https://iopscience.iop.org/article/10.3847/psj/ac66e8",
+      "locator": "Large Impacts onto the Early Earth",
+      "finding": "Sufficiently large impacts may melt crust and vaporize oceans."
+    }
+  ],
+  "science": {
+    "assumptions": [
+      "Two inhabited Earth-mass planets in the same space on a collision course.",
+      "Comparisons at equal center distance."
+    ],
+    "limits": [
+      "Fictional premise, not real detection or film synopsis.",
+      "Tidal acceleration ratio is not a wave-height prediction.",
+      "Impact outcome depends on geometry, velocity and composition; merger not guaranteed.",
+      "Nuclear energy comparison is qualitative; no weapon design or use details.",
+      "Hero characters are original generic illustrations."
+    ],
+    "review_hash": "a18f8da58c2ef95917b3928e486f9cdece35b1f409a22916968064b256b4c508"
+  },
+  "story": {
+    "mode": "storytelling",
+    "premise": "Một buổi sáng xuất hiện Trái Đất thứ hai.",
+    "goal": "Hiểu hậu quả nếu hai hành tinh bằng nhau va chạm.",
+    "question": "Nếu hai Trái Đất va chạm thì sao?",
+    "answer": "hai bên lại đâm thẳng vào nhau",
+    "gag": "ngày nghỉ hưởng lương vĩnh viễn",
+    "initial_state": "buổi sáng bình thường"
+  },
+  "cover": {
+    "top": "HAI TRÁI ĐẤT",
+    "box": "VA CHẠM?!",
+    "template": "bright_v1",
+    "mascot": {
+      "pose": "turn_front",
+      "x": 350,
+      "y": 1595,
+      "u": 0.94
+    }
+  },
+  "cover_title": "Nếu hai Trái Đất va chạm?",
+  "distribution": {
+    "fb": "Nếu một ngày có thêm một Trái Đất trên bầu trời, điều gì sẽ xảy ra khi cả hai lao vào nhau?",
+    "yt_title": "Nếu hai Trái Đất va chạm như Avengers: Doomsday thì sao?",
+    "yt_desc": "Cục Lạ khám phá lực thủy triều, biến dạng và hậu quả giả định khi hai hành tinh bằng nhau va chạm.",
+    "tiktok": "Ủa, hai Trái Đất đâm nhau thì sao ta?"
+  },
+  "beats": [
+    {
+      "act": "hook",
+      "move": "startle",
+      "seconds": 4.9,
+      "copy": [
+        "BUỔI SÁNG",
+        "HAI TRÁI ĐẤT"
+      ],
+      "spoken": "Một buổi sáng, Cục Lạ thức dậy, bước ra ngoài và phát hiện có thêm một Trái Đất trên bầu trời.",
+      "caption": "BUỔI SÁNG · HAI TRÁI ĐẤT",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "buổi sáng bình thường",
+      "result": "BUỔI SÁNG HAI TRÁI ĐẤT",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "turn_back",
+      "shot": "wake",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "walk",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "coastal_house",
+        "globe"
+      ],
+      "pose_intent": "Nhìn lên Trái Đất thứ hai",
+      "continuity": {
+        "world": "coast",
+        "location": "house",
+        "transition": "open",
+        "why": "Mở đầu từ ngôi nhà, hướng chú ý lên hành tinh"
+      },
+      "camera_intent": "push",
+      "camera_reason": "Mở đầu từ ngôi nhà, hướng chú ý lên hành tinh",
+      "audio_intent": "reveal",
+      "environment_style": "coastal_v2"
+    },
+    {
+      "act": "problem",
+      "move": "notice",
+      "seconds": 4,
+      "copy": [
+        "TIN VUI",
+        "CÓ HÀNH TINH"
+      ],
+      "spoken": "Tin vui là nhân loại cuối cùng cũng tìm thấy sự sống ngoài hành tinh.",
+      "caption": "TIN VUI · CÓ HÀNH TINH",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "BUỔI SÁNG HAI TRÁI ĐẤT",
+      "result": "TIN VUI CÓ HÀNH TINH",
+      "sound": "step",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "camera",
+      "shot": "reveal",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "coastal_house",
+        "globe"
+      ],
+      "pose_intent": "Ghi lại phát hiện",
+      "continuity": {
+        "world": "coast",
+        "location": "house",
+        "transition": "same",
+        "why": "Mở rộng không gian cho phát hiện bất ngờ"
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Mở rộng không gian cho phát hiện bất ngờ",
+      "audio_intent": "chime",
+      "environment_style": "coastal_v2"
+    },
+    {
+      "act": "problem",
+      "move": "brace",
+      "seconds": 4,
+      "copy": [
+        "TIN BUỒN",
+        "ĐANG LAO TỚI"
+      ],
+      "spoken": "Tin buồn là hành tinh đó đang lao thẳng về phía chúng ta.",
+      "caption": "TIN BUỒN · ĐANG LAO TỚI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "TIN VUI CÓ HÀNH TINH",
+      "result": "TIN BUỒN ĐANG LAO TỚI",
+      "sound": "swish",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "look_back",
+      "shot": "approach",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "space_stars"
+      ],
+      "pose_intent": "Ngoái nhìn hành tinh lao tới",
+      "continuity": {
+        "world": "simulation",
+        "location": "orbit",
+        "transition": "cutaway",
+        "why": "Nhấn khoảng cách đang thu hẹp"
+      },
+      "camera_intent": "push",
+      "camera_reason": "Nhấn khoảng cách đang thu hẹp",
+      "audio_intent": "swish"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 5,
+      "copy": [
+        "TRONG PHIM",
+        "SIÊU ANH HÙNG"
+      ],
+      "spoken": "Nếu đây là Avengers: Doomsday, nhân loại còn có các siêu anh hùng đứng ra giải cứu.",
+      "caption": "TRONG PHIM · SIÊU ANH HÙNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "TIN BUỒN ĐANG LAO TỚI",
+      "result": "TRONG PHIM SIÊU ANH HÙNG",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "turn_front",
+      "shot": "heroes",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "step": "attempt",
+      "scene_ids": [
+        "heroes",
+        "hero_character"
+      ],
+      "pose_intent": "Giới thiệu đội",
+      "continuity": {
+        "world": "fiction",
+        "location": "rooftop",
+        "transition": "cutaway",
+        "why": "Mở rộng để thấy cả đội"
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Mở rộng để thấy cả đội",
+      "audio_intent": "chime"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 8,
+      "copy": [
+        "NGOÀI ĐỜI",
+        "HỌP KHẨN"
+      ],
+      "spoken": "Nhưng ngoài đời, chúng ta chỉ có NASA, Liên Hợp Quốc và một đám người đang tranh cãi trên Facebook xem Trái Đất nào mới là hàng chính hãng.",
+      "caption": "NGOÀI ĐỜI · HỌP KHẨN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "TRONG PHIM SIÊU ANH HÙNG",
+      "result": "NGOÀI ĐỜI HỌP KHẨN",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "facepalm",
+      "shot": "news",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "step": "verify",
+      "scene_ids": [
+        "news",
+        "coastal_house",
+        "phone_social"
+      ],
+      "pose_intent": "Phản ứng với tranh cãi",
+      "continuity": {
+        "world": "media",
+        "location": "news_to_social",
+        "transition": "cutaway",
+        "why": "Giữ ổn định chữ bản tin và chuyển cảnh nội bộ"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ ổn định chữ bản tin và chuyển cảnh nội bộ",
+      "audio_intent": "air",
+      "environment_style": "coastal_v2"
+    },
+    {
+      "act": "explore",
+      "move": "tug",
+      "seconds": 5,
+      "copy": [
+        "TẬN THẾ",
+        "NGHỈ LÀM?"
+      ],
+      "spoken": "Còn Cục Lạ đang tìm hiểu xem tận thế có được tính là ngày nghỉ hưởng lương không.",
+      "caption": "TẬN THẾ · NGHỈ LÀM?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "NGOÀI ĐỜI HỌP KHẨN",
+      "result": "TẬN THẾ NGHỈ LÀM?",
+      "sound": "step",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "magnify",
+      "shot": "leave",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "step": "verify",
+      "scene_ids": [
+        "coastal_house",
+        "phone_calendar"
+      ],
+      "pose_intent": "Kiểm tra lịch",
+      "continuity": {
+        "world": "coast",
+        "location": "house",
+        "transition": "return",
+        "why": "Tập trung lịch nghỉ"
+      },
+      "camera_intent": "push",
+      "camera_reason": "Tập trung lịch nghỉ",
+      "audio_intent": "comic",
+      "humor": {
+        "kind": "deadpan",
+        "reason": "Kiểm tra lịch"
+      },
+      "environment_style": "coastal_v2"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 8,
+      "copy": [
+        "CÙNG KHOẢNG CÁCH",
+        "81 LẦN"
+      ],
+      "spoken": "Khi Trái Đất thứ hai tiến đến khoảng cách của Mặt Trăng, lực gây thủy triều của nó sẽ mạnh gấp khoảng tám mươi mốt lần Mặt Trăng.",
+      "caption": "CÙNG KHOẢNG CÁCH · 81 LẦN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "TẬN THẾ NGHỈ LÀM?",
+      "result": "CÙNG KHOẢNG CÁCH 81 LẦN",
+      "sound": "swish",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "tape",
+      "shot": "tide",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "step": "consequence",
+      "scene_ids": [
+        "planet_collision",
+        "globe"
+      ],
+      "pose_intent": "Minh họa đo khoảng cách",
+      "continuity": {
+        "world": "simulation",
+        "location": "orbit",
+        "transition": "cutaway",
+        "why": "Giữ sơ đồ so sánh cùng khoảng cách dễ đọc"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ sơ đồ so sánh cùng khoảng cách dễ đọc",
+      "audio_intent": "chime"
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 7,
+      "copy": [
+        "ĐI BIỂN",
+        "BIỂN TỚI NHÀ"
+      ],
+      "spoken": "Cục Lạ quyết định đi biển lần cuối. Nhưng chưa kịp xếp hành lý thì biển đã có thể tìm đến tận nhà.",
+      "caption": "ĐI BIỂN · BIỂN TỚI NHÀ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b07"
+        ],
+        "reason": "Tidal forcing increases dramatically; flood is a fictional illustration, not a quantitative forecast."
+      },
+      "cause": "CÙNG KHOẢNG CÁCH 81 LẦN",
+      "result": "ĐI BIỂN BIỂN TỚI NHÀ",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "look_back",
+      "shot": "flood",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ],
+        "water": [
+          {
+            "type": "sea",
+            "exit": "frame_edge",
+            "banks": true
+          }
+        ]
+      },
+      "step": "verify",
+      "scene_ids": [
+        "coastal_flood",
+        "coastal_house"
+      ],
+      "pose_intent": "Ngoái nhìn nước tràn tới",
+      "continuity": {
+        "world": "coast",
+        "location": "house",
+        "transition": "return",
+        "why": "Lộ ra nước dâng và hành lý"
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Lộ ra nước dâng và hành lý",
+      "audio_intent": "swish",
+      "environment_style": "coastal_v2"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 4,
+      "copy": [
+        "HAI THẾ GIỚI",
+        "HỌP KHẨN"
+      ],
+      "spoken": "Trong khi đó, chính phủ hai thế giới tổ chức họp khẩn cấp.",
+      "caption": "HAI THẾ GIỚI · HỌP KHẨN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "ĐI BIỂN BIỂN TỚI NHÀ",
+      "result": "HAI THẾ GIỚI HỌP KHẨN",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "turn_front",
+      "shot": "meeting",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "step": "verify",
+      "scene_ids": [
+        "living_room",
+        "meeting"
+      ],
+      "pose_intent": "Giới thiệu cuộc họp",
+      "continuity": {
+        "world": "meeting",
+        "location": "room",
+        "transition": "cutaway",
+        "why": "Đọc rõ màn hình cuộc họp"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Đọc rõ màn hình cuộc họp",
+      "audio_intent": "air"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 5,
+      "copy": [
+        "PHƯƠNG ÁN",
+        "GIẢ ĐỊNH"
+      ],
+      "spoken": "Một phương án được đưa ra: sử dụng vũ khí hạt nhân để phá hủy hành tinh đối diện.",
+      "caption": "PHƯƠNG ÁN · GIẢ ĐỊNH",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "HAI THẾ GIỚI HỌP KHẨN",
+      "result": "PHƯƠNG ÁN GIẢ ĐỊNH",
+      "sound": "step",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "map",
+      "shot": "proposal",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "step": "verify",
+      "scene_ids": [
+        "living_room",
+        "meeting"
+      ],
+      "pose_intent": "Quan sát phương án",
+      "continuity": {
+        "world": "meeting",
+        "location": "room",
+        "transition": "same",
+        "why": "Giữ sơ đồ giả định rõ ràng"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ sơ đồ giả định rõ ràng",
+      "audio_intent": "hush"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 4,
+      "copy": [
+        "BÊN KIA",
+        "CŨNG VẬY"
+      ],
+      "spoken": "Nghe cũng hợp lý. Chỉ có điều bên kia cũng đang nghĩ y hệt.",
+      "caption": "BÊN KIA · CŨNG VẬY",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "PHƯƠNG ÁN GIẢ ĐỊNH",
+      "result": "BÊN KIA CŨNG VẬY",
+      "sound": "swish",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "facepalm",
+      "shot": "mirror",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "step": "verify",
+      "scene_ids": [
+        "living_room",
+        "meeting"
+      ],
+      "pose_intent": "Ngán ngẩm vì nghịch lý",
+      "continuity": {
+        "world": "meeting",
+        "location": "room",
+        "transition": "same",
+        "why": "Nhấn phản ứng hai bên nghĩ giống nhau"
+      },
+      "camera_intent": "reaction",
+      "camera_reason": "Nhấn phản ứng hai bên nghĩ giống nhau",
+      "audio_intent": "comic",
+      "humor": {
+        "kind": "reversal",
+        "reason": "Ngán ngẩm vì nghịch lý"
+      }
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 6,
+      "copy": [
+        "NĂNG LƯỢNG",
+        "KHÔNG ĐỦ"
+      ],
+      "spoken": "Đáng tiếc, ngay cả toàn bộ kho vũ khí hạt nhân của nhân loại cũng không đủ để ngăn hai hành tinh va chạm.",
+      "caption": "NĂNG LƯỢNG · KHÔNG ĐỦ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      "cause": "BÊN KIA CŨNG VẬY",
+      "result": "NĂNG LƯỢNG KHÔNG ĐỦ",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "tape",
+      "shot": "energy",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "step": "insight",
+      "scene_ids": [
+        "planet_collision",
+        "globe"
+      ],
+      "pose_intent": "So sánh định tính",
+      "continuity": {
+        "world": "simulation",
+        "location": "orbit",
+        "transition": "cutaway",
+        "why": "Giữ infographic năng lượng ổn định"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ infographic năng lượng ổn định",
+      "audio_intent": "chime"
+    },
+    {
+      "act": "explore",
+      "move": "recover",
+      "seconds": 5,
+      "copy": [
+        "VÉ SAO HỎA",
+        "CHƯA MỞ BÁN"
+      ],
+      "spoken": "Cục Lạ lập tức tìm vé đi Sao Hỏa. Nhưng Elon Musk vẫn chưa mở bán.",
+      "caption": "VÉ SAO HỎA · CHƯA MỞ BÁN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "NĂNG LƯỢNG KHÔNG ĐỦ",
+      "result": "VÉ SAO HỎA CHƯA MỞ BÁN",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "map",
+      "shot": "mars",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "step": "verify",
+      "scene_ids": [
+        "living_room",
+        "phone_mars"
+      ],
+      "pose_intent": "Tìm đường đi Sao Hỏa",
+      "continuity": {
+        "world": "coast",
+        "location": "room",
+        "transition": "return",
+        "why": "Nhấn thông tin vé chưa bán"
+      },
+      "camera_intent": "push",
+      "camera_reason": "Nhấn thông tin vé chưa bán",
+      "audio_intent": "comic",
+      "humor": {
+        "kind": "contrast",
+        "reason": "Tìm đường đi Sao Hỏa"
+      }
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 6,
+      "copy": [
+        "TIẾN SÁT",
+        "BIẾN DẠNG"
+      ],
+      "spoken": "Khi hai Trái Đất tiến sát nhau, ngay cả lớp vỏ hành tinh cũng bắt đầu biến dạng.",
+      "caption": "TIẾN SÁT · BIẾN DẠNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b07"
+        ],
+        "reason": "Differential gravity increases at smaller center separation; deformation is schematic."
+      },
+      "cause": "VÉ SAO HỎA CHƯA MỞ BÁN",
+      "result": "TIẾN SÁT BIẾN DẠNG",
+      "sound": "step",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "shiver",
+      "shot": "deform",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "step": "verify",
+      "scene_ids": [
+        "planet_collision",
+        "space_stars"
+      ],
+      "pose_intent": "Run vì biến cố",
+      "continuity": {
+        "world": "simulation",
+        "location": "orbit",
+        "transition": "cutaway",
+        "why": "Tăng cảm giác hai hành tinh tiến sát"
+      },
+      "camera_intent": "push",
+      "camera_reason": "Tăng cảm giác hai hành tinh tiến sát",
+      "audio_intent": "swish"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 8,
+      "copy": [
+        "VA CHẠM",
+        "HỢP NHẤT?"
+      ],
+      "spoken": "Đến lúc va chạm, đại dương có thể bốc hơi, đá nóng chảy và hai thế giới có thể hợp nhất thành một hành tinh mới.",
+      "caption": "VA CHẠM · HỢP NHẤT?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          2,
+          3,
+          4
+        ]
+      },
+      "cause": "TIẾN SÁT BIẾN DẠNG",
+      "result": "VA CHẠM HỢP NHẤT?",
+      "sound": "swish",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "turn_back",
+      "shot": "impact",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "step": "verify",
+      "scene_ids": [
+        "planet_collision",
+        "globe"
+      ],
+      "pose_intent": "Nhìn biến cố",
+      "continuity": {
+        "world": "simulation",
+        "location": "orbit",
+        "transition": "same",
+        "why": "Mở rộng để quan sát va chạm"
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Mở rộng để quan sát va chạm",
+      "audio_intent": "impact"
+    },
+    {
+      "act": "explore",
+      "move": "wait",
+      "seconds": 2,
+      "copy": [
+        "THẬT",
+        "TRỚ TRÊU"
+      ],
+      "spoken": "Thật trớ trêu.",
+      "caption": "THẬT · TRỚ TRÊU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "VA CHẠM HỢP NHẤT?",
+      "result": "THẬT TRỚ TRÊU",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "reflect",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "step": "verify",
+      "scene_ids": [
+        "planet_collision",
+        "space_stars"
+      ],
+      "pose_intent": "Tạm lặng trước nghịch lý",
+      "continuity": {
+        "world": "simulation",
+        "location": "orbit",
+        "transition": "same",
+        "why": "Khoảng nghỉ ngắn sau va chạm"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Khoảng nghỉ ngắn sau va chạm",
+      "audio_intent": "hush"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 5,
+      "copy": [
+        "TÌM KIẾM",
+        "SỰ SỐNG"
+      ],
+      "spoken": "Nhân loại đã dành hàng thế kỷ để tìm kiếm sự sống ngoài Trái Đất.",
+      "caption": "TÌM KIẾM · SỰ SỐNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "THẬT TRỚ TRÊU",
+      "result": "TÌM KIẾM SỰ SỐNG",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "magnify",
+      "shot": "telescope",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "step": "verify",
+      "scene_ids": [
+        "space_stars",
+        "globe"
+      ],
+      "pose_intent": "Tìm kiếm sự sống",
+      "continuity": {
+        "world": "simulation",
+        "location": "orbit",
+        "transition": "same",
+        "why": "Giữ kính thiên văn dễ nhận diện"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ kính thiên văn dễ nhận diện",
+      "audio_intent": "chime"
+    },
+    {
+      "act": "conclusion",
+      "move": "notice",
+      "seconds": 4,
+      "copy": [
+        "VỪA TÌM THẤY",
+        "ĐÃ VA CHẠM"
+      ],
+      "spoken": "Đến lúc tìm thấy, hai bên lại đâm thẳng vào nhau.",
+      "caption": "VỪA TÌM THẤY · ĐÃ VA CHẠM",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b15"
+        ],
+        "reason": "In the stipulated collision scenario, the two inhabited Earth-like planets collide; this is not a real-world prediction."
+      },
+      "cause": "TÌM KIẾM SỰ SỐNG",
+      "result": "VỪA TÌM THẤY ĐÃ VA CHẠM",
+      "sound": "step",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "look_back",
+      "shot": "collision",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "planet_collision",
+        "globe"
+      ],
+      "pose_intent": "Ngoái nhìn va chạm",
+      "continuity": {
+        "world": "simulation",
+        "location": "orbit",
+        "transition": "same",
+        "why": "Nhấn nghịch lý cuối"
+      },
+      "camera_intent": "reaction",
+      "camera_reason": "Nhấn nghịch lý cuối",
+      "audio_intent": "impact"
+    },
+    {
+      "act": "conclusion",
+      "move": "recover",
+      "seconds": 4,
+      "copy": [
+        "CUỐI CÙNG",
+        "ĐƯỢC NGHỈ"
+      ],
+      "spoken": "Còn Cục Lạ, cuối cùng cũng được nghỉ làm.",
+      "caption": "CUỐI CÙNG · ĐƯỢC NGHỈ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "VỪA TÌM THẤY ĐÃ VA CHẠM",
+      "result": "CUỐI CÙNG ĐƯỢC NGHỈ",
+      "sound": "swish",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "turn_front",
+      "shot": "clock",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "epilogue": true,
+      "scene_ids": [
+        "living_room"
+      ],
+      "pose_intent": "Đối diện khán giả",
+      "continuity": {
+        "world": "coast",
+        "location": "room",
+        "transition": "return",
+        "why": "Đổi nhịp sang kết hài"
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Đổi nhịp sang kết hài",
+      "audio_intent": "comic",
+      "humor": {
+        "kind": "reversal",
+        "reason": "Đối diện khán giả"
+      }
+    },
+    {
+      "act": "conclusion",
+      "move": "tug",
+      "seconds": 2,
+      "copy": [
+        "NGÀY NGHỈ",
+        "VĨNH VIỄN"
+      ],
+      "spoken": "Vĩnh viễn.",
+      "caption": "NGÀY NGHỈ · VĨNH VIỄN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "CUỐI CÙNG ĐƯỢC NGHỈ",
+      "result": "NGÀY NGHỈ VĨNH VIỄN",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "end",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "epilogue": true,
+      "scene_ids": [
+        "living_room"
+      ],
+      "pose_intent": "Phản ứng ngắn ở câu kết",
+      "continuity": {
+        "world": "coast",
+        "location": "room",
+        "transition": "same",
+        "why": "Giữ yên cho câu chốt ngắn"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ yên cho câu chốt ngắn",
+      "audio_intent": "hush",
+      "humor": {
+        "kind": "deadpan",
+        "reason": "Phản ứng ngắn ở câu kết"
+      }
+    }
+  ],
+  "library_schema": 1,
+  "series_id": "fiction",
+  "learning_applied": [
+    "L002",
+    "L005",
+    "L006",
+    "L009",
+    "L012",
+    "L014"
+  ]
+}

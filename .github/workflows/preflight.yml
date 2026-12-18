@@ -1,0 +1,120 @@
+name: Cục Lạ · Preflight (kiểm tra trước, không giọng, không dựng)
+# Codex/GPT/Claude: đẩy tập lên nhánh draft/<slug>, đọc báo cáo ở đây, sửa HẾT lỗi, PREFLIGHT OK mới đưa lên main.
+on:
+  push:
+    branches: ['draft/**']
+  workflow_dispatch:
+    inputs:
+      slug:
+        description: Tên thư mục tập trong episodes/
+        required: true
+concurrency:
+  group: preflight-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: write
+  actions: write
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/checkout@v4
+        with:
+          ref: voice-bank
+          path: voice-bank
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Visual V2.2 assets (story gate chạy trong preflight.py)
+        run: python visual_v22/check.py verify
+      - name: Cài môi trường (giống produce.yml)
+        run: bash studio/v8/tools/setup_env.sh
+      - name: Chọn tập
+        id: pick
+        env:
+          SLUG: ${{ inputs.slug }}
+        run: |
+          if [ -n "$SLUG" ]; then list="$SLUG"; else
+            list=$(git diff --name-only origin/main...HEAD -- 'episodes/*/story.json' | cut -d/ -f2 | sort -u | tr '\n' ' ')
+          fi
+          echo "list=$list" >> "$GITHUB_OUTPUT"; echo "Tập: $list"
+      - name: Preflight (--fix tự sửa phần máy móc, báo lỗi chất lượng kèm gợi ý)
+        id: pf
+        env:
+          CUCLA_FONTS: ${{ github.workspace }}/fonts/STAGWARH_Fonts
+          LIST: ${{ steps.pick.outputs.list }}
+        run: |
+          set -o pipefail
+          ok=0
+          for s in $LIST; do
+            python studio/v8/tools/preflight.py "episodes/$s/story.json" --fix 2>&1 | tee "preflight-$s.txt" || ok=1
+            { echo "### $s"; echo '```'; tail -60 "preflight-$s.txt"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          done
+          echo "ok=$ok" >> "$GITHUB_OUTPUT"
+          exit $ok
+      - name: Commit phần --fix tự sửa về nhánh nháp (không đổi lời đọc)
+        if: always() && github.event_name == 'push' && startsWith(github.ref, 'refs/heads/draft/')
+        run: |
+          git config user.name "cucla-preflight[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add episodes library/atlas library/objects.json 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "preflight --fix: tự sửa phần máy móc [skip ci]"
+            git push origin HEAD:${GITHUB_REF#refs/heads/}
+            echo "Đã commit phần tự sửa — git pull nhánh nháp trước khi sửa tiếp." >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: preflight-${{ github.run_id }}
+          path: |
+            preflight-*.txt
+            work/*/preview_contact.jpg
+            work/*/preview_report.json
+            work/*/cover.jpg
+            work/*/aligned_preview_contact.jpg
+            work/*/aligned_preview_report.json
+            work/*/reveal_report.json
+            work/*/align_report.json
+          if-no-files-found: ignore
+
+      - name: Auto-production sau Preflight PASS (chỉ nhánh đã duyệt nội dung)
+        if: success() && steps.pf.outputs.ok == '0' && github.event_name == 'push' && startsWith(github.ref, 'refs/heads/draft/approved-')
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LIST: ${{ steps.pick.outputs.list }}
+        run: |
+          set -euo pipefail
+          slug="${GITHUB_REF_NAME#draft/approved-}"
+          [[ "$slug" =~ ^[a-z][a-z0-9_]{0,55}$ ]]
+          [[ "$(echo "$LIST" | xargs)" = "$slug" ]]
+          test -s "work/$slug/preview_contact.jpg"
+          test -s "work/$slug/preview_report.json"
+          grep -q 'PREFLIGHT OK' "preflight-$slug.txt"
+          git fetch origin main "${GITHUB_REF_NAME}"
+          test "$(git rev-parse HEAD)" = "$(git rev-parse "origin/$GITHUB_REF_NAME")"
+          git merge-base --is-ancestor origin/main HEAD
+          test "$(git diff --name-only origin/main HEAD -- 'episodes/*/story.json')" = "episodes/$slug/story.json"
+          # The auto-promotion token must never promote workflow edits.
+          test -z "$(git diff --name-only origin/main HEAD -- .github/workflows)"
+          python - "$slug" <<'PY'
+          import json, subprocess, sys
+          from pathlib import Path
+          p=f"episodes/{sys.argv[1]}/story.json"
+          new=json.loads(Path(p).read_text())
+          if new.get("format")!="longform":
+              assert new.get("editing_standard")=="smooth_v2", "HOLD: new short requires smooth_v2"
+          old=subprocess.run(["git","show",f"origin/main:{p}"],capture_output=True,text=True)
+          if old.returncode==0:
+              assert int(new.get("version",1))>int(json.loads(old.stdout).get("version",1)), "HOLD: revision must increment version"
+          PY
+          sha=$(git rev-parse HEAD)
+          # GITHUB_TOKEN pushes don't trigger push workflows; explicitly dispatch exactly once.
+          git push origin HEAD:main
+          gh workflow run produce.yml --ref main -f slug="$slug" -f stop=register -f expected_sha="$sha"
+          echo "AUTO PRODUCTION DISPATCHED slug=$slug sha=$sha" | tee -a "$GITHUB_STEP_SUMMARY"

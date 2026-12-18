@@ -1,0 +1,22 @@
+# Thủy tinh bất tử? — Chủ kênh đã duyệt
+
+- 5s | hammer | Cục Lạ cho búa đập xuống một giọt thủy tinh. Nó chẳng hề hấn gì!
+- 6.3s | phone | Khoan... nếu đem thứ này làm kính điện thoại thì còn ai phải thay màn hình nữa?
+- 3.3s | press | Cục Lạ quyết định đưa nó vào máy ép.
+- 7.7s | press | Trong thí nghiệm thực tế, phần đầu của giọt thủy tinh chịu được lực tương đương trọng lượng hơn một tấn.
+- 3s | press | Một giọt bé xíu mà lì đến vậy!
+- 3.7s | hot | Bí mật bắt đầu từ lúc nó được sinh ra.
+- 5.5s | quench | Khi thủy tinh nóng chảy rơi vào nước lạnh, lớp bên ngoài đông cứng trước.
+- 3s | thermal | Nhưng phần bên trong vẫn còn nóng.
+- 7s | stress | Khi nguội đi, phần lõi muốn co lại, tạo ra lực kéo bên trong và lực nén bên ngoài.
+- 4.8s | stress | Giống như một bộ áo giáp đang ép chặt lấy một quả bóng.
+- 5.5s | crack | Khi búa đập xuống, lớp ngoài bị nén khiến vết nứt rất khó lan rộng.
+- 3.7s | stress | Nhưng bên trong, năng lượng vẫn đang bị giữ lại.
+- 5.5s | crack | Chỉ cần một vết nứt chạm được vào vùng lõi, mọi chuyện sẽ thay đổi.
+- 3.3s | identify | Đây chính là giọt thủy tinh Hoàng tử Rupert.
+- 4.4s | tail | Và nó có một điểm yếu chết người. Chính là... chiếc đuôi!
+- 4.1s | fracture | Khi đuôi gãy, vết nứt lao xuyên qua giọt thủy tinh
+- 4.1s | fracture | với tốc độ khoảng một nghìn bảy trăm mét mỗi giây.
+- 4.8s | shards | Trong một thí nghiệm, nó vỡ thành khoảng hai mươi hai nghìn mảnh!
+- 4.1s | package | Cục Lạ vừa bán được một giọt thủy tinh chống vỡ.
+- 3.3s | gag | Khách đặt một món. Giao tới... hai vạn món!

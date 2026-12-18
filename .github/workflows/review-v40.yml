@@ -1,0 +1,51 @@
+name: Cục Lạ · Nhập bản V40 đã duyệt hình
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: review-v40
+  cancel-in-progress: false
+jobs:
+  import-clip:
+    if: github.repository == 'cuclastudio-svg/cucla-studio' && github.event.repository.private && ((github.event_name == 'release' && github.event.release.tag_name == 'cucla-v40' && github.event.release.target_commitish == 'main') || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    env:
+      SOURCE_RUN: ${{ github.run_id }}
+      SOURCE_SHA: ${{ github.sha }}
+      SOURCE_ARTIFACT: cucla-v40-review
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: distribution
+      - name: Read only the pinned private release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download cucla-v40 --pattern Cucla_V40_DangNgay.zip
+      - name: Verify exact ZIP and decode master against the V40 report
+        run: |
+          echo "d612030b75e657319baab8f72c128c1a451855f439d2fc73efd6e820614016fb  Cucla_V40_DangNgay.zip" | sha256sum -c -
+          cp -r distribution/episodes/v40 source
+          unzip -p Cucla_V40_DangNgay.zip Cucla_V40_Elio.mp4 > source/Cucla-V38-Elio.mp4
+          command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y ffmpeg)
+          python3 distribution/export.py pack --version 40
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cucla-v40-review
+          path: bundle/
+          retention-days: 14
+          overwrite: true
+      - name: Send to owner review only
+        env:
+          CUCLA_BACKEND_URL: https://cucla-review.cucla-studio.workers.dev
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python3 distribution/export.py register
+      - uses: actions/upload-artifact@v4
+        with:
+          name: receipt-v40-${{ github.run_attempt }}
+          path: bundle/ingest_receipt.json
+          retention-days: 30

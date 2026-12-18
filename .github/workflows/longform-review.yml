@@ -1,0 +1,41 @@
+name: Cục Lạ · Thẻ duyệt phim dài
+on:
+  push:
+    branches: [main]
+    paths: ['longform/review-request.json']
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+concurrency:
+  group: cucla-long-review
+  cancel-in-progress: false
+jobs:
+  review:
+    if: github.ref == 'refs/heads/main' && github.repository == 'cuclastudio-svg/cucla-studio' && github.event.repository.private
+    runs-on: ubuntu-24.04
+    environment: cucla-control
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: selection
+        run: |
+          python3 -c 'from longform.review import selection; r=selection()[1]; print("source=",r["source"],sep=""); print("archive=",r["archive"],sep="")' >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ steps.selection.outputs.source }}
+          name: cucla-longform-master
+          path: input
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ steps.selection.outputs.archive }}
+          name: private-index
+          path: checkpoint
+      - run: which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - run: python3 -Bu -m longform.review
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}

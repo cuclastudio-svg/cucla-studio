@@ -1,0 +1,1765 @@
+{
+  "slug": "cat_lun",
+  "title": "Cát lún có nuốt chửng bạn như trong phim?",
+  "version": 1,
+  "format": "short",
+  "visual_setup": "cucla_v22",
+  "mood": "comedy",
+  "set": "v22_sets",
+  "quiet33": true,
+  "library_schema": 1,
+  "series_id": "fiction",
+  "editing_standard": "smooth_v2",
+  "learning_applied": [
+    "L019",
+    "L020",
+    "L053",
+    "L064",
+    "L067",
+    "L069"
+  ],
+  "voice_tone": "short_comedy",
+  "sources": [
+    {
+      "url": "https://www.nature.com/articles/437635a",
+      "locator": "Khaldoun, Eiser, Wegdam, Bonn, Nature 437, 635 (2005), DOI 10.1038/437635a",
+      "finding": "Người không thể bị hút chìm hoàn toàn; cát lún hóa lỏng khi chịu ứng suất; rút bàn chân cần lực cỡ 10^4 N, gần bằng nhấc ô tô cỡ trung."
+    },
+    {
+      "url": "https://www.nationalgeographic.com/science/article/quicksand-science-why-it-traps-how-to-escape/",
+      "locator": "National Geographic, 28/09/2005, phỏng vấn nhóm tác giả",
+      "finding": "Cát lún ~2 g/ml, người ~1 g/ml, chìm tới khoảng thắt lưng; ngọ nguậy chân để nước len vào; thủy triều lên có thể gây chết đuối."
+    },
+    {
+      "url": "https://www.nature.com/news/2005/050926/full/news050926-9.html",
+      "locator": "Nature News, 28/09/2005",
+      "finding": "Bi nhôm có khối lượng riêng ngang người đặt trên cát lún tự pha; rung lên thì bi chìm một phần."
+    },
+    {
+      "url": "https://www.earthdate.org/episodes/caught-in-quicksand",
+      "locator": "EarthDate 145, Caught in Quicksand",
+      "finding": "Ngả lưng chậm, ngọ nguậy chân nhỏ để nước làm lỏng cát nén; đã có người chết đuối khi triều lên."
+    },
+    {
+      "url": "https://www.sciencefocus.com/news/simple-trick-to-escape-quicksand",
+      "locator": "BBC Science Focus, hướng dẫn thoát cát lún",
+      "finding": "Nguy hiểm thật là nước triều dâng; gọi cứu hộ ngay, bình tĩnh, ngả người để dàn trọng lượng."
+    }
+  ],
+  "science": {
+    "assumptions": [
+      "Cục Lạ, Bíp và điệu nhảy là hư cấu; rung động làm cát bão hòa nước hóa lỏng là có thật.",
+      "Nghiên cứu dùng cát lún mặn ở Iran và mẫu tự pha; cát lún nơi khác có thể khác."
+    ],
+    "limits": [
+      "Bể bi, cân đòn và hạt cát là hình minh họa, không đúng tỷ lệ; nghiên cứu dùng bi nhôm đường kính 4 mm.",
+      "Lực cỡ 10^4 N tính cho việc rút chân ở tốc độ khoảng 1 cm/giây.",
+      "Không chìm hẳn không có nghĩa là an toàn: triều dâng, lạnh và kiệt sức vẫn có thể gây chết người."
+    ],
+    "review_hash": "58c762de94fb1425bd2cb7bd6074fa934f0b8370dedab3149de1a3c66e5bc4d8"
+  },
+  "story": {
+    "mode": "storytelling",
+    "premise": "Bíp nhảy làm cát hóa lỏng khiến Cục Lạ mắc kẹt.",
+    "goal": "Hiểu vì sao cát lún giữ chân nhưng không nuốt người.",
+    "question": "Cát lún có nuốt chửng người như trong phim không?",
+    "answer": "cát lún không nuốt chửng ta",
+    "gag": "Cục Lạ thoát ra nhưng cái quần thì ở lại.",
+    "initial_state": "Cục Lạ và Bíp đang chơi trên bãi cát sát mép nước."
+  },
+  "cover": {
+    "template": "bright_v1",
+    "top": "CÁT LÚN",
+    "box": "NUỐT NGƯỜI?",
+    "background_id": "v22_beach_flat",
+    "mascot": {
+      "pose": "surprise",
+      "x": 370,
+      "y": 1560,
+      "sand": 1400,
+      "bip": {
+        "pose": "bip_alert",
+        "x": 800,
+        "y": 1480,
+        "h": 320
+      }
+    }
+  },
+  "cover_title": "CÁT LÚN NUỐT NGƯỜI?",
+  "distribution": {
+    "fb": "Bíp nhảy một điệu, Cục Lạ lún tới cạp quần. Cát lún có nuốt người như phim không?",
+    "yt_title": "Cát lún có nuốt chửng bạn như trong phim?",
+    "yt_desc": "Nghiên cứu trên Nature năm 2005 cho thấy người không thể chìm hẳn trong cát lún, nhưng rút chân ra thì rất khó. Nguy hiểm thật là thủy triều: gặp nạn hãy gọi cứu hộ ngay.",
+    "tiktok": "Kẹt cát lún thì đừng giật chân. Cục Lạ trả giá bằng cái quần."
+  },
+  "mise_goma": {
+    "enabled": false,
+    "reason": "Giữ nhịp lời và cú hé lộ."
+  },
+  "beats": [
+    {
+      "act": "hook",
+      "move": "startle",
+      "seconds": 4.8,
+      "copy": [
+        "BÍP VỪA NHẢY",
+        "AI BỊ LÚN?"
+      ],
+      "spoken": "Bíp nhảy một điệu trên bãi biển. Cục Lạ lún xuống tận đầu gối!",
+      "caption": "BÍP VỪA NHẢY · AI BỊ LÚN?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "Cục Lạ và Bíp đang chơi trên bãi cát sát mép nước.",
+      "result": "Bíp nhảy rung cát ở mép hố, Cục Lạ lún tới gối.",
+      "hit": "surprise",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "v22_quicksand_pit"
+      ],
+      "pose_intent": "Bíp nhảy rung cát ở mép hố, Cục Lạ lún tới gối.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "cat_lun",
+        "location": "v22_quicksand_pit",
+        "transition": "open",
+        "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ khung để nhìn rõ mặt cát và điểm tiếp xúc.",
+      "audio_intent": "air",
+      "v22": {
+        "scene": "v22_quicksand_pit",
+        "actors": [
+          {
+            "id": "cucla",
+            "pose": "front",
+            "x": 400,
+            "y": 1357,
+            "h": 720,
+            "sand": 1262,
+            "move": "sink",
+            "at": 0.5,
+            "by": 0.13
+          },
+          {
+            "id": "bip",
+            "pose": "bip_stomp",
+            "x": 850,
+            "y": 1140,
+            "h": 290,
+            "move": "hop",
+            "at": 0.08
+          }
+        ],
+        "fx": [
+          {
+            "kind": "rings",
+            "x": 850,
+            "y": 1140,
+            "at": 0.16
+          }
+        ]
+      }
+    },
+    {
+      "act": "problem",
+      "move": "brace",
+      "seconds": 3.8,
+      "copy": [
+        "CÀNG VÙNG VẪY",
+        "CÀNG LÚN"
+      ],
+      "spoken": "Càng vùng vẫy, càng lún. Giờ cát đã tới cạp quần!",
+      "caption": "CÀNG VÙNG VẪY · CÀNG LÚN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "Bíp nhảy rung cát ở mép hố, Cục Lạ lún tới gối.",
+      "result": "Hai tay giữ quần, gồng người; cát tới cạp quần.",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "v22_quicksand_pit"
+      ],
+      "pose_intent": "Hai tay giữ quần, gồng người; cát tới cạp quần.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "cat_lun",
+        "location": "v22_quicksand_pit",
+        "transition": "same",
+        "why": "Cùng bối cảnh, đổi trạng thái cát."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ khung để nhìn rõ mặt cát và điểm tiếp xúc.",
+      "audio_intent": "air",
+      "v22": {
+        "scene": "v22_quicksand_pit",
+        "actors": [
+          {
+            "id": "cucla",
+            "pose": "strain",
+            "x": 455,
+            "y": 1447,
+            "h": 720,
+            "sand": 1262,
+            "move": "sink",
+            "at": 0.3,
+            "by": 0.12
+          },
+          {
+            "id": "bip",
+            "pose": "bip_alert",
+            "x": 860,
+            "y": 1140,
+            "h": 290,
+            "flip": false
+          }
+        ],
+        "fx": [
+          {
+            "kind": "burst",
+            "x": 440,
+            "y": 930,
+            "r": 330,
+            "at": 0.3
+          }
+        ]
+      }
+    },
+    {
+      "act": "problem",
+      "move": "wait",
+      "seconds": 4.8,
+      "copy": [
+        "TRONG PHIM",
+        "CHỈ CÒN CÁI MŨ"
+      ],
+      "spoken": "Trong phim, cảnh này luôn kết thúc bằng một cái mũ nổi lềnh bềnh.",
+      "caption": "TRONG PHIM · CHỈ CÒN CÁI MŨ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "Hai tay giữ quần, gồng người; cát tới cạp quần.",
+      "result": "Hai bạn ngồi xem phim cũ, màn ảnh chỉ còn cái mũ.",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "v22_cinema"
+      ],
+      "pose_intent": "Hai bạn ngồi xem phim cũ, màn ảnh chỉ còn cái mũ.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "cat_lun",
+        "location": "v22_cinema",
+        "transition": "cutaway",
+        "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ khung để nhìn rõ mặt cát và điểm tiếp xúc.",
+      "audio_intent": "air",
+      "v22": {
+        "scene": "v22_cinema",
+        "actors": [
+          {
+            "id": "cucla",
+            "pose": "rear180",
+            "x": 400,
+            "y": 1560,
+            "h": 620
+          },
+          {
+            "id": "bip",
+            "pose": "bip_back",
+            "x": 770,
+            "y": 1500,
+            "h": 330
+          }
+        ],
+        "props": [
+          {
+            "id": "hat",
+            "x": 540,
+            "y": 915,
+            "w": 190,
+            "move": "drop",
+            "by": 120,
+            "at": 0.45
+          },
+          {
+            "id": "seats",
+            "x": 540,
+            "y": 1920,
+            "w": 1080,
+            "z": 3
+          }
+        ]
+      }
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 3.8,
+      "copy": [
+        "SỰ THẬT LÀ",
+        "KHÔNG NUỐT NỔI"
+      ],
+      "spoken": "Nhưng thật ra, cát lún không thể nuốt trọn một người!",
+      "caption": "SỰ THẬT LÀ · KHÔNG NUỐT NỔI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "Hai bạn ngồi xem phim cũ, màn ảnh chỉ còn cái mũ.",
+      "result": "Cục Lạ dừng lún ngang cạp quần; vạch vàng đánh dấu mức cát.",
+      "hit": "wow",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "v22_quicksand_pit"
+      ],
+      "pose_intent": "Cục Lạ dừng lún ngang cạp quần; vạch vàng đánh dấu mức cát.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "cat_lun",
+        "location": "v22_quicksand_pit",
+        "transition": "cutaway",
+        "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+      },
+      "camera_intent": "push",
+      "camera_reason": "Đẩy nhẹ một lần vào mức cát.",
+      "audio_intent": "air",
+      "v22": {
+        "scene": "v22_quicksand_pit",
+        "actors": [
+          {
+            "id": "cucla",
+            "pose": "front_half",
+            "x": 420,
+            "y": 1447,
+            "h": 720,
+            "sand": 1262
+          },
+          {
+            "id": "bip",
+            "pose": "bip_look_up",
+            "x": 805,
+            "y": 1140,
+            "h": 280,
+            "move": "pop",
+            "at": 0.3
+          }
+        ],
+        "fx": [
+          {
+            "kind": "level",
+            "x": 540,
+            "y": 1258,
+            "at": 0.25
+          }
+        ],
+        "zoom": [
+          1,
+          1.07
+        ]
+      },
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 6.8,
+      "copy": [
+        "NĂM 2005",
+        "PHA CÁT LÚN"
+      ],
+      "spoken": "Năm hai nghìn không trăm lẻ năm, các nhà khoa học ở Hà Lan tự pha cát lún để thử.",
+      "caption": "NĂM 2005 · PHA CÁT LÚN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      "cause": "Cục Lạ dừng lún ngang cạp quần; vạch vàng đánh dấu mức cát.",
+      "result": "Phòng thí nghiệm: bể cát trên bàn, Cục Lạ giới thiệu.",
+      "hit": "explain",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "v22_lab"
+      ],
+      "pose_intent": "Phòng thí nghiệm: bể cát trên bàn, Cục Lạ giới thiệu.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "cat_lun",
+        "location": "v22_lab",
+        "transition": "cutaway",
+        "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ khung để nhìn rõ mặt cát và điểm tiếp xúc.",
+      "audio_intent": "air",
+      "v22": {
+        "scene": "v22_lab",
+        "actors": [
+          {
+            "id": "cucla",
+            "pose": "explain",
+            "x": 228,
+            "y": 1345,
+            "h": 570,
+            "move": "hop",
+            "at": 0.1
+          },
+          {
+            "id": "bip",
+            "pose": "bip_sit",
+            "x": 935,
+            "y": 1108,
+            "h": 175
+          }
+        ],
+        "props": [
+          {
+            "id": "table",
+            "x": 735,
+            "y": 1370,
+            "w": 680
+          }
+        ],
+        "fx": [
+          {
+            "kind": "tank",
+            "x": 655,
+            "y": 1106,
+            "z": 1.5
+          }
+        ]
+      },
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 4.8,
+      "copy": [
+        "BI ĐÓNG VAI",
+        "NGƯỜI"
+      ],
+      "spoken": "Họ thả vào những viên bi có khối lượng riêng bằng cơ thể người.",
+      "caption": "BI ĐÓNG VAI · NGƯỜI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      "cause": "Phòng thí nghiệm: bể cát trên bàn, Cục Lạ giới thiệu.",
+      "result": "Bốn viên bi rơi lên mặt cát trong bể.",
+      "hit": "explain",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "v22_lab"
+      ],
+      "pose_intent": "Bốn viên bi rơi lên mặt cát trong bể.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "cat_lun",
+        "location": "v22_lab",
+        "transition": "same",
+        "why": "Cùng bối cảnh, đổi trạng thái cát."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ khung để nhìn rõ mặt cát và điểm tiếp xúc.",
+      "audio_intent": "air",
+      "v22": {
+        "scene": "v22_lab",
+        "actors": [
+          {
+            "id": "cucla",
+            "pose": "think",
+            "x": 228,
+            "y": 1345,
+            "h": 570
+          },
+          {
+            "id": "bip",
+            "pose": "bip_look_up",
+            "x": 930,
+            "y": 1108,
+            "h": 172
+          }
+        ],
+        "props": [
+          {
+            "id": "table",
+            "x": 735,
+            "y": 1370,
+            "w": 680
+          }
+        ],
+        "fx": [
+          {
+            "kind": "tank",
+            "x": 655,
+            "y": 1106,
+            "beads": 1,
+            "drop": 1,
+            "to": 0,
+            "at": 0.2,
+            "z": 1.5
+          }
+        ]
+      },
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 3.2,
+      "copy": [
+        "CẢ BỂ RUNG LÊN",
+        "BI CÓ CHÌM?"
+      ],
+      "spoken": "Họ rung lên. Bi chỉ chìm một phần!",
+      "caption": "CẢ BỂ RUNG LÊN · BI CÓ CHÌM?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      "cause": "Bốn viên bi rơi lên mặt cát trong bể.",
+      "result": "Bíp giậm rung bàn; bi chìm một phần rồi dừng.",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "v22_lab"
+      ],
+      "pose_intent": "Bíp giậm rung bàn; bi chìm một phần rồi dừng.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "cat_lun",
+        "location": "v22_lab",
+        "transition": "same",
+        "why": "Cùng bối cảnh, đổi trạng thái cát."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ khung để nhìn rõ mặt cát và điểm tiếp xúc.",
+      "audio_intent": "air",
+      "v22": {
+        "scene": "v22_lab",
+        "actors": [
+          {
+            "id": "cucla",
+            "pose": "three",
+            "x": 228,
+            "y": 1345,
+            "h": 570,
+            "next": "surprise",
+            "next_at": 0.55
+          },
+          {
+            "id": "bip",
+            "pose": "bip_stomp",
+            "x": 930,
+            "y": 1108,
+            "h": 180,
+            "move": "hop",
+            "at": 0.05
+          }
+        ],
+        "props": [
+          {
+            "id": "table",
+            "x": 735,
+            "y": 1370,
+            "w": 680
+          }
+        ],
+        "fx": [
+          {
+            "kind": "tank",
+            "x": 655,
+            "y": 1106,
+            "beads": 1,
+            "from": 0,
+            "to": 0.62,
+            "shake": 1,
+            "at": 0.15,
+            "z": 1.5
+          }
+        ]
+      },
+      "step": "consequence"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 3.6,
+      "copy": [
+        "CÙNG THỂ TÍCH",
+        "NẶNG GẤP ĐÔI"
+      ],
+      "spoken": "Vì cát lún đặc gấp đôi cơ thể chúng ta.",
+      "caption": "CÙNG THỂ TÍCH · NẶNG GẤP ĐÔI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          1
+        ]
+      },
+      "cause": "Bíp giậm rung bàn; bi chìm một phần rồi dừng.",
+      "result": "Cân đòn: hai khối cùng cỡ, khối cát nặng hơn.",
+      "hit": "explain",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "v22_lab"
+      ],
+      "pose_intent": "Cân đòn: hai khối cùng cỡ, khối cát nặng hơn.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "cat_lun",
+        "location": "v22_lab",
+        "transition": "same",
+        "why": "Cùng bối cảnh, đổi trạng thái cát."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ khung để nhìn rõ mặt cát và điểm tiếp xúc.",
+      "audio_intent": "air",
+      "v22": {
+        "scene": "v22_lab",
+        "actors": [
+          {
+            "id": "cucla",
+            "pose": "point",
+            "x": 235,
+            "y": 1345,
+            "h": 560,
+            "move": "pop",
+            "at": 0.1
+          },
+          {
+            "id": "bip",
+            "pose": "bip_sit",
+            "x": 760,
+            "y": 1385,
+            "h": 190
+          }
+        ],
+        "props": [
+          {
+            "id": "table",
+            "x": 735,
+            "y": 1370,
+            "w": 660
+          }
+        ],
+        "fx": [
+          {
+            "kind": "density",
+            "x": 745,
+            "y": 1082,
+            "at": 0.2,
+            "z": 1.5
+          }
+        ]
+      },
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "recover",
+      "seconds": 4.1,
+      "copy": [
+        "NGƯỜI NỔI",
+        "NHƯ CHIẾC PHAO"
+      ],
+      "spoken": "Nên ta nổi, như chiếc phao, và dừng lại tầm thắt lưng.",
+      "caption": "NGƯỜI NỔI · NHƯ CHIẾC PHAO",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          1
+        ]
+      },
+      "cause": "Cân đòn: hai khối cùng cỡ, khối cát nặng hơn.",
+      "result": "Cục Lạ nhô lên rồi đứng yên ngang thắt lưng.",
+      "hit": "wow",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "v22_quicksand_pit"
+      ],
+      "pose_intent": "Cục Lạ nhô lên rồi đứng yên ngang thắt lưng.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "cat_lun",
+        "location": "v22_quicksand_pit",
+        "transition": "cutaway",
+        "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ khung để nhìn rõ mặt cát và điểm tiếp xúc.",
+      "audio_intent": "air",
+      "v22": {
+        "scene": "v22_quicksand_pit",
+        "actors": [
+          {
+            "id": "cucla",
+            "pose": "explain",
+            "x": 400,
+            "y": 1447,
+            "h": 720,
+            "sand": 1262,
+            "move": "sink",
+            "by": -0.09,
+            "at": 0.1
+          },
+          {
+            "id": "bip",
+            "pose": "bip_happy",
+            "x": 860,
+            "y": 1140,
+            "h": 290
+          }
+        ],
+        "props": [
+          {
+            "id": "buoy",
+            "x": 830,
+            "y": 1330,
+            "w": 170,
+            "move": "pop",
+            "at": 0.35,
+            "z": 3
+          }
+        ]
+      },
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 3.1,
+      "copy": [
+        "NỔI RỒI MÀ",
+        "SAO VẪN KẸT?"
+      ],
+      "spoken": "Vậy sao Cục Lạ không rút nổi chân ra?",
+      "caption": "NỔI RỒI MÀ · SAO VẪN KẸT?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "Cục Lạ nhô lên rồi đứng yên ngang thắt lưng.",
+      "result": "Gồng kéo quần một lần rồi chịu thua.",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "v22_quicksand_pit"
+      ],
+      "pose_intent": "Gồng kéo quần một lần rồi chịu thua.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "cat_lun",
+        "location": "v22_quicksand_pit",
+        "transition": "same",
+        "why": "Cùng bối cảnh, đổi trạng thái cát."
+      },
+      "camera_intent": "push",
+      "camera_reason": "Đẩy nhẹ một lần vào mức cát.",
+      "audio_intent": "air",
+      "v22": {
+        "scene": "v22_quicksand_pit",
+        "actors": [
+          {
+            "id": "cucla",
+            "pose": "strain",
+            "x": 455,
+            "y": 1432,
+            "h": 720,
+            "sand": 1262,
+            "move": "shake",
+            "at": 0.2
+          },
+          {
+            "id": "bip",
+            "pose": "bip_sniff",
+            "x": 805,
+            "y": 1140,
+            "h": 280
+          }
+        ],
+        "zoom": [
+          1,
+          1.06
+        ]
+      },
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 2.9,
+      "copy": [
+        "BỊ RUNG",
+        "CÁT HÓA LỎNG"
+      ],
+      "spoken": "Khi bị rung, cát lỏng ra như cháo.",
+      "caption": "BỊ RUNG · CÁT HÓA LỎNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      "cause": "Gồng kéo quần một lần rồi chịu thua.",
+      "result": "Mặt cắt: Bíp giậm, hạt cát quanh chân tách ra.",
+      "hit": "explain",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "v22_sand_section"
+      ],
+      "pose_intent": "Mặt cắt: Bíp giậm, hạt cát quanh chân tách ra.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "cat_lun",
+        "location": "v22_sand_section",
+        "transition": "cutaway",
+        "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ khung để nhìn rõ mặt cát và điểm tiếp xúc.",
+      "audio_intent": "air",
+      "v22": {
+        "scene": "v22_sand_section",
+        "actors": [
+          {
+            "id": "cucla",
+            "pose": "front",
+            "x": 380,
+            "y": 1180,
+            "h": 700
+          },
+          {
+            "id": "bip",
+            "pose": "bip_stomp",
+            "x": 830,
+            "y": 1004,
+            "h": 270,
+            "move": "hop",
+            "at": 0.05
+          }
+        ],
+        "fx": [
+          {
+            "kind": "grains",
+            "x": 390,
+            "y": 1030,
+            "state": "loose",
+            "at": 0.2,
+            "z": 1.5
+          },
+          {
+            "kind": "rings",
+            "x": 830,
+            "y": 1004,
+            "at": 0.15
+          }
+        ]
+      },
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 4.1,
+      "copy": [
+        "LẮNG XUỐNG",
+        "NÉN CHẶT"
+      ],
+      "spoken": "Rồi hạt cát lắng xuống, nén chặt quanh chân như xi măng.",
+      "caption": "LẮNG XUỐNG · NÉN CHẶT",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          1,
+          3
+        ]
+      },
+      "cause": "Mặt cắt: Bíp giậm, hạt cát quanh chân tách ra.",
+      "result": "Hạt cát khít lại, giữ chặt hai chân.",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "v22_sand_section"
+      ],
+      "pose_intent": "Hạt cát khít lại, giữ chặt hai chân.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "cat_lun",
+        "location": "v22_sand_section",
+        "transition": "same",
+        "why": "Cùng bối cảnh, đổi trạng thái cát."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ khung để nhìn rõ mặt cát và điểm tiếp xúc.",
+      "audio_intent": "air",
+      "v22": {
+        "scene": "v22_sand_section",
+        "actors": [
+          {
+            "id": "cucla",
+            "pose": "surprise",
+            "x": 380,
+            "y": 1180,
+            "h": 700
+          },
+          {
+            "id": "bip",
+            "pose": "bip_alert",
+            "x": 830,
+            "y": 1004,
+            "h": 270
+          }
+        ],
+        "fx": [
+          {
+            "kind": "grains",
+            "x": 390,
+            "y": 1030,
+            "state": "pack",
+            "at": 0.25,
+            "take": 1.4,
+            "z": 1.5
+          }
+        ]
+      },
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "tug",
+      "seconds": 5.2,
+      "copy": [
+        "RÚT MỘT CHÂN",
+        "CẦN BAO NHIÊU?"
+      ],
+      "spoken": "Rút một bàn chân lên từ từ cần lực đủ nhấc cả chiếc ô tô!",
+      "caption": "RÚT MỘT CHÂN · CẦN BAO NHIÊU?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      "cause": "Hạt cát khít lại, giữ chặt hai chân.",
+      "result": "Mũi tên lực kéo chân; chiếc ô tô chỉ hiện khi đọc tới.",
+      "hit": "wow",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "v22_beach_flat"
+      ],
+      "pose_intent": "Mũi tên lực kéo chân; chiếc ô tô chỉ hiện khi đọc tới.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "cat_lun",
+        "location": "v22_beach_flat",
+        "transition": "cutaway",
+        "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ khung để nhìn rõ mặt cát và điểm tiếp xúc.",
+      "audio_intent": "air",
+      "v22": {
+        "scene": "v22_beach_flat",
+        "actors": [
+          {
+            "id": "cucla",
+            "pose": "strain",
+            "x": 370,
+            "y": 1372,
+            "h": 640,
+            "sand": 1262
+          }
+        ],
+        "props": [
+          {
+            "id": "car",
+            "x": 860,
+            "y": 1010,
+            "w": 380,
+            "on_reveal": true,
+            "move": "rise",
+            "by": 240
+          }
+        ],
+        "fx": [
+          {
+            "kind": "uparrow",
+            "x": 625,
+            "y": 1290,
+            "len": 300,
+            "at": 0.15
+          },
+          {
+            "kind": "uparrow",
+            "x": 860,
+            "y": 1290,
+            "len": 250,
+            "on_reveal": true
+          }
+        ]
+      },
+      "step": "verify",
+      "protected_reveal": "nhấc cả chiếc ô tô!",
+      "reveal_copy": [
+        "LỰC NGANG VỚI",
+        "NHẤC CẢ Ô TÔ"
+      ]
+    },
+    {
+      "act": "explore",
+      "move": "recover",
+      "seconds": 4.1,
+      "copy": [
+        "ĐỪNG GIẬT",
+        "NGẢ LƯNG RA"
+      ],
+      "spoken": "Vậy thoát bằng cách nào? Đừng giật. Hãy ngả lưng ra.",
+      "caption": "ĐỪNG GIẬT · NGẢ LƯNG RA",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          1,
+          3
+        ]
+      },
+      "cause": "Mũi tên lực kéo chân; chiếc ô tô chỉ hiện khi đọc tới.",
+      "result": "Đang đứng kẹt, rồi ngả lưng nằm trên mặt cát.",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "v22_quicksand_pit"
+      ],
+      "pose_intent": "Đang đứng kẹt, rồi ngả lưng nằm trên mặt cát.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "cat_lun",
+        "location": "v22_quicksand_pit",
+        "transition": "cutaway",
+        "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ khung để nhìn rõ mặt cát và điểm tiếp xúc.",
+      "audio_intent": "air",
+      "v22": {
+        "scene": "v22_quicksand_pit",
+        "actors": [
+          {
+            "id": "cucla",
+            "pose": "three",
+            "x": 455,
+            "y": 1432,
+            "h": 720,
+            "sand": 1262,
+            "next": "backlie",
+            "next_at": 0.68
+          },
+          {
+            "id": "bip",
+            "pose": "bip_sit",
+            "x": 900,
+            "y": 1130,
+            "h": 240
+          }
+        ]
+      },
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 4.9,
+      "copy": [
+        "NGỌ NGUẬY CHẬM",
+        "CHO NƯỚC VÀO"
+      ],
+      "spoken": "Ngọ nguậy chân thật chậm để nước len vào, cát sẽ lỏng trở lại.",
+      "caption": "NGỌ NGUẬY CHẬM · CHO NƯỚC VÀO",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          1,
+          3
+        ]
+      },
+      "cause": "Đang đứng kẹt, rồi ngả lưng nằm trên mặt cát.",
+      "result": "Nước chảy xuống hai bên chân, hạt cát tách ra.",
+      "hit": "explain",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "v22_sand_section"
+      ],
+      "pose_intent": "Nước chảy xuống hai bên chân, hạt cát tách ra.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "cat_lun",
+        "location": "v22_sand_section",
+        "transition": "cutaway",
+        "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ khung để nhìn rõ mặt cát và điểm tiếp xúc.",
+      "audio_intent": "air",
+      "v22": {
+        "scene": "v22_sand_section",
+        "actors": [
+          {
+            "id": "cucla",
+            "pose": "idle",
+            "x": 390,
+            "y": 1180,
+            "h": 700,
+            "move": "shake",
+            "at": 0.15
+          },
+          {
+            "id": "bip",
+            "pose": "bip_look_up",
+            "x": 830,
+            "y": 1004,
+            "h": 270
+          }
+        ],
+        "fx": [
+          {
+            "kind": "grains",
+            "x": 390,
+            "y": 1030,
+            "state": "loose",
+            "at": 0.35,
+            "take": 2.0,
+            "z": 1.5
+          },
+          {
+            "kind": "water_in",
+            "x": 390,
+            "y": 1010,
+            "at": 0.2,
+            "take": 2.2,
+            "z": 1.8
+          }
+        ]
+      },
+      "step": "insight"
+    },
+    {
+      "act": "conclusion",
+      "move": "notice",
+      "seconds": 4.3,
+      "copy": [
+        "THỨ NGUY HIỂM",
+        "LÀ GÌ?"
+      ],
+      "spoken": "Thứ thật sự nguy hiểm không phải cát. Mà là thủy triều.",
+      "caption": "THỨ NGUY HIỂM · LÀ GÌ?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          1,
+          3
+        ]
+      },
+      "cause": "Nước chảy xuống hai bên chân, hạt cát tách ra.",
+      "result": "Chiều xuống; nước dâng chỉ khi đọc tới chữ thủy triều.",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "v22_beach_dusk"
+      ],
+      "pose_intent": "Chiều xuống; nước dâng chỉ khi đọc tới chữ thủy triều.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "cat_lun",
+        "location": "v22_beach_dusk",
+        "transition": "cutaway",
+        "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ khung để nhìn rõ mặt cát và điểm tiếp xúc.",
+      "audio_intent": "air",
+      "v22": {
+        "scene": "v22_beach_dusk",
+        "actors": [
+          {
+            "id": "cucla",
+            "pose": "surprise",
+            "x": 380,
+            "y": 1360,
+            "h": 640,
+            "sand": 1240
+          },
+          {
+            "id": "bip",
+            "pose": "bip_alert",
+            "x": 800,
+            "y": 1330,
+            "h": 270
+          }
+        ],
+        "fx": [
+          {
+            "kind": "tide",
+            "from": 1000,
+            "to": 1190,
+            "top": 992,
+            "on_reveal": true,
+            "take": 1.4,
+            "z": 1.5
+          }
+        ]
+      },
+      "protected_reveal": "Mà là thủy triều.",
+      "reveal_copy": [
+        "THỨ NGUY HIỂM",
+        "THỦY TRIỀU"
+      ]
+    },
+    {
+      "act": "conclusion",
+      "move": "test",
+      "seconds": 5.5,
+      "copy": [
+        "NƯỚC ĐANG LÊN",
+        "GỌI CỨU HỘ"
+      ],
+      "spoken": "Nước có thể dâng lên trước khi ta kịp thoát, nên hãy gọi cứu hộ ngay.",
+      "caption": "NƯỚC ĐANG LÊN · GỌI CỨU HỘ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          3,
+          4
+        ]
+      },
+      "cause": "Chiều xuống; nước dâng chỉ khi đọc tới chữ thủy triều.",
+      "result": "Cục Lạ vẫy gọi; Bíp chạy mang phao tới.",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "v22_beach_dusk"
+      ],
+      "pose_intent": "Cục Lạ vẫy gọi; Bíp chạy mang phao tới.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "cat_lun",
+        "location": "v22_beach_dusk",
+        "transition": "same",
+        "why": "Cùng bối cảnh, đổi trạng thái cát."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ khung để nhìn rõ mặt cát và điểm tiếp xúc.",
+      "audio_intent": "air",
+      "v22": {
+        "scene": "v22_beach_dusk",
+        "actors": [
+          {
+            "id": "cucla",
+            "pose": "explain",
+            "x": 380,
+            "y": 1360,
+            "h": 640,
+            "sand": 1240,
+            "move": "pop",
+            "at": 0.1
+          },
+          {
+            "id": "bip",
+            "pose": "bip_run",
+            "x": 800,
+            "y": 1330,
+            "h": 270,
+            "move": "enter_right",
+            "at": 0.45
+          }
+        ],
+        "props": [
+          {
+            "id": "buoy",
+            "x": 935,
+            "y": 1345,
+            "w": 150,
+            "move": "enter_right",
+            "at": 0.45,
+            "z": 3
+          }
+        ],
+        "fx": [
+          {
+            "kind": "tide",
+            "from": 1190,
+            "to": 1215,
+            "top": 992,
+            "take": 2.5,
+            "z": 1.5
+          }
+        ]
+      }
+    },
+    {
+      "act": "conclusion",
+      "move": "recover",
+      "seconds": 4.6,
+      "copy": [
+        "KHÔNG NUỐT",
+        "CHỈ GIỮ LẠI"
+      ],
+      "spoken": "Vậy là cát lún không nuốt chửng ta. Nó chỉ giữ ta lại.",
+      "caption": "KHÔNG NUỐT · CHỈ GIỮ LẠI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "Cục Lạ vẫy gọi; Bíp chạy mang phao tới.",
+      "result": "Đứng yên ngang thắt lưng, mắt chán nản ở câu hai.",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "v22_quicksand_pit"
+      ],
+      "pose_intent": "Đứng yên ngang thắt lưng, mắt chán nản ở câu hai.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "cat_lun",
+        "location": "v22_quicksand_pit",
+        "transition": "cutaway",
+        "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ khung để nhìn rõ mặt cát và điểm tiếp xúc.",
+      "audio_intent": "air",
+      "v22": {
+        "scene": "v22_quicksand_pit",
+        "actors": [
+          {
+            "id": "cucla",
+            "pose": "front",
+            "x": 420,
+            "y": 1432,
+            "h": 720,
+            "sand": 1262,
+            "next": "front_half",
+            "next_at": 0.6
+          },
+          {
+            "id": "bip",
+            "pose": "bip_sit",
+            "x": 860,
+            "y": 1140,
+            "h": 280
+          }
+        ],
+        "fx": [
+          {
+            "kind": "level",
+            "x": 540,
+            "y": 1258,
+            "at": 0.1
+          }
+        ]
+      }
+    },
+    {
+      "act": "conclusion",
+      "move": "tug",
+      "seconds": 3.6,
+      "copy": [
+        "LÀM ĐÚNG CÁCH",
+        "THOÁT RỒI!"
+      ],
+      "spoken": "Cục Lạ ngả lưng, ngọ nguậy, và thoát ra thật!",
+      "caption": "LÀM ĐÚNG CÁCH · THOÁT RỒI!",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "Đứng yên ngang thắt lưng, mắt chán nản ở câu hai.",
+      "result": "Cận mặt Cục Lạ bật lên; chưa cho thấy phần dưới.",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "v22_beach_flat"
+      ],
+      "pose_intent": "Cận mặt Cục Lạ bật lên; chưa cho thấy phần dưới.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "cat_lun",
+        "location": "v22_beach_flat",
+        "transition": "cutaway",
+        "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ khung để nhìn rõ mặt cát và điểm tiếp xúc.",
+      "audio_intent": "air",
+      "v22": {
+        "scene": "v22_beach_flat",
+        "actors": [
+          {
+            "id": "cucla",
+            "pose": "surprise",
+            "x": 540,
+            "y": 2420,
+            "h": 1700,
+            "move": "rise",
+            "by": 0.2,
+            "at": 0.1,
+            "shadow": false
+          }
+        ],
+        "crop_ok": true
+      },
+      "epilogue": true
+    },
+    {
+      "act": "conclusion",
+      "move": "startle",
+      "seconds": 4.3,
+      "copy": [
+        "CÁI GIÁ PHẢI TRẢ",
+        "MẤT QUẦN"
+      ],
+      "spoken": "Còn cái quần thì vẫn ở lại. Bíp, đừng nhảy nữa!",
+      "caption": "CÁI GIÁ PHẢI TRẢ · MẤT QUẦN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "Cận mặt Cục Lạ bật lên; chưa cho thấy phần dưới.",
+      "result": "Quần kẹt giữa hố, Cục Lạ che quần đùi; Bíp lại nhảy.",
+      "hit": "gag",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "v22_quicksand_pit"
+      ],
+      "pose_intent": "Quần kẹt giữa hố, Cục Lạ che quần đùi; Bíp lại nhảy.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "cat_lun",
+        "location": "v22_quicksand_pit",
+        "transition": "cutaway",
+        "why": "Cắt sang nơi minh họa đúng câu đang đọc."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ khung để nhìn rõ mặt cát và điểm tiếp xúc.",
+      "audio_intent": "air",
+      "v22": {
+        "scene": "v22_quicksand_pit",
+        "actors": [
+          {
+            "id": "cucla",
+            "pose": "briefs",
+            "x": 270,
+            "y": 1340,
+            "h": 640
+          },
+          {
+            "id": "bip",
+            "pose": "bip_happy",
+            "x": 880,
+            "y": 1150,
+            "h": 290,
+            "move": "hop",
+            "at": 0.55
+          }
+        ],
+        "props": [
+          {
+            "id": "pants",
+            "x": 640,
+            "y": 1300,
+            "w": 290,
+            "move": "pop",
+            "at": 0.1
+          }
+        ],
+        "fx": [
+          {
+            "kind": "rings",
+            "x": 880,
+            "y": 1150,
+            "at": 0.65
+          }
+        ]
+      },
+      "epilogue": true
+    }
+  ]
+}

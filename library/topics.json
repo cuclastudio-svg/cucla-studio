@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "window": 20,
+  "minimum_gap": 2,
+  "weights_status": "editorial starting targets, not audience data",
+  "series": [
+    {
+      "id": "fiction",
+      "name": "Nếu phim thành hiện thực",
+      "weight": 20,
+      "scope": "Giả tưởng phim, anime, game, truyện tranh",
+      "playlist_id": null
+    },
+    {
+      "id": "space",
+      "name": "Nếu vũ trụ thay đổi",
+      "weight": 15,
+      "scope": "Thiên thể và thiên văn",
+      "playlist_id": null
+    },
+    {
+      "id": "prehistoric",
+      "name": "Bí mật thời tiền sử",
+      "weight": 10,
+      "scope": "Hóa thạch, sinh vật cổ đại",
+      "playlist_id": null
+    },
+    {
+      "id": "wildlife",
+      "name": "Những sinh vật kỳ quặc",
+      "weight": 15,
+      "scope": "Động vật và khả năng có thật",
+      "playlist_id": null
+    },
+    {
+      "id": "human",
+      "name": "Nếu cơ thể con người khác đi",
+      "weight": 10,
+      "scope": "Sinh lý giả định",
+      "playlist_id": null
+    },
+    {
+      "id": "earth",
+      "name": "Nếu Trái Đất gặp biến cố",
+      "weight": 10,
+      "scope": "Hệ Trái Đất và thiên tai",
+      "playlist_id": null
+    },
+    {
+      "id": "everyday",
+      "name": "Khoa học ngay trước mắt",
+      "weight": 3,
+      "scope": "Hiện tượng đời thường",
+      "playlist_id": null
+    },
+    {
+      "id": "micro",
+      "name": "Thế giới vô hình",
+      "weight": 3,
+      "scope": "Vi sinh, tế bào, nguyên tử",
+      "playlist_id": null
+    },
+    {
+      "id": "future",
+      "name": "Nếu tương lai đến sớm",
+      "weight": 3,
+      "scope": "Công nghệ và tương lai",
+      "playlist_id": null
+    },
+    {
+      "id": "civilization",
+      "name": "Nếu nhân loại khác đi",
+      "weight": 2,
+      "scope": "Dân số và văn minh",
+      "playlist_id": null
+    },
+    {
+      "id": "history",
+      "name": "Nếu lịch sử rẽ hướng",
+      "weight": 2,
+      "scope": "Lịch sử giả định",
+      "playlist_id": null
+    },
+    {
+      "id": "extreme",
+      "name": "Những nơi không dành cho con người",
+      "weight": 2,
+      "scope": "Môi trường cực đoan",
+      "playlist_id": null
+    },
+    {
+      "id": "physics",
+      "name": "Nếu quy luật vật lý bị phá vỡ",
+      "weight": 2,
+      "scope": "Thí nghiệm tưởng tượng vật lý",
+      "playlist_id": null
+    },
+    {
+      "id": "evolution",
+      "name": "Nếu tiến hóa theo hướng khác",
+      "weight": 2,
+      "scope": "Tiến hóa giả định",
+      "playlist_id": null
+    },
+    {
+      "id": "paradox",
+      "name": "Những nghịch lý điên rồ",
+      "weight": 1,
+      "scope": "Nghịch lý tư duy và khoa học",
+      "playlist_id": null
+    }
+  ],
+  "legacy": {
+    "incursion": "fiction",
+    "thoi_loi": "wildlife",
+    "vach_da": "prehistoric"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "package": "CUCLA_ALL_CAST_NO_CUCLA_V3",
+  "status": "production_locked",
+  "cucla_included": false,
+  "character_count": 7,
+  "redraw_allowed": false,
+  "characters": [
+    {"id": "bip", "file": "01_BIP_REDRAW_LOCKED.png", "source": "new_redraw_v3"},
+    {"id": "cu_mam", "file": "02_CU_MAM_REDRAW_LOCKED.png", "source": "new_redraw_v3"},
+    {"id": "anh_dau", "file": "03_ANH_DAU_REDRAW_LOCKED.png", "source": "new_redraw_v3"},
+    {"id": "be_nhip", "file": "04_BE_NHIP_REDRAW_LOCKED.png", "source": "new_redraw_v3"},
+    {"id": "anh_vien", "file": "05_ANH_VIEN_REDRAW_LOCKED.png", "source": "new_redraw_v3"},
+    {"id": "chi_lam", "file": "06_CHI_LAM_APPROVED.png", "source": "approved_design"},
+    {"id": "bac_tin", "file": "07_BAC_TIN_APPROVED.png", "source": "approved_design"}
+  ],
+  "allowed": ["translate", "uniform_scale", "light_rotation", "valid_horizontal_flip", "layer_occlusion", "contact_shadow"],
+  "forbidden": ["redraw", "regenerate", "recolor", "face_change", "accessory_change", "nonuniform_stretch", "perspective_warp"]
+}

@@ -1,0 +1,1135 @@
+{
+  "slug": "kim_loai_co_tri_nho",
+  "title": "Kim loại có trí nhớ",
+  "version": 1,
+  "format": "short",
+  "mood": "mystery",
+  "set": "nitinol_sets",
+  "quiet33": true,
+  "library_schema": 1,
+  "series_id": "future",
+  "editing_standard": "smooth_v2",
+  "learning_applied": [
+    "L019",
+    "L020",
+    "L042",
+    "L043",
+    "L046",
+    "L048",
+    "L049",
+    "L050",
+    "L051",
+    "L053",
+    "L054",
+    "L057",
+    "L060",
+    "L061",
+    "L062",
+    "L063",
+    "L064"
+  ],
+  "voice_tone": "short_comedy",
+  "sources": [
+    {
+      "url": "https://www.mdpi.com/1996-1944/12/5/809",
+      "locator": "Materials 2019, 12(5), 809, section on NiTi phases and Figure 2",
+      "finding": "Nitinol chuyển từ martensite sang austenite khi gia nhiệt qua ngưỡng, hồi hình đã thiết lập; mạng B2 có đối xứng cao."
+    },
+    {
+      "url": "https://ntrs.nasa.gov/citations/20050217175",
+      "locator": "NASA Glenn Research Center, Potential High-Temperature Shape-Memory-Alloy Actuator Material Identified",
+      "finding": "Hiệu ứng nhớ hình khi biến dạng ở pha martensite rồi gia nhiệt qua chuyển pha austenite; ứng dụng actuator."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12955452/",
+      "locator": "Stoeckel, Pelton & Duerig, European Radiology 2004, abstract",
+      "finding": "Stent Nitinol tự mở rộng được giữ nén trong hệ đưa vào, bung ra và tác động lực hướng ngoài nhỏ sau triển khai."
+    },
+    {
+      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/non-clinical-engineering-tests-and-recommended-labeling-intravascular-stents-and-associated-delivery",
+      "locator": "FDA guidance, nitinol transition temperature and mode of action",
+      "finding": "Cần phân biệt triển khai nhờ nhớ hình nhiệt và siêu đàn hồi; đánh giá nhiệt độ chuyển pha, lực hướng ngoài và giới hạn cơ học."
+    }
+  ],
+  "science": {
+    "assumptions": [
+      "Mẫu NiTi có hình dạng đã được thiết lập là thẳng, có nhiệt độ chuyển pha phù hợp với bể nước ấm/nóng. Dây thép đối chứng đã uốn qua giới hạn đàn hồi; không ngụ ý mọi dây thép đều giữ cong.",
+      "Các mô hình nguyên tử, robot và stent là minh họa giản lược; Cục Lạ đứng bên mô hình, không làm thủ thuật thật."
+    ],
+    "limits": [
+      "Martensite có thể tái định hướng biến thể, không phải các nguyên tử rời mạng hay bị nam châm kéo. Hồi hình chỉ trong giới hạn biến dạng có thể phục hồi và khi đủ nhiệt. Không tự liền đứt gãy.",
+      "Dây cơ nhân tạo cần nguồn năng lượng nhiệt và cơ cấu hồi/đối lực. Stent tự mở rộng thường khai thác siêu đàn hồi khi giải phóng ràng buộc, không mặc định do nhiệt cơ thể. Không hướng dẫn tự làm thiết bị y tế hoặc thí nghiệm nước nóng."
+    ],
+    "review_hash": "faad4c1210c1593690b8cf19c43b1c44679e036eb8d195898e84e4a27e517931"
+  },
+  "story": {
+    "mode": "storytelling",
+    "premise": "Một mẫu kim loại uốn cong trở về hình dạng đã thiết lập khi gia nhiệt.",
+    "goal": "Tìm bí mật tinh thể và thử ứng dụng.",
+    "question": "Kim loại ghi nhớ hình dạng bằng cách nào?",
+    "answer": "trí nhớ kim loại nằm trong cấu trúc tinh thể",
+    "gag": "Ủa? Sao vẫn phải ủi đồ!",
+    "initial_state": "Cục Lạ thử uốn mẫu dây Nitinol đã định hình thẳng, ở bàn thí nghiệm."
+  },
+  "cover": {
+    "template": "bright_v1",
+    "top": "KIM LOẠI",
+    "box": "BIẾT NHỚ?",
+    "mascot": {
+      "pose": "magnify",
+      "x": 350,
+      "y": 1595,
+      "u": 0.94
+    }
+  },
+  "cover_title": "KIM LOẠI BIẾT NHỚ?",
+  "distribution": {
+    "fb": "Một sợi kim loại bị uốn cong có thể tự trở về hình dạng ban đầu. Bí mật nằm ở đâu?",
+    "yt_title": "Kim loại có trí nhớ – Bí mật của Nitinol",
+    "yt_desc": "Khám phá hiệu ứng nhớ hình của hợp kim nickel–titanium và ứng dụng trong cơ nhân tạo, thiết bị y tế. Nguồn: Materials 2019 12(5) 809; NASA Glenn 2005; Stoeckel et al. 2004; FDA guidance.",
+    "tiktok": "Kim loại không có não mà vẫn biết nhớ?"
+  },
+  "mise_goma": {
+    "enabled": false,
+    "reason": "Giữ chuyển động hồi hình liên tục và reveal theo WAV thật."
+  },
+  "beats": [
+    {
+      "act": "hook",
+      "move": "test",
+      "seconds": 5,
+      "copy": [
+        "SỢI DÂY",
+        "TỰ DUỖI THẲNG"
+      ],
+      "spoken": "Cục Lạ vừa bẻ cong sợi dây. Bỗng nhiên, sợi dây tự duỗi thẳng!",
+      "caption": "SỢI DÂY · TỰ DUỖI THẲNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "Cục Lạ thử uốn mẫu dây Nitinol đã định hình thẳng, ở bàn thí nghiệm.",
+      "result": "b01",
+      "hit": "surprise",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "hook",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Quan sát mẫu dây trong dụng cụ thí nghiệm, tay không chạm nước nóng.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "nitinol_experiment",
+        "location": "optics_lab",
+        "transition": "open",
+        "why": "Chuyển từ bàn mẫu sang mô hình ứng dụng hoặc trở về nhà."
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ đạo cụ và chuyển động trong vùng an toàn, không che điểm hồi hình.",
+      "audio_intent": "air",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "problem",
+      "move": "notice",
+      "seconds": 4.4,
+      "copy": [
+        "CHUYỆN KỲ LẠ",
+        "NƯỚC NÓNG"
+      ],
+      "spoken": "Chuyện kỳ lạ xảy ra khi sợi dây được nhúng vào nước nóng.",
+      "caption": "CHUYỆN KỲ LẠ · NƯỚC NÓNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b01",
+      "result": "b02",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "bath",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ quan sát và thử nghiệm bên bàn, chân trên sàn, đạo cụ không xuyên tay.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "nitinol_experiment",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Chuyển từ bàn mẫu sang mô hình ứng dụng hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ đạo cụ và chuyển động trong vùng an toàn, không che điểm hồi hình.",
+      "audio_intent": "air",
+      "pose41": "turn_back",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "problem",
+      "move": "inspect",
+      "seconds": 4.6,
+      "copy": [
+        "DÂY THÉP",
+        "KHÔNG ĐỔI"
+      ],
+      "spoken": "Cục Lạ thử bằng dây thép thông thường. Chẳng có gì thay đổi!",
+      "caption": "DÂY THÉP · KHÔNG ĐỔI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b02",
+      "result": "b03",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "control",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ quan sát và thử nghiệm bên bàn, chân trên sàn, đạo cụ không xuyên tay.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "nitinol_experiment",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Chuyển từ bàn mẫu sang mô hình ứng dụng hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ đạo cụ và chuyển động trong vùng an toàn, không che điểm hồi hình.",
+      "audio_intent": "air",
+      "pose41": "magnify",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 3.5,
+      "copy": [
+        "HỢP KIM",
+        "LÀ GÌ?"
+      ],
+      "spoken": "Đây là Nitinol, hợp kim của nickel và titan.",
+      "caption": "HỢP KIM · LÀ GÌ?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "b03",
+      "result": "b04",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "alloy",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ quan sát và thử nghiệm bên bàn, chân trên sàn, đạo cụ không xuyên tay.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "nitinol_experiment",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Chuyển từ bàn mẫu sang mô hình ứng dụng hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ đạo cụ và chuyển động trong vùng an toàn, không che điểm hồi hình.",
+      "audio_intent": "air",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter",
+      "step": "attempt",
+      "protected_reveal": "Nitinol, hợp kim của nickel và titan.",
+      "reveal_copy": [
+        "NITINOL",
+        "NICKEL + TITAN"
+      ]
+    },
+    {
+      "act": "explore",
+      "move": "recover",
+      "seconds": 3.1,
+      "copy": [
+        "KIM LOẠI",
+        "BIẾT NHỚ!"
+      ],
+      "spoken": "Kim loại này có thể ghi nhớ hình dạng!",
+      "caption": "KIM LOẠI · BIẾT NHỚ!",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "b04",
+      "result": "b05",
+      "hit": "wow",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "memory",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ quan sát và thử nghiệm bên bàn, chân trên sàn, đạo cụ không xuyên tay.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "nitinol_experiment",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Chuyển từ bàn mẫu sang mô hình ứng dụng hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ đạo cụ và chuyển động trong vùng an toàn, không che điểm hồi hình.",
+      "audio_intent": "air",
+      "step": "consequence"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 2.8,
+      "copy": [
+        "BỘ NÃO",
+        "Ở ĐÂU?"
+      ],
+      "spoken": "Nhưng kim loại làm gì có bộ não?",
+      "caption": "BỘ NÃO · Ở ĐÂU?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "b05",
+      "result": "b06",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "brain",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ quan sát và thử nghiệm bên bàn, chân trên sàn, đạo cụ không xuyên tay.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "nitinol_experiment",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Chuyển từ bàn mẫu sang mô hình ứng dụng hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ đạo cụ và chuyển động trong vùng an toàn, không che điểm hồi hình.",
+      "audio_intent": "air",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 3.8,
+      "copy": [
+        "BÍ MẬT",
+        "BÊN TRONG"
+      ],
+      "spoken": "Bí mật nằm ở cách các nguyên tử sắp xếp.",
+      "caption": "BÍ MẬT · BÊN TRONG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "b06",
+      "result": "b07",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "atoms",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ quan sát và thử nghiệm bên bàn, chân trên sàn, đạo cụ không xuyên tay.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "nitinol_experiment",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Chuyển từ bàn mẫu sang mô hình ứng dụng hoặc trở về nhà."
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ đạo cụ và chuyển động trong vùng an toàn, không che điểm hồi hình.",
+      "audio_intent": "air",
+      "pose41": "camera",
+      "turn_style": "grounded_quarter",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 5,
+      "copy": [
+        "NHIỆT ĐỘ THẤP",
+        "TINH THỂ"
+      ],
+      "spoken": "Ở nhiệt độ thấp, cấu trúc tinh thể dễ thay đổi khi bị uốn.",
+      "caption": "NHIỆT ĐỘ THẤP · TINH THỂ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "b07",
+      "result": "b08",
+      "hit": "explain",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "cold",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ quan sát và thử nghiệm bên bàn, chân trên sàn, đạo cụ không xuyên tay.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "nitinol_experiment",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Chuyển từ bàn mẫu sang mô hình ứng dụng hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ đạo cụ và chuyển động trong vùng an toàn, không che điểm hồi hình.",
+      "audio_intent": "air",
+      "pose41": "tape",
+      "turn_style": "grounded_quarter",
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 4.4,
+      "copy": [
+        "BUÔNG TAY",
+        "VẪN CONG"
+      ],
+      "spoken": "Vì vậy, sợi dây vẫn cong sau khi Cục Lạ buông tay.",
+      "caption": "BUÔNG TAY · VẪN CONG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "b08",
+      "result": "b09",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "bent",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ quan sát và thử nghiệm bên bàn, chân trên sàn, đạo cụ không xuyên tay.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "nitinol_experiment",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Chuyển từ bàn mẫu sang mô hình ứng dụng hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ đạo cụ và chuyển động trong vùng an toàn, không che điểm hồi hình.",
+      "audio_intent": "air",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter",
+      "step": "consequence"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 5,
+      "copy": [
+        "LÀM NÓNG",
+        "CHUYỂN PHA"
+      ],
+      "spoken": "Khi được làm nóng đủ, cấu trúc tinh thể chuyển sang trạng thái khác.",
+      "caption": "LÀM NÓNG · CHUYỂN PHA",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "b09",
+      "result": "b10",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "phase",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ quan sát và thử nghiệm bên bàn, chân trên sàn, đạo cụ không xuyên tay.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "nitinol_experiment",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Chuyển từ bàn mẫu sang mô hình ứng dụng hoặc trở về nhà."
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ đạo cụ và chuyển động trong vùng an toàn, không che điểm hồi hình.",
+      "audio_intent": "air",
+      "pose41": "turn_back",
+      "turn_style": "grounded_quarter",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "recover",
+      "seconds": 4.3,
+      "copy": [
+        "TRỞ VỀ",
+        "HÌNH DẠNG GỐC"
+      ],
+      "spoken": "Sợi dây trở về hình dạng đã được thiết lập trước đó.",
+      "caption": "TRỞ VỀ · HÌNH DẠNG GỐC",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "b10",
+      "result": "b11",
+      "hit": "wow",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "recover",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ quan sát và thử nghiệm bên bàn, chân trên sàn, đạo cụ không xuyên tay.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "nitinol_experiment",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Chuyển từ bàn mẫu sang mô hình ứng dụng hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ đạo cụ và chuyển động trong vùng an toàn, không che điểm hồi hình.",
+      "audio_intent": "air",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 6,
+      "copy": [
+        "SỢI DÂY",
+        "CO LẠI"
+      ],
+      "spoken": "Các kỹ sư còn tận dụng khả năng co lại của những sợi dây đặc biệt này.",
+      "caption": "SỢI DÂY · CO LẠI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          1
+        ]
+      },
+      "cause": "b11",
+      "result": "b12",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "actuator",
+      "scene_ids": [
+        "robot_workshop"
+      ],
+      "pose_intent": "Cục Lạ quan sát và thử nghiệm bên bàn, chân trên sàn, đạo cụ không xuyên tay.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "nitinol_experiment",
+        "location": "robot_workshop",
+        "transition": "cutaway",
+        "why": "Chuyển từ bàn mẫu sang mô hình ứng dụng hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ đạo cụ và chuyển động trong vùng an toàn, không che điểm hồi hình.",
+      "audio_intent": "air",
+      "pose41": "camera",
+      "turn_style": "grounded_quarter",
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 4.5,
+      "copy": [
+        "CƠ NHÂN TẠO",
+        "CHO ROBOT"
+      ],
+      "spoken": "Để tạo cơ nhân tạo cho robot mà không cần động cơ quay.",
+      "caption": "CƠ NHÂN TẠO · CHO ROBOT",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          1
+        ]
+      },
+      "cause": "b12",
+      "result": "b13",
+      "hit": "wow",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "robot",
+      "scene_ids": [
+        "robot_workshop"
+      ],
+      "pose_intent": "Cục Lạ quan sát và thử nghiệm bên bàn, chân trên sàn, đạo cụ không xuyên tay.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "nitinol_experiment",
+        "location": "robot_workshop",
+        "transition": "same",
+        "why": "Chuyển từ bàn mẫu sang mô hình ứng dụng hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ đạo cụ và chuyển động trong vùng an toàn, không che điểm hồi hình.",
+      "audio_intent": "air",
+      "pose41": "turn_back",
+      "turn_style": "grounded_quarter",
+      "step": "consequence"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 4.2,
+      "copy": [
+        "ỨNG DỤNG",
+        "TRONG CƠ THỂ"
+      ],
+      "spoken": "Một số ống đỡ mạch máu cũng được làm từ Nitinol.",
+      "caption": "ỨNG DỤNG · TRONG CƠ THỂ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      "cause": "b13",
+      "result": "b14",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "stent",
+      "scene_ids": [
+        "hospital_corridor"
+      ],
+      "pose_intent": "Cục Lạ quan sát và thử nghiệm bên bàn, chân trên sàn, đạo cụ không xuyên tay.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "nitinol_experiment",
+        "location": "hospital_corridor",
+        "transition": "cutaway",
+        "why": "Chuyển từ bàn mẫu sang mô hình ứng dụng hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ đạo cụ và chuyển động trong vùng an toàn, không che điểm hồi hình.",
+      "audio_intent": "air",
+      "pose41": "magnify",
+      "turn_style": "grounded_quarter",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 4.5,
+      "copy": [
+        "NÉN NHỎ",
+        "TỰ MỞ RỘNG"
+      ],
+      "spoken": "Chúng được nén lại, rồi tự mở rộng bên trong mạch máu.",
+      "caption": "NÉN NHỎ · TỰ MỞ RỘNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          2,
+          3
+        ]
+      },
+      "cause": "b14",
+      "result": "b15",
+      "hit": "wow",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "expand",
+      "scene_ids": [
+        "hospital_corridor"
+      ],
+      "pose_intent": "Đứng trước mô hình cắt lớp, không thực hiện thủ thuật.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "nitinol_experiment",
+        "location": "hospital_corridor",
+        "transition": "same",
+        "why": "Chuyển từ bàn mẫu sang mô hình ứng dụng hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ đạo cụ và chuyển động trong vùng an toàn, không che điểm hồi hình.",
+      "audio_intent": "air",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 5.4,
+      "copy": [
+        "QUÁ GIỚI HẠN",
+        "KHÔNG HỒI PHỤC"
+      ],
+      "spoken": "Nhưng nếu biến dạng quá mức hoặc đứt gãy, trí nhớ cũng chẳng cứu được.",
+      "caption": "QUÁ GIỚI HẠN · KHÔNG HỒI PHỤC",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          3
+        ]
+      },
+      "cause": "b15",
+      "result": "b16",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "broken",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ quan sát và thử nghiệm bên bàn, chân trên sàn, đạo cụ không xuyên tay.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "nitinol_experiment",
+        "location": "optics_lab",
+        "transition": "cutaway",
+        "why": "Chuyển từ bàn mẫu sang mô hình ứng dụng hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ đạo cụ và chuyển động trong vùng an toàn, không che điểm hồi hình.",
+      "audio_intent": "air",
+      "pose41": "facepalm",
+      "turn_style": "grounded_quarter",
+      "step": "consequence"
+    },
+    {
+      "act": "conclusion",
+      "move": "test",
+      "seconds": 6,
+      "copy": [
+        "TRÍ NHỚ",
+        "NẰM Ở ĐÂU?"
+      ],
+      "spoken": "Hóa ra, trí nhớ kim loại nằm trong cấu trúc tinh thể, chứ không phải bộ não.",
+      "caption": "TRÍ NHỚ · NẰM Ở ĐÂU?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "b16",
+      "result": "b17",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "answer",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ quan sát và thử nghiệm bên bàn, chân trên sàn, đạo cụ không xuyên tay.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "nitinol_experiment",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Chuyển từ bàn mẫu sang mô hình ứng dụng hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ đạo cụ và chuyển động trong vùng an toàn, không che điểm hồi hình.",
+      "audio_intent": "air",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter",
+      "protected_reveal": "cấu trúc tinh thể, chứ không phải bộ não.",
+      "reveal_copy": [
+        "CẤU TRÚC",
+        "TINH THỂ"
+      ]
+    },
+    {
+      "act": "conclusion",
+      "move": "notice",
+      "seconds": 4.6,
+      "copy": [
+        "ỨNG DỤNG",
+        "THIẾT THỰC"
+      ],
+      "spoken": "Cục Lạ lập tức nghĩ đến một ứng dụng vô cùng thiết thực.",
+      "caption": "ỨNG DỤNG · THIẾT THỰC",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b17",
+      "result": "b18",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "idea",
+      "scene_ids": [
+        "living_room"
+      ],
+      "pose_intent": "Cục Lạ quan sát và thử nghiệm bên bàn, chân trên sàn, đạo cụ không xuyên tay.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "nitinol_experiment",
+        "location": "living_room",
+        "transition": "cutaway",
+        "why": "Chuyển từ bàn mẫu sang mô hình ứng dụng hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ đạo cụ và chuyển động trong vùng an toàn, không che điểm hồi hình.",
+      "audio_intent": "air",
+      "epilogue": true
+    },
+    {
+      "act": "conclusion",
+      "move": "test",
+      "seconds": 4,
+      "copy": [
+        "CHIẾC QUẦN",
+        "NHĂN NHÚM"
+      ],
+      "spoken": "Mang chiếc quần nhăn đi nhúng nước nóng.",
+      "caption": "CHIẾC QUẦN · NHĂN NHÚM",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b18",
+      "result": "b19",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "pants",
+      "scene_ids": [
+        "living_room"
+      ],
+      "pose_intent": "Dùng kẹp thao tác với quần dự phòng; quần mascot vẫn nguyên vẹn.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "nitinol_experiment",
+        "location": "living_room",
+        "transition": "same",
+        "why": "Chuyển từ bàn mẫu sang mô hình ứng dụng hoặc trở về nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ đạo cụ và chuyển động trong vùng an toàn, không che điểm hồi hình.",
+      "audio_intent": "air",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter",
+      "epilogue": true
+    },
+    {
+      "act": "conclusion",
+      "move": "brace",
+      "seconds": 4.7,
+      "copy": [
+        "ỦA?",
+        "SAO VẪN..."
+      ],
+      "spoken": "Ủa? Sao vẫn phải ủi đồ!",
+      "caption": "ỦA? · SAO VẪN...",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b19",
+      "result": "b20",
+      "hit": "gag",
+      "sound": "comic",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "gag",
+      "scene_ids": [
+        "living_room"
+      ],
+      "pose_intent": "Cục Lạ quan sát và thử nghiệm bên bàn, chân trên sàn, đạo cụ không xuyên tay.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "nitinol_experiment",
+        "location": "living_room",
+        "transition": "same",
+        "why": "Chuyển từ bàn mẫu sang mô hình ứng dụng hoặc trở về nhà."
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ đạo cụ và chuyển động trong vùng an toàn, không che điểm hồi hình.",
+      "audio_intent": "comic",
+      "pose41": "facepalm",
+      "turn_style": "grounded_quarter",
+      "epilogue": true,
+      "protected_reveal": "Sao vẫn phải ủi đồ!",
+      "reveal_copy": [
+        "VẪN PHẢI",
+        "ỦI ĐỒ!"
+      ]
+    }
+  ]
+}

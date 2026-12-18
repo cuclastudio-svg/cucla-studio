@@ -1,0 +1,6 @@
+# Versions observed in local V7 environment, not a tested clean install lockfile.
+Pillow==12.3.0
+numpy==2.3.5
+CairoSVG==2.8.2
+fonttools==4.63.0
+# GitHub TTS only: google-genai; optional ASR: faster-whisper.

@@ -1,0 +1,112 @@
+{
+  "source": "bip.png",
+  "size": [
+    1191,
+    912
+  ],
+  "order": [
+    "leg_back_far",
+    "tail",
+    "leg_back",
+    "body",
+    "head",
+    "leg_front_far",
+    "chain",
+    "leg_front"
+  ],
+  "parts": {
+    "leg_front": {
+      "parent": "body",
+      "pivot": [
+        205,
+        700
+      ],
+      "file": "bip/leg_front.png"
+    },
+    "leg_front_far": {
+      "parent": "body",
+      "pivot": [
+        455,
+        690
+      ],
+      "file": "bip/leg_front_far.png"
+    },
+    "head": {
+      "parent": "body",
+      "pivot": [
+        430,
+        520
+      ],
+      "file": "bip/head.png"
+    },
+    "leg_back": {
+      "parent": "body",
+      "pivot": [
+        800,
+        660
+      ],
+      "file": "bip/leg_back.png"
+    },
+    "tail": {
+      "parent": "body",
+      "pivot": [
+        830,
+        485
+      ],
+      "file": "bip/tail.png"
+    },
+    "leg_back_far": {
+      "parent": "body",
+      "pivot": [
+        585,
+        790
+      ],
+      "file": "bip/leg_back_far.png"
+    },
+    "body": {
+      "parent": null,
+      "pivot": [
+        595.5,
+        912
+      ],
+      "file": "bip/body.png"
+    },
+    "chain": {
+      "parent": "body",
+      "pivot": [
+        430,
+        560
+      ],
+      "file": "bip/chain.png"
+    }
+  },
+  "mouth": {
+    "parent": "head",
+    "line": [
+      [
+        81,
+        472
+      ],
+      [
+        119,
+        478
+      ],
+      [
+        167,
+        480
+      ],
+      [
+        207,
+        476
+      ],
+      [
+        229,
+        467
+      ],
+      [
+        240,
+        457
+      ]
+    ]
+  }
+}

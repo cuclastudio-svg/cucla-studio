@@ -1,0 +1,1122 @@
+{
+  "slug": "thuy_tinh_bat_tu",
+  "title": "Giọt thủy tinh đập búa không vỡ",
+  "version": 1,
+  "format": "short",
+  "mood": "mystery",
+  "set": "rupert_sets",
+  "quiet33": true,
+  "library_schema": 1,
+  "series_id": "everyday",
+  "editing_standard": "smooth_v2",
+  "learning_applied": [
+    "L019",
+    "L020",
+    "L048",
+    "L049",
+    "L050",
+    "L051",
+    "L053",
+    "L054",
+    "L057",
+    "L060",
+    "L061",
+    "L062"
+  ],
+  "voice_tone": "short_comedy",
+  "voice_style_note": "Tò mò, hài nhẹ, ngắt trước câu chốt; giữ đúng lời đã duyệt.",
+  "sources": [
+    {
+      "url": "https://pubs.aip.org/aip/apl/article/109/23/231903/32394/On-the-extraordinary-strength-of-Prince-Rupert-s",
+      "locator": "Applied Physics Letters 109, 231903 (2016)",
+      "finding": "Đầu chịu búa và tải nén tới khoảng 15 kN, ứng suất nén 400–700 MPa."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41467-021-22595-1",
+      "locator": "Nature Communications 12, 2521 (2021)",
+      "finding": "Làm nguội nhanh tạo nén ngoài và kéo trong; vết nứt vào lõi gây phá hủy, một mẫu có 22.000 mảnh."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9351460/",
+      "locator": "Frontiers in Materials (2022), fracture wave",
+      "finding": "Sóng phá hủy thủy tinh soda-lime 1.700 ± 100 m/s."
+    }
+  ],
+  "science": {
+    "assumptions": [
+      "Cục Lạ, thiết bị và giao hàng là tình huống hư cấu; chỉ mô phỏng."
+    ],
+    "limits": [
+      "Tải nén, tốc độ và số mảnh là kết quả của mẫu hoặc vật liệu cụ thể, không phải mọi giọt; không phải vật liệu bất tử. Không hướng dẫn thử tại nhà. Mũi tên ứng suất và tốc độ hình là minh họa."
+    ],
+    "review_hash": "548ff53a52a88883fe6f1bca5b88e780d50b27c14f37d19efa48f419d22478c3"
+  },
+  "story": {
+    "mode": "storytelling",
+    "premise": "Cục Lạ thử giọt thủy tinh bền bất ngờ.",
+    "goal": "Khám phá ứng suất dư và điểm yếu của giọt Rupert.",
+    "question": "Vì sao đập búa không vỡ?",
+    "answer": "chiếc đuôi",
+    "gag": "Khách đặt một món, giao tới hai vạn món.",
+    "initial_state": "Cục Lạ đang kiểm tra giọt thủy tinh trong phòng thí nghiệm."
+  },
+  "cover": {
+    "template": "bright_v1",
+    "top": "THỦY TINH",
+    "box": "BẤT TỬ?",
+    "mascot": {
+      "pose": "look_back",
+      "x": 350,
+      "y": 1595,
+      "u": 0.94
+    }
+  },
+  "cover_title": "THỦY TINH BẤT TỬ?",
+  "distribution": {
+    "fb": "Đập búa không vỡ, nhưng giọt thủy tinh này lại có một điểm yếu bất ngờ.",
+    "yt_title": "Giọt thủy tinh đập búa không vỡ",
+    "yt_desc": "Giọt Rupert: ứng suất dư, sức chịu nén và sự phân mảnh. Nguồn APL 2016, Nature Communications 2021 và Frontiers in Materials 2022.",
+    "tiktok": "Thứ thủy tinh có điểm yếu kỳ lạ nhất"
+  },
+  "mise_goma": {
+    "enabled": false,
+    "reason": "Giữ reveal theo lời thật."
+  },
+  "beats": [
+    {
+      "act": "hook",
+      "move": "startle",
+      "seconds": 5,
+      "copy": [
+        "BÚA ĐẬP",
+        "VẪN NGUYÊN"
+      ],
+      "spoken": "Cục Lạ cho búa đập xuống một giọt thủy tinh. Nó chẳng hề hấn gì!",
+      "caption": "BÚA ĐẬP · VẪN NGUYÊN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "Cục Lạ đang kiểm tra giọt thủy tinh trong phòng thí nghiệm.",
+      "result": "b01",
+      "hit": "surprise",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "hammer",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng thí nghiệm, quan sát hoặc phản ứng với mô hình trên bàn; thiết bị được điều khiển trong buồng bảo vệ.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "rupert_lab",
+        "location": "optics_lab",
+        "transition": "open",
+        "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ chân, mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air"
+    },
+    {
+      "act": "problem",
+      "move": "notice",
+      "seconds": 6.3,
+      "copy": [
+        "KÍNH ĐIỆN THOẠI",
+        "KHÔNG VỠ?"
+      ],
+      "spoken": "Khoan... nếu đem thứ này làm kính điện thoại thì còn ai phải thay màn hình nữa?",
+      "caption": "KÍNH ĐIỆN THOẠI · KHÔNG VỠ?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b01",
+      "result": "b02",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "phone",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng thí nghiệm, quan sát hoặc phản ứng với mô hình trên bàn; thiết bị được điều khiển trong buồng bảo vệ.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "rupert_lab",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 3.3,
+      "copy": [
+        "THỬ TIẾP",
+        "MÁY ÉP"
+      ],
+      "spoken": "Cục Lạ quyết định đưa nó vào máy ép.",
+      "caption": "THỬ TIẾP · MÁY ÉP",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b02",
+      "result": "b03",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "press",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng thí nghiệm, quan sát hoặc phản ứng với mô hình trên bàn; thiết bị được điều khiển trong buồng bảo vệ.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "rupert_lab",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "turn_back",
+      "turn_style": "grounded_quarter",
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 7.7,
+      "copy": [
+        "SỨC CHỊU LỰC",
+        "ĐÁNG KINH NGẠC"
+      ],
+      "spoken": "Trong thí nghiệm thực tế, phần đầu của giọt thủy tinh chịu được lực tương đương trọng lượng hơn một tấn.",
+      "caption": "SỨC CHỊU LỰC · ĐÁNG KINH NGẠC",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "b03",
+      "result": "b04",
+      "hit": "wow",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "press",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng thí nghiệm, quan sát hoặc phản ứng với mô hình trên bàn; thiết bị được điều khiển trong buồng bảo vệ.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "rupert_lab",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "step": "consequence",
+      "protected_reveal": "hơn một tấn.",
+      "reveal_copy": [
+        "SỨC CHỊU LỰC",
+        "> 1 TẤN"
+      ]
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 3,
+      "copy": [
+        "BÉ XÍU",
+        "MÀ LÌ!"
+      ],
+      "spoken": "Một giọt bé xíu mà lì đến vậy!",
+      "caption": "BÉ XÍU · MÀ LÌ!",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b04",
+      "result": "b05",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "press",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ đo kích thước của mẫu nhỏ trong buồng bằng thước dây minh họa; giữ chân trên sàn.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "rupert_lab",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "tape",
+      "turn_style": "grounded_quarter",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 3.7,
+      "copy": [
+        "BÍ MẬT",
+        "TỪ LÚC SINH RA"
+      ],
+      "spoken": "Bí mật bắt đầu từ lúc nó được sinh ra.",
+      "caption": "BÍ MẬT · TỪ LÚC SINH RA",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          1
+        ]
+      },
+      "cause": "b05",
+      "result": "b06",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "hot",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng thí nghiệm, quan sát hoặc phản ứng với mô hình trên bàn; thiết bị được điều khiển trong buồng bảo vệ.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "rupert_lab",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 5.5,
+      "copy": [
+        "NÓNG GẶP LẠNH",
+        "VỎ ĐÔNG CỨNG"
+      ],
+      "spoken": "Khi thủy tinh nóng chảy rơi vào nước lạnh, lớp bên ngoài đông cứng trước.",
+      "caption": "NÓNG GẶP LẠNH · VỎ ĐÔNG CỨNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          1
+        ]
+      },
+      "cause": "b06",
+      "result": "b07",
+      "hit": "reveal",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "quench",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng thí nghiệm, quan sát hoặc phản ứng với mô hình trên bàn; thiết bị được điều khiển trong buồng bảo vệ.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "rupert_lab",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "camera",
+      "turn_style": "grounded_quarter",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 3,
+      "copy": [
+        "BÊN TRONG",
+        "VẪN NÓNG"
+      ],
+      "spoken": "Nhưng phần bên trong vẫn còn nóng.",
+      "caption": "BÊN TRONG · VẪN NÓNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          1
+        ]
+      },
+      "cause": "b07",
+      "result": "b08",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "thermal",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng thí nghiệm, quan sát hoặc phản ứng với mô hình trên bàn; thiết bị được điều khiển trong buồng bảo vệ.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "rupert_lab",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "magnify",
+      "turn_style": "grounded_quarter",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 7,
+      "copy": [
+        "LỰC KÉO TRONG",
+        "LỰC NÉN NGOÀI"
+      ],
+      "spoken": "Khi nguội đi, phần lõi muốn co lại, tạo ra lực kéo bên trong và lực nén bên ngoài.",
+      "caption": "LỰC KÉO TRONG · LỰC NÉN NGOÀI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          1
+        ]
+      },
+      "cause": "b08",
+      "result": "b09",
+      "hit": "explain",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "stress",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng thí nghiệm, quan sát hoặc phản ứng với mô hình trên bàn; thiết bị được điều khiển trong buồng bảo vệ.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "rupert_lab",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 4.8,
+      "copy": [
+        "ÁO GIÁP",
+        "VÔ HÌNH"
+      ],
+      "spoken": "Giống như một bộ áo giáp đang ép chặt lấy một quả bóng.",
+      "caption": "ÁO GIÁP · VÔ HÌNH",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          1
+        ]
+      },
+      "cause": "b09",
+      "result": "b10",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "stress",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng thí nghiệm, quan sát hoặc phản ứng với mô hình trên bàn; thiết bị được điều khiển trong buồng bảo vệ.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "rupert_lab",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 5.5,
+      "copy": [
+        "VẾT NỨT",
+        "BỊ CẢN LẠI"
+      ],
+      "spoken": "Khi búa đập xuống, lớp ngoài bị nén khiến vết nứt rất khó lan rộng.",
+      "caption": "VẾT NỨT · BỊ CẢN LẠI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "b10",
+      "result": "b11",
+      "hit": "explain",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "crack",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng thí nghiệm, quan sát hoặc phản ứng với mô hình trên bàn; thiết bị được điều khiển trong buồng bảo vệ.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "rupert_lab",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "magnify",
+      "turn_style": "grounded_quarter",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 3.7,
+      "copy": [
+        "NĂNG LƯỢNG",
+        "BỊ GIỮ LẠI"
+      ],
+      "spoken": "Nhưng bên trong, năng lượng vẫn đang bị giữ lại.",
+      "caption": "NĂNG LƯỢNG · BỊ GIỮ LẠI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          1
+        ]
+      },
+      "cause": "b11",
+      "result": "b12",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "stress",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ lùi người và thủ thế khi nhận ra năng lượng bị tích trữ, giữ chân trên sàn.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "rupert_lab",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 5.5,
+      "copy": [
+        "CHẠM VÙNG LÕI",
+        "CHUYỆN GÌ XẢY RA?"
+      ],
+      "spoken": "Chỉ cần một vết nứt chạm được vào vùng lõi, mọi chuyện sẽ thay đổi.",
+      "caption": "CHẠM VÙNG LÕI · CHUYỆN GÌ XẢY RA?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          1
+        ]
+      },
+      "cause": "b12",
+      "result": "b13",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "crack",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng thí nghiệm, quan sát hoặc phản ứng với mô hình trên bàn; thiết bị được điều khiển trong buồng bảo vệ.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "rupert_lab",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "camera",
+      "turn_style": "grounded_quarter",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 3.3,
+      "copy": [
+        "TÊN CỦA NÓ",
+        "LÀ GÌ?"
+      ],
+      "spoken": "Đây chính là giọt thủy tinh Hoàng tử Rupert.",
+      "caption": "TÊN CỦA NÓ · LÀ GÌ?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "b13",
+      "result": "b14",
+      "hit": "reveal",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "identify",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng thí nghiệm, quan sát hoặc phản ứng với mô hình trên bàn; thiết bị được điều khiển trong buồng bảo vệ.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "rupert_lab",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "step": "verify",
+      "protected_reveal": "giọt thủy tinh Hoàng tử Rupert.",
+      "reveal_copy": [
+        "GIỌT THỦY TINH",
+        "HOÀNG TỬ RUPERT"
+      ]
+    },
+    {
+      "act": "conclusion",
+      "move": "inspect",
+      "seconds": 4.4,
+      "copy": [
+        "MỘT ĐIỂM YẾU",
+        "CHẾT NGƯỜI"
+      ],
+      "spoken": "Và nó có một điểm yếu chết người. Chính là... chiếc đuôi!",
+      "caption": "MỘT ĐIỂM YẾU · CHẾT NGƯỜI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          1
+        ]
+      },
+      "cause": "b14",
+      "result": "b15",
+      "hit": "reveal",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "tail",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng thí nghiệm, quan sát hoặc phản ứng với mô hình trên bàn; thiết bị được điều khiển trong buồng bảo vệ.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "rupert_lab",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter",
+      "protected_reveal": "chiếc đuôi!",
+      "reveal_copy": [
+        "ĐIỂM YẾU",
+        "CHIẾC ĐUÔI!"
+      ]
+    },
+    {
+      "act": "conclusion",
+      "move": "test",
+      "seconds": 4.1,
+      "copy": [
+        "VẾT NỨT",
+        "LAO ĐI"
+      ],
+      "spoken": "Khi đuôi gãy, vết nứt lao xuyên qua giọt thủy tinh",
+      "caption": "VẾT NỨT · LAO ĐI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          2
+        ]
+      },
+      "cause": "b15",
+      "result": "b16",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "fracture",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng thí nghiệm, quan sát hoặc phản ứng với mô hình trên bàn; thiết bị được điều khiển trong buồng bảo vệ.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "rupert_lab",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air"
+    },
+    {
+      "act": "conclusion",
+      "move": "notice",
+      "seconds": 4.1,
+      "copy": [
+        "TỐC ĐỘ",
+        "KINH NGẠC"
+      ],
+      "spoken": "với tốc độ khoảng một nghìn bảy trăm mét mỗi giây.",
+      "caption": "TỐC ĐỘ · KINH NGẠC",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          2
+        ]
+      },
+      "cause": "b16",
+      "result": "b17",
+      "hit": "wow",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "fracture",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng thí nghiệm, quan sát hoặc phản ứng với mô hình trên bàn; thiết bị được điều khiển trong buồng bảo vệ.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "rupert_lab",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "protected_reveal": "một nghìn bảy trăm mét mỗi giây.",
+      "reveal_copy": [
+        "TỐC ĐỘ VẾT NỨT",
+        "≈ 1.700 M/S"
+      ]
+    },
+    {
+      "act": "conclusion",
+      "move": "notice",
+      "seconds": 4.8,
+      "copy": [
+        "MỘT GIỌT",
+        "BAO NHIÊU MẢNH?"
+      ],
+      "spoken": "Trong một thí nghiệm, nó vỡ thành khoảng hai mươi hai nghìn mảnh!",
+      "caption": "MỘT GIỌT · BAO NHIÊU MẢNH?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          1
+        ]
+      },
+      "cause": "b17",
+      "result": "b18",
+      "hit": "wow",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "shards",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng thí nghiệm, quan sát hoặc phản ứng với mô hình trên bàn; thiết bị được điều khiển trong buồng bảo vệ.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "rupert_lab",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "camera",
+      "turn_style": "grounded_quarter",
+      "protected_reveal": "hai mươi hai nghìn mảnh!",
+      "reveal_copy": [
+        "MỘT GIỌT",
+        "≈ 22.000 MẢNH"
+      ]
+    },
+    {
+      "act": "conclusion",
+      "move": "recover",
+      "seconds": 4.1,
+      "copy": [
+        "BÁN ĐƯỢC",
+        "MỘT MÓN"
+      ],
+      "spoken": "Cục Lạ vừa bán được một giọt thủy tinh chống vỡ.",
+      "caption": "BÁN ĐƯỢC · MỘT MÓN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b18",
+      "result": "b19",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "package",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng thí nghiệm, quan sát hoặc phản ứng với mô hình trên bàn; thiết bị được điều khiển trong buồng bảo vệ.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "rupert_lab",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "turn_back",
+      "turn_style": "grounded_quarter",
+      "epilogue": true
+    },
+    {
+      "act": "conclusion",
+      "move": "inspect",
+      "seconds": 3.3,
+      "copy": [
+        "KHÁCH ĐẶT",
+        "MỘT MÓN"
+      ],
+      "spoken": "Khách đặt một món. Giao tới... hai vạn món!",
+      "caption": "KHÁCH ĐẶT · MỘT MÓN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b19",
+      "result": "b20",
+      "hit": "gag",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "gag",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng thí nghiệm, quan sát hoặc phản ứng với mô hình trên bàn; thiết bị được điều khiển trong buồng bảo vệ.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "rupert_lab",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng phòng thí nghiệm; thay đổi mô hình minh họa trên bàn."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "facepalm",
+      "turn_style": "grounded_quarter",
+      "protected_reveal": "hai vạn món!",
+      "reveal_copy": [
+        "GIAO TỚI",
+        "HAI VẠN MÓN!"
+      ],
+      "epilogue": true
+    }
+  ]
+}

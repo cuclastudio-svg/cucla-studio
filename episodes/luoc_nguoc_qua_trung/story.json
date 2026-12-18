@@ -1,0 +1,1110 @@
+{
+  "slug": "luoc_nguoc_qua_trung",
+  "title": "Khoa học đã tìm ra cách luộc ngược quả trứng?",
+  "version": 1,
+  "format": "short",
+  "mood": "mystery",
+  "set": "egg_sets",
+  "quiet33": true,
+  "library_schema": 1,
+  "series_id": "micro",
+  "editing_standard": "smooth_v2",
+  "learning_applied": [
+    "L019",
+    "L020",
+    "L048",
+    "L049",
+    "L050",
+    "L051",
+    "L053",
+    "L054",
+    "L057",
+    "L060",
+    "L061",
+    "L062"
+  ],
+  "voice_tone": "short_comedy",
+  "voice_style_note": "Tò mò, hài nhẹ; ngắt giữa các lần thử và trước câu chốt; lysozyme đọc tự nhiên; giữ nguyên lời được duyệt.",
+  "sources": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4388321/",
+      "locator": "Yuan et al., ChemBioChem 16 (2015), 393–396, DOI 10.1002/cbic.201402427, Fig. 1–2",
+      "finding": "Refolding HEWL trong hỗn hợp lòng trắng trứng đã gia nhiệt bằng urea và VFD; đo hồi phục hoạt tính lysozyme; có tiềm năng tăng tốc sản xuất protein."
+    },
+    {
+      "url": "https://news.uci.edu/2015/01/23/uci-fellow-chemists-find-a-way-to-unboil-eggs/",
+      "locator": "UC Irvine News, 23/01/2015; thông tin về biến tính và tái gấp cuộn",
+      "finding": "Protein bị rối/kết tụ khi nấu; chất hòa tan và lực cắt trong màng mỏng hỗ trợ khôi phục cấu trúc protein mục tiêu."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5999337/",
+      "locator": "Protein Folding Using a Vortex Fluidic Device, phương pháp và mô hình thiết bị",
+      "finding": "VFD sử dụng ống nghiêng quay để tạo màng chất lỏng mỏng; hiệu ứng lực cắt hỗ trợ gấp protein in vitro."
+    }
+  ],
+  "science": {
+    "assumptions": [
+      "Cục Lạ và hành động tủ lạnh, nước đá, hóa đơn là tình huống hư cấu. Sợi dây minh họa cấu trúc protein, không phải hình nguyên tử.",
+      "Thí nghiệm thật xử lý lòng trắng đã tách, pha loãng, gia nhiệt, hòa tan và VFD; không làm với nguyên quả trứng."
+    ],
+    "limits": [
+      "Chỉ một phần hoạt tính/cấu trúc protein mục tiêu được phục hồi, không phải toàn bộ lòng trắng hay cả quả trứng; sản phẩm không được trình bày là thực phẩm ăn được.",
+      "Hình mô hình VFD và protein không phải thông số chế tạo, không phải phép đo, không mô phỏng đường dẫn phân tử thật; ứng dụng dược phẩm là tiềm năng.",
+      "Hóa đơn là câu đùa, không phải chi phí nghiên cứu đo được; không tự thử xử lý hóa chất tại nhà."
+    ],
+    "review_hash": "b636c93cb33666d476aa08f34debb73a5e71274491bd7ed8271c705f7c660de2"
+  },
+  "story": {
+    "mode": "storytelling",
+    "premise": "Cục Lạ thử làm trứng luộc trở lại trạng thái chưa nấu.",
+    "goal": "Hiểu biến tính, kết tụ và tái gấp cuộn protein mục tiêu.",
+    "question": "Có thể luộc ngược quả trứng không?",
+    "answer": "một phần cấu trúc protein được phục hồi",
+    "gag": "Tốn nguyên một phòng thí nghiệm; mua quả khác rẻ hơn.",
+    "initial_state": "Cục Lạ lỡ luộc chín quả trứng trong bếp."
+  },
+  "cover": {
+    "template": "bright_v1",
+    "top": "LUỘC",
+    "box": "NGƯỢC?",
+    "mascot": {
+      "pose": "look_back",
+      "x": 350,
+      "y": 1595,
+      "u": 0.94
+    }
+  },
+  "cover_title": "LUỘC NGƯỢC QUẢ TRỨNG?",
+  "distribution": {
+    "fb": "Từ một quả trứng luộc đến công nghệ phục hồi protein kỳ lạ.",
+    "yt_title": "Khoa học đã tìm ra cách luộc ngược quả trứng?",
+    "yt_desc": "Nghiên cứu ChemBioChem 2015 (DOI 10.1002/cbic.201402427) về phục hồi lysozyme. Không biến cả quả trứng luộc thành trứng sống.",
+    "tiktok": "Lỡ luộc chín trứng, làm sao để đảo ngược?"
+  },
+  "mise_goma": {
+    "enabled": false,
+    "reason": "Giữ nhịp lời thật và reveal."
+  },
+  "beats": [
+    {
+      "act": "hook",
+      "move": "startle",
+      "seconds": 4.6,
+      "copy": [
+        "LUỘC CHÍN RỒI",
+        "LUỘC NGƯỢC?"
+      ],
+      "spoken": "Cục Lạ lỡ luộc chín quả trứng. Giờ nó muốn luộc ngược!",
+      "caption": "LUỘC CHÍN RỒI · LUỘC NGƯỢC?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "Cục Lạ lỡ luộc chín quả trứng trong bếp.",
+      "result": "b01",
+      "hit": "surprise",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "egg",
+      "scene_ids": [
+        "kitchen_daylight"
+      ],
+      "pose_intent": "Giật mình bên đĩa trứng. Mascot luôn ở sàn khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "egg_refolding",
+        "location": "kitchen_daylight",
+        "transition": "open",
+        "why": "Cùng không gian; đạo cụ hoặc mô hình trên bàn thay đổi."
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ chân mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air"
+    },
+    {
+      "act": "problem",
+      "move": "test",
+      "seconds": 3.3,
+      "copy": [
+        "TỦ LẠNH",
+        "VẪN CHÍN!"
+      ],
+      "spoken": "Nó thử bỏ trứng vào tủ lạnh. Vẫn chín!",
+      "caption": "TỦ LẠNH · VẪN CHÍN!",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b01",
+      "result": "b02",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "fridge",
+      "scene_ids": [
+        "kitchen_daylight"
+      ],
+      "pose_intent": "Quay về tủ lạnh; chân trên sàn. Mascot luôn ở sàn khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "egg_refolding",
+        "location": "kitchen_daylight",
+        "transition": "same",
+        "why": "Cùng không gian; đạo cụ hoặc mô hình trên bàn thay đổi."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "turn_back",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "problem",
+      "move": "inspect",
+      "seconds": 3.7,
+      "copy": [
+        "NƯỚC ĐÁ",
+        "VẪN THẾ!"
+      ],
+      "spoken": "Thử ngâm nước đá. Cũng chẳng có gì thay đổi!",
+      "caption": "NƯỚC ĐÁ · VẪN THẾ!",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b02",
+      "result": "b03",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "ice",
+      "scene_ids": [
+        "kitchen_daylight"
+      ],
+      "pose_intent": "Ngoái nhìn bát nước đá. Mascot luôn ở sàn khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "egg_refolding",
+        "location": "kitchen_daylight",
+        "transition": "same",
+        "why": "Cùng không gian; đạo cụ hoặc mô hình trên bàn thay đổi."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 3.3,
+      "copy": [
+        "MỘT THÍ NGHIỆM",
+        "KỲ LẠ"
+      ],
+      "spoken": "Nhưng vào năm hai nghìn không trăm mười lăm,",
+      "caption": "MỘT THÍ NGHIỆM · KỲ LẠ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "b03",
+      "result": "b04",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "lab",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Đối diện người xem khi chuyển sang phòng nghiên cứu. Mascot luôn ở sàn khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "egg_refolding",
+        "location": "optics_lab",
+        "transition": "cutaway",
+        "why": "Chuyển từ câu chuyện nhà bếp sang mô hình thí nghiệm năm 2015."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter",
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 5.7,
+      "copy": [
+        "NĂM 2015",
+        "ĐẢO NGƯỢC?"
+      ],
+      "spoken": "các nhà khoa học thực sự tìm ra cách đảo ngược một phần quá trình này.",
+      "caption": "NĂM 2015 · ĐẢO NGƯỢC?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "b04",
+      "result": "b05",
+      "hit": "wow",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "lab",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Chỉ vào bàn thí nghiệm. Mascot luôn ở sàn khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "egg_refolding",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng không gian; đạo cụ hoặc mô hình trên bàn thay đổi."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "step": "consequence"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 3,
+      "copy": [
+        "BÊN TRONG",
+        "LÒNG TRẮNG"
+      ],
+      "spoken": "Hãy nhìn vào bên trong lòng trắng trứng.",
+      "caption": "BÊN TRONG · LÒNG TRẮNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b05",
+      "result": "b06",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "egg_lab",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Ngoái nhìn mẫu lòng trắng. Mascot luôn ở sàn khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "egg_refolding",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng không gian; đạo cụ hoặc mô hình trên bàn thay đổi."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 5,
+      "copy": [
+        "PROTEIN",
+        "GẤP CUỘN"
+      ],
+      "spoken": "Protein ở đây giống như những sợi dây được gấp lại rất gọn gàng.",
+      "caption": "PROTEIN · GẤP CUỘN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "b06",
+      "result": "b07",
+      "hit": "reveal",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "fold",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Quan sát mô hình chuỗi protein qua kính lúp. Mascot luôn ở sàn khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "egg_refolding",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng không gian; đạo cụ hoặc mô hình trên bàn thay đổi."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "magnify",
+      "turn_style": "grounded_quarter",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 3.7,
+      "copy": [
+        "NHIỆT ĐỘ",
+        "LÀM BUNG DÂY"
+      ],
+      "spoken": "Khi gặp nhiệt, chúng bung ra rồi mắc vào nhau.",
+      "caption": "NHIỆT ĐỘ · LÀM BUNG DÂY",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          1
+        ]
+      },
+      "cause": "b07",
+      "result": "b08",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "heat",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Thủ thế khi thấy protein bung ra trên màn hình. Mascot luôn ở sàn khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "egg_refolding",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng không gian; đạo cụ hoặc mô hình trên bàn thay đổi."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 4,
+      "copy": [
+        "MẠNG LƯỚI",
+        "CHẰNG CHỊT"
+      ],
+      "spoken": "Hàng triệu sợi dây tạo thành một mạng lưới chằng chịt.",
+      "caption": "MẠNG LƯỚI · CHẰNG CHỊT",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          1
+        ]
+      },
+      "cause": "b08",
+      "result": "b09",
+      "hit": "explain",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "aggregate",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Ghi lại mô hình mạng lưới. Mascot luôn ở sàn khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "egg_refolding",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng không gian; đạo cụ hoặc mô hình trên bàn thay đổi."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "camera",
+      "turn_style": "grounded_quarter",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 5.7,
+      "copy": [
+        "TRONG SUỐT",
+        "THÀNH TRẮNG ĐỤC"
+      ],
+      "spoken": "Đó là lý do lòng trắng từ trong suốt trở nên trắng đục và đông cứng.",
+      "caption": "TRONG SUỐT · THÀNH TRẮNG ĐỤC",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          1
+        ]
+      },
+      "cause": "b09",
+      "result": "b10",
+      "hit": "wow",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "white",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Quay ra giải thích mẫu trắng đục. Mascot luôn ở sàn khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "egg_refolding",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng không gian; đạo cụ hoặc mô hình trên bàn thay đổi."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 6.3,
+      "copy": [
+        "HÒA TAN",
+        "KHỐI PROTEIN"
+      ],
+      "spoken": "Các nhà khoa học sử dụng một chất hóa học để hòa tan khối protein bị kết tụ.",
+      "caption": "HÒA TAN · KHỐI PROTEIN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "b10",
+      "result": "b11",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "dissolve",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Ghi lại quá trình hòa tan trong lọ. Mascot luôn ở sàn khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "egg_refolding",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng không gian; đạo cụ hoặc mô hình trên bàn thay đổi."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "camera",
+      "turn_style": "grounded_quarter",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 2.7,
+      "copy": [
+        "HÒA TAN",
+        "CHƯA ĐỦ!"
+      ],
+      "spoken": "Nhưng hòa tan thôi vẫn chưa đủ.",
+      "caption": "HÒA TAN · CHƯA ĐỦ!",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "b11",
+      "result": "b12",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "unfold",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Phát hiện hòa tan chưa đủ. Mascot luôn ở sàn khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "egg_refolding",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng không gian; đạo cụ hoặc mô hình trên bàn thay đổi."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 4.7,
+      "copy": [
+        "THIẾT BỊ QUAY",
+        "TỐC ĐỘ CAO"
+      ],
+      "spoken": "Họ đưa dung dịch vào một thiết bị quay với tốc độ cao.",
+      "caption": "THIẾT BỊ QUAY · TỐC ĐỘ CAO",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "b12",
+      "result": "b13",
+      "hit": "reveal",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "spin",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Quan sát thiết bị VFD qua mô hình. Mascot luôn ở sàn khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "egg_refolding",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng không gian; đạo cụ hoặc mô hình trên bàn thay đổi."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "magnify",
+      "turn_style": "grounded_quarter",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 4.3,
+      "copy": [
+        "DÒNG CHẤT LỎNG",
+        "TÁI GẤP CUỘN"
+      ],
+      "spoken": "Lực tác động trong dòng chất lỏng giúp protein tái gấp cuộn.",
+      "caption": "DÒNG CHẤT LỎNG · TÁI GẤP CUỘN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "b13",
+      "result": "b14",
+      "hit": "wow",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "refold",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Quay về bảng minh họa tái gấp cuộn. Mascot luôn ở sàn khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "egg_refolding",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng không gian; đạo cụ hoặc mô hình trên bàn thay đổi."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "turn_back",
+      "turn_style": "grounded_quarter",
+      "step": "verify"
+    },
+    {
+      "act": "conclusion",
+      "move": "notice",
+      "seconds": 6.7,
+      "copy": [
+        "KẾT QUẢ",
+        "BẤT NGỜ"
+      ],
+      "spoken": "Và điều kỳ lạ đã xảy ra. Một loại protein trong lòng trắng trứng đã hoạt động trở lại!",
+      "caption": "KẾT QUẢ · BẤT NGỜ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "b14",
+      "result": "b15",
+      "hit": "reveal",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "activity",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Bất ngờ trước kết quả hoạt tính. Mascot luôn ở sàn khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "egg_refolding",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng không gian; đạo cụ hoặc mô hình trên bàn thay đổi."
+      },
+      "camera_intent": "reaction",
+      "camera_reason": "Giữ chân mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter",
+      "protected_reveal": "đã hoạt động trở lại!",
+      "reveal_copy": [
+        "PROTEIN",
+        "HOẠT ĐỘNG TRỞ LẠI!"
+      ]
+    },
+    {
+      "act": "conclusion",
+      "move": "notice",
+      "seconds": 2.7,
+      "copy": [
+        "TÊN CỦA NÓ",
+        "LÀ GÌ?"
+      ],
+      "spoken": "Nó có tên là lysozyme.",
+      "caption": "TÊN CỦA NÓ · LÀ GÌ?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "b15",
+      "result": "b16",
+      "hit": "reveal",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "identify",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Quay ra gọi tên protein. Mascot luôn ở sàn khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "egg_refolding",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng không gian; đạo cụ hoặc mô hình trên bàn thay đổi."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter",
+      "protected_reveal": "lysozyme.",
+      "reveal_copy": [
+        "PROTEIN",
+        "LYSOZYME"
+      ]
+    },
+    {
+      "act": "conclusion",
+      "move": "inspect",
+      "seconds": 6,
+      "copy": [
+        "KHÔNG PHẢI",
+        "CẢ QUẢ TRỨNG"
+      ],
+      "spoken": "Không phải cả quả trứng sống lại, mà là một phần cấu trúc protein được phục hồi.",
+      "caption": "KHÔNG PHẢI · CẢ QUẢ TRỨNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "b16",
+      "result": "b17",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "limits",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Soi mẫu đích và trứng luộc cạnh nhau. Mascot luôn ở sàn khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "egg_refolding",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng không gian; đạo cụ hoặc mô hình trên bàn thay đổi."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "magnify",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "conclusion",
+      "move": "test",
+      "seconds": 6.7,
+      "copy": [
+        "ỨNG DỤNG",
+        "CÔNG NGHỆ SINH HỌC"
+      ],
+      "spoken": "Công nghệ này có thể giúp việc sản xuất protein phục vụ nghiên cứu và dược phẩm nhanh hơn.",
+      "caption": "ỨNG DỤNG · CÔNG NGHỆ SINH HỌC",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "b17",
+      "result": "b18",
+      "hit": "wow",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "industry",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Giới thiệu mô hình ứng dụng công nghệ sinh học. Mascot luôn ở sàn khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "egg_refolding",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng không gian; đạo cụ hoặc mô hình trên bàn thay đổi."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air"
+    },
+    {
+      "act": "conclusion",
+      "move": "recover",
+      "seconds": 4,
+      "copy": [
+        "CỨU ĐƯỢC",
+        "QUẢ TRỨNG?"
+      ],
+      "spoken": "Cuối cùng, Cục Lạ đã tìm ra cách cứu quả trứng.",
+      "caption": "CỨU ĐƯỢC · QUẢ TRỨNG?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b18",
+      "result": "b19",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "bill",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Quay về hóa đơn. Mascot luôn ở sàn khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "egg_refolding",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng không gian; đạo cụ hoặc mô hình trên bàn thay đổi."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "turn_back",
+      "turn_style": "grounded_quarter",
+      "epilogue": true
+    },
+    {
+      "act": "conclusion",
+      "move": "inspect",
+      "seconds": 5.2,
+      "copy": [
+        "CHI PHÍ?",
+        "CÓ ĐÁNG KHÔNG?"
+      ],
+      "spoken": "Chi phí? Nguyên một phòng thí nghiệm. Biết vậy mua quả khác!",
+      "caption": "CHI PHÍ? · CÓ ĐÁNG KHÔNG?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b19",
+      "result": "b20",
+      "hit": "gag",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "gag",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Facepalm trước chi phí; nhìn vỉ trứng mới. Mascot luôn ở sàn khô.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "egg_refolding",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cùng không gian; đạo cụ hoặc mô hình trên bàn thay đổi."
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Giữ chân mascot và mô hình trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "facepalm",
+      "turn_style": "grounded_quarter",
+      "protected_reveal": "Biết vậy mua quả khác!",
+      "reveal_copy": [
+        "BIẾT VẬY",
+        "MUA QUẢ KHÁC!"
+      ],
+      "epilogue": true
+    }
+  ]
+}

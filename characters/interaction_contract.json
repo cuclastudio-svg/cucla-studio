@@ -1,0 +1,31 @@
+{
+  "schema": 1,
+  "version": 1,
+  "anchor": "cucla",
+  "plan_format": "Store only character ID plus cue ID; expand movement once at storyboard.",
+  "characters": {
+    "lam": {
+      "cues": ["measure_before_move", "model_conflict", "shared_test"]
+    },
+    "tin": {
+      "cues": ["repair_signal", "old_method_conflict", "listen_to_machine"]
+    },
+    "mam": {
+      "cues": ["read_life_sign", "protect_or_choose", "environment_trace"]
+    },
+    "dau": {
+      "cues": ["evidence_check", "sequence_rebuild", "stop_unproven_claim"]
+    },
+    "nhip": {
+      "cues": ["check_vital_sign", "slow_the_room", "consent_conflict"]
+    },
+    "vien": {
+      "cues": ["scale_compare", "remote_observation", "near_cost_conflict"]
+    },
+    "bip": {
+      "cues": ["follow_vibration", "ground_check", "false_signal"],
+      "stance": "natural_quadruped",
+      "contact": "four_fin_feet_same_ground_line_weight_between_axles_tail_behind"
+    }
+  }
+}

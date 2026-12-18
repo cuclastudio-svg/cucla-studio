@@ -1,0 +1,262 @@
+{
+  "schema": 1,
+  "version": "views_v1",
+  "status": "LEGACY_CUCLA_RETIRED_BIP_PRESERVED",
+  "target_views": [
+    "front",
+    "front_left_45",
+    "left_90",
+    "rear_left_135",
+    "back",
+    "rear_right_135",
+    "right_90",
+    "front_right_45",
+    "top",
+    "high_three_quarter",
+    "low_three_quarter"
+  ],
+  "characters": {
+    "cucla": {
+      "name": "Cục Lạ",
+      "height_cm": 110,
+      "source": "studio/v8/avatar.py",
+      "sha": "199c8019b3195da0210c4f1a6d7795f6a8ec3511",
+      "shorts": true,
+      "planned_views": [
+        "front",
+        "front_left_45",
+        "left_90",
+        "rear_left_135",
+        "back",
+        "rear_right_135",
+        "right_90",
+        "front_right_45",
+        "top",
+        "high_three_quarter",
+        "low_three_quarter"
+      ],
+      "draft_views": {},
+      "status": "replaced_by_v22",
+      "active_manifest": "visual_v22/manifest.json"
+    },
+    "bip": {
+      "name": "Bíp",
+      "height_cm": 40,
+      "source": "characters/cast_v3/bip.png",
+      "sha": "87b605acbacebb18eb0f26c734b387b86e27ca89",
+      "shorts": true,
+      "planned_views": [
+        "front",
+        "front_left_45",
+        "left_90",
+        "rear_left_135",
+        "back",
+        "rear_right_135",
+        "right_90",
+        "front_right_45",
+        "top",
+        "high_three_quarter",
+        "low_three_quarter"
+      ],
+      "draft_views": {
+        "front": {
+          "path": "characters/views_v1/drafts/bip/front.png",
+          "git_blob_sha": "f7d20b5cef53fc7073e668199d4ce02e4359fee0",
+          "status": "draft_imported",
+          "anchor": "ground_center",
+          "visual_direction": "pending_owner_review"
+        },
+        "front_left_45": {
+          "path": "characters/views_v1/drafts/bip/front_left_45.png",
+          "git_blob_sha": "8433802243a79809336332f92bcc7533281558cc",
+          "status": "draft_imported",
+          "anchor": "ground_center",
+          "visual_direction": "pending_owner_review"
+        },
+        "left_90": {
+          "path": "characters/views_v1/drafts/bip/left_90.png",
+          "git_blob_sha": "4c48ae792d5a24d941a6b083424f839539366f28",
+          "status": "draft_imported",
+          "anchor": "ground_center",
+          "visual_direction": "pending_owner_review"
+        },
+        "rear_left_135": {
+          "path": "characters/views_v1/drafts/bip/rear_left_135.png",
+          "git_blob_sha": "a6cb12d4a0deda1fbe1ab583d15a501dc9d64dbd",
+          "status": "draft_imported",
+          "anchor": "ground_center",
+          "visual_direction": "pending_owner_review"
+        },
+        "back": {
+          "path": "characters/views_v1/drafts/bip/back.png",
+          "git_blob_sha": "5c84935dd6aab4f091438cc88c3c85aab91d58c6",
+          "status": "draft_imported",
+          "anchor": "ground_center",
+          "visual_direction": "pending_owner_review"
+        },
+        "rear_right_135": {
+          "path": "characters/views_v1/drafts/bip/rear_right_135.png",
+          "git_blob_sha": "fdeabf010d122566d4185e3b519ee1f639c663ec",
+          "status": "draft_imported",
+          "anchor": "ground_center",
+          "visual_direction": "pending_owner_review"
+        },
+        "right_90": {
+          "path": "characters/views_v1/drafts/bip/right_90.png",
+          "git_blob_sha": "583390d5d47971ab81a28e988b2f94560a5f6d17",
+          "status": "draft_imported",
+          "anchor": "ground_center",
+          "visual_direction": "pending_owner_review"
+        },
+        "front_right_45": {
+          "path": "characters/views_v1/drafts/bip/front_right_45.png",
+          "git_blob_sha": "720a207efb951f2691d035c707796324ae88b794",
+          "status": "draft_imported",
+          "anchor": "ground_center",
+          "visual_direction": "pending_owner_review"
+        },
+        "top": {
+          "path": "characters/views_v1/drafts/bip/top.png",
+          "git_blob_sha": "536f7e01c8e3b73072bb0dcc885a395140317325",
+          "status": "draft_imported",
+          "anchor": "surface_center",
+          "visual_direction": "pending_owner_review"
+        }
+      }
+    },
+    "tin": {
+      "name": "Bác Tín",
+      "height_cm": 155,
+      "source": "characters/cast_v3/tin.png",
+      "sha": "42caabce7a46993b53e9559f8748b824964c137e",
+      "planned_views": [
+        "front",
+        "front_left_45",
+        "left_90",
+        "rear_left_135",
+        "back",
+        "rear_right_135",
+        "right_90",
+        "front_right_45",
+        "top",
+        "high_three_quarter",
+        "low_three_quarter"
+      ],
+      "draft_views": {}
+    },
+    "lam": {
+      "name": "Chị Lam",
+      "height_cm": 168,
+      "source": "characters/cast_v3/lam.png",
+      "sha": "504e08d4c73390c497b6a1473a8d76475ca15caf",
+      "planned_views": [
+        "front",
+        "front_left_45",
+        "left_90",
+        "rear_left_135",
+        "back",
+        "rear_right_135",
+        "right_90",
+        "front_right_45",
+        "top",
+        "high_three_quarter",
+        "low_three_quarter"
+      ],
+      "draft_views": {}
+    },
+    "dau": {
+      "name": "Anh Dấu",
+      "height_cm": 165,
+      "source": "characters/cast_v3/dau.png",
+      "sha": "cd4f9aa7c68383d9e8b4a0a09cf21e62f6bc3b1c",
+      "planned_views": [
+        "front",
+        "front_left_45",
+        "left_90",
+        "rear_left_135",
+        "back",
+        "rear_right_135",
+        "right_90",
+        "front_right_45",
+        "top",
+        "high_three_quarter",
+        "low_three_quarter"
+      ],
+      "draft_views": {}
+    },
+    "nhip": {
+      "name": "Bé Nhịp",
+      "height_cm": 157,
+      "source": "characters/cast_v3/nhip.png",
+      "sha": "4465fb4f23ed6d27aeaf2b08e78d61eee0c817ed",
+      "planned_views": [
+        "front",
+        "front_left_45",
+        "left_90",
+        "rear_left_135",
+        "back",
+        "rear_right_135",
+        "right_90",
+        "front_right_45",
+        "top",
+        "high_three_quarter",
+        "low_three_quarter"
+      ],
+      "draft_views": {}
+    },
+    "mam": {
+      "name": "Bà Mầm",
+      "height_cm": 148,
+      "source": "characters/cast_v3/mam.png",
+      "sha": "5c093d148d395145af81c810ec54ca6452e525cb",
+      "planned_views": [
+        "front",
+        "front_left_45",
+        "left_90",
+        "rear_left_135",
+        "back",
+        "rear_right_135",
+        "right_90",
+        "front_right_45",
+        "top",
+        "high_three_quarter",
+        "low_three_quarter"
+      ],
+      "draft_views": {}
+    },
+    "vien": {
+      "name": "Anh Viễn",
+      "height_cm": 182,
+      "source": "characters/cast_v3/vien.png",
+      "sha": "81cca399bf0835a3ee794dac06903baf7ee0750b",
+      "planned_views": [
+        "front",
+        "front_left_45",
+        "left_90",
+        "rear_left_135",
+        "back",
+        "rear_right_135",
+        "right_90",
+        "front_right_45",
+        "top",
+        "high_three_quarter",
+        "low_three_quarter"
+      ],
+      "draft_views": {}
+    }
+  },
+  "policy": {
+    "do_not_overwrite": [
+      "studio/v8/avatar.py",
+      "characters/cast_v3"
+    ],
+    "production_requires": [
+      "asset_present",
+      "verified_hash",
+      "owner_approval",
+      "rig_and_scene_qa"
+    ],
+    "mirror_as_new_view": false,
+    "static_sprite_is_not_animated_rig": true
+  }
+}

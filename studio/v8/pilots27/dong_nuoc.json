@@ -1,0 +1,173 @@
+{
+  "slug": "dong_nuoc",
+  "title": "Nước chảy chậm đi một nửa, lực đẩy ngang cũng giảm một nửa à?",
+  "mood": "rush",
+  "sources": [
+    {
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/6-4-drag-force-and-terminal-speed",
+      "locator": "OpenStax University Physics 1 · 6.4 Drag Force and Terminal Speed",
+      "finding": "Trong mô hình lực cản bậc hai, độ lớn lực cản bằng một nửa tích của khối lượng riêng, diện tích, hệ số cản và bình phương tốc độ tương đối."
+    }
+  ],
+  "story": {
+    "mode": "what_if",
+    "premise": "Dòng nước đột ngột yếu đi khi Cục Lạ đang gồng mình",
+    "goal": "Giữ thăng bằng",
+    "question": "Nước chảy chậm đi một nửa, lực đẩy ngang cũng giảm một nửa à?",
+    "answer": "chỉ còn một phần tư",
+    "gag": "Tay giữ cạp",
+    "initial_state": "đứng yên"
+  },
+  "beats": [
+    {
+      "place": "reef",
+      "act": "hook",
+      "move": "brace",
+      "level": 1,
+      "copy": [
+        "NƯỚC CHẬM",
+        "MỘT NỬA"
+      ],
+      "caption": "Lực đẩy ngang cũng giảm một nửa?",
+      "spoken": "Nước chảy chậm đi một nửa, lực đẩy ngang cũng giảm một nửa à?",
+      "cause": "đứng yên",
+      "result": "Lực đẩy ngang cũng giảm một nửa?",
+      "seconds": 3.3,
+      "claim": {
+        "kind": "hypothesis"
+      }
+    },
+    {
+      "place": "reef",
+      "act": "problem",
+      "move": "inspect",
+      "level": 1,
+      "copy": [
+        "RONG NGHIÊNG",
+        "NGƯỜI CŨNG VẬY"
+      ],
+      "caption": "Đứng yên mà mỏi cả chân.",
+      "spoken": "Nhìn đám rong kìa. Cục Lạ cũng nghiêng theo luôn!",
+      "cause": "Lực đẩy ngang cũng giảm một nửa?",
+      "result": "Đứng yên mà mỏi cả chân.",
+      "seconds": 2.3,
+      "claim": {
+        "kind": "fiction"
+      }
+    },
+    {
+      "place": "reef",
+      "act": "explore",
+      "move": "brace",
+      "level": 1,
+      "copy": [
+        "GIỮ NGUYÊN",
+        "DIỆN TÍCH CẢN"
+      ],
+      "caption": "Cùng nước, cùng hệ số cản.",
+      "spoken": "Thử giữ nguyên diện tích và hệ số cản, chỉ đổi tốc độ nước.",
+      "cause": "Đứng yên mà mỏi cả chân.",
+      "result": "Cùng nước, cùng hệ số cản.",
+      "seconds": 3.2,
+      "step": "attempt",
+      "claim": {
+        "kind": "hypothesis"
+      }
+    },
+    {
+      "place": "reef",
+      "act": "explore",
+      "move": "startle",
+      "level": 0.5,
+      "copy": [
+        "TỐC ĐỘ",
+        "CÒN MỘT NỬA"
+      ],
+      "caption": "Cục Lạ đỡ phải gồng.",
+      "spoken": "Ơ, sao tự nhiên nhẹ hẳn vậy?",
+      "cause": "Cùng nước, cùng hệ số cản.",
+      "result": "Cục Lạ đỡ phải gồng.",
+      "seconds": 2.9,
+      "step": "consequence",
+      "claim": {
+        "kind": "fiction"
+      }
+    },
+    {
+      "place": "reef",
+      "act": "explore",
+      "move": "notice",
+      "level": 0.5,
+      "copy": [
+        "LỰC CẢN",
+        "TỈ LỆ VỚI V²"
+      ],
+      "caption": "V là tốc độ nước so với Cục Lạ.",
+      "spoken": "Trong mô hình này, lực cản tỉ lệ với bình phương tốc độ tương đối.",
+      "cause": "Cục Lạ đỡ phải gồng.",
+      "result": "V là tốc độ nước so với Cục Lạ.",
+      "seconds": 3.6,
+      "step": "insight",
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      }
+    },
+    {
+      "place": "reef",
+      "act": "explore",
+      "move": "test",
+      "level": 0.5,
+      "copy": [
+        "½ × ½",
+        "BẰNG ¼"
+      ],
+      "caption": "Chỉ còn một phần tư lực ban đầu.",
+      "spoken": "Một nửa nhân một nửa bằng một phần tư. Nếu nước dừng hẳn thì sao?",
+      "cause": "V là tốc độ nước so với Cục Lạ.",
+      "result": "Chỉ còn một phần tư lực ban đầu.",
+      "seconds": 3.3,
+      "step": "verify",
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b05"
+        ],
+        "reason": "Tỉ số lực bằng bình phương tỉ số tốc độ, 0,5² = 0,25."
+      }
+    },
+    {
+      "place": "reef",
+      "act": "conclusion",
+      "move": "tug",
+      "level": 0,
+      "copy": [
+        "NƯỚC DỪNG",
+        "TAY VẪN BẬN"
+      ],
+      "caption": "Hết lực cản, vẫn phải giữ quần.",
+      "spoken": "Nước chậm một nửa, lực chỉ còn một phần tư. Nước dừng rồi, tay vẫn bận!",
+      "cause": "Chỉ còn một phần tư lực ban đầu.",
+      "result": "Hết lực cản, vẫn phải giữ quần.",
+      "seconds": 3.8,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b06"
+        ],
+        "reason": "Khi tốc độ tương đối bằng không, thành phần lực cản do dòng chảy bằng không."
+      }
+    }
+  ],
+  "science": {
+    "assumptions": [
+      "Xét lực cản ngang ổn định ở hai tốc độ nước tương đối. Giữ nguyên mật độ, diện tích cản và hệ số cản."
+    ],
+    "limits": [
+      "Mô hình bậc hai không áp dụng cho mọi dòng chảy. Dáng nghiêng chỉ minh họa phản ứng."
+    ],
+    "review_hash": "5f7fe63a2095bc4afc0ee33cfad076b1f3108f958cca75ee8e6a76029d406a2b"
+  }
+}

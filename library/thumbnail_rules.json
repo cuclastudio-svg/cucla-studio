@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "template": "bright_v1",
+  "reference": {
+    "name": "Owner-approved Khung Long Leo Tuong",
+    "dimensions": [
+      864,
+      1536
+    ],
+    "sha256": "b9be1f4a9c7e2cb86c5b17f186fc338274924d9ce6a3b102cf1b8c053d3387ba",
+    "measurement": "reference observed from owner's uploaded image; geometry approximate",
+    "luminance_mean": 0.537,
+    "luminance_median": 0.595,
+    "saturation_mean": 0.51,
+    "repo_path": "distribution/episodes/vach_da.jpg",
+    "repo_blob": "b8c9c74b312d7af30d0e3e42ab6e6d77ee69b645",
+    "master_dimensions": [
+      1080,
+      1920
+    ],
+    "note": "Original repository JPEG visually matches the owner-provided WebP; use the pinned original, not a newly generated mascot."
+  },
+  "canvas": [
+    1080,
+    1920
+  ],
+  "logo": {
+    "x": 584,
+    "y": 355,
+    "width": 310,
+    "dark": true
+  },
+  "mascot": {
+    "rig_height": 650,
+    "position": "flexible",
+    "pose": "flexible, appropriate",
+    "safe_box": [
+      30,
+      705,
+      1050,
+      1680
+    ],
+    "default_anchor": [
+      350,
+      1595
+    ]
+  },
+  "title": {
+    "x": 96,
+    "top_center_y": 515,
+    "box_center_y": 636,
+    "max_width": 860,
+    "max_size": 112,
+    "min_size": 60,
+    "yellow": "FFC700",
+    "ink": "102639",
+    "font": "Maison Neue Extended Black",
+    "text_safe_box": [
+      72,
+      440,
+      1008,
+      810
+    ],
+    "line_gap": 22,
+    "logo_gap": 16,
+    "mascot_gap": 20,
+    "main_title_backing": "none",
+    "glyph_outline_px": 2
+  },
+  "color": {
+    "reference_luma_mean": 0.537,
+    "mean_luma_range": [
+      0.43,
+      0.67
+    ],
+    "median_luma_range": [
+      0.42,
+      0.76
+    ],
+    "mean_saturation_range": [
+      0.3,
+      0.7
+    ],
+    "policy": "Bright, readable illustrated world; keep colors subject-specific. Quantitative guardrails are provisional and require visual review. No gray dark-cinematic covers or excessive neon."
+  }
+}

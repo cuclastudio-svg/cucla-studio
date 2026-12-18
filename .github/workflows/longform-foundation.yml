@@ -1,0 +1,122 @@
+name: Cục Lạ · Longform foundation
+on:
+  push:
+    branches: [main]
+    paths: ['longform/**', '.github/workflows/longform-foundation.yml']
+  workflow_dispatch:
+    inputs:
+      private_test:
+        type: boolean
+        description: "Archive the technical sample and verify on a second runner"
+        default: false
+permissions:
+  contents: read
+jobs:
+  longform-smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    outputs:
+      legacy_visual: ${{ steps.visual_mode.outputs.legacy_visual }}
+    env:
+      CUCLA_FONTS: ${{ github.workspace }}/fonts/STAGWARH_Fonts
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -B -m unittest longform.test_cast_selector longform.test_story_director longform.test_plan longform.test_archive longform.test_master
+      - name: Select visual mode (legacy smoke held during V2.2 migration)
+        id: visual_mode
+        run: |
+          if [ -f visual_v22/manifest.json ]; then
+            python visual_v22/check.py verify
+            echo 'legacy_visual=false' >> "$GITHUB_OUTPUT"
+          else
+            echo 'legacy_visual=true' >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.visual_mode.outputs.legacy_visual == 'true'
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg libcairo2
+          python -m pip install numpy==2.3.5 scipy==1.17.0 Pillow==12.2.0 fonttools==4.61.1 cairocffi==1.7.1
+          python studio/v8/tools/setup_fonts.py studio/v8/assets/type38.zip
+      - if: steps.visual_mode.outputs.legacy_visual == 'true'
+        run: python -B longform/smoke.py
+      - if: steps.visual_mode.outputs.legacy_visual == 'true'
+        run: cp work/longform-smoke/longform-layout-v1.mp4 master.mp4
+      - uses: actions/upload-artifact@v4
+        if: steps.visual_mode.outputs.legacy_visual == 'true'
+        with:
+          name: cucla-longform-master
+          path: master.mp4
+          if-no-files-found: error
+          retention-days: 2
+          compression-level: 0
+      - name: Send landscape technical sample to paired owner
+        if: success() && steps.visual_mode.outputs.legacy_visual == 'true' && github.event_name == 'push' && contains(github.event.head_commit.message, '[longform-preview]')
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_OWNER_USER_ID: ${{ secrets.TELEGRAM_OWNER_USER_ID }}
+        run: python -B longform/send_smoke.py
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.visual_mode.outputs.legacy_visual == 'true'
+        with:
+          name: cucla-longform-smoke
+          path: work/longform-smoke/
+          retention-days: 14
+  private-upload:
+    needs: longform-smoke
+    if: needs.longform-smoke.outputs.legacy_visual == 'true' && github.ref == 'refs/heads/main' && github.repository == 'cuclastudio-svg/cucla-studio' && github.event.repository.private && (inputs.private_test || contains(github.event.head_commit.message, '[archive-check]'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: cucla-longform-master
+          path: input
+      - run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - run: python3 -B -m longform.delivery store
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_OWNER_USER_ID: ${{ secrets.TELEGRAM_OWNER_USER_ID }}
+          TELEGRAM_LONGFORM_ARCHIVE_CHAT_ID: ${{ secrets.TELEGRAM_LONGFORM_ARCHIVE_CHAT_ID }}
+      - uses: actions/upload-artifact@v4
+        if: always() && hashFiles('checkpoint/index.json') != ''
+        with:
+          name: private-index
+          path: checkpoint/index.json
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        with:
+          name: private-receipt
+          path: transfer/receipt.json
+          if-no-files-found: error
+          retention-days: 1
+  clean-restore:
+    needs: private-upload
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: private-receipt
+          path: transfer
+      - run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - run: python3 -B -m longform.delivery restore
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_OWNER_USER_ID: ${{ secrets.TELEGRAM_OWNER_USER_ID }}
+          TELEGRAM_LONGFORM_ARCHIVE_CHAT_ID: ${{ secrets.TELEGRAM_LONGFORM_ARCHIVE_CHAT_ID }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: longform-restore-proof
+          path: proof.json
+          if-no-files-found: error
+          retention-days: 14

@@ -1,0 +1,900 @@
+{
+  "slug": "vanh_dai_trai_dat",
+  "title": "Nếu Trái Đất có vành đai như Sao Thổ?",
+  "version": 1,
+  "mood": "mystery",
+  "set": "ring_sets",
+  "logic41": true,
+  "library_schema": 1,
+  "series_id": "space",
+  "learning_applied": [
+    "L006",
+    "L012",
+    "L016",
+    "L017",
+    "L019",
+    "L020",
+    "L021",
+    "L022"
+  ],
+  "sources": [
+    {
+      "url": "https://doi.org/10.1016/j.epsl.2024.118991",
+      "locator": "Tomkins, Martin & Cawood (2024), Earth and Planetary Science Letters 646, 118991, abstract and paleolatitude analysis",
+      "finding": "Examined 21 Ordovician impact craters: all within 30 degrees of paleo-equator. Proposed tidal disruption at ca. 466 Ma and a debris ring; climate shading speculative."
+    },
+    {
+      "url": "https://www.monash.edu/science/news-events/news/2024/earth-may-have-had-a-ring-system-466-million-years-ago",
+      "locator": "Monash University research news, September 2024",
+      "finding": "Hypothesis based on plate tectonic reconstructions, not confirmed existence. The 21 craters were examined, not all newly discovered in 2024."
+    },
+    {
+      "url": "https://www.space.com/what-if-earth-had-rings.html",
+      "locator": "What if Earth had rings? latitude-dependent visibility, reflected light and climate",
+      "finding": "Equatorial ring is edge-on at equator; wider apparent arch at intermediate latitudes; reflectivity and shadow affect lighting in uncertain ways."
+    }
+  ],
+  "science": {
+    "assumptions": [
+      "Hypothetical flat equatorial ring, illustrative radii 1.4–2.3 Earth radii; not actual observation.",
+      "The mascot is a fictional narrator; orbit scenes use a visualization platform, not a human standing in vacuum."
+    ],
+    "limits": [
+      "The 2024 study analyzed existing craters and paleolatitudes; the approved narration uses 'phát hiện' for the distribution, not discovery of all craters. On-screen note says examined.",
+      "Ancient land outlines and crater diagram are schematic, not reconstructed geographical locations.",
+      "Ring thickness, density, sunlight, orbital speeds and formation times are illustrative. Ring formation is compressed; climate impact remains uncertain."
+    ],
+    "review_hash": "3686ebe7ecebdf6c04f0c0b2bed0e8955a8f0435374d3f9e1d600fdd7b5b04d7"
+  },
+  "story": {
+    "mode": "storytelling",
+    "premise": "Cục Lạ mở cửa sổ và phát hiện dải sáng lạ.",
+    "goal": "Giải thích hình dáng vành đai theo vĩ độ và giả thuyết Ordovic.",
+    "question": "Nếu Trái Đất có vành đai như Sao Thổ?",
+    "answer": "Nếu giả thuyết này đúng",
+    "gag": "đổi năm sinh",
+    "initial_state": "Buổi sáng, Cục Lạ ở cạnh cửa sổ"
+  },
+  "cover": {
+    "template": "bright_v1",
+    "top": "TRÁI ĐẤT",
+    "box": "CÓ VÀNH ĐAI?!",
+    "mascot": {
+      "x": 350,
+      "y": 1595,
+      "pose": "look_back",
+      "u": 0.94
+    }
+  },
+  "cover_title": "Nếu Trái Đất có vành đai như Sao Thổ?",
+  "distribution": {
+    "fb": "Một dải sáng kỳ lạ trên trời và giả thuyết về Trái Đất cách đây 466 triệu năm.",
+    "yt_title": "Nếu Trái Đất có vành đai như Sao Thổ?",
+    "yt_desc": "Mô phỏng giả định vành đai xích đạo. Nghiên cứu Tomkins và cộng sự (2024), DOI 10.1016/j.epsl.2024.118991. Vành đai Ordovic vẫn là giả thuyết.",
+    "tiktok": "Nếu một ngày bầu trời có dải sáng như Sao Thổ? Điều bất ngờ nằm trong lịch sử Trái Đất."
+  },
+  "beats": [
+    {
+      "act": "hook",
+      "move": "startle",
+      "seconds": 4.9,
+      "copy": [
+        "BUỔI SÁNG",
+        "DẢI SÁNG LẠ"
+      ],
+      "spoken": "Cục Lạ vừa mở cửa sổ thì phát hiện một dải sáng khổng lồ vắt ngang bầu trời.",
+      "caption": "BUỔI SÁNG · DẢI SÁNG LẠ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "Buổi sáng, Cục Lạ ở cạnh cửa sổ",
+      "result": "BUỔI SÁNG DẢI SÁNG LẠ",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "room",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "ring_room"
+      ],
+      "pose_intent": "Mở cánh cửa sổ trượt, nhìn dải sáng theo quỹ đạo đầu và mắt",
+      "continuity": {
+        "world": "story",
+        "location": "room",
+        "transition": "open",
+        "why": "Diễn biến lời đọc: buổi sáng"
+      },
+      "camera_intent": "push",
+      "camera_reason": "Tập trung vào dải sáng lạ",
+      "audio_intent": "reveal",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter",
+      "window_action": true
+    },
+    {
+      "act": "problem",
+      "move": "inspect",
+      "seconds": 2.1,
+      "copy": [
+        "CỨ TƯỞNG",
+        "CẦU VỒNG"
+      ],
+      "spoken": "Ban đầu cứ tưởng là cầu vồng.",
+      "caption": "CỨ TƯỞNG · CẦU VỒNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "BUỔI SÁNG DẢI SÁNG LẠ",
+      "result": "CỨ TƯỞNG CẦU VỒNG",
+      "sound": "comic",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "room",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "ring_room"
+      ],
+      "pose_intent": "Mở cánh cửa sổ trượt, nhìn dải sáng theo quỹ đạo đầu và mắt",
+      "continuity": {
+        "world": "story",
+        "location": "room",
+        "transition": "same",
+        "why": "Diễn biến lời đọc: cứ tưởng"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Tập trung vào cầu vồng",
+      "audio_intent": "comic"
+    },
+    {
+      "act": "problem",
+      "move": "notice",
+      "seconds": 4.3,
+      "copy": [
+        "TRỜI QUANG",
+        "VẪN CÒN ĐÓ"
+      ],
+      "spoken": "Nhưng trời chẳng có lấy một giọt mưa, và đến tối nó vẫn còn đó.",
+      "caption": "TRỜI QUANG · VẪN CÒN ĐÓ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "CỨ TƯỞNG CẦU VỒNG",
+      "result": "TRỜI QUANG VẪN CÒN ĐÓ",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "night",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "ring_night"
+      ],
+      "pose_intent": "Quan sát và phản ứng với vẫn còn đó",
+      "continuity": {
+        "world": "story",
+        "location": "night",
+        "transition": "cutaway",
+        "why": "Diễn biến lời đọc: trời quang"
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Tập trung vào vẫn còn đó",
+      "audio_intent": "chime",
+      "pose41": "turn_back",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "problem",
+      "move": "recover",
+      "seconds": 3.7,
+      "copy": [
+        "HÓA RA",
+        "CHUYỆN LẠ"
+      ],
+      "spoken": "Hóa ra, Trái Đất đã có vành đai giống Sao Thổ.",
+      "caption": "HÓA RA · CHUYỆN LẠ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      "cause": "TRỜI QUANG VẪN CÒN ĐÓ",
+      "result": "HÓA RA CHUYỆN LẠ",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "orbit",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "ring_orbit"
+      ],
+      "pose_intent": "Quan sát và phản ứng với chuyện lạ",
+      "continuity": {
+        "world": "scientific_visualization",
+        "location": "orbit",
+        "transition": "cutaway",
+        "why": "Diễn biến lời đọc: hóa ra"
+      },
+      "camera_intent": "reaction",
+      "camera_reason": "Tập trung vào chuyện lạ",
+      "audio_intent": "reveal",
+      "protected_reveal": "vành đai giống Sao Thổ.",
+      "reveal_copy": [
+        "TRÁI ĐẤT",
+        "CÓ VÀNH ĐAI"
+      ]
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 4.1,
+      "copy": [
+        "MỖI NƠI",
+        "MỘT GÓC NHÌN"
+      ],
+      "spoken": "Điều thú vị là không phải ai cũng nhìn thấy cùng một cảnh tượng.",
+      "caption": "MỖI NƠI · MỘT GÓC NHÌN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      "cause": "HÓA RA CHUYỆN LẠ",
+      "result": "MỖI NƠI MỘT GÓC NHÌN",
+      "sound": "swish",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "city",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "ring_city"
+      ],
+      "pose_intent": "Quan sát và phản ứng với một góc nhìn",
+      "continuity": {
+        "world": "story",
+        "location": "city",
+        "transition": "cutaway",
+        "why": "Diễn biến lời đọc: mỗi nơi"
+      },
+      "camera_intent": "push",
+      "camera_reason": "Tập trung vào một góc nhìn",
+      "audio_intent": "swish",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter",
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 4.9,
+      "copy": [
+        "XÍCH ĐẠO",
+        "DẢI SÁNG MỎNG"
+      ],
+      "spoken": "Ở xích đạo, vành đai trông như một đường sáng mỏng chạy qua đỉnh đầu.",
+      "caption": "XÍCH ĐẠO · DẢI SÁNG MỎNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      "cause": "MỖI NƠI MỘT GÓC NHÌN",
+      "result": "XÍCH ĐẠO DẢI SÁNG MỎNG",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "equator",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "ring_equator"
+      ],
+      "pose_intent": "Quan sát và phản ứng với dải sáng mỏng",
+      "continuity": {
+        "world": "story",
+        "location": "equator",
+        "transition": "cutaway",
+        "why": "Diễn biến lời đọc: xích đạo"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Tập trung vào dải sáng mỏng",
+      "audio_intent": "chime",
+      "pose41": "turn_back",
+      "turn_style": "grounded_quarter",
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 5.3,
+      "copy": [
+        "XA XÍCH ĐẠO",
+        "MÁI VÒM LỚN"
+      ],
+      "spoken": "Nhưng khi đi xa khỏi xích đạo, nó có thể biến thành một mái vòm khổng lồ.",
+      "caption": "XA XÍCH ĐẠO · MÁI VÒM LỚN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      "cause": "XÍCH ĐẠO DẢI SÁNG MỎNG",
+      "result": "XA XÍCH ĐẠO MÁI VÒM LỚN",
+      "sound": "swish",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "city",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "ring_city"
+      ],
+      "pose_intent": "Quan sát và phản ứng với mái vòm lớn",
+      "continuity": {
+        "world": "story",
+        "location": "city",
+        "transition": "cutaway",
+        "why": "Diễn biến lời đọc: xa xích đạo"
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Tập trung vào mái vòm lớn",
+      "audio_intent": "swish",
+      "pose41": "camera",
+      "step": "consequence"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 5.4,
+      "copy": [
+        "ÁNH SÁNG",
+        "TRONG ĐÊM"
+      ],
+      "spoken": "Ban đêm, những hạt đá phản chiếu ánh sáng Mặt Trời có thể khiến bầu trời sáng hơn.",
+      "caption": "ÁNH SÁNG · TRONG ĐÊM",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      "cause": "XA XÍCH ĐẠO MÁI VÒM LỚN",
+      "result": "ÁNH SÁNG TRONG ĐÊM",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "night",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "ring_night"
+      ],
+      "pose_intent": "Quan sát và phản ứng với trong đêm",
+      "continuity": {
+        "world": "story",
+        "location": "night",
+        "transition": "cutaway",
+        "why": "Diễn biến lời đọc: ánh sáng"
+      },
+      "camera_intent": "push",
+      "camera_reason": "Tập trung vào trong đêm",
+      "audio_intent": "chime",
+      "pose41": "turn_back",
+      "turn_style": "grounded_quarter",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 6.6,
+      "copy": [
+        "BÓNG VÀNH ĐAI",
+        "ÁNH NẮNG"
+      ],
+      "spoken": "Tuy nhiên, nếu vành đai đủ dày, bóng của nó có thể che bớt ánh nắng và ảnh hưởng đến khí hậu.",
+      "caption": "BÓNG VÀNH ĐAI · ÁNH NẮNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      "cause": "ÁNH SÁNG TRONG ĐÊM",
+      "result": "BÓNG VÀNH ĐAI ÁNH NẮNG",
+      "sound": "hush",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "shadow",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "ring_shadow"
+      ],
+      "pose_intent": "Quan sát và phản ứng với ánh nắng",
+      "continuity": {
+        "world": "scientific_visualization",
+        "location": "shadow",
+        "transition": "cutaway",
+        "why": "Diễn biến lời đọc: bóng vành đai"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Tập trung vào ánh nắng",
+      "audio_intent": "hush",
+      "pose41": "magnify",
+      "step": "consequence"
+    },
+    {
+      "act": "explore",
+      "move": "wait",
+      "seconds": 1.9,
+      "copy": [
+        "NHƯNG...",
+        "KHÓ TIN NHẤT"
+      ],
+      "spoken": "Nhưng điều khó tin nhất là...",
+      "caption": "NHƯNG... · KHÓ TIN NHẤT",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "BÓNG VÀNH ĐAI ÁNH NẮNG",
+      "result": "NHƯNG... KHÓ TIN NHẤT",
+      "sound": "hush",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "city",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "ring_city"
+      ],
+      "pose_intent": "Quan sát và phản ứng với khó tin nhất",
+      "continuity": {
+        "world": "story",
+        "location": "city",
+        "transition": "cutaway",
+        "why": "Diễn biến lời đọc: nhưng..."
+      },
+      "camera_intent": "reaction",
+      "camera_reason": "Tập trung vào khó tin nhất",
+      "audio_intent": "hush",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 4,
+      "copy": [
+        "MỘT GIẢ THUYẾT",
+        "BẤT NGỜ"
+      ],
+      "spoken": "Trái Đất có thể đã từng sở hữu một vành đai như vậy.",
+      "caption": "MỘT GIẢ THUYẾT · BẤT NGỜ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      "cause": "NHƯNG... KHÓ TIN NHẤT",
+      "result": "MỘT GIẢ THUYẾT BẤT NGỜ",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "ancient",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "ring_ancient"
+      ],
+      "pose_intent": "Quan sát và phản ứng với bất ngờ",
+      "continuity": {
+        "world": "scientific_visualization",
+        "location": "ancient",
+        "transition": "cutaway",
+        "why": "Diễn biến lời đọc: một giả thuyết"
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Tập trung vào bất ngờ",
+      "audio_intent": "reveal",
+      "step": "verify",
+      "protected_reveal": "đã từng sở hữu một vành đai như vậy.",
+      "reveal_copy": [
+        "TRÁI ĐẤT CỔ",
+        "CÓ VÀNH ĐAI?"
+      ]
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 6.5,
+      "copy": [
+        "NGHIÊN CỨU 2024",
+        "DỮ LIỆU CỔ"
+      ],
+      "spoken": "Năm 2024, các nhà khoa học phát hiện 21 hố va chạm cổ đều tập trung gần vùng xích đạo thời đó.",
+      "caption": "NGHIÊN CỨU 2024",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "MỘT GIẢ THUYẾT BẤT NGỜ",
+      "result": "NGHIÊN CỨU 2024 21 HỐ VA CHẠM",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "craters",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "ring_craters"
+      ],
+      "pose_intent": "Quan sát và phản ứng với 21 hố va chạm",
+      "continuity": {
+        "world": "scientific_visualization",
+        "location": "craters",
+        "transition": "cutaway",
+        "why": "Diễn biến lời đọc: nghiên cứu 2024"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Tập trung vào 21 hố va chạm",
+      "audio_intent": "chime",
+      "pose41": "map",
+      "step": "verify",
+      "protected_reveal": "21 hố va chạm cổ đều tập trung gần vùng xích đạo thời đó.",
+      "reveal_copy": [
+        "21 HỐ VA CHẠM",
+        "GẦN XÍCH ĐẠO"
+      ]
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 3.9,
+      "copy": [
+        "GIẢ THUYẾT",
+        "466 TRIỆU NĂM"
+      ],
+      "spoken": "Từ đó, họ đưa ra giả thuyết rằng khoảng 466 triệu năm trước,",
+      "caption": "GIẢ THUYẾT · 466 TRIỆU NĂM",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      "cause": "NGHIÊN CỨU 2024 21 HỐ VA CHẠM",
+      "result": "GIẢ THUYẾT 466 TRIỆU NĂM",
+      "sound": "swish",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "asteroid",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "ring_asteroid"
+      ],
+      "pose_intent": "Quan sát và phản ứng với 466 triệu năm",
+      "continuity": {
+        "world": "scientific_visualization",
+        "location": "asteroid",
+        "transition": "cutaway",
+        "why": "Diễn biến lời đọc: giả thuyết"
+      },
+      "camera_intent": "push",
+      "camera_reason": "Tập trung vào 466 triệu năm",
+      "audio_intent": "swish",
+      "pose41": "magnify",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 6.2,
+      "copy": [
+        "THIÊN THỂ",
+        "LỰC THỦY TRIỀU"
+      ],
+      "spoken": "một thiên thể đi quá gần Trái Đất, bị lực thủy triều xé thành nhiều mảnh và tạo nên vành đai.",
+      "caption": "THIÊN THỂ · LỰC THỦY TRIỀU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      "cause": "GIẢ THUYẾT 466 TRIỆU NĂM",
+      "result": "THIÊN THỂ LỰC THỦY TRIỀU",
+      "sound": "impact",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "breakup",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "ring_breakup"
+      ],
+      "pose_intent": "Quan sát và phản ứng với lực thủy triều",
+      "continuity": {
+        "world": "scientific_visualization",
+        "location": "breakup",
+        "transition": "cutaway",
+        "why": "Diễn biến lời đọc: thiên thể"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Tập trung vào lực thủy triều",
+      "audio_intent": "impact",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter",
+      "step": "insight"
+    },
+    {
+      "act": "conclusion",
+      "move": "recover",
+      "seconds": 7.8,
+      "copy": [
+        "NẾU ĐÚNG...",
+        "QUÁ MUỘN"
+      ],
+      "spoken": "Nếu giả thuyết này đúng, chúng ta đã sinh ra quá muộn để chiêm ngưỡng một trong những cảnh tượng đẹp nhất lịch sử hành tinh.",
+      "caption": "NẾU ĐÚNG... · QUÁ MUỘN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b12"
+        ],
+        "sources": [
+          0,
+          1
+        ],
+        "reason": "Kết luận có điều kiện, diễn đạt cảm xúc về giả thuyết vành đai cổ chưa được xác nhận."
+      },
+      "cause": "THIÊN THỂ LỰC THỦY TRIỀU",
+      "result": "NẾU ĐÚNG... QUÁ MUỘN",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "ancient",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "ring_ancient"
+      ],
+      "pose_intent": "Quan sát và phản ứng với quá muộn",
+      "continuity": {
+        "world": "scientific_visualization",
+        "location": "ancient",
+        "transition": "cutaway",
+        "why": "Diễn biến lời đọc: nếu đúng..."
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Tập trung vào quá muộn",
+      "audio_intent": "chime",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "conclusion",
+      "move": "tug",
+      "seconds": 2.7,
+      "copy": [
+        "CỤC LẠ",
+        "CHÍNH THỨC..."
+      ],
+      "spoken": "Cục Lạ chính thức muốn đổi năm sinh.",
+      "caption": "CỤC LẠ · CHÍNH THỨC...",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "NẾU ĐÚNG... QUÁ MUỘN",
+      "result": "CỤC LẠ CHÍNH THỨC...",
+      "sound": "comic",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "calendar",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "ring_calendar"
+      ],
+      "pose_intent": "Quan sát và phản ứng với chính thức...",
+      "continuity": {
+        "world": "story",
+        "location": "calendar",
+        "transition": "cutaway",
+        "why": "Diễn biến lời đọc: cục lạ"
+      },
+      "camera_intent": "reaction",
+      "camera_reason": "Tập trung vào chính thức...",
+      "audio_intent": "comic",
+      "protected_reveal": "đổi năm sinh.",
+      "reveal_copy": [
+        "CỤC LẠ",
+        "MUỐN ĐỔI NĂM SINH"
+      ],
+      "epilogue": true,
+      "humor": {
+        "kind": "deadpan",
+        "reason": "Câu nói hư cấu, không thể đổi thời đại sinh."
+      }
+    }
+  ]
+}

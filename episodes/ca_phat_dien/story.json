@@ -1,0 +1,803 @@
+{
+  "slug": "ca_phat_dien",
+  "title": "Nếu tiến hóa nhiều lần tạo ra cá biết phóng điện?",
+  "cover_title": "Nếu tiến hóa nhiều lần tạo ra cá biết phóng điện?",
+  "mood": "mystery",
+  "version": 3,
+  "format": "short",
+  "canvas": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "aspect": "9:16"
+  },
+  "voice": "Elio",
+  "approval": "owner_approved",
+  "publish_targets": [
+    "fb",
+    "yt"
+  ],
+  "tiktok_upload": true,
+  "logic41": true,
+  "set": "volt_sets",
+  "sources": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24970089/",
+      "locator": "PNAS 2014, Genomic basis for convergent evolution of electric organs",
+      "finding": "Cơ quan phát điện đã tiến hóa độc lập sáu lần ở cá; các dòng khác nhau dùng những con đường phát triển tế bào tương tự."
+    },
+    {
+      "url": "https://www.nature.com/articles/s41467-023-37909-8",
+      "locator": "Nature Communications 2023, Selection-driven trait loss in independently evolved cavefish populations",
+      "finding": "Tiến hóa hội tụ có thể tạo ra các đặc điểm tương tự ở những dòng không gần nhau; nghiên cứu phân tích dấu hiệu chọn lọc ở cá hang."
+    }
+  ],
+  "science": {
+    "assumptions": [
+      "Cục Lạ và việc nối cá với điện thoại là hư cấu.",
+      "Cảnh cá chình điện và cá trê điện được minh họa giản lược bằng rig cá hiện có."
+    ],
+    "limits": [
+      "Cơ quan phát điện tiến hóa độc lập nhiều lần; không có nghĩa các loài dùng điện giống hệt nhau.",
+      "Điện thoại sáng trong cảnh gag chỉ là hư cấu, không phải hướng dẫn thực tế.",
+      "Không gán mọi loài cá phát điện thành cá chình điện."
+    ],
+    "review_hash": "82cd760e660855e7f61bd14083abe85494dac2fee9070fb94175d755eea6511c"
+  },
+  "story": {
+    "mode": "what_if",
+    "premise": "Cục Lạ bị cá ở Nam Mỹ phóng điện rồi gặp một loài cá khác ở châu Phi cũng phát điện.",
+    "goal": "Tìm hiểu vì sao các loài cá không họ hàng lại cùng tiến hóa khả năng phát điện.",
+    "question": "Nếu tiến hóa nhiều lần tạo ra cá biết phóng điện?",
+    "answer": "tiến hóa hội tụ",
+    "gag": "Cá có điện nhưng không hợp tác để sạc điện thoại.",
+    "initial_state": "Cục Lạ bị giật khi chạm cá"
+  },
+  "cover": {
+    "top": "CÁ BIẾT",
+    "box": "PHÓNG ĐIỆN?!",
+    "template": "bright_v1",
+    "mascot": {
+      "pose": "shiver",
+      "x": 350,
+      "y": 1590,
+      "u": 0.94
+    }
+  },
+  "distribution": {
+    "fb": "Nếu những loài cá không họ hàng lại cùng tiến hóa khả năng phóng điện, chúng đã giải cùng một bài toán như thế nào?",
+    "yt_title": "Nếu tiến hóa nhiều lần tạo ra cá biết phóng điện?",
+    "yt_desc": "Cá chình điện và cá trê điện không phải họ hàng gần, nhưng đều có cơ quan phát điện. Cục Lạ tìm hiểu vì sao tiến hóa có thể tự tìm lại cùng một lời giải nhiều lần.",
+    "tiktok": "Cá chình điện và cá trê điện không họ hàng gần, nhưng đều biết phóng điện."
+  },
+  "library_schema": 1,
+  "series_id": "evolution",
+  "learning_applied": [
+    "L012",
+    "L016",
+    "L019",
+    "L020",
+    "L021",
+    "L022"
+  ],
+  "beats": [
+    {
+      "act": "hook",
+      "move": "startle",
+      "seconds": 4.8,
+      "copy": [
+        "CÁ Ở AMAZON",
+        "PHÓNG ĐIỆN?!"
+      ],
+      "spoken": "Cục Lạ vừa chạm vào một con cá ở Nam Mỹ thì bị giật bắn người.",
+      "caption": "Cá ở Amazon phóng điện.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "Cục Lạ bị giật khi chạm cá",
+      "result": "CÁ Ở AMAZON PHÓNG ĐIỆN?!",
+      "sound": "impact",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "shiver",
+      "scene_ids": [
+        "volt_amazon"
+      ],
+      "pose_intent": "Cục Lạ đứng trên bờ bùn sông Amazon, vừa chạm cá chình điện nằm ở chỗ nước nông sát mép bờ; tia điện chạy từ cá lên người, cậu run bần bật.",
+      "continuity": {
+        "world": "electric_fish",
+        "location": "amazon_bank",
+        "transition": "open",
+        "why": "Mở truyện tại bờ sông Amazon."
+      },
+      "camera_intent": "reaction",
+      "camera_reason": "Cú giật điện là sự kiện vật lý đầu tiên; máy phản ứng theo cú bật người.",
+      "audio_intent": "impact",
+      "step": "attempt",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "shot": "amazon"
+    },
+    {
+      "act": "problem",
+      "move": "inspect",
+      "seconds": 7.6,
+      "copy": [
+        "AMAZON",
+        "CHÂU PHI"
+      ],
+      "spoken": "Cậu tưởng đó là cá chình điện. Nhưng vài ngày sau, một con cá trê điện ở châu Phi lại làm điều tương tự.",
+      "caption": "Hai con cá ở hai lục địa.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "CÁ Ở AMAZON PHÓNG ĐIỆN?!",
+      "result": "HAI LOÀI CÁ KHÁC NHAU",
+      "sound": "swish",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "look_back",
+      "scene_ids": [
+        "volt_africa"
+      ],
+      "pose_intent": "Nửa đầu: vẫn bờ Amazon, Cục Lạ ngoái nhìn con cá vừa giật mình. Lia nhanh (vài ngày sau) sang bờ cát sông châu Phi: cá trê điện ở nước nông lại phóng tia điện, cậu ngoái nhìn lần nữa.",
+      "continuity": {
+        "world": "electric_fish",
+        "location": "africa_bank",
+        "transition": "travel",
+        "why": "Vài ngày sau Cục Lạ sang châu Phi và gặp cá trê điện."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Khóa máy để đọc rõ quan hệ Cục Lạ – cá – sơ đồ.",
+      "audio_intent": "swish",
+      "step": "attempt",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "shot": "journey"
+    },
+    {
+      "act": "problem",
+      "move": "notice",
+      "seconds": 6.5,
+      "copy": [
+        "KHÔNG CÙNG",
+        "HỌ HÀNG"
+      ],
+      "spoken": "Một con sống ở sông Amazon, một con sống ở các con sông châu Phi. Chúng không phải họ hàng gần.",
+      "caption": "Không cùng họ hàng gần.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "HAI LOÀI CÁ KHÁC NHAU",
+      "result": "KHÔNG CÙNG HỌ HÀNG",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "map",
+      "scene_ids": [
+        "volt_map"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn gỗ lán nghiên cứu, cầm bản đồ tay so với bảng: ghim Amazon, ghim châu Phi, rồi hai nhánh tách xa.",
+      "continuity": {
+        "world": "electric_fish",
+        "location": "field_camp",
+        "transition": "cutaway",
+        "why": "Về lán nghiên cứu ven sông để so hai nơi trên bản đồ."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Khóa máy để đọc rõ quan hệ Cục Lạ – cá – sơ đồ.",
+      "audio_intent": "chime",
+      "step": "consequence",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "shot": "map"
+    },
+    {
+      "act": "problem",
+      "move": "test",
+      "seconds": 3.2,
+      "copy": [
+        "VÌ SAO",
+        "CÙNG PHÓNG ĐIỆN?"
+      ],
+      "spoken": "Vậy tại sao cả hai lại biết cách phóng điện?",
+      "caption": "Câu hỏi trung tâm.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis",
+        "sources": []
+      },
+      "cause": "KHÔNG CÙNG HỌ HÀNG",
+      "result": "VÌ SAO CÙNG PHÓNG ĐIỆN?",
+      "sound": "hush",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "turn_front",
+      "scene_ids": [
+        "volt_tanks"
+      ],
+      "pose_intent": "Hai bể kính trên bàn lán, mỗi bể một con cá đang lóe điện; Cục Lạ quay ra phía người xem đặt câu hỏi.",
+      "continuity": {
+        "world": "electric_fish",
+        "location": "field_camp",
+        "transition": "same",
+        "why": "Cùng lán, hai mẫu cá đặt cạnh nhau."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Khóa máy để đọc rõ quan hệ Cục Lạ – cá – sơ đồ.",
+      "audio_intent": "hush",
+      "step": "consequence",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "shot": "tanks"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 7.7,
+      "copy": [
+        "CÁ CHÌNH",
+        "KHÔNG PHẢI LƯƠN"
+      ],
+      "spoken": "Cá chình điện thật ra không phải lươn. Nó thuộc một nhóm cá dao, có cơ quan phát điện nằm dọc cơ thể.",
+      "caption": "Cá chình điện là cá dao.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "VÌ SAO CÙNG PHÓNG ĐIỆN?",
+      "result": "CÁ CHÌNH KHÔNG PHẢI LƯƠN",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "magnify",
+      "scene_ids": [
+        "volt_eel"
+      ],
+      "pose_intent": "Cục Lạ soi kính lúp vào sơ đồ: lươn bị gạch, cá chình điện thuộc nhóm cá dao, dải cơ quan phát điện sáng dọc thân.",
+      "continuity": {
+        "world": "electric_fish",
+        "location": "field_camp",
+        "transition": "same",
+        "why": "Cùng lán, xem sơ đồ cá thứ nhất."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Khóa máy để đọc rõ quan hệ Cục Lạ – cá – sơ đồ.",
+      "audio_intent": "air",
+      "step": "attempt",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "shot": "eel"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 7.4,
+      "copy": [
+        "CÁ TRÊ",
+        "CŨNG CÓ ĐIỆN"
+      ],
+      "spoken": "Cá trê điện lại là một nhóm hoàn toàn khác. Nhưng cơ thể nó cũng có những tế bào chuyên tạo ra điện.",
+      "caption": "Cá trê điện có cơ quan riêng.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "CÁ CHÌNH KHÔNG PHẢI LƯƠN",
+      "result": "CÁ TRÊ CŨNG CÓ ĐIỆN",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "camera",
+      "scene_ids": [
+        "volt_catfish"
+      ],
+      "pose_intent": "Cục Lạ chụp ảnh sơ đồ cá trê điện; lớp bao phát điện dưới da sáng lên.",
+      "continuity": {
+        "world": "electric_fish",
+        "location": "field_camp",
+        "transition": "same",
+        "why": "Cùng lán, xem sơ đồ cá thứ hai."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Khóa máy để đọc rõ quan hệ Cục Lạ – cá – sơ đồ.",
+      "audio_intent": "chime",
+      "step": "attempt",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "shot": "catfish"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 7.2,
+      "copy": [
+        "CƠ BẮP",
+        "THÀNH TẾ BÀO ĐIỆN"
+      ],
+      "spoken": "Các tế bào này vốn bắt nguồn từ tế bào cơ. Qua tiến hóa, chúng xếp thành từng lớp phát điện.",
+      "caption": "Cơ bắp được biến đổi.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "CÁ TRÊ CŨNG CÓ ĐIỆN",
+      "result": "CƠ BẮP THÀNH TẾ BÀO ĐIỆN",
+      "sound": "swish",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "turn_back",
+      "scene_ids": [
+        "volt_cells"
+      ],
+      "pose_intent": "Cục Lạ quay lại nhìn bảng: sợi cơ vân dẹt dần thành chồng tế bào phát điện.",
+      "continuity": {
+        "world": "electric_fish",
+        "location": "field_camp",
+        "transition": "same",
+        "why": "Cùng lán, từ cá đi vào tế bào."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Khóa máy để đọc rõ quan hệ Cục Lạ – cá – sơ đồ.",
+      "audio_intent": "swish",
+      "step": "insight",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "shot": "cells"
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 7.0,
+      "copy": [
+        "HÀNG NGHÌN TẾ BÀO",
+        "CÙNG PHÓNG ĐIỆN"
+      ],
+      "spoken": "Một tế bào tạo ra tín hiệu rất nhỏ. Hàng nghìn tế bào cùng hoạt động có thể khiến con mồi co giật.",
+      "caption": "Nhiều tế bào tạo xung mạnh.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "CƠ BẮP THÀNH TẾ BÀO ĐIỆN",
+      "result": "HÀNG NGHÌN TẾ BÀO CÙNG PHÓNG ĐIỆN",
+      "sound": "impact",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "tape",
+      "scene_ids": [
+        "volt_stack"
+      ],
+      "pose_intent": "Cục Lạ kéo thước dây đo tín hiệu của một tế bào (rất nhỏ), rồi hàng nghìn tế bào xếp nối tiếp phóng tia làm con cá mồi co giật.",
+      "continuity": {
+        "world": "electric_fish",
+        "location": "field_camp",
+        "transition": "same",
+        "why": "Cùng lán, từ một tế bào đến cả chồng."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Khóa máy để đọc rõ quan hệ Cục Lạ – cá – sơ đồ.",
+      "audio_intent": "impact",
+      "step": "consequence",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "shot": "stack"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 7.3,
+      "copy": [
+        "ĐIỆN ĐỂ",
+        "NHÌN TRONG BÓNG TỐI"
+      ],
+      "spoken": "Những loài khác phát tín hiệu yếu để cảm nhận vật thể hoặc tìm đồng loại trong nước tối.",
+      "caption": "Điện có thể thay cho mắt.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "HÀNG NGHÌN TẾ BÀO CÙNG PHÓNG ĐIỆN",
+      "result": "ĐIỆN ĐỂ NHÌN TRONG BÓNG TỐI",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "flashlight",
+      "scene_ids": [
+        "volt_dark"
+      ],
+      "pose_intent": "Đêm, Cục Lạ đứng trên bờ bùn soi đèn pin nhưng chỉ thấy vệt mờ; dưới nước tối cá phát trường điện yếu bao lấy hòn đá và con cá nhỏ.",
+      "continuity": {
+        "world": "electric_fish",
+        "location": "amazon_bank",
+        "transition": "time_jump",
+        "why": "Đêm xuống, ra bờ sông xem cá định vị trong nước tối."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Khóa máy để đọc rõ quan hệ Cục Lạ – cá – sơ đồ.",
+      "audio_intent": "chime",
+      "step": "insight",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "shot": "dark"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 7.5,
+      "copy": [
+        "ĐIỀU LẠ",
+        "NHẤT LÀ..."
+      ],
+      "spoken": "Điều lạ nhất là cơ quan phát điện đã tiến hóa độc lập ít nhất sáu lần ở các dòng cá khác nhau.",
+      "caption": "Điều lạ nhất.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "ĐIỆN ĐỂ NHÌN TRONG BÓNG TỐI",
+      "result": "TIẾN HÓA ÍT NHẤT 6 LẦN",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "look_back",
+      "scene_ids": [
+        "volt_tree"
+      ],
+      "pose_intent": "Cục Lạ ngoái lại cây tiến hóa trên bảng: sáu nhánh xa nhau lần lượt sáng tia điện; nhãn số lần chỉ hiện khi Elio nói.",
+      "continuity": {
+        "world": "electric_fish",
+        "location": "field_camp",
+        "transition": "return",
+        "why": "Quay lại bảng để ghép các dòng cá."
+      },
+      "camera_intent": "push",
+      "camera_reason": "Đẩy vào cú phát hiện lớn nhất: tiến hóa độc lập ít nhất sáu lần (Mise-goma).",
+      "audio_intent": "reveal",
+      "step": "verify",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "shot": "tree",
+      "reveal_copy": [
+        "TIẾN HÓA",
+        "ÍT NHẤT 6 LẦN"
+      ],
+      "protected_reveal": "ít nhất sáu lần ở các dòng cá khác nhau."
+    },
+    {
+      "act": "explore",
+      "move": "recover",
+      "seconds": 6.8,
+      "copy": [
+        "CÙNG BÀI TOÁN",
+        "CÙNG LỜI GIẢI"
+      ],
+      "spoken": "Chúng không truyền bí quyết cho nhau. Chỉ là cùng gặp một bài toán: sống trong nước tối.",
+      "caption": "Cùng môi trường, cùng áp lực.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b03",
+          "b07",
+          "b09"
+        ],
+        "reason": "Suy luận biên tập dựa trên các sự kiện đã nêu trong tập."
+      },
+      "cause": "TIẾN HÓA ÍT NHẤT 6 LẦN",
+      "result": "CÙNG BÀI TOÁN CÙNG LỜI GIẢI",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "turn_back",
+      "scene_ids": [
+        "volt_twin"
+      ],
+      "pose_intent": "Cục Lạ quay nhìn bảng chia đôi: sông Amazon và sông châu Phi tối dần, mũi tên truyền bí quyết bị gạch.",
+      "continuity": {
+        "world": "electric_fish",
+        "location": "field_camp",
+        "transition": "same",
+        "why": "Cùng lán, so hai môi trường."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Khóa máy để đọc rõ quan hệ Cục Lạ – cá – sơ đồ.",
+      "audio_intent": "chime",
+      "step": "verify",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "shot": "twin"
+    },
+    {
+      "act": "conclusion",
+      "move": "recover",
+      "seconds": 6.1,
+      "copy": [
+        "ĐÓ GỌI LÀ",
+        "..."
+      ],
+      "spoken": "Đó gọi là tiến hóa hội tụ: những loài không họ hàng vẫn có thể tự tìm ra cùng một khả năng.",
+      "caption": "Câu trả lời.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b10"
+        ],
+        "reason": "Suy luận biên tập dựa trên các sự kiện đã nêu trong tập."
+      },
+      "cause": "CÙNG BÀI TOÁN CÙNG LỜI GIẢI",
+      "result": "TIẾN HÓA HỘI TỤ",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "turn_front",
+      "scene_ids": [
+        "volt_tree"
+      ],
+      "pose_intent": "Cây tiến hóa sáng đủ sáu nhánh, hai nhánh của cá chình điện và cá trê điện phát sáng; Cục Lạ quay ra người xem.",
+      "continuity": {
+        "world": "electric_fish",
+        "location": "field_camp",
+        "transition": "same",
+        "why": "Cùng lán, gọi tên hiện tượng."
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Kéo ra để thấy toàn cảnh khi gọi tên tiến hóa hội tụ.",
+      "audio_intent": "reveal",
+      "step": "verify",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "shot": "converge",
+      "reveal_copy": [
+        "TIẾN HÓA",
+        "HỘI TỤ"
+      ],
+      "protected_reveal": "tiến hóa hội tụ: những loài không họ hàng vẫn có thể tự tìm ra cùng một khả năng."
+    },
+    {
+      "act": "conclusion",
+      "move": "tug",
+      "seconds": 6.8,
+      "copy": [
+        "CỤC LẠ",
+        "THỬ SẠC PIN"
+      ],
+      "spoken": "Cục Lạ nối hai con cá vào điện thoại. Màn hình sáng đúng một giây, rồi cả hai con cá bơi mất.",
+      "caption": "Sạc điện thoại bằng cá.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "TIẾN HÓA HỘI TỤ",
+      "result": "CÓ ĐIỆN KHÔNG HỢP TÁC",
+      "sound": "comic",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "facepalm",
+      "scene_ids": [
+        "volt_phone"
+      ],
+      "pose_intent": "Trên bờ, điện thoại đặt trên thùng gỗ, hai dây nhúng xuống vũng nông có hai con cá; màn hình sáng một giây rồi cá bơi ra sông, Cục Lạ ôm mặt.",
+      "continuity": {
+        "world": "electric_fish",
+        "location": "amazon_bank",
+        "transition": "return",
+        "why": "Ra bờ sông thử sạc điện thoại bằng cá."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Khóa máy để đọc rõ quan hệ Cục Lạ – cá – sơ đồ.",
+      "audio_intent": "comic",
+      "epilogue": true,
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "shot": "phone"
+    },
+    {
+      "act": "conclusion",
+      "move": "tug",
+      "seconds": 7.2,
+      "copy": [
+        "BÍP",
+        "CẢNH BÁO"
+      ],
+      "spoken": "Bíp kéo tấm bảng cảnh báo ra. Cục Lạ nhìn máy quay: Tiến hóa tạo ra điện, nhưng chưa tạo ra tinh thần đồng đội.",
+      "caption": "Câu chốt.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "CÓ ĐIỆN KHÔNG HỢP TÁC",
+      "result": "KHÔNG CÓ TINH THẦN ĐỒNG ĐỘI",
+      "sound": "comic",
+      "reaction": "off",
+      "freeze": "off",
+      "pose41": "turn_front",
+      "scene_ids": [
+        "volt_sign"
+      ],
+      "pose_intent": "Bíp ngậm dây kéo tấm bảng cảnh báo trên ván trượt vào bờ, dừng cạnh Cục Lạ; Cục Lạ quay ra máy quay nói câu chốt.",
+      "continuity": {
+        "world": "electric_fish",
+        "location": "amazon_bank",
+        "transition": "same",
+        "why": "Cùng bờ sông, kết gag."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Khóa máy để đọc rõ quan hệ Cục Lạ – cá – sơ đồ.",
+      "audio_intent": "comic",
+      "epilogue": true,
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          },
+          {
+            "name": "bip",
+            "surface": "ground",
+            "action": "scamper",
+            "rig": "skin_v3"
+          }
+        ]
+      },
+      "shot": "sign",
+      "reveal_copy": [
+        "KHÔNG CÓ",
+        "TINH THẦN ĐỒNG ĐỘI"
+      ],
+      "protected_reveal": "chưa tạo ra tinh thần đồng đội."
+    }
+  ],
+  "mise_goma": {
+    "enabled": false,
+    "reason": "Cao trào đã duyệt (b10, 23 chữ; cảnh đà ~7 s) vượt luật Mise-goma (≤12 chữ, đà ≤2,5 s); không đổi lời để ép kỹ thuật."
+  },
+  "camera_usage": {
+    "note": "reaction ở cú giật mở đầu, push vào phát hiện sáu lần, pull khi gọi tên tiến hóa hội tụ; còn lại khóa để đọc rõ bảng sơ đồ."
+  }
+}

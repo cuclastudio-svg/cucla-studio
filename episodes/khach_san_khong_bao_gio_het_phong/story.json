@@ -1,0 +1,1226 @@
+{
+  "slug": "khach_san_khong_bao_gio_het_phong",
+  "title": "Khách sạn không bao giờ hết phòng",
+  "version": 1,
+  "format": "short",
+  "mood": "mystery",
+  "set": "hilbert_sets",
+  "quiet33": true,
+  "library_schema": 1,
+  "series_id": "paradox",
+  "editing_standard": "smooth_v2",
+  "learning_applied": [
+    "L019",
+    "L020",
+    "L042",
+    "L043",
+    "L046",
+    "L048",
+    "L049",
+    "L050",
+    "L051",
+    "L053",
+    "L054",
+    "L057",
+    "L060",
+    "L061",
+    "L062",
+    "L063",
+    "L064",
+    "L065",
+    "L066",
+    "L067"
+  ],
+  "voice_tone": "short_comedy",
+  "sources": [
+    {
+      "url": "https://www.ias.edu/ideas/2016/pires-hilbert-hotel",
+      "locator": "Institute for Advanced Study, Hospitality at the Hilbert Hotel (2016)",
+      "finding": "Khách sạn đánh số phòng bằng số tự nhiên; n→n+1 tạo phòng trống số 1."
+    },
+    {
+      "url": "https://mathvoices.ams.org/featurecolumn/2025/05/01/primitive-recursion-and-the-disappearing-guests/",
+      "locator": "American Mathematical Society, Feature Column (2025)",
+      "finding": "Thí nghiệm tư duy về vô hạn đếm được; dịch khách từ n sang n+1."
+    },
+    {
+      "url": "https://www.open.edu/openlearn/mod/oucontent/view.php?id=140372&section=_unit8.3",
+      "locator": "Open University, Hilbert’s Infinite Hotel",
+      "finding": "Ánh xạ n→2n giải phóng toàn bộ phòng lẻ, nhận vô hạn đếm được khách mới."
+    }
+  ],
+  "science": {
+    "assumptions": [
+      "Mô hình thí nghiệm tư duy: phòng và khách cũ được đánh số bằng số nguyên dương, một người mỗi phòng; mọi người chuyển đồng thời theo ánh xạ. Xe buýt có vô hạn đếm được ghế/khách, không phải xe thật.",
+      "Các số và dấu ba chấm trong hình biểu thị tiếp tục không có điểm cuối, không có phòng cuối."
+    ],
+    "limits": [
+      "Vô hạn trong lời kể là vô hạn đếm được, không khẳng định mọi lực lượng vô hạn bằng nhau. n+1 tạo đúng một phòng trống; n→2n tạo toàn bộ số lẻ, khách mới k→2k−1. Không có thao tác thực tế hoàn tất vô hạn lần, không có điểm đến vật lý tên vô cực. Câu cuối là gag hư cấu."
+    ],
+    "review_hash": "d31d3b02a8ae707b26e4c3bfbbb97f4da993827edde24ee77977af1cc3eda655"
+  },
+  "story": {
+    "mode": "storytelling",
+    "premise": "Khách sạn vô hạn đếm được đã kín phòng vẫn nhận thêm khách nhờ ánh xạ.",
+    "goal": "Tìm chỗ cho một khách và sau đó vô hạn khách mới.",
+    "question": "Vì sao khách sạn đã kín vẫn có chỗ?",
+    "answer": "vô hạn cộng vô hạn vẫn có thể “nhét vừa” vào một vô hạn khác",
+    "gag": "Lễ tân mỉm cười, “Còn. Nhưng đi thẳng đến vô cực rồi rẽ phải.”",
+    "initial_state": "Cục Lạ đến quầy lễ tân khách sạn tưởng tượng với vô hạn đếm được phòng."
+  },
+  "cover": {
+    "template": "bright_v1",
+    "top": "HẾT PHÒNG",
+    "box": "VẪN NHẬN KHÁCH?",
+    "mascot": {
+      "pose": "look_back",
+      "x": 380,
+      "y": 1595,
+      "u": 0.94
+    }
+  },
+  "cover_title": "HẾT PHÒNG VẪN NHẬN KHÁCH?",
+  "distribution": {
+    "fb": "Một khách sạn kín phòng vẫn nhận thêm khách. Nghe vô lý, nhưng toán học lại cho phép điều đó.",
+    "yt_title": "Khách sạn không bao giờ hết phòng – Nghịch lý Hilbert",
+    "yt_desc": "Thí nghiệm tư duy về vô hạn đếm được: n→n+1 và n→2n. Nguồn: Institute for Advanced Study, AMS Feature Column, Open University.",
+    "tiktok": "Hết phòng mà vẫn nhận thêm khách?"
+  },
+  "mise_goma": {
+    "enabled": false,
+    "reason": "Giữ đồ họa ánh xạ và lời kể liền mạch."
+  },
+  "beats": [
+    {
+      "act": "hook",
+      "move": "startle",
+      "seconds": 3.6,
+      "copy": [
+        "KHÁCH SẠN",
+        "KỲ LẠ"
+      ],
+      "spoken": "Cục Lạ bước vào một khách sạn. Lễ tân báo:",
+      "caption": "KHÁCH SẠN · KỲ LẠ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "Cục Lạ đến quầy lễ tân khách sạn tưởng tượng với vô hạn đếm được phòng.",
+      "result": "b01",
+      "hit": "surprise",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "entry",
+      "scene_ids": [
+        "infinite_hotel_lobby"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn, quan sát lễ tân hoặc sơ đồ; khách minh họa di chuyển đồng thời, không va chạm.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "hilbert_thought_experiment",
+        "location": "infinite_hotel_lobby",
+        "transition": "open",
+        "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Giữ điểm tụ, số phòng, mũi tên và mascot không che nhau.",
+      "audio_intent": "air",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "problem",
+      "move": "inspect",
+      "seconds": 3,
+      "copy": [
+        "ĐÃ KÍN",
+        "PHÒNG"
+      ],
+      "spoken": "“Xin lỗi, khách sạn đã kín phòng.”",
+      "caption": "ĐÃ KÍN · PHÒNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b01",
+      "result": "b02",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "full",
+      "scene_ids": [
+        "infinite_hotel_lobby"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn, quan sát lễ tân hoặc sơ đồ; khách minh họa di chuyển đồng thời, không va chạm.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "hilbert_thought_experiment",
+        "location": "infinite_hotel_lobby",
+        "transition": "same",
+        "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ điểm tụ, số phòng, mũi tên và mascot không che nhau.",
+      "audio_intent": "air",
+      "pose41": "turn_back",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "problem",
+      "move": "notice",
+      "seconds": 5.9,
+      "copy": [
+        "LỄ TÂN",
+        "NÓI TIẾP..."
+      ],
+      "spoken": "Cục Lạ chưa kịp quay đi, lễ tân lại nói, “Nhưng vẫn nhận thêm được một khách.”",
+      "caption": "LỄ TÂN · NÓI TIẾP...",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b02",
+      "result": "b03",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "offer",
+      "scene_ids": [
+        "infinite_hotel_lobby"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn, quan sát lễ tân hoặc sơ đồ; khách minh họa di chuyển đồng thời, không va chạm.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "hilbert_thought_experiment",
+        "location": "infinite_hotel_lobby",
+        "transition": "same",
+        "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ điểm tụ, số phòng, mũi tên và mascot không che nhau.",
+      "audio_intent": "air",
+      "protected_reveal": "“Nhưng vẫn nhận thêm được một khách.”",
+      "reveal_copy": [
+        "NHƯNG",
+        "VẪN NHẬN KHÁCH"
+      ]
+    },
+    {
+      "act": "problem",
+      "move": "brace",
+      "seconds": 3.2,
+      "copy": [
+        "ỦA?",
+        "VẪN CÒN PHÒNG?"
+      ],
+      "spoken": "Ủa? Hết phòng rồi mà vẫn nhận thêm được?",
+      "caption": "ỦA? · VẪN CÒN PHÒNG?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b03",
+      "result": "b04",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "question",
+      "scene_ids": [
+        "infinite_hotel_lobby"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn, quan sát lễ tân hoặc sơ đồ; khách minh họa di chuyển đồng thời, không va chạm.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "hilbert_thought_experiment",
+        "location": "infinite_hotel_lobby",
+        "transition": "same",
+        "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ điểm tụ, số phòng, mũi tên và mascot không che nhau.",
+      "audio_intent": "air",
+      "pose41": "facepalm",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 1.9,
+      "copy": [
+        "KHÁCH SẠN",
+        "HILBERT"
+      ],
+      "spoken": "Đây là khách sạn Hilbert.",
+      "caption": "KHÁCH SẠN · HILBERT",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "b04",
+      "result": "b05",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "name",
+      "scene_ids": [
+        "infinite_hotel_lobby"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn, quan sát lễ tân hoặc sơ đồ; khách minh họa di chuyển đồng thời, không va chạm.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "hilbert_thought_experiment",
+        "location": "infinite_hotel_lobby",
+        "transition": "same",
+        "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ điểm tụ, số phòng, mũi tên và mascot không che nhau.",
+      "audio_intent": "air",
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 5.6,
+      "copy": [
+        "1, 2, 3, 4...",
+        "KHÔNG CÓ CUỐI"
+      ],
+      "spoken": "Khách sạn này có số phòng là 1, 2, 3, 4… và kéo dài mãi mãi.",
+      "caption": "1, 2, 3, 4... · KHÔNG CÓ CUỐI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "b05",
+      "result": "b06",
+      "hit": "wow",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "hall",
+      "scene_ids": [
+        "infinite_hotel_hallway"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn, quan sát lễ tân hoặc sơ đồ; khách minh họa di chuyển đồng thời, không va chạm.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "hilbert_thought_experiment",
+        "location": "infinite_hotel_hallway",
+        "transition": "cutaway",
+        "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Giữ điểm tụ, số phòng, mũi tên và mascot không che nhau.",
+      "audio_intent": "air",
+      "pose41": "camera",
+      "turn_style": "grounded_quarter",
+      "step": "consequence"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 3,
+      "copy": [
+        "TẤT CẢ",
+        "ĐÃ CÓ KHÁCH"
+      ],
+      "spoken": "Tức là phòng nào cũng đang có khách.",
+      "caption": "TẤT CẢ · ĐÃ CÓ KHÁCH",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "b06",
+      "result": "b07",
+      "hit": "explain",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "occupied",
+      "scene_ids": [
+        "infinite_hotel_diagram_room"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn, quan sát lễ tân hoặc sơ đồ; khách minh họa di chuyển đồng thời, không va chạm.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "hilbert_thought_experiment",
+        "location": "infinite_hotel_diagram_room",
+        "transition": "cutaway",
+        "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ điểm tụ, số phòng, mũi tên và mascot không che nhau.",
+      "audio_intent": "air",
+      "pose41": "magnify",
+      "turn_style": "grounded_quarter",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 6.2,
+      "copy": [
+        "MỖI KHÁCH",
+        "SANG PHÒNG KẾ"
+      ],
+      "spoken": "Nhưng nếu chỉ cần thêm một người, mọi khách hiện tại chỉ việc chuyển sang phòng kế tiếp.",
+      "caption": "MỖI KHÁCH · SANG PHÒNG KẾ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "b07",
+      "result": "b08",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "shift",
+      "scene_ids": [
+        "infinite_hotel_diagram_room"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn, quan sát lễ tân hoặc sơ đồ; khách minh họa di chuyển đồng thời, không va chạm.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "hilbert_thought_experiment",
+        "location": "infinite_hotel_diagram_room",
+        "transition": "same",
+        "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ điểm tụ, số phòng, mũi tên và mascot không che nhau.",
+      "audio_intent": "air",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter",
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 5.9,
+      "copy": [
+        "1  SANG  2",
+        "2  SANG  3  SANG  ..."
+      ],
+      "spoken": "Khách ở phòng 1 sang phòng 2. Phòng 2 sang phòng 3. Phòng 3 sang phòng 4.",
+      "caption": "1  SANG  2 · 2  SANG  3  SANG  ...",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "b08",
+      "result": "b09",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "shiftmap",
+      "scene_ids": [
+        "infinite_hotel_diagram_room"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn, quan sát lễ tân hoặc sơ đồ; khách minh họa di chuyển đồng thời, không va chạm.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "hilbert_thought_experiment",
+        "location": "infinite_hotel_diagram_room",
+        "transition": "same",
+        "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ điểm tụ, số phòng, mũi tên và mascot không che nhau.",
+      "audio_intent": "air",
+      "pose41": "tape",
+      "turn_style": "grounded_quarter",
+      "step": "consequence"
+    },
+    {
+      "act": "explore",
+      "move": "recover",
+      "seconds": 2.6,
+      "copy": [
+        "CHUYỂN XONG",
+        "CHUYỆN GÌ?"
+      ],
+      "spoken": "Thế là phòng số 1 trống ra.",
+      "caption": "CHUYỂN XONG · CHUYỆN GÌ?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "b09",
+      "result": "b10",
+      "hit": "wow",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "vacant",
+      "scene_ids": [
+        "infinite_hotel_diagram_room"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn, quan sát lễ tân hoặc sơ đồ; khách minh họa di chuyển đồng thời, không va chạm.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "hilbert_thought_experiment",
+        "location": "infinite_hotel_diagram_room",
+        "transition": "same",
+        "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ điểm tụ, số phòng, mũi tên và mascot không che nhau.",
+      "audio_intent": "air",
+      "step": "insight",
+      "protected_reveal": "phòng số 1 trống ra.",
+      "reveal_copy": [
+        "PHÒNG SỐ 1",
+        "TRỐNG RA"
+      ]
+    },
+    {
+      "act": "explore",
+      "move": "wait",
+      "seconds": 2.6,
+      "copy": [
+        "TƯỞNG XONG",
+        "RỒI..."
+      ],
+      "spoken": "Cục Lạ tưởng vậy là hết điên.",
+      "caption": "TƯỞNG XONG · RỒI...",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b10",
+      "result": "b11",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "relax",
+      "scene_ids": [
+        "infinite_hotel_lobby"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn, quan sát lễ tân hoặc sơ đồ; khách minh họa di chuyển đồng thời, không va chạm.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "hilbert_thought_experiment",
+        "location": "infinite_hotel_lobby",
+        "transition": "cutaway",
+        "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ điểm tụ, số phòng, mũi tên và mascot không che nhau.",
+      "audio_intent": "air",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "startle",
+      "seconds": 4.2,
+      "copy": [
+        "THÊM MỘT XE",
+        "VÔ HẠN KHÁCH"
+      ],
+      "spoken": "Ai ngờ có thêm một chiếc xe buýt vô hạn khách đến.",
+      "caption": "THÊM MỘT XE · VÔ HẠN KHÁCH",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b11",
+      "result": "b12",
+      "hit": "wow",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "bus",
+      "scene_ids": [
+        "urban_transit"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn, quan sát lễ tân hoặc sơ đồ; khách minh họa di chuyển đồng thời, không va chạm.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "hilbert_thought_experiment",
+        "location": "urban_transit",
+        "transition": "cutaway",
+        "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Giữ điểm tụ, số phòng, mũi tên và mascot không che nhau.",
+      "audio_intent": "air",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter",
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 1.9,
+      "copy": [
+        "LỄ TÂN",
+        "VẪN BÌNH TĨNH"
+      ],
+      "spoken": "Lễ tân vẫn bình tĩnh.",
+      "caption": "LỄ TÂN · VẪN BÌNH TĨNH",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b12",
+      "result": "b13",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "calm",
+      "scene_ids": [
+        "infinite_hotel_lobby"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn, quan sát lễ tân hoặc sơ đồ; khách minh họa di chuyển đồng thời, không va chạm.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "hilbert_thought_experiment",
+        "location": "infinite_hotel_lobby",
+        "transition": "cutaway",
+        "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ điểm tụ, số phòng, mũi tên và mascot không che nhau.",
+      "audio_intent": "air",
+      "step": "consequence"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 4.6,
+      "copy": [
+        "SỐ PHÒNG",
+        "GẤP ĐÔI"
+      ],
+      "spoken": "Chỉ cần chuyển mỗi khách hiện tại sang phòng có số gấp đôi.",
+      "caption": "SỐ PHÒNG · GẤP ĐÔI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      "cause": "b13",
+      "result": "b14",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "double",
+      "scene_ids": [
+        "infinite_hotel_diagram_room"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn, quan sát lễ tân hoặc sơ đồ; khách minh họa di chuyển đồng thời, không va chạm.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "hilbert_thought_experiment",
+        "location": "infinite_hotel_diagram_room",
+        "transition": "cutaway",
+        "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ điểm tụ, số phòng, mũi tên và mascot không che nhau.",
+      "audio_intent": "air",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 3.6,
+      "copy": [
+        "1  SANG  2",
+        "2  SANG  4, 3  SANG  6"
+      ],
+      "spoken": "Phòng 1 sang 2. 2 sang 4. 3 sang 6.",
+      "caption": "1  SANG  2 · 2  SANG  4, 3  SANG  6",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      "cause": "b14",
+      "result": "b15",
+      "hit": "explain",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "doublemap",
+      "scene_ids": [
+        "infinite_hotel_diagram_room"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn, quan sát lễ tân hoặc sơ đồ; khách minh họa di chuyển đồng thời, không va chạm.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "hilbert_thought_experiment",
+        "location": "infinite_hotel_diagram_room",
+        "transition": "same",
+        "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ điểm tụ, số phòng, mũi tên và mascot không che nhau.",
+      "audio_intent": "air",
+      "pose41": "magnify",
+      "turn_style": "grounded_quarter",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 3.6,
+      "copy": [
+        "GẤP ĐÔI",
+        "KẾT QUẢ?"
+      ],
+      "spoken": "Lúc đó, toàn bộ các phòng số lẻ sẽ trống.",
+      "caption": "GẤP ĐÔI · KẾT QUẢ?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      "cause": "b15",
+      "result": "b16",
+      "hit": "wow",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "odd",
+      "scene_ids": [
+        "infinite_hotel_diagram_room"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn, quan sát lễ tân hoặc sơ đồ; khách minh họa di chuyển đồng thời, không va chạm.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "hilbert_thought_experiment",
+        "location": "infinite_hotel_diagram_room",
+        "transition": "same",
+        "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ điểm tụ, số phòng, mũi tên và mascot không che nhau.",
+      "audio_intent": "air",
+      "step": "consequence",
+      "protected_reveal": "các phòng số lẻ sẽ trống.",
+      "reveal_copy": [
+        "PHÒNG SỐ LẺ",
+        "TRỐNG RA"
+      ]
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 4.2,
+      "copy": [
+        "1, 3, 5, 7...",
+        "KHÁCH MỚI"
+      ],
+      "spoken": "Phòng 1, 3, 5, 7… đủ chỗ cho vô hạn khách mới.",
+      "caption": "1, 3, 5, 7... · KHÁCH MỚI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      "cause": "b16",
+      "result": "b17",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "fill",
+      "scene_ids": [
+        "infinite_hotel_diagram_room"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn, quan sát lễ tân hoặc sơ đồ; khách minh họa di chuyển đồng thời, không va chạm.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "hilbert_thought_experiment",
+        "location": "infinite_hotel_diagram_room",
+        "transition": "same",
+        "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ điểm tụ, số phòng, mũi tên và mascot không che nhau.",
+      "audio_intent": "air",
+      "pose41": "tape",
+      "turn_style": "grounded_quarter",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 5.9,
+      "copy": [
+        "KHÔNG PHÉP MÀU",
+        "SẮP XẾP LẠI"
+      ],
+      "spoken": "Nghe như phép màu, nhưng thật ra chỉ là cách sắp xếp lại một tập vô hạn.",
+      "caption": "KHÔNG PHÉP MÀU · SẮP XẾP LẠI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      "cause": "b17",
+      "result": "b18",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "math",
+      "scene_ids": [
+        "infinite_hotel_diagram_room"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn, quan sát lễ tân hoặc sơ đồ; khách minh họa di chuyển đồng thời, không va chạm.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "hilbert_thought_experiment",
+        "location": "infinite_hotel_diagram_room",
+        "transition": "same",
+        "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ điểm tụ, số phòng, mũi tên và mascot không che nhau.",
+      "audio_intent": "air",
+      "pose41": "turn_back",
+      "turn_style": "grounded_quarter",
+      "step": "verify"
+    },
+    {
+      "act": "conclusion",
+      "move": "notice",
+      "seconds": 2.2,
+      "copy": [
+        "THÍ NGHIỆM",
+        "TƯ DUY"
+      ],
+      "spoken": "Đây không phải khách sạn thật.",
+      "caption": "THÍ NGHIỆM · TƯ DUY",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      "cause": "b18",
+      "result": "b19",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "fiction",
+      "scene_ids": [
+        "infinite_hotel_diagram_room"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn, quan sát lễ tân hoặc sơ đồ; khách minh họa di chuyển đồng thời, không va chạm.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "hilbert_thought_experiment",
+        "location": "infinite_hotel_diagram_room",
+        "transition": "same",
+        "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ điểm tụ, số phòng, mũi tên và mascot không che nhau.",
+      "audio_intent": "air"
+    },
+    {
+      "act": "conclusion",
+      "move": "test",
+      "seconds": 7.6,
+      "copy": [
+        "VÔ HẠN",
+        "CỘNG VÔ HẠN"
+      ],
+      "spoken": "Đây là cách toán học cho thấy: vô hạn cộng vô hạn vẫn có thể “nhét vừa” vào một vô hạn khác.",
+      "caption": "VÔ HẠN · CỘNG VÔ HẠN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          2
+        ]
+      },
+      "cause": "b19",
+      "result": "b20",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "answer",
+      "scene_ids": [
+        "infinite_hotel_diagram_room"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn, quan sát lễ tân hoặc sơ đồ; khách minh họa di chuyển đồng thời, không va chạm.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "hilbert_thought_experiment",
+        "location": "infinite_hotel_diagram_room",
+        "transition": "same",
+        "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ điểm tụ, số phòng, mũi tên và mascot không che nhau.",
+      "audio_intent": "air",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "conclusion",
+      "move": "inspect",
+      "seconds": 5.9,
+      "copy": [
+        "CÒN PHÒNG",
+        "GẦN THANG MÁY?"
+      ],
+      "spoken": "Cục Lạ im lặng vài giây rồi hỏi nhẹ, “Cho hỏi… phòng gần thang máy còn không?”",
+      "caption": "CÒN PHÒNG · GẦN THANG MÁY?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b20",
+      "result": "b21",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "elevator",
+      "scene_ids": [
+        "infinite_hotel_hallway"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn, quan sát lễ tân hoặc sơ đồ; khách minh họa di chuyển đồng thời, không va chạm.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "hilbert_thought_experiment",
+        "location": "infinite_hotel_hallway",
+        "transition": "cutaway",
+        "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ điểm tụ, số phòng, mũi tên và mascot không che nhau.",
+      "audio_intent": "air",
+      "pose41": "map",
+      "turn_style": "grounded_quarter",
+      "epilogue": true
+    },
+    {
+      "act": "conclusion",
+      "move": "brace",
+      "seconds": 4.9,
+      "copy": [
+        "LỄ TÂN",
+        "CHỈ ĐƯỜNG"
+      ],
+      "spoken": "Lễ tân mỉm cười, “Còn. Nhưng đi thẳng đến vô cực rồi rẽ phải.”",
+      "caption": "LỄ TÂN · CHỈ ĐƯỜNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b21",
+      "result": "b22",
+      "hit": "gag",
+      "sound": "comic",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "gag",
+      "scene_ids": [
+        "infinite_hotel_hallway"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn, quan sát lễ tân hoặc sơ đồ; khách minh họa di chuyển đồng thời, không va chạm.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "hilbert_thought_experiment",
+        "location": "infinite_hotel_hallway",
+        "transition": "same",
+        "why": "Cắt theo câu chuyện từ quầy, hành lang, xe buýt tới mô hình toán học."
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Giữ điểm tụ, số phòng, mũi tên và mascot không che nhau.",
+      "audio_intent": "comic",
+      "pose41": "facepalm",
+      "turn_style": "grounded_quarter",
+      "epilogue": true,
+      "protected_reveal": "đi thẳng đến vô cực rồi rẽ phải.”",
+      "reveal_copy": [
+        "ĐẾN VÔ CỰC",
+        "RẼ PHẢI!"
+      ]
+    }
+  ]
+}
+

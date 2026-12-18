@@ -1,0 +1,54 @@
+name: Motion logic check
+on:
+  push:
+    paths:
+      - '**/*.json'
+      - 'engine/motion_lint.py'
+      - 'engine/test_motion_lint.py'
+      - 'design/MOTION_*.md'
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      storyboard:
+        type: string
+        default: ''
+        description: Đường dẫn storyboard cần kiểm (để trống = kiểm tất cả storyboard)
+permissions:
+  contents: read
+jobs:
+  lint:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Unit tests
+        run: cd engine && python -m unittest test_motion_lint -v
+      - name: Lint storyboards
+        env:
+          ONE: ${{ inputs.storyboard }}
+        run: |
+          if [ -n "$ONE" ]; then
+            python engine/motion_lint.py "$ONE"
+            exit $?
+          fi
+          files=$(python - <<'PY'
+          import json, pathlib
+          out = []
+          # Chỉ tập mới (episodes/) và ví dụ; story lưu trữ trong studio/ không dựng lại.
+          for p in list(pathlib.Path('episodes').glob('*/story.json')) + list(pathlib.Path('examples').glob('*.json')):
+              try:
+                  d = json.loads(p.read_text(encoding='utf-8'))
+              except Exception:
+                  continue
+              if isinstance(d, dict) and (isinstance(d.get('beats'), list) or isinstance(d.get('scenes'), list)):
+                  out.append(str(p))
+          print('\n'.join(sorted(out)))
+          PY
+          )
+          [ -z "$files" ] && { echo "Không có storyboard"; exit 0; }
+          echo "$files" | xargs -d '\n' python engine/motion_lint.py

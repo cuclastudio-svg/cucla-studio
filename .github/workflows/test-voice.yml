@@ -1,0 +1,31 @@
+name: Elio · Offline acceptance
+on:
+  workflow_dispatch:
+  push:
+    paths: ['engine/voice*.py', 'engine/test_voice_store.py', '.github/workflows/test-voice.yml', 'approved-voice/**']
+permissions:
+  contents: read
+jobs:
+  mock:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: voice-bank
+          path: voice-bank
+          persist-credentials: false
+      - run: python -m unittest -v engine.test_voice_store
+      - name: Verify 10 offline reuses from durable archive
+        run: |
+          python - <<'PY'
+          from engine.voice_store import *
+          p=read_profile(Path('approved-voice/vach_da'))
+          s=Store('voice-bank')
+          for _ in range(10):
+              assert valid(s.resolve('vach_da',p).parent,p)
+          print('10 real WAV restores, 0 provider calls. Ephemeral test counters only.')
+          PY

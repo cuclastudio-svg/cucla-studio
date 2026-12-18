@@ -1,0 +1,85 @@
+{
+  "file": "Cucla_V32_Cu_nhay_tren_bang.mp4",
+  "revision": 32,
+  "review": {
+    "version": 26,
+    "plan_sha256": "1c1a8fef91a5a03aa202bbb0a64e439167ed94b57bd8857e1ddbd7592495a2d6",
+    "frames": 2004,
+    "format": "short",
+    "evidence": "linked",
+    "voice": "offline",
+    "status": "HOLD",
+    "publish": false,
+    "held_frames": 8,
+    "beats": 19
+  },
+  "master_sha256": "4e2fa127da868500f51e9a6406bd12f22378f3c3f09cc69a11a5c5f39eee1cc6",
+  "voice_requests": 0,
+  "cache": {
+    "cold_s": 36.509,
+    "revised_caption_s": 16.455,
+    "reencoded": [
+      "b16"
+    ],
+    "picture_hits": 18,
+    "audio_hit": true
+  },
+  "gestures": [
+    {
+      "beat_id": "b05",
+      "launch": 13.66,
+      "apex": 13.98,
+      "landing": 14.3,
+      "place": "ice",
+      "end": 15.7
+    },
+    {
+      "beat_id": "b11",
+      "launch": 34.96,
+      "apex": 35.28,
+      "landing": 35.6,
+      "place": "ice",
+      "end": 37.0
+    },
+    {
+      "beat_id": "b15",
+      "launch": 48.99333333333333,
+      "apex": 49.31333333333333,
+      "landing": 49.63333333333333,
+      "place": "ice",
+      "end": 51.1
+    }
+  ],
+  "sha256": "555eb1db2a3e421e2acc1a3ca7846509bb12244ee29f64b25130218fb225900a",
+  "checks": {
+    "decoded_audio_timing": true,
+    "lead_coverage": true,
+    "resolution": true,
+    "streams": true,
+    "frame_count": true,
+    "fps": true,
+    "duration": true,
+    "sync": true,
+    "faststart": true,
+    "no_black": true,
+    "no_freeze": true,
+    "loudness": true,
+    "true_peak": true
+  },
+  "resolution": [
+    1080,
+    1920
+  ],
+  "video_s": 66.8,
+  "checked_lead_frames": 2004,
+  "decoded_frames": 2004,
+  "loudnorm_input": {
+    "input_i": "-15.26",
+    "input_tp": "-4.14",
+    "input_lra": "3.00",
+    "input_thresh": "-25.28"
+  },
+  "black_frames": [],
+  "freeze_frames": [],
+  "errors": []
+}

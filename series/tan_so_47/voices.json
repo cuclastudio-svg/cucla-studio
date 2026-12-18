@@ -1,0 +1,120 @@
+{
+  "note": "Giọng từng nhân vật phim dài Tần Số 47. Một nhân vật = một giọng + một chỉ dẫn CỐ ĐỊNH. Cục Lạ là Elio, đọc y như clip ngắn. Người dẫn chuyện là giọng nam riêng (dan), không dùng Elio. Bíp KHÔNG có giọng, chỉ tiếng bíp. KHÔNG thu bản mẫu ngắn: mỗi tập gom hết lời của một người vào MỘT lượt. Lời Khiêm đọc chung lượt Tín, lời cô Hạnh đọc chung lượt Nhịp, rồi xử lý tiếng.",
+  "model": "gemini-3.8-flash-tts",
+  "base_style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line.",
+  "cast": {
+    "cucla": {
+      "name": "Cục Lạ",
+      "voice": "Elio",
+      "style_full": "Speak in natural Southern Vietnamese with a youthful, curious, playful and friendly personality. Use lively intonation, natural pauses, dynamic pacing and subtle humor. Avoid formal narration, robotic delivery and exaggerated emotions. Maintain a consistent vocal identity. Tên riêng Cục Lạ đọc rõ hai tiếng liền mạch. Cục như trong cục đá. Lạ như trong kỳ lạ, dấu nặng, kết thúc ở nguyên âm a, không thêm âm c, k hay ng. Chỉ đọc lời kể. Voice identity lock: speak as one consistent young adult male Southern Vietnamese narrator, with the same conversational register, timbre, resonance, accent and pronunciation throughout. Keep the familiar relaxed, warm and lightly mischievous delivery; do not switch persona, age, regional accent, vocal register or character voices. Use natural timing and restrained emphasis from punctuation only. Do not imitate exaggerated cartoon voices, shout, or force a higher or lower pitch. Read only the supplied narration.",
+      "status": "owner_approved_same_as_shorts"
+    },
+    "tin": {
+      "name": "Bác Tín",
+      "voice": "Algenib",
+      "backup": "Gacrux",
+      "style": "Character: a lighthouse keeper in his mid forties. Deep, slightly husky, slow and economical with words, gruff outside and warm inside, dry humor.",
+      "status": "owner_approved_20261216",
+      "sample": [
+        "Nếu đi tìm bà Mầm thì theo đường này. Đừng đi sát mép nước.",
+        "Chứ để con đi lạc rồi bác lại phải tìm hả?",
+        "Anh ấy mất lâu rồi. Chỉ riêng đêm đó, bác không nhớ rõ.",
+        "Con không phải trả gì để được ở nhà này."
+      ]
+    },
+    "lam": {
+      "name": "Chị Lam",
+      "voice": "Erinome",
+      "backup": "Iapetus",
+      "style": "Character: a woman in her late twenties, a sound technician. Clear, calm, precise, quietly caring; serious but never cold.",
+      "status": "owner_approved_20261216",
+      "sample": [
+        "Khoan, đừng chạm nữa!",
+        "Lạ thật. Nó không có vẻ khó chịu.",
+        "Chị ghi điều em kể, không ghi thay những gì chị không biết.",
+        "Em làm đúng khi nói với chị. Mình ngồi xuống đã, chị ở đây."
+      ]
+    },
+    "dau": {
+      "name": "Anh Dấu",
+      "voice": "Fenrir",
+      "backup": "Puck",
+      "style": "Character: a lively young man of twenty four. Fast, warm, slightly restless, friendly teasing; when hurt he becomes quiet and tense.",
+      "status": "owner_approved_20261216",
+      "sample": [
+        "Được, đội trưởng!",
+        "Từ trên bến làm sao thấy được chỗ này nhỉ?",
+        "Anh đã giúp em tìm từng trang. Anh không lấy.",
+        "Em có thể hỏi anh, nhưng đừng nói như thể em đã biết hết."
+      ]
+    },
+    "nhip": {
+      "name": "Nhịp",
+      "voice": "Achernar",
+      "backup": "Vindemiatrix",
+      "style": "Character: an eighteen year old girl, gentle first-aid volunteer. Soft, youthful, kind, quick and steady when people are in danger.",
+      "status": "owner_approved_20261216",
+      "sample": [
+        "Có tiếng như ai gọi…",
+        "Cứ thở bình thường thôi nha.",
+        "Để Nhịp lập ca thay. Chưa đủ người thì chưa đi.",
+        "Có người đang đi xuống mép nước kìa!"
+      ]
+    },
+    "mam": {
+      "name": "Bà Mầm",
+      "voice": "Gacrux",
+      "backup": "Sulafat",
+      "style": "Character: an elderly woman fish seller. Aged, slow, warm, slightly trembling voice of a Southern grandmother, with sadness behind her kindness.",
+      "status": "owner_approved_20261216",
+      "sample": [
+        "Sáng sớm đã tìm bà làm gì vậy?",
+        "Nếu nghe tiếng người quen… cũng đừng đi theo tiếng ấy.",
+        "Còn cái tên Cục Lạ… bà cứ thấy quen quen, mà nghĩ hoài không ra.",
+        "Lâu rồi bà không hát hết bài đó."
+      ]
+    },
+    "vien": {
+      "name": "Anh Viễn",
+      "voice": "Charon",
+      "backup": "Iapetus",
+      "style": "Character: a man of thirty five who has lived through a great loss. Mature, seasoned, low chest voice, calm authority, unhurried, few words, warm but reserved. Sounds older and steadier than the young people around him. Pauses before painful words. He must not sound like a villain and must not sound boyish.",
+      "status": "waiting_owner_listen",
+      "sample": [
+        "Nó chỉ hướng bắc thôi. Em vẫn phải biết nhà nằm ở đâu.",
+        "Có những người anh đã đợi rất lâu.",
+        "Hai anh em chỉ có nhau.",
+        "Em biết cảm giác sợ quên giọng người mình thương không?"
+      ]
+    },
+    "bin": {
+      "name": "Bin",
+      "voice": "Zephyr",
+      "backup": "Autonoe",
+      "style": "Character: a ten year old boy calling for help over a radio at sea. Small, breathy, frightened but trying to be brave. Not crying loudly.",
+      "status": "chưa dùng ở Tập 1",
+      "sample": [
+        "Có ai nghe không… em thấy…",
+        "Đèn… em thấy đèn rồi…",
+        "Anh Hai… anh Hai ơi…"
+      ]
+    },
+    "elio": {
+      "name": "Dẫn chuyện",
+      "voice": "Elio",
+      "style_full": "Speak in natural Southern Vietnamese with a youthful, curious, playful and friendly personality. Use lively intonation, natural pauses, dynamic pacing and subtle humor. Avoid formal narration, robotic delivery and exaggerated emotions. Maintain a consistent vocal identity. Tên riêng Cục Lạ đọc rõ hai tiếng liền mạch. Cục như trong cục đá. Lạ như trong kỳ lạ, dấu nặng, kết thúc ở nguyên âm a, không thêm âm c, k hay ng. Chỉ đọc lời kể. Long-form narration: keep the same Elio identity but calmer and more serious, like a documentary storyteller. Measured pace, longer pauses between ideas, low-key warmth, minimal jokes; let tension and silence carry the story. Light humor only where the script marks it.",
+      "status": "không dùng cho Tần Số 47 từ 17/12/2026"
+    },
+    "dan": {
+      "name": "Người dẫn chuyện",
+      "voice": "Algieba",
+      "backup": "Sadaltager",
+      "style_full": "Speak natural Southern Vietnamese (Saigon accent). A male storyteller around forty telling a mystery to a small audience at night by the sea. Warm, smooth, low and intimate voice; calm and measured, slightly slow, clear diction, gentle curiosity underneath. Short natural pause between sentences. Let quiet moments stay quiet; never sound like advertising, news reading or a cartoon. Exactly the same voice, age, distance and accent in every line. Tên riêng: Cục Lạ, Bíp, bác Tín, bà Mầm, anh Viễn, Cửa Vọng. Read only the supplied lines, each line as its own sentence with a clear pause after it.",
+      "status": "owner_delegated_20261217"
+    }
+  },
+  "shared_take": {
+    "khiem": "tin",
+    "hanh": "nhip"
+  }
+}

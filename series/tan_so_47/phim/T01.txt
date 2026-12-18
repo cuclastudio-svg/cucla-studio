@@ -1,0 +1,276 @@
+# Tần Số 47 · Tập 1 | Tiếng hát dưới biển
+# N = người dẫn chuyện (voices.json "dan"); tên khác = thoại; ~ giây = khoảng lặng có hình. [..] tùy chọn, giữ tới khi đổi: pose.ai=, mood.ai=. Một lần: cam= to= insert= enter=ai:trái|phải walk=away|toward|right[:ai] sfx= glow
+
+== black night | cast=
+~ 4.6 [insert=sea1 sfx=sea_night,song_far]
+hanh [insert=sea2]: Về nhà thôi...
+~ 7.4 [insert=title sfx=beam,song]
+N [insert=overview:shore sfx=gulls]: Cửa Vọng là một làng chài nhỏ bên vịnh. Ngoài khơi, trên một đảo đá thấp, ngọn hải đăng vẫn sáng mỗi đêm.
+
+== shore day | cast=cucla,bip pose.cucla=backlie pose.bip=bip_sniff
+~ 2.4 [insert=wake sfx=wave]
+N [insert=wake2]: Cục Lạ tỉnh dậy trên bãi đá ướt, không nhớ vì sao mình lại ở đây.
+N [cam=two]: Bên cạnh là một sinh vật nhỏ màu xanh, giống cá thòi lòi, nhưng lại có bốn chân.
+~ 1.6 [cam=close to=cucla focus=bip pose.bip=bip_happy sfx=bip2]
+N [cam=two pose.cucla=recline pose.bip=bip_sit]: Cậu chống tay ngồi dậy, nhưng đầu vẫn còn quay mòng mòng.
+cucla [cam=two]: Từ từ... Chưa đứng dậy được!
+~ 1.2 [focus=bip cam=close pose.bip=bip_look_up sfx=bip2]
+cucla [cam=close pose.cucla=sit]: Kêu bíp bíp hoài. Vậy gọi là Bíp nha?
+~ 1.4 [focus=bip cam=close pose.bip=bip_happy sfx=bip1]
+
+== shore day | cast=tin,cucla,bip pose.cucla=sit pose.bip=bip_alert
+N [cam=wide enter=tin:trái sfx=steps,bip1 pose.tin=hold]: Có tiếng bước chân trên đá. Một người đàn ông cầm bộ đàm chạy tới.
+cucla [cam=close]: Bíp, ở đây nè!
+N [cam=wide walk=right:tin,cucla pose.tin=- pose.cucla=- pose.bip=bip_stand sfx=steps]: Người đàn ông ấy là bác Tín, thợ sửa radio ở Cửa Vọng. Bác dìu Cục Lạ ra khỏi chỗ đá trơn.
+tin>cucla [cam=ots mood.tin=surprise]: Con là ai vậy? Sao lại nằm ở đây?
+cucla>tin [cam=ots]: Dạ, con cũng không biết nữa.
+tin>cucla [cam=close mood.tin=worry]: Có ai đi cùng con không?
+~ 1.6 [focus=bip cam=close pose.cucla=point pose.bip=bip_look_up]
+~ 1.5 [focus=bip cam=close pose.bip=bip_sniff sfx=sneeze]
+N [cam=two pose.tin=hold pose.cucla=- pose.bip=bip_sit]: Bác báo cho người trực bến cá: vừa tìm thấy một vị khách rất lạ, chưa rõ từ đâu tới.
+N [cam=wide pose.cucla=rear135 sfx=wave]: Cục Lạ cứ nhìn mãi ra biển, như có ai đó đang đợi mình ngoài kia.
+tin>cucla [cam=two pose.tin=point mood.tin=worry]: Bác vừa đưa con lên đây. Con định xuống biển nữa hả?
+cucla>tin [cam=close pose.cucla=side]: Ngoài đó... có nhà của con không bác?
+tin>cucla [cam=close pose.tin=- mood.tin=smile]: Về chỗ bác trước nha con. Lau khô người rồi tính.
+
+== station day | cast=tin,cucla,bip tag=Sáng hôm ấy
+N [cam=wide]: Trạm radio của bác Tín đầy những chiếc đồng hồ và linh kiện.
+N [insert=towel sfx=cloth]: Bác lấy khăn lau khô cho hai đứa.
+tin>cucla [cam=ots mood.tin=smile]: Con tên gì?
+cucla>tin [cam=close]: Con cũng không nhớ nữa.
+tin>cucla [cam=two]: Vậy con bao nhiêu tuổi? Con có nhớ nhà mình ở đâu không?
+cucla>tin [cam=close pose.cucla=think]: Con chỉ biết là con đang đói.
+N [insert=radio_on sfx=static]: Chiếc radio kêu rè rè. Cục Lạ tò mò, đưa tay vặn thử một nút.
+cucla>tin [cam=two pose.cucla=point]: Bác Tín, vặn cái này thì nghe rõ hơn hả bác?
+tin>cucla [insert=radio_knob]: Cái đó để đổi kênh. Bác đang chờ người ở bến báo tin về con, đổi kênh là không nghe được họ nữa. Muốn nghe lớn hơn thì vặn cái bên này nè.
+~ 1.8 [focus=bip cam=close pose.bip=bip_alert pose.cucla=- sfx=static_up]
+N [insert=porridge sfx=bowls pose.bip=bip_sit]: Bác Tín bưng ra hai bát cháo nóng, một cho Cục Lạ, một cho Bíp.
+N [cam=two mood.tin=closed]: Vừa làm, bác vừa vô thức ngân vài nốt nhạc.
+~ 2.6 [cam=close focus=tin sfx=motif_tin]
+tin [cam=close mood.tin=smile]: Đúng là một cục lạ...
+cucla>tin [cam=close pose.cucla=surprise]: Cục Lạ? Bác ơi, con lấy tên đó được không?
+tin>cucla [cam=ots]: Tên của con mà, con thích thì cứ lấy.
+N [insert=bowl_bip sfx=lick]: Bíp có bát riêng rồi, nhưng lại thò mũi sang bát của Cục Lạ.
+cucla>bip [cam=two pose.cucla=explain pose.bip=bip_sniff]: Nè! Có bát riêng rồi mà!
+~ 1.2 [cam=close focus=tin mood.tin=closed]
+N [insert=fold mood.tin=neutral sfx=cloth]: Ăn xong, Cục Lạ xin gấp giúp bác chiếc khăn vừa lau người.
+cucla>tin [cam=two pose.cucla=- pose.bip=bip_sit]: Để con thử nha bác.
+tin>cucla [insert=fold2 sfx=cloth mood.tin=smile]: Con gấp đôi lại thôi, không cần phải đẹp đâu.
+N [insert=frame]: Trên kệ có một khung ảnh úp mặt. Cục Lạ định dựng nó lên.
+cucla>tin [cam=ots]: Ảnh của bác hả?
+tin>cucla [cam=close mood.tin=worry]: Ừ, con để bác tự dọn chỗ đó nha.
+N [insert=frame2]: Bác Tín đặt tay lên khung ảnh, giữ nó nằm yên như cũ.
+cucla>bip [cam=two pose.cucla=explain mood.tin=neutral]: Vậy con dọn chỗ này. Bíp, ra coi!
+~ 1.8 [cam=close focus=tin mood.tin=worry sfx=knock]
+tin [cam=wide mood.tin=neutral pose.cucla=-]: Vào đi!
+
+== station day | cast=tin,nhip,dau,cucla,bip
+N [cam=wide enter=dau:trái,nhip:trái sfx=steps]: Hai người trẻ trong làng bước vào. Họ vừa nghe tin từ bến cá.
+nhip>tin [cam=ots mood.nhip=worry]: Hồi nãy con nghe bên bến báo bác tìm thấy có người trên bãi đá. Bạn này hả bác?
+~ 1.3 [cam=close focus=nhip mood.nhip=surprise mood.dau=surprise]
+dau>tin [cam=close]: Ủa, bác tìm thấy em ấy ngoài biển thiệt hả bác? Con chưa thấy ai giống vậy bao giờ.
+tin>dau [cam=two mood.dau=neutral mood.nhip=neutral]: Bác cũng bất ngờ như tụi con. Hỏi thì con không nhớ mình từ đâu tới. May là giờ tỉnh táo rồi.
+tin>cucla [cam=ots mood.tin=smile]: Đây là bé Nhịp. Còn anh này là anh Dấu, thường giúp ghi chép, chụp ảnh ở trạm.
+nhip>cucla [cam=close mood.nhip=smile]: Còn bạn tên gì?
+cucla>nhip [cam=close]: Cục Lạ! Mới có tên hồi sáng thôi.
+nhip>cucla [cam=ots mood.nhip=surprise]: Ủa, mới có tên hồi sáng hả?
+cucla>nhip [cam=two pose.cucla=point pose.bip=bip_happy sfx=bip1]: Còn đây là Bíp.
+nhip>bip [cam=high]: Ủa, giống cá thòi lòi mà sao có tới bốn chân vậy?
+cucla>nhip [cam=close pose.cucla=explain pose.bip=bip_sit mood.nhip=neutral]: Cũng không biết nữa. Hồi tỉnh dậy đã thấy Bíp nằm kế bên rồi.
+nhip>cucla [cam=close mood.nhip=worry]: Giờ còn chóng mặt không? Đi đứng có khó chịu chỗ nào không?
+cucla>nhip [cam=ots pose.cucla=-]: Đỡ nhiều rồi. Hồi nãy còn đứng không nổi nữa.
+N [cam=high walk=right:cucla]: Nhịp xem cậu trả lời, giữ thăng bằng, rồi đi thử ba bước.
+nhip>cucla [cam=close mood.nhip=smile]: Hết chóng mặt rồi mới đi cùng bác Tín nha. Nhớ đừng xuống biển.
+dau>cucla [cam=ots pose.dau=hold mood.dau=smile]: Anh chụp cho em với Bíp một tấm nha? Bác Tín có thể gửi cho người ở bến để hỏi xem có ai nhận ra hai đứa không.
+~ 1.6 [cam=two focus=cucla pose.cucla=front pose.bip=bip_look_up]
+~ 2.4 [insert=photo1 sfx=shutter]
+dau>cucla [cam=close]: Đây là tấm ảnh đầu tiên của hai vị khách mới ở Cửa Vọng.
+cucla>dau [cam=ots pose.cucla=-]: Anh giữ giúp em nha. Em chưa có tấm ảnh nào hết.
+dau>cucla [cam=two]: Được chứ. Khi nào có nhiều ảnh, anh làm cho em một cuốn.
+
+== station day | cast=tin,lam,cucla,bip,dau,nhip mood.dau=smile mood.nhip=smile
+N [cam=wide enter=lam:trái sfx=steps]: Chị Lam, kỹ sư âm thanh, bước vào với máy đo trên tay. Chị dừng lại khi thấy hai vị khách.
+lam>cucla [cam=ots]: Em có nhớ chút gì về nơi mình sống trước đây không?
+~ 1.4 [cam=close focus=cucla pose.cucla=think]
+dau [cam=two pose.cucla=- pose.dau=-]: Hay mình chụp thêm một tấm chung làm kỷ niệm đi?
+~ 1.6 [cam=low focus=dau mood.lam=smile mood.tin=smile pose.bip=bip_happy sfx=timer]
+~ 2.8 [insert=photo2 sfx=shutter]
+N [insert=meter sfx=hum_low]: Chị Lam mở máy đo. Ba trạm thu bị nhiễu cùng một lúc.
+cucla>lam [cam=ots pose.cucla=point mood.lam=neutral mood.tin=neutral]: Chị đang vẽ núi hả? Em giúp chị được không?
+lam>cucla [cam=close mood.lam=smile]: Trước hết, em giúp chị đừng bấm vào cái gì nha.
+
+== station day | cast=mam,tin,cucla,bip,lam
+mam [cam=two enter=mam:trái mood.mam=smile]: Tín ơi, bà có ít cá mới đem lên cho con nè.
+tin>mam [cam=ots mood.tin=smile]: Bà vô chơi đi. Sáng nay con gặp hai vị khách lạ ngoài bãi đá.
+N [insert=fishdrop sfx=fish mood.mam=surprise]: Bà Mầm vừa nhìn vào trong thì giật mình, con cá trên tay rớt xuống sàn.
+tin>mam [cam=two pose.cucla=explain]: Đây là Cục Lạ, còn đây là Bíp.
+N [cam=close focus=mam mood.mam=worry]: Nghe tới cái tên ấy, bà khựng lại.
+mam>cucla [cam=close]: Con tên vậy hả?
+cucla>mam [cam=ots pose.cucla=-]: Dạ, con mới đặt tên hồi sáng.
+mam>cucla [cam=close mood.mam=smile]: Cái tên hay đó con.
+mam>tin [cam=two]: Bà xuống bến lại nghen, còn mấy rổ cá chưa xếp.
+tin>mam [cam=ots]: Dạ, con cảm ơn bà.
+
+== pier day | cast=tin,cucla,bip,mam map=pier note=Cuối buổi sáng
+N [insert=market sfx=market]: Cuối buổi sáng, bến cá đông nghẹt người mua bán.
+tin>cucla [cam=wide]: Bác hỏi quanh xem có ai biết con không. Con cứ đi cạnh bác nha.
+cucla>tin [cam=close]: Con biết rồi.
+N [insert=market2 sfx=market]: Bác dắt hai đứa đi qua từng sạp. Không ai nhận ra hai vị khách lạ.
+tin>mam [cam=ots pose.tin=hold]: Từ sáng tới giờ, bà có nghe ai hỏi tìm hai đứa này không? Con nhờ bà để ý giùm.
+mam>tin [cam=close]: Chưa nghe ai hỏi hết, con à. Để bà hỏi thêm mấy người ngoài bến.
+N [insert=float sfx=roll,sneeze]: Một quả phao lăn khỏi sạp. Bíp chạy tới, lấy mũi chặn lại.
+mam>cucla [cam=ots mood.mam=smile pose.tin=-]: Cảm ơn con nha.
+cucla>mam [cam=close]: Bà ơi, cái này dùng để làm gì vậy?
+mam>cucla [cam=two]: Để người ta biết lưới nằm ở đâu đó con.
+N [insert=crab sfx=bip2,crab]: Rồi Bíp thấy một con cua.
+cucla>bip [cam=two pose.cucla=crouch pose.bip=bip_run]: Bíp, không phải đồ ăn đâu!
+tin>cucla [cam=close mood.tin=smile]: Đi thôi con, để bà làm việc.
+tin>mam [cam=two pose.cucla=- pose.bip=bip_stand]: Con đưa hai đứa về trạm trước nha bà.
+cucla>tin [cam=low]: Nếu có người tìm con thì họ tới đó hả bác?
+tin>cucla [cam=ots]: Ừ, bác đã báo ở bến rồi.
+
+== station day | cast=tin,lam,cucla,bip tag=Đầu giờ chiều
+N [insert=caps sfx=cap_tap]: Về đến trạm, bác Tín đưa cho Cục Lạ một hũ nắp chai cũ. Bác dùng chúng để đựng ốc vít, nên cậu ngồi xếp riêng từng màu.
+~ 2 [insert=caps_shake sfx=tone47,caps_rattle]
+N [insert=caps_fall sfx=caps]: Bỗng chồng nắp tự rung lên rồi đổ xuống. Không ai chạm vào nó cả.
+N [insert=radio_off sfx=tone47]: Một tiếng ngân rất khẽ vang lên, dù chiếc radio trên bàn đang tắt.
+N [cam=close focus=bip glow pose.bip=bip_alert]: Đuôi Bíp cũng phát sáng theo.
+lam [cam=close mood.lam=worry pose.lam=hold]: Bốn mươi bảy {héc|hertz}. Vẫn đúng tần số đó.
+N [cam=close focus=cucla pose.cucla=surprise sfx=song_far glow]: Cục Lạ nghe thấy giai điệu từng vang lên trong bóng tối, trước khi cậu tỉnh lại.
+
+== shore day | cast=tin,cucla,bip,lam glow pose.bip=bip_alert
+N [cam=wide walk=right sfx=wave_big,song_far]: Cậu chạy thẳng ra bãi đá để tìm người đang hát. Mọi người vội chạy theo.
+cucla>tin [cam=ots pose.cucla=- mood.tin=worry]: Bác không nghe thấy hả? Con nghe có người đang hát.
+lam>cucla [cam=close pose.lam=hold]: Máy của chị chỉ thu được tiếng ù, không có giọng hát nào cả.
+cucla>lam [cam=close]: Nhưng em nghe thấy thật mà, chị Lam.
+N [insert=lighthouse_far sfx=song_far]: Tiếng hát vọng về từ phía hải đăng. Nhưng lúc này nước còn cao, chưa có đường đi bộ ra đảo.
+~ 1.4 [cam=close focus=tin mood.tin=worry]
+cucla>lam [insert=notebook]: Chị ghi giờ để làm gì vậy?
+lam>cucla [cam=ots pose.lam=-]: Chị muốn xem tiếng ù có quay lại theo quy luật nào không.
+cucla>lam [insert=notebook2]: Chị nhìn nè, hai khoảng này gần bằng nhau.
+lam>cucla [cam=close]: Em nói đúng, nhưng mình mới đo được vài lần, chưa đủ để chắc chắn.
+tin>cucla [cam=low]: Nếu con nghe thấy gì nữa thì đứng đây gọi bác, đừng đi sát mép nước.
+cucla>tin [cam=ots]: Con nhớ rồi.
+lam [cam=two noglow pose.bip=bip_sit]: Tiếng ù hết rồi. Chị sẽ đối chiếu với trạm khác.
+
+== lookout day | cast=vien,cucla,bip,lam,tin
+N [cam=wide mood.vien=surprise]: Gần trạm, một người đàn ông đang thu gọn ống quan sát. Đó là anh Viễn, nhà thiên văn. Anh hỏi tiếng hát đến từ hướng nào.
+N [cam=close focus=cucla pose.cucla=point mood.vien=neutral]: Cục Lạ chỉ ra hải đăng, rồi ngân lại mấy nốt vừa nghe.
+~ 2.8 [cam=close focus=cucla sfx=motif]
+vien>cucla [cam=close mood.vien=smile]: Không sao đâu em, đừng cố quá.
+N [insert=stone sfx=glint]: Viên đá trong máy của anh Viễn lóe sáng, đúng lúc đuôi Bíp phát sáng.
+vien>cucla [cam=two pose.vien=hold pose.cucla=- mood.vien=neutral]: Đây chỉ là bộ đo nhiễu thôi, không phát sóng đâu.
+cucla>vien [cam=ots]: Anh dùng cái này để tìm nhà hả?
+vien>cucla [cam=close pose.vien=-]: Anh dùng để nhìn những thứ ở rất xa.
+cucla>vien [cam=close]: Xa hơn cả biển sao anh?
+vien>cucla [cam=low mood.vien=smile]: Xa hơn nhiều. Tối nào trời quang, anh cũng lên đồi ngắm sao.
+cucla>vien [cam=close pose.cucla=explain]: Cho em đi cùng với!
+vien>cucla [cam=ots]: Được chứ.
+cucla>vien [insert=chairs]: Anh mang theo hai cái ghế hả?
+vien [cam=close mood.vien=worry]: Ừ, anh quen vậy rồi.
+N [insert=chairs2]: Anh đặt tay lên chiếc ghế trống, im lặng một lúc.
+cucla>vien [cam=two pose.cucla=-]: Tối nay em ngồi ghế đó được không anh?
+vien>cucla [cam=close mood.vien=smile]: Được, nếu trời quang thì anh dẫn em đi.
+cucla>bip [cam=close pose.bip=bip_happy]: Bíp cũng đi nha.
+vien [cam=two sfx=bip1]: Bíp thì không cần ghế đâu.
+
+== station day | cast=tin,lam,cucla,bip,dau,vien
+N [insert=map]: Đường dây tới hải đăng có tín hiệu bất thường. Một nhánh dây cũ dẫn xuống khu nghiên cứu đã niêm phong.
+tin>lam [cam=ots mood.tin=worry]: Phòng đèn bác vẫn bảo trì, nhưng bác không muốn ai xuống tầng dưới.
+lam>tin [cam=close mood.lam=worry]: Nhưng bác Tín ơi, hệ thống radio của làng đang mất liên lạc từng đợt. Nếu có thuyền gặp chuyện thì sao?
+cucla>tin [cam=two]: Bác ơi, lỡ người hát biết con là ai thì sao?
+N [insert=key sfx=key]: Bác Tín xem lịch thủy triều. Lát nữa nước sẽ rút. Bác với tay lấy chùm chìa khóa xuống.
+tin [cam=low pose.tin=point mood.tin=neutral]: Mình chỉ kiểm tra phòng đèn, không xuống tầng dưới. Còn chưa đầy một giờ để sang đó rồi quay về.
+
+== sandbar day | cast=tin,cucla,bip,lam,dau,vien map=lighthouse note=Khi triều rút
+N [cam=wide walk=away sfx=wave,steps]: Khi triều rút, một dải cát nối bờ với hải đăng hiện ra.
+N [cam=low walk=away sfx=gulls]: Đi bộ chỉ mất vài phút. Nhưng khi triều lên, con đường này sẽ biến mất.
+
+== stairs day | cast=vien,cucla,bip,tin,lam,dau
+N [cam=wide sfx=steps_echo]: Bên trong hải đăng, cầu thang đá đã cũ và nứt nhiều chỗ.
+vien [cam=wide]: Cẩn thận bậc thứ mười hai nha.
+N [insert=step12 sfx=steps_echo]: Đúng bậc thứ mười hai, đá đã vỡ mất một góc.
+cucla>vien [cam=ots pose.cucla=surprise]: Sao anh biết hay vậy?
+vien>cucla [cam=close mood.vien=worry]: Anh từng nghe kể thôi.
+N [insert=irondoor pose.cucla=- sfx=hum_low]: Dưới chân cầu thang là một cánh cửa sắt bị niêm phong. Cục Lạ đưa tay định chạm vào.
+tin>cucla [cam=close mood.tin=surprise]: Không được con! Bác đã nói là mình chỉ lên phòng đèn thôi.
+cucla>tin [cam=close]: Dạ, con xin lỗi bác.
+N [insert=irondoor2 sfx=drip]: Sau cánh cửa này là khu nghiên cứu bỏ hoang nhiều năm. Triều lên, nước có thể tràn vào tầng dưới.
+N [cam=close focus=tin mood.tin=worry]: Nhưng hình như bác Tín còn sợ một điều khác.
+
+== lamp day | cast=tin,lam,cucla,bip,dau,vien
+N [cam=wide]: Phòng đèn nằm trên đỉnh tháp. Từ đây nhìn thấy cả vịnh Cửa Vọng.
+tin [cam=wide]: Đèn vẫn chạy bình thường.
+lam>tin [cam=ots]: Nguồn điện của đèn riêng, bác ạ. Chỉ có đường dây liên lạc bị nhiễu thôi.
+cucla>tin [cam=two]: Ban ngày bác cũng phải kiểm tra hả?
+tin>cucla [cam=close mood.tin=smile]: Bác kiểm tra trước để tối không có chuyện bất ngờ.
+cucla>tin [cam=close]: Nếu ngoài biển không có ai thì sao?
+tin>cucla [cam=low]: Mình đâu biết lúc nào có người cần nhìn thấy ánh đèn, con.
+cucla>tin [cam=two pose.cucla=point]: Bác ơi, chỗ kia cũng bám muối kìa.
+N [insert=wall0 sfx=wipe]: Cục Lạ lấy khăn lau vệt muối. Dưới lớp muối hiện ra một dòng chữ.
+N [insert=wall1 sfx=wipe]: {Hạnh, tháng mười năm một nghìn chín trăm chín mươi tư|Hạnh, tháng 10 năm 1994}. Phía dưới là ba nốt nhạc.
+N [cam=close focus=cucla pose.cucla=-]: Cục Lạ vô thức ngân lên đúng ba nốt ấy.
+~ 2.8 [cam=close focus=cucla sfx=motif]
+N [insert=keydrop sfx=keydrop]: Chùm chìa khóa rơi khỏi tay bác Tín.
+tin>cucla [cam=close mood.tin=surprise]: Con vừa hát gì vậy? Con hát lại cho bác nghe được không?
+cucla>tin [cam=ots]: Con cũng không biết nữa.
+dau [cam=close mood.dau=surprise]: Khoan, bên cạnh còn chữ nữa kìa.
+~ 3 [insert=wall2 sfx=wipe,hit]
+cucla>tin [cam=close pose.cucla=surprise]: Bác Tín... sáng nay con mới có tên mà.
+lam>cucla [cam=two mood.lam=worry]: Những chữ này đã ở đây rất lâu rồi, nhưng chị chưa xác định được chính xác bao nhiêu năm.
+cucla [cam=high pose.cucla=-]: Vậy người viết tên con... đang ở đâu?
+~ 2 [cam=close focus=vien mood.vien=neutral]
+N [insert=arrow sfx=alarm]: Cạnh cái tên còn một mũi tên, chỉ vào khe tường tối. Đúng lúc đó, chuông báo triều reo lên.
+tin [cam=two mood.tin=worry]: Để lần sau tìm tiếp nha. Mình phải về rồi.
+cucla>tin [cam=close]: Thêm chút nữa thôi bác!
+
+== stairs day | cast=dau,cucla,bip,tin pose.bip=bip_alert
+N [insert=crate sfx=crash,bip_cry]: Cả nhóm vội xuống cầu thang cho kịp con nước. Một chiếc thùng cũ bất ngờ đổ xuống.
+N [insert=crate_stuck sfx=bip_cry2]: May là thùng gác lên bậc đá. Bíp chỉ bị kẹt bên dưới, không bị đè trúng.
+cucla>bip [cam=close pose.cucla=crouch]: Bíp, nằm yên nha. Đừng sợ!
+N [insert=crate_lift sfx=creak]: Dấu giữ chiếc thùng. Cục Lạ nâng một mép, vừa đủ để Bíp lách ra.
+~ 1.4 [cam=close focus=bip pose.bip=bip_happy pose.cucla=- sfx=bip2]
+
+== sandbar dusk | cast=tin,cucla,bip,lam,dau,vien
+N [cam=wide walk=toward sfx=wave_big,steps]: Nước đang lên. Dải cát hẹp dần lại sau mỗi đợt sóng.
+tin [cam=two pose.cucla=- pose.bip=bip_stand mood.tin=worry]: Chậm thêm chút nữa là mình phải chờ đợt triều rút tiếp theo rồi.
+cucla>tin [cam=close]: Lần sau mình tìm tiếp cũng được, bác.
+
+== station dusk | cast=dau,cucla,bip,tin tag=Chiều tối
+cucla>dau [cam=ots pose.dau=hold mood.dau=smile]: Anh in ảnh cho em thật hả?
+dau>cucla [cam=close]: Tất nhiên rồi, anh đã hứa với em mà.
+
+== room dusk | cast=tin,cucla,bip mood.tin=smile
+N [cam=wide]: Bác Tín đã dọn phòng kho thành một căn phòng nhỏ cho hai đứa.
+tin>cucla [cam=two]: Tạm thời con cứ ở đây. Khi nào tìm được nhà của con thì mình tính tiếp.
+cucla>tin [cam=close pose.cucla=surprise]: Đây là phòng của con hả bác?
+tin>cucla [cam=close]: Ừ, phòng của con đó.
+N [insert=bed_bip sfx=cloth,bip1]: Bíp nhảy lên giường trước, nằm chiếm hết chỗ.
+cucla>bip [insert=bed_bip2 pose.cucla=explain sfx=bip1]: Bíp, nằm xích qua chút coi!
+tin>cucla [cam=ots pose.cucla=- pose.bip=bip_sit]: Đêm lạnh thì con kéo chăn lên nha.
+cucla>tin [cam=two]: Con để đồ ở đây luôn được hả bác?
+tin>cucla [insert=bed_bowl]: Ừ, con cứ để ở đây. Nhớ đừng để bát sát mép giường nha.
+cucla>bip [cam=two pose.cucla=point]: Bíp, chỗ này nè.
+cucla>tin [cam=close pose.cucla=-]: Bác ơi, sáng mai con có phải đi không?
+tin>cucla [cam=close]: Không đâu con. Khi nào có tin về nhà của con, bác sẽ nói.
+cucla>tin [cam=ots]: Vậy mai con giúp bác dọn trạm nha.
+tin>cucla [cam=two]: Con cứ ngủ đủ trước đã.
+
+== room night | cast=cucla,bip pose.cucla=sleep pose.bip=bip_sleep
+N [insert=bed sfx=wave]: Đêm đầu tiên ở Cửa Vọng, Cục Lạ đã có một cái tên và một chiếc giường.
+cucla>bip [insert=bed]: Ngủ ngon, Bíp.
+~ 3 [insert=window_night sfx=wave]
+N [insert=bed_glow sfx=tone47,song_far]: Nửa đêm, đuôi Bíp lại phát sáng.
+
+== station night | cast=tin,cucla,bip mood.tin=worry glow pose.bip=bip_alert
+N [cam=wide sfx=static]: Hai đứa chạy ra phòng radio. Bác Tín đã đứng ở đó từ lúc nào.
+N [insert=radio_dead sfx=static]: Tiếng rè phát ra từ chiếc radio, dù máy đã tắt.
+~ 2.2 [insert=unplug sfx=plug,static]
+N [cam=close focus=tin mood.tin=surprise sfx=static]: Bác Tín rút dây điện. Tiếng rè vẫn tiếp tục.
+khiem [insert=radio_voice sfx=static]: Tín... Tín... nghe anh không?
+~ 1.6 [cam=close focus=tin sfx=static]
+khiem [insert=radio_voice sfx=static]: Đừng... tắt đèn...
+~ 1.8 [cam=two mood.tin=worry noglow]
+cucla>tin [cam=ots]: Bác biết người đó hả?
+tin [cam=close]: Anh Khiêm...
+~ 15 [insert=end sfx=end_fx]

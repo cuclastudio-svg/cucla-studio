@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "doc": "V2.2 migration: giữ hình sinh vật/nhân vật, không chọn asset mỹ thuật cũ cho tập mới; đọc visual_v22/manifest.json.",
+  "objects": [
+    {
+      "id": "eel_electric",
+      "kind": "creature",
+      "module": "props25",
+      "fn": "eel",
+      "name": "Cá chình điện (Electrophorus)",
+      "tags": [
+        "cá chình điện",
+        "electric eel",
+        "cá dao",
+        "knifefish",
+        "cơ quan phát điện"
+      ],
+      "demo": {
+        "args": [
+          300,
+          300,
+          420,
+          2
+        ],
+        "kwargs": {
+          "facing": -1,
+          "organ": 1
+        }
+      },
+      "limits": "Luôn ở trong nước; organ=0..1 hiện cơ quan phát điện; glow_k cho đêm.",
+      "thumb": "library/atlas/eel_electric.png",
+      "selection_status": "preserved_character_reference_only"
+    },
+    {
+      "id": "catfish_electric",
+      "kind": "creature",
+      "module": "props25",
+      "fn": "catfish",
+      "name": "Cá trê điện (Malapterurus)",
+      "tags": [
+        "cá trê điện",
+        "electric catfish",
+        "râu cá",
+        "cá da trơn"
+      ],
+      "demo": {
+        "args": [
+          300,
+          300,
+          330,
+          2
+        ],
+        "kwargs": {
+          "facing": -1,
+          "organ": 0.6
+        }
+      },
+      "limits": "Luôn ở trong nước; organ = lớp bao điện dưới da.",
+      "thumb": "library/atlas/catfish_electric.png",
+      "selection_status": "preserved_character_reference_only"
+    },
+    {
+      "id": "fish_small",
+      "kind": "creature",
+      "module": "props25",
+      "fn": "small_fish",
+      "name": "Cá nhỏ / cá mồi",
+      "tags": [
+        "cá nhỏ",
+        "cá mồi",
+        "prey fish",
+        "đàn cá"
+      ],
+      "demo": {
+        "args": [
+          300,
+          300,
+          2.5,
+          2
+        ],
+        "kwargs": {}
+      },
+      "limits": "twitch=0..1 cho co giật.",
+      "thumb": "library/atlas/fish_small.png",
+      "selection_status": "preserved_character_reference_only"
+    },
+    {
+      "id": "arthropleura",
+      "kind": "creature",
+      "module": "props25",
+      "fn": "arthropleura",
+      "name": "Arthropleura · cuốn chiếu khổng lồ",
+      "tags": [
+        "Arthropleura",
+        "cuốn chiếu khổng lồ",
+        "millipede",
+        "fossil",
+        "Carboniferous",
+        "arthropod"
+      ],
+      "demo": {
+        "args": [
+          540,
+          1080,
+          0.85,
+          0.2
+        ],
+        "kwargs": {
+          "facing": -1,
+          "walk": 0.4
+        }
+      },
+      "limits": "Minh họa 2.5D; không dùng để suy ra màu thật hay hành vi cụ thể của loài.",
+      "thumb": "library/atlas/arthropleura.png",
+      "selection_status": "preserved_character_reference_only"
+    },
+    {
+      "id": "arthropleura_paleo",
+      "kind": "creature",
+      "module": "props25",
+      "fn": "arthropleura_paleo",
+      "name": "Arthropleura · Paleo Realism V6",
+      "tags": [
+        "Arthropleura",
+        "cuốn chiếu cổ đại",
+        "Carboniferous",
+        "Paleo Realism"
+      ],
+      "demo": {
+        "args": [
+          300,
+          355,
+          0.86,
+          0.42
+        ],
+        "kwargs": {
+          "facing": -1,
+          "speed": 25
+        }
+      },
+      "limits": "Phục dựng minh họa theo L047, màu và dáng đi chưa biết; không suy ra số tấm giáp thật.",
+      "thumb": "library/atlas/arthropleura_paleo.png",
+      "selection_status": "preserved_character_reference_only"
+    },
+    {
+      "id": "doraemon_guest",
+      "kind": "creature",
+      "module": "props25",
+      "fn": "doraemon_guest",
+      "name": "Doraemon – minh họa khách mời 2D",
+      "tags": [
+        "Doraemon",
+        "mèo máy",
+        "guest character"
+      ],
+      "demo": {
+        "args": [
+          300,
+          490,
+          1.2,
+          2
+        ],
+        "kwargs": {
+          "expression": "neutral"
+        }
+      },
+      "limits": "Independent 2D transparent drawing function; illustrative, not measured flow. Guest is original commentary illustration, not a licensed footage asset.",
+      "thumb": "library/atlas/doraemon_guest.png",
+      "selection_status": "preserved_character_reference_only"
+    }
+  ]
+}

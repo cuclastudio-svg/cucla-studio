@@ -1,0 +1,5990 @@
+{
+  "schema": 1,
+  "visual_setup": "cucla_v22",
+  "date": "2026-12-16",
+  "art_direction_status": "owner_approved_demo",
+  "state": "SHORTS_PRODUCTION_OPEN",
+  "production_enabled": false,
+  "legacy_fallback": false,
+  "backup_ref": "archive/visual-before-v22-20261216",
+  "scope": [
+    "shorts",
+    "longform"
+  ],
+  "character_invariants": {
+    "cucla_eye_count": 1,
+    "cucla_mouth_count": 0,
+    "hands": "both grip waistband; approved single-hand action retains other hand at waistband; contact exceptions for reclining/sleep",
+    "bip_leg_count": 4,
+    "bip_human_speech": false,
+    "one_hand_rule": "khi chỉ một tay giữ quần, cạp phía tay buông tuột nhẹ"
+  },
+  "preserve": [
+    "characters/cast_v3",
+    "characters/roster.json",
+    "characters/CHARACTER_BIBLE.md",
+    "characters/views_v1/drafts/bip",
+    "approved-voice",
+    "voice-bank branch",
+    "episodes",
+    "series/tan_so_47",
+    "learning-bank branch",
+    "distribution"
+  ],
+  "animation": {
+    "mode": "limited_pose_based_2d",
+    "idle": "hold, no continuous bob, blink cycle, tremble or fake breathing",
+    "movement": "only story-driven cue, dialogue or reaction, ground contact, no synthetic yaw/mirror",
+    "camera": "meaningful cuts; distinct angles require correct art, not scale or squeeze",
+    "max_moves_per_sentence": 1,
+    "sentence_rule": "owner 2026-12-16: no constant motion; at most one movement per spoken sentence, then hold; zero movement is also valid",
+    "applies_to": [
+      "shorts",
+      "longform"
+    ]
+  },
+  "palette": {
+    "environment": [
+      "#91A9BE",
+      "#657E92",
+      "#678E9D",
+      "#BBB7AF",
+      "#E4DAC5",
+      "#37434C"
+    ],
+    "character_palette": "unchanged from V2.1",
+    "notes": "muted blue-gray/stone, small warm highlights, dark ink outline; do not add white halo, photorealistic textures or competing yellow-orange ground"
+  },
+  "pose_status": "owner approved in chat 2026-12-16",
+  "poses": [
+    {
+      "file": "visual_v22/poses/cucla/front.png",
+      "sha256": "3d8d0e54b2655dc014d71ceea10817fcdd6bd30c19354d807562f507fa86b668",
+      "bytes": 271572,
+      "size": [
+        1232,
+        1867
+      ],
+      "id": "front",
+      "actor": "cucla",
+      "view": "front",
+      "yaw_deg": 0,
+      "pitch_deg": 0,
+      "pose": "front",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        660,
+        1866
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from review/cucla_v21_reference.jpg at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/cucla/front.svg",
+      "vector_sha256": "4866f8ee3c050f464fbccbf53dddd031bf93172789da40f897efcbce48c8203e"
+    },
+    {
+      "file": "visual_v22/poses/cucla/three.png",
+      "sha256": "0a1812b55247ae659fbda9e0e767b085786a815fc64b2b283256a329822760d2",
+      "bytes": 285614,
+      "size": [
+        1320,
+        1875
+      ],
+      "id": "three",
+      "actor": "cucla",
+      "view": "three_quarter_right",
+      "yaw_deg": 315,
+      "pitch_deg": 0,
+      "pose": "three",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        744,
+        1874
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from review/cucla_v21_reference.jpg at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/cucla/three.svg",
+      "vector_sha256": "f102515f03bdd9f11b8200eb8722e20ba4fcc7d3dad303f9e946a3469010f44d"
+    },
+    {
+      "file": "visual_v22/poses/cucla/idle.png",
+      "sha256": "80c3ee984e02a284231c3f9ec4471f8980323bb7bb58563c093ec70b37a58fe3",
+      "bytes": 290639,
+      "size": [
+        1286,
+        1848
+      ],
+      "id": "idle",
+      "actor": "cucla",
+      "view": "front",
+      "yaw_deg": 0,
+      "pitch_deg": 0,
+      "pose": "idle",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        660,
+        1847
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from review/cucla_v21_reference.jpg at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/cucla/idle.svg",
+      "vector_sha256": "15cb79ccf5bb00ca4f9c3e71431fd866412e453df4f32d4922ed9c2622f1c7a9"
+    },
+    {
+      "file": "visual_v22/poses/cucla/sit.png",
+      "sha256": "0ced6b2e40090becf1c2a4f7cf2bb122803bc868fb8e72881a8c68af7d475240",
+      "bytes": 272877,
+      "size": [
+        1347,
+        1632
+      ],
+      "id": "sit",
+      "actor": "cucla",
+      "view": "three_quarter_right",
+      "yaw_deg": 315,
+      "pitch_deg": 0,
+      "pose": "sit",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        761,
+        1631
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from review/cucla_v21_reference.jpg at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/cucla/sit.svg",
+      "vector_sha256": "37791c31e16d3db550499dd7b75fbee667e709479371aa983cbd5a682409249d"
+    },
+    {
+      "file": "visual_v22/poses/cucla/crouch.png",
+      "sha256": "189cec4e19abcad8a322609bdd851a3ecc8e2a7384f7dd3cf352d66a4d91d7bb",
+      "bytes": 256562,
+      "size": [
+        1560,
+        1396
+      ],
+      "id": "crouch",
+      "actor": "cucla",
+      "view": "three_quarter_right",
+      "yaw_deg": 315,
+      "pitch_deg": 0,
+      "pose": "crouch",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        655,
+        1395
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from review/cucla_v21_reference.jpg at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/cucla/crouch.svg",
+      "vector_sha256": "7f1a2daa30772cd5d612f38e33e89f58d234a6af05734613ea7de539558cd8d8"
+    },
+    {
+      "file": "visual_v22/poses/cucla/walk.png",
+      "sha256": "b3c6e51f61cd56b7c6a6f3d503b14c5d9e17d65cfd862b722337f9dd146cc4fd",
+      "bytes": 296757,
+      "size": [
+        1358,
+        1875
+      ],
+      "id": "walk",
+      "actor": "cucla",
+      "view": "three_quarter_right",
+      "yaw_deg": 315,
+      "pitch_deg": 0,
+      "pose": "walk",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        775,
+        1874
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from review/cucla_v21_reference.jpg at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/cucla/walk.svg",
+      "vector_sha256": "3c1dc46316af46e40d14df1c3318bf083b8dda31dab6a8f25422cf389ba2565c"
+    },
+    {
+      "file": "visual_v22/poses/cucla/run.png",
+      "sha256": "b1b94d768923d68f4f5143f1e8a0ec64778019060f241c4cd28a720417004b67",
+      "bytes": 305640,
+      "size": [
+        1323,
+        1812
+      ],
+      "id": "run",
+      "actor": "cucla",
+      "view": "three_quarter_right",
+      "yaw_deg": 315,
+      "pitch_deg": 0,
+      "pose": "run",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        668,
+        1811
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from review/cucla_v21_reference.jpg at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/cucla/run.svg",
+      "vector_sha256": "c1807c3f343add95e79f04f33daa578a7e2242df5f31d1490d9a8ba1458322b7"
+    },
+    {
+      "file": "visual_v22/poses/cucla/point.png",
+      "sha256": "2566058a545d9b2870db2870089a2f7c33c6e3a9551318ca039179a383ef37f7",
+      "bytes": 302722,
+      "size": [
+        1554,
+        1875
+      ],
+      "id": "point",
+      "actor": "cucla",
+      "view": "three_quarter_right",
+      "yaw_deg": 315,
+      "pitch_deg": 0,
+      "pose": "point",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        744,
+        1874
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from review/cucla_v21_reference.jpg at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/cucla/point.svg",
+      "vector_sha256": "ecbf5b6205e176bacd415acb24ebb880452d4f6a6da9759924a2d55f26e82eef"
+    },
+    {
+      "file": "visual_v22/poses/cucla/explain.png",
+      "sha256": "40a1c674be600fe5cebe767925dc3701af2fc93d3cf6173598e37fc265cd2ab1",
+      "bytes": 312849,
+      "size": [
+        1445,
+        1875
+      ],
+      "id": "explain",
+      "actor": "cucla",
+      "view": "three_quarter_right",
+      "yaw_deg": 315,
+      "pitch_deg": 0,
+      "pose": "explain",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        744,
+        1874
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from review/cucla_v21_reference.jpg at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/cucla/explain.svg",
+      "vector_sha256": "2648789eb18953bfafac0534dceecbe3fdb9bfe3a5e82d92a34e3ae92496f3f2"
+    },
+    {
+      "file": "visual_v22/poses/cucla/think.png",
+      "sha256": "40faf6e3677d0d0b30a3c5e8907c4406296d7e42f2621d32cc96cc1c19a2e910",
+      "bytes": 296618,
+      "size": [
+        1320,
+        1875
+      ],
+      "id": "think",
+      "actor": "cucla",
+      "view": "three_quarter_right",
+      "yaw_deg": 315,
+      "pitch_deg": 0,
+      "pose": "think",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        744,
+        1874
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from review/cucla_v21_reference.jpg at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/cucla/think.svg",
+      "vector_sha256": "a5a0eba0aec335a6a010af13c5a5c63334a083a88c23033c8a862140ae169824"
+    },
+    {
+      "file": "visual_v22/poses/cucla/surprise.png",
+      "sha256": "b03b7b0f6741ecc5c9634bc641bdcc725d8b6bb6fc2ae0ef62b909429b1098e1",
+      "bytes": 267085,
+      "size": [
+        1232,
+        1891
+      ],
+      "id": "surprise",
+      "actor": "cucla",
+      "view": "front",
+      "yaw_deg": 0,
+      "pitch_deg": 0,
+      "pose": "surprise",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        660,
+        1890
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from review/cucla_v21_reference.jpg at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/cucla/surprise.svg",
+      "vector_sha256": "3468ef63a0df48e709ef7d6cae42a6841ccbc04eb5f6f578a612002bb22ac459"
+    },
+    {
+      "file": "visual_v22/poses/cucla/front_half.png",
+      "sha256": "35194af5558d36e3b350aebd2530b46855fcfacc7d7b63e18b168f92e83b134f",
+      "bytes": 263448,
+      "size": [
+        1232,
+        1867
+      ],
+      "id": "front_half",
+      "actor": "cucla",
+      "view": "front",
+      "yaw_deg": 0,
+      "pitch_deg": 0,
+      "pose": "front_half",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        660,
+        1866
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from review/cucla_v21_reference.jpg at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/cucla/front_half.svg",
+      "vector_sha256": "98c21717d041f691b44332989de369a91a6f109e96908466f763e8c577d316a7"
+    },
+    {
+      "file": "visual_v22/poses/cucla/strain.png",
+      "sha256": "35d219dfd0ccef6b15eb9b4dfae5d21f16addcc0b7131ff49d2193a91aeb77a0",
+      "bytes": 303987,
+      "size": [
+        1463,
+        1853
+      ],
+      "id": "strain",
+      "actor": "cucla",
+      "view": "three_quarter_right",
+      "yaw_deg": 315,
+      "pitch_deg": 0,
+      "pose": "strain",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        1060,
+        1852
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from review/cucla_v21_reference.jpg at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/cucla/strain.svg",
+      "vector_sha256": "a4b52a20254efc3fc920aa74996ea6f57b6e8965d84ca4e711e6903a65b6f411"
+    },
+    {
+      "file": "visual_v22/poses/cucla/briefs.png",
+      "sha256": "dc8c97d5ff31918b56667b6f70fd8153eecdb232c6d8dfa558d1171aed61f5dc",
+      "bytes": 268731,
+      "size": [
+        1230,
+        1874
+      ],
+      "id": "briefs",
+      "actor": "cucla",
+      "view": "front",
+      "yaw_deg": 0,
+      "pitch_deg": 0,
+      "pose": "briefs",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        693,
+        1873
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from review/cucla_v21_reference.jpg at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/cucla/briefs.svg",
+      "vector_sha256": "7a14170a4e8ecfa57b9503c9a471adab851f45c19ac63c7e39b52f85bde02aab"
+    },
+    {
+      "file": "visual_v22/poses/cucla/recline.png",
+      "sha256": "1acb0cbfae9b6f6591b3d29649e43848e4035e427ea1d908156b8147cbf35691",
+      "bytes": 270513,
+      "size": [
+        2176,
+        1131
+      ],
+      "id": "recline",
+      "actor": "cucla",
+      "view": "three_quarter_right",
+      "yaw_deg": 315,
+      "pitch_deg": 0,
+      "pose": "recline",
+      "contact": "body_ground_contact",
+      "contact_anchor_px": [
+        1191,
+        1130
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from review/cucla_v21_reference.jpg at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/cucla/recline.svg",
+      "vector_sha256": "21433af67919413549170ef71e2d71452d4ca892828de35e64ef9371279ec44b"
+    },
+    {
+      "file": "visual_v22/poses/cucla/backlie.png",
+      "sha256": "e2f2a3277ffe065d173a44672270b7f5b46e296f5e7244175f2a4e5809457118",
+      "bytes": 337597,
+      "size": [
+        2187,
+        1336
+      ],
+      "id": "backlie",
+      "actor": "cucla",
+      "view": "three_quarter_right",
+      "yaw_deg": 315,
+      "pitch_deg": 0,
+      "pose": "backlie",
+      "contact": "body_ground_contact",
+      "contact_anchor_px": [
+        1051,
+        1335
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from review/cucla_v21_reference.jpg at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/cucla/backlie.svg",
+      "vector_sha256": "f8f3371b7fe694b04cb9cc85147d284390d22db811a6bf7a6792ce19d3bf7ea8"
+    },
+    {
+      "file": "visual_v22/poses/cucla/sleep.png",
+      "sha256": "9927f79633c68d474c5ee04571250f524ea0246a99ead0d0f0332c30ef3f8687",
+      "bytes": 274790,
+      "size": [
+        2451,
+        1201
+      ],
+      "id": "sleep",
+      "actor": "cucla",
+      "view": "three_quarter_right",
+      "yaw_deg": 315,
+      "pitch_deg": 0,
+      "pose": "sleep",
+      "contact": "body_ground_contact",
+      "contact_anchor_px": [
+        1172,
+        1200
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": true,
+      "source": "vector redraw by Claude from review/cucla_v21_reference.jpg at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/cucla/sleep.svg",
+      "vector_sha256": "1b003b559b163be8d61936e5c3ca3ea497ed5d8d8f53581ddc7d14b12e4e6c04"
+    },
+    {
+      "file": "visual_v22/poses/cucla/side.png",
+      "sha256": "ddd2f649d556651ded55f751f231d87aebad4b4780cd412f92605d21f9fa2af8",
+      "bytes": 194268,
+      "size": [
+        1240,
+        1859
+      ],
+      "id": "side",
+      "actor": "cucla",
+      "view": "left_90",
+      "yaw_deg": 90,
+      "pitch_deg": 0,
+      "pose": "side",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        388,
+        1858
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from review/cucla_v21_reference.jpg at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/cucla/side.svg",
+      "vector_sha256": "96c723a80ada85f092afe2ce7deb4735247b727501448a3efb18f98774c3f1ad"
+    },
+    {
+      "file": "visual_v22/poses/cucla/three_left.png",
+      "sha256": "04ad6db522f6c54eb7611fbb8023017b82e10350855ad36dee966540ada0b046",
+      "bytes": 284740,
+      "size": [
+        1320,
+        1875
+      ],
+      "id": "three_left",
+      "actor": "cucla",
+      "view": "three_quarter_left",
+      "yaw_deg": 45,
+      "pitch_deg": 0,
+      "pose": "three_left",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        575,
+        1874
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from review/cucla_v21_reference.jpg at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/cucla/three_left.svg",
+      "vector_sha256": "d3ec0317ed74767a9accfc682f208de01fa415ff0effc183e0da9bf107c0c611"
+    },
+    {
+      "file": "visual_v22/poses/cucla/right90.png",
+      "sha256": "7092176663e85c6b12addf9af517abc48cdefe27f4eb8970e79d17e39028e7db",
+      "bytes": 192861,
+      "size": [
+        1240,
+        1859
+      ],
+      "id": "right90",
+      "actor": "cucla",
+      "view": "right_90",
+      "yaw_deg": 270,
+      "pitch_deg": 0,
+      "pose": "right90",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        851,
+        1858
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from review/cucla_v21_reference.jpg at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/cucla/right90.svg",
+      "vector_sha256": "856c762c657185c91a40f9fa685ec52b1d0720ca46eb5b1774fa7b6df52f7166"
+    },
+    {
+      "file": "visual_v22/poses/cucla/rear135.png",
+      "sha256": "198aff786a2e9eea44a6b48870a99531d84573cb179d33d938cca26a3d0a9157",
+      "bytes": 209281,
+      "size": [
+        1272,
+        1859
+      ],
+      "id": "rear135",
+      "actor": "cucla",
+      "view": "rear_135",
+      "yaw_deg": 135,
+      "pitch_deg": 0,
+      "pose": "rear135",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        672,
+        1858
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from review/cucla_v21_reference.jpg at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/cucla/rear135.svg",
+      "vector_sha256": "d91fbfe4bee48261514a7069678ffb20e3b884af4947d80d13db5c0e82f7b411"
+    },
+    {
+      "file": "visual_v22/poses/cucla/rear180.png",
+      "sha256": "207dc26bdd848385a28d38a24d85649f605e1a22b3cd5c0d9429433ddec4b018",
+      "bytes": 188513,
+      "size": [
+        1280,
+        1883
+      ],
+      "id": "rear180",
+      "actor": "cucla",
+      "view": "rear_180",
+      "yaw_deg": 180,
+      "pitch_deg": 0,
+      "pose": "rear180",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        640,
+        1882
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from review/cucla_v21_reference.jpg at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/cucla/rear180.svg",
+      "vector_sha256": "31b45a95978bcfdf82303340c9f7ba77e22a73c2ee7267e0658234f5e49b1502"
+    },
+    {
+      "file": "visual_v22/poses/cucla/high.png",
+      "sha256": "1d4185022afcd9ad3c9369e53355a5a984a859b449e9770a5e0654662baf1a9a",
+      "bytes": 225151,
+      "size": [
+        1328,
+        1723
+      ],
+      "id": "high",
+      "actor": "cucla",
+      "view": "front_high",
+      "yaw_deg": 0,
+      "pitch_deg": 40,
+      "pose": "high",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        663,
+        1722
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from review/cucla_v21_reference.jpg at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/cucla/high.svg",
+      "vector_sha256": "a2629f551164fd5736353eb7de9a9179067042e17d67c6191338866a955013b4"
+    },
+    {
+      "file": "visual_v22/poses/cucla/low.png",
+      "sha256": "428e608920fd9e292abab2aa02a4954a8112f7c13080264698a0dc2992892430",
+      "bytes": 250614,
+      "size": [
+        1272,
+        1875
+      ],
+      "id": "low",
+      "actor": "cucla",
+      "view": "front_low",
+      "yaw_deg": 0,
+      "pitch_deg": -30,
+      "pose": "low",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        687,
+        1874
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from review/cucla_v21_reference.jpg at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/cucla/low.svg",
+      "vector_sha256": "b440da7d6decc204717fc11b925c8072df68fd8fbc3d9ca0e10e964c2931d5d4"
+    },
+    {
+      "file": "visual_v22/poses/cucla/top.png",
+      "sha256": "dd5ca2816d3440585f3306e6039aaac4eacd7497d43af5a88dc60e0fb4f03614",
+      "bytes": 144242,
+      "size": [
+        1456,
+        1611
+      ],
+      "id": "top",
+      "actor": "cucla",
+      "view": "top_down",
+      "yaw_deg": 0,
+      "pitch_deg": 90,
+      "pose": "top",
+      "contact": "top_view_body_center",
+      "contact_anchor_px": [
+        728,
+        805
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from review/cucla_v21_reference.jpg at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/cucla/top.svg",
+      "vector_sha256": "7bdfc331ec00ace5fa074f0a505d378deecd2870f584ad54230f51c64eff383a"
+    },
+    {
+      "file": "visual_v22/poses/bip/bip_stand.png",
+      "sha256": "1b4868aa8c9f6491ba17b35a488a6bdeb1a265392a9d3fe88fb35bbd7833cd59",
+      "bytes": 248745,
+      "size": [
+        1875,
+        1431
+      ],
+      "id": "bip_stand",
+      "actor": "bip",
+      "view": "three_quarter_left",
+      "yaw_deg": 45,
+      "pitch_deg": 0,
+      "pose": "stand",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        771,
+        1430
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from characters/cast_v3/bip.png at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/bip/bip_stand.svg",
+      "vector_sha256": "d8ab461d4bc08c4090726ce027974e28802bf56cbcecc3300b22a3a9236239a9"
+    },
+    {
+      "file": "visual_v22/poses/bip/bip_walk.png",
+      "sha256": "73343e3c583bfad2086ebfcebb0217e362cf8d0da738ba34077105d0a60fbb43",
+      "bytes": 266684,
+      "size": [
+        1915,
+        1444
+      ],
+      "id": "bip_walk",
+      "actor": "bip",
+      "view": "three_quarter_left",
+      "yaw_deg": 45,
+      "pitch_deg": 0,
+      "pose": "walk",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        738,
+        1443
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from characters/cast_v3/bip.png at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/bip/bip_walk.svg",
+      "vector_sha256": "49a10ae6d736049cb6e57a66f0c84f2b38c73812ec72d0eb208756782d7f4e70"
+    },
+    {
+      "file": "visual_v22/poses/bip/bip_run.png",
+      "sha256": "eb2be8774060ea41ea0aae2620bae52e4f2d80dd95eb1ee413bd8959ea065474",
+      "bytes": 288906,
+      "size": [
+        1841,
+        1454
+      ],
+      "id": "bip_run",
+      "actor": "bip",
+      "view": "three_quarter_left",
+      "yaw_deg": 45,
+      "pitch_deg": 0,
+      "pose": "run",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        1007,
+        1453
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from characters/cast_v3/bip.png at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/bip/bip_run.svg",
+      "vector_sha256": "4dc9541989336a690ec1504f4ce88104396340052264db429a0092a03dc81a6c"
+    },
+    {
+      "file": "visual_v22/poses/bip/bip_alert.png",
+      "sha256": "df76170d199fba93980d92508a7554fab3431b2d7a8dd466ab177c685539537f",
+      "bytes": 257126,
+      "size": [
+        1675,
+        1463
+      ],
+      "id": "bip_alert",
+      "actor": "bip",
+      "view": "three_quarter_left",
+      "yaw_deg": 45,
+      "pitch_deg": 0,
+      "pose": "alert",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        712,
+        1462
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from characters/cast_v3/bip.png at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/bip/bip_alert.svg",
+      "vector_sha256": "76a050f5bfb85874ca1ff49b9de6cbe7957ec55cc4af19aece9009fd6272e85e"
+    },
+    {
+      "file": "visual_v22/poses/bip/bip_sniff.png",
+      "sha256": "3f3a39fb8b06693d635bb58a595f6c886a28777f4c9fd3881507348ddaecdc6c",
+      "bytes": 217586,
+      "size": [
+        1908,
+        1197
+      ],
+      "id": "bip_sniff",
+      "actor": "bip",
+      "view": "three_quarter_left",
+      "yaw_deg": 45,
+      "pitch_deg": 0,
+      "pose": "sniff",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        730,
+        1196
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from characters/cast_v3/bip.png at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/bip/bip_sniff.svg",
+      "vector_sha256": "140447adb4a08330f59d9b7af1b9c0a863baef95389d3e435d3520729ccb9cda"
+    },
+    {
+      "file": "visual_v22/poses/bip/bip_look_up.png",
+      "sha256": "66ba4865854f1581c78e5f060fda140b47fb146bb35bdf3f8eea36700dd2e1c9",
+      "bytes": 257640,
+      "size": [
+        1812,
+        1431
+      ],
+      "id": "bip_look_up",
+      "actor": "bip",
+      "view": "three_quarter_left",
+      "yaw_deg": 45,
+      "pitch_deg": 0,
+      "pose": "look_up",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        676,
+        1430
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from characters/cast_v3/bip.png at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/bip/bip_look_up.svg",
+      "vector_sha256": "9d55664e355e31a2294b5c23857db9c15e5cdb8d6f4e253ab49735e255d8b203"
+    },
+    {
+      "file": "visual_v22/poses/bip/bip_happy.png",
+      "sha256": "3525ae13a0d732612b9458d43565e1205cfa0b6a1f302e1e8a235139e80b922a",
+      "bytes": 270079,
+      "size": [
+        1944,
+        1451
+      ],
+      "id": "bip_happy",
+      "actor": "bip",
+      "view": "three_quarter_left",
+      "yaw_deg": 45,
+      "pitch_deg": 0,
+      "pose": "happy",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        982,
+        1450
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from characters/cast_v3/bip.png at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/bip/bip_happy.svg",
+      "vector_sha256": "ee8bf1f29eb322286b4155c3788d83aba8fc3ef4e14fd22af420bbb08b44beac"
+    },
+    {
+      "file": "visual_v22/poses/bip/bip_stomp.png",
+      "sha256": "dc711060d14dfbeb5db24aae00f67e883b59bd08bd911623ac0e0b9719d4634f",
+      "bytes": 298634,
+      "size": [
+        2000,
+        1561
+      ],
+      "id": "bip_stomp",
+      "actor": "bip",
+      "view": "three_quarter_left",
+      "yaw_deg": 45,
+      "pitch_deg": 0,
+      "pose": "stomp",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        1255,
+        1560
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from characters/cast_v3/bip.png at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/bip/bip_stomp.svg",
+      "vector_sha256": "93e55bb609d0427c2a43e502ebd5e4b960625a12d222345949743489809ef34b"
+    },
+    {
+      "file": "visual_v22/poses/bip/bip_pull.png",
+      "sha256": "62b0826e711d38ed1167a75a8e8792e6f34ea84273fa6524e923f093e5fb3bac",
+      "bytes": 263972,
+      "size": [
+        1934,
+        1399
+      ],
+      "id": "bip_pull",
+      "actor": "bip",
+      "view": "three_quarter_left",
+      "yaw_deg": 45,
+      "pitch_deg": 0,
+      "pose": "pull",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        484,
+        1398
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from characters/cast_v3/bip.png at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/bip/bip_pull.svg",
+      "vector_sha256": "aae0fea0734c5ef536f05ecfd39b4ca92a831625351e60eaa32dbd0bf0f84d43"
+    },
+    {
+      "file": "visual_v22/poses/bip/bip_sit.png",
+      "sha256": "0a9dd57c7bdade429e1b76d75b076fd3348a1623b7dbd5c9b3ba08eb098cb677",
+      "bytes": 258119,
+      "size": [
+        1957,
+        1550
+      ],
+      "id": "bip_sit",
+      "actor": "bip",
+      "view": "three_quarter_left",
+      "yaw_deg": 45,
+      "pitch_deg": 0,
+      "pose": "sit",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        873,
+        1549
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from characters/cast_v3/bip.png at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/bip/bip_sit.svg",
+      "vector_sha256": "bb4fc9007de33f51a11be3dd726a8e2ab7842edf963a84fdf7f89e51ec711923"
+    },
+    {
+      "file": "visual_v22/poses/bip/bip_sleep.png",
+      "sha256": "591382b7c5f73cbb5dc57e90cf8a259e922bc0591ec85a892b7c832bbd081583",
+      "bytes": 183164,
+      "size": [
+        2017,
+        1053
+      ],
+      "id": "bip_sleep",
+      "actor": "bip",
+      "view": "three_quarter_left",
+      "yaw_deg": 45,
+      "pitch_deg": 0,
+      "pose": "sleep",
+      "contact": "body_ground_contact",
+      "contact_anchor_px": [
+        841,
+        1052
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from characters/cast_v3/bip.png at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/bip/bip_sleep.svg",
+      "vector_sha256": "65236926e7723c7e3ee1b9c492d4ba02523de6cdd6b6c811724c42f183218638"
+    },
+    {
+      "file": "visual_v22/poses/bip/bip_back.png",
+      "sha256": "2f8c714c682db899f7565d913f8c9bf54de74774e2d0bdd05de2848c6788eb01",
+      "bytes": 115718,
+      "size": [
+        1252,
+        1422
+      ],
+      "id": "bip_back",
+      "actor": "bip",
+      "view": "rear_180",
+      "yaw_deg": 180,
+      "pitch_deg": 0,
+      "pose": "back",
+      "contact": "ground_center",
+      "contact_anchor_px": [
+        625,
+        1421
+      ],
+      "px_per_unit": 8,
+      "status": "owner_approved_2026_12_16",
+      "has_prop": false,
+      "source": "vector redraw by Claude from characters/cast_v3/bip.png at owner request; not owner-supplied art",
+      "vector_source": "visual_v22/poses/bip/bip_back.svg",
+      "vector_sha256": "e58bbdc26f0d568d2ca7fce9aa35b7081d1b4cc12bfc59f4d27015f45fa2d105"
+    }
+  ],
+  "backgrounds": [
+    {
+      "file": "visual_v22/backgrounds/shore_wide.jpg",
+      "sha256": "74d206c8823cf192906004444f35bfe45543fbe4b7922b263817b5c7a71edf5f",
+      "bytes": 108256,
+      "size": [
+        537,
+        718
+      ],
+      "id": "v22_shore_wide",
+      "camera": "wide",
+      "name": "Toàn cảnh bãi đá ven biển",
+      "status": "style_approved_reference_plate",
+      "native_aspect": "3:4",
+      "preview_aspect": "9:16 crop",
+      "location_id": "shore_lighthouse",
+      "no_character": true,
+      "production_16_9": "HOLD_requires_native_wide_plate",
+      "source": "2D cel-shading plate, subdued color grade approved in 30s demo"
+    },
+    {
+      "file": "visual_v22/backgrounds/shore_ground.jpg",
+      "sha256": "d3146e9cdf27365110e664daf088e9d04a55a6e70d13e8db89286d463d62896d",
+      "bytes": 92519,
+      "size": [
+        537,
+        718
+      ],
+      "id": "v22_shore_ground",
+      "camera": "ground_low",
+      "name": "Góc sát mặt đá",
+      "status": "style_approved_reference_plate",
+      "native_aspect": "3:4",
+      "preview_aspect": "9:16 crop",
+      "location_id": "shore_lighthouse",
+      "no_character": true,
+      "production_16_9": "HOLD_requires_native_wide_plate",
+      "source": "2D cel-shading plate, subdued color grade approved in 30s demo"
+    },
+    {
+      "file": "visual_v22/backgrounds/shore_high.jpg",
+      "sha256": "f77b8b5e3026df6d40e13693d3f9d9535fc029ef5bb1e07b9cc316ea2e998f40",
+      "bytes": 114459,
+      "size": [
+        537,
+        718
+      ],
+      "id": "v22_shore_high",
+      "camera": "high",
+      "name": "Góc cao từ trên xuống",
+      "status": "style_approved_reference_plate",
+      "native_aspect": "3:4",
+      "preview_aspect": "9:16 crop",
+      "location_id": "shore_lighthouse",
+      "no_character": true,
+      "production_16_9": "HOLD_requires_native_wide_plate",
+      "source": "2D cel-shading plate, subdued color grade approved in 30s demo"
+    },
+    {
+      "file": "visual_v22/backgrounds/shore_reverse.jpg",
+      "sha256": "707f9ee075adae5758fd70d07d421d518a8cefb98095a6b5582dc374bfedf19c",
+      "bytes": 95203,
+      "size": [
+        537,
+        718
+      ],
+      "id": "v22_shore_reverse",
+      "camera": "reverse",
+      "name": "Góc nhìn về hải đăng",
+      "status": "style_approved_reference_plate",
+      "native_aspect": "3:4",
+      "preview_aspect": "9:16 crop",
+      "location_id": "shore_lighthouse",
+      "no_character": true,
+      "production_16_9": "HOLD_requires_native_wide_plate",
+      "source": "2D cel-shading plate, subdued color grade approved in 30s demo"
+    },
+    {
+      "file": "visual_v22/backgrounds/v22_beach_flat.jpg",
+      "sha256": "6cf75c29e89ee89fc2d3c4099b0fc10ef08cea5fd73bcfd968c805da1cba62c5",
+      "bytes": 160172,
+      "size": [
+        1080,
+        1920
+      ],
+      "id": "v22_beach_flat",
+      "location": "shore",
+      "native_aspect": "9:16",
+      "status": "owner_approved_2026_12_16",
+      "vector_source": "visual_v22/backgrounds/v22_beach_flat.svg",
+      "vector_sha256": "e68bf495a3450ca1fa89c67607fe3e1cdd93b35ed46d5053870f581cafdd757b"
+    },
+    {
+      "file": "visual_v22/backgrounds/v22_beach_dusk.jpg",
+      "sha256": "f06dfa4c95217c50537de50246402301b35f4cb2c81a725e1168aabf0c87d7a2",
+      "bytes": 160988,
+      "size": [
+        1080,
+        1920
+      ],
+      "id": "v22_beach_dusk",
+      "location": "shore",
+      "native_aspect": "9:16",
+      "status": "owner_approved_2026_12_16",
+      "vector_source": "visual_v22/backgrounds/v22_beach_dusk.svg",
+      "vector_sha256": "3bfdc6e9eef4750faadab9f4c3db5a8f67f59a113fb434de792f597c6584e5df"
+    },
+    {
+      "file": "visual_v22/backgrounds/v22_quicksand_pit.jpg",
+      "sha256": "6d46997ee54f46d48604ac8f53ed4c7c9c430bd9700432a92cb44766f5fc7f45",
+      "bytes": 164715,
+      "size": [
+        1080,
+        1920
+      ],
+      "id": "v22_quicksand_pit",
+      "location": "shore",
+      "native_aspect": "9:16",
+      "status": "owner_approved_2026_12_16",
+      "vector_source": "visual_v22/backgrounds/v22_quicksand_pit.svg",
+      "vector_sha256": "52145ae26c0aa993b767a9b01199c6c4b629490d95f139f35023c6273dc5b2ad"
+    },
+    {
+      "file": "visual_v22/backgrounds/v22_lab.jpg",
+      "sha256": "52666152b335def0da0f2c034a1c9536f8b166c63424cbf37baadc30fe6051a3",
+      "bytes": 103723,
+      "size": [
+        1080,
+        1920
+      ],
+      "id": "v22_lab",
+      "location": "lab",
+      "native_aspect": "9:16",
+      "status": "owner_approved_2026_12_16",
+      "vector_source": "visual_v22/backgrounds/v22_lab.svg",
+      "vector_sha256": "95d9501ae7d24cbfbdc6d9bfa89345f4cdccee1061bc72966fd8b3475f722aa3"
+    },
+    {
+      "file": "visual_v22/backgrounds/v22_cinema.jpg",
+      "sha256": "f65560644f15ede38282ecfb7e8543dd90b8de526ebb76ecd9ff7bda93407533",
+      "bytes": 121372,
+      "size": [
+        1080,
+        1920
+      ],
+      "id": "v22_cinema",
+      "location": "cinema",
+      "native_aspect": "9:16",
+      "status": "owner_approved_2026_12_16",
+      "vector_source": "visual_v22/backgrounds/v22_cinema.svg",
+      "vector_sha256": "9bdd6db15e936f78d11f7a04bc1383678e6b7f0fe1fd801814431a5080b73622"
+    },
+    {
+      "file": "visual_v22/backgrounds/v22_sand_section.jpg",
+      "sha256": "9b6e8f652c09aa240085f5a80534ab2ce799d3034a2cc6bf2d6255e9c1019664",
+      "bytes": 147885,
+      "size": [
+        1080,
+        1920
+      ],
+      "id": "v22_sand_section",
+      "location": "shore",
+      "native_aspect": "9:16",
+      "status": "owner_approved_2026_12_16",
+      "vector_source": "visual_v22/backgrounds/v22_sand_section.svg",
+      "vector_sha256": "5773ffe10c18c1d70c0af7d93538409db6343bb0a791b1e2a104d6ad3d49db9b"
+    }
+  ],
+  "review": [
+    {
+      "file": "visual_v22/review/approved_10_angles.jpg",
+      "sha256": "5fadb857283a0221df4b702aabf3b430c687a844a6c5ee0c3922a3234de903a0",
+      "bytes": 355542,
+      "size": [
+        1250,
+        1069
+      ]
+    },
+    {
+      "file": "visual_v22/review/cucla_v21_reference.jpg",
+      "sha256": "2eb99a1d2002135e96994106343939388e8a20121230a27653e124d8d0300434",
+      "bytes": 406198,
+      "size": [
+        1448,
+        1086
+      ]
+    }
+  ],
+  "review_warning": "Bảng 10 góc có vài góc V2 cũ đứng thay; không dùng làm nguồn pose.",
+  "missing": [
+    "bản 16:9 và bộ dựng phim dài",
+    "nhân vật phụ khác ngoài Bíp trong engine V2.2"
+  ],
+  "production_unblock_requires": [
+    "phim dài: nền 16:9 + bộ dựng riêng"
+  ],
+  "angle_convention": "yaw 0 front, 45/90 faces screen left, 180 rear, 270/315 faces screen right; pitch + camera looks down, - camera looks up",
+  "props": [
+    {
+      "file": "visual_v22/props/car.png",
+      "sha256": "5e7bca4e04414f97195fd7eac344313a36f5edc5707fc9af1d9cfed385d15520",
+      "bytes": 33486,
+      "size": [
+        1080,
+        480
+      ],
+      "id": "car",
+      "status": "owner_approved_2026_12_16",
+      "vector_source": "visual_v22/props/car.svg",
+      "vector_sha256": "427669f3255b3192f5f8c4ac14c276de221ad9434f5ad5046234a926ee5224c9"
+    },
+    {
+      "file": "visual_v22/props/hat.png",
+      "sha256": "3ef5f8618620ebc5ea0ebdb15dfd1506dd5329aa73852ef36f07685534757454",
+      "bytes": 19737,
+      "size": [
+        600,
+        320
+      ],
+      "id": "hat",
+      "status": "owner_approved_2026_12_16",
+      "vector_source": "visual_v22/props/hat.svg",
+      "vector_sha256": "69deeb141108b2c614d04fce35f5489783854397267d1859fcb1ea2ea86b73d2"
+    },
+    {
+      "file": "visual_v22/props/buoy.png",
+      "sha256": "8b51f3cf3d11e895288fe11cf3b65b501b427a1cc4bc7ec5cc819c18302e20ba",
+      "bytes": 36381,
+      "size": [
+        440,
+        440
+      ],
+      "id": "buoy",
+      "status": "owner_approved_2026_12_16",
+      "vector_source": "visual_v22/props/buoy.svg",
+      "vector_sha256": "14d28f9fb3014ae1ac6245d963afcf5287e5e1b987eaa6790b019e218636ee76"
+    },
+    {
+      "file": "visual_v22/props/pants.png",
+      "sha256": "d3224d859d96e628d071dd7b9203e2ccceacd79a2737e0379e95d78b9c2e32ac",
+      "bytes": 12726,
+      "size": [
+        600,
+        320
+      ],
+      "id": "pants",
+      "status": "owner_approved_2026_12_16",
+      "vector_source": "visual_v22/props/pants.svg",
+      "vector_sha256": "91db1110b297100e26281a62c056cdd67f220546ae4fc0f3df92000b4f3f1829"
+    },
+    {
+      "file": "visual_v22/props/bead.png",
+      "sha256": "cede00d0d312aa65bf47e5878ea580b254941e63ff8705490904b7c247d3c73e",
+      "bytes": 7216,
+      "size": [
+        160,
+        160
+      ],
+      "id": "bead",
+      "status": "owner_approved_2026_12_16",
+      "vector_source": "visual_v22/props/bead.svg",
+      "vector_sha256": "01b444c370d88b7a62675dc40e5ebd271aec124d994c52dbdf96f5c8ba12d391"
+    },
+    {
+      "file": "visual_v22/props/table.png",
+      "sha256": "7bb6c2700c43c653ee5f929730ee98917613a725dc7936a83bec44037cd43655",
+      "bytes": 8226,
+      "size": [
+        2000,
+        820
+      ],
+      "id": "table",
+      "status": "owner_approved_2026_12_16",
+      "vector_source": "visual_v22/props/table.svg",
+      "vector_sha256": "e05e5430017ace791b5d4b5b69150f1e4ca6b2fd7eb8e570b8b881f9a03859c4"
+    },
+    {
+      "file": "visual_v22/props/seats.png",
+      "sha256": "50a87243ebb9dd8ab762a65338f376486386615239a78e31bbb36373c5327e63",
+      "bytes": 63601,
+      "size": [
+        2160,
+        1200
+      ],
+      "id": "seats",
+      "status": "owner_approved_2026_12_16",
+      "vector_source": "visual_v22/props/seats.svg",
+      "vector_sha256": "fc2c957e3285f18ce7c3526e40c0e66733cb08d993ec87bc7977baa39ed72bd3"
+    }
+  ],
+  "shorts_production_enabled": true,
+  "people": [
+    {
+      "id": "tin_body_stand",
+      "file": "visual_v22/poses/people/tin_body_stand.png",
+      "sha256": "5317a80a2373eedee7e72224b5ea7c691009fb55a4fa73edfb3453598186955a",
+      "bytes": 28898,
+      "actor": "tin",
+      "part": "body",
+      "offset_u": [
+        2.8888888888888857,
+        82.0
+      ],
+      "size_u": [
+        165.11111111111111,
+        240.0
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_body_listen",
+      "file": "visual_v22/poses/people/tin_body_listen.png",
+      "sha256": "2d231c48af1162c5b11309cbf8106664d37c6927bdb2164bc1280152767b1117",
+      "bytes": 28428,
+      "actor": "tin",
+      "part": "body",
+      "offset_u": [
+        12.888888888888886,
+        82.0
+      ],
+      "size_u": [
+        153.33333333333334,
+        240.0
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_body_talk",
+      "file": "visual_v22/poses/people/tin_body_talk.png",
+      "sha256": "2c739b82f0920f13adcbb0739f8fe015b35ecd29f20449563e7839a423e46a40",
+      "bytes": 29902,
+      "actor": "tin",
+      "part": "body",
+      "offset_u": [
+        12.888888888888886,
+        82.0
+      ],
+      "size_u": [
+        210.0,
+        240.0
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_body_point",
+      "file": "visual_v22/poses/people/tin_body_point.png",
+      "sha256": "bdb380023e9909a1dca0c3c9cc7b70543e331c36c6d4753e1a1f45051c04f16c",
+      "bytes": 32389,
+      "actor": "tin",
+      "part": "body",
+      "offset_u": [
+        2.8888888888888857,
+        82.0
+      ],
+      "size_u": [
+        250.22222222222223,
+        240.0
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_body_think",
+      "file": "visual_v22/poses/people/tin_body_think.png",
+      "sha256": "816c2b0946c9c95419f61fb5551a9fa331de37f2aed011e171e56fb995b7caaa",
+      "bytes": 28976,
+      "actor": "tin",
+      "part": "body",
+      "offset_u": [
+        7.7777777777777715,
+        82.0
+      ],
+      "size_u": [
+        170.0,
+        240.0
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_body_worry",
+      "file": "visual_v22/poses/people/tin_body_worry.png",
+      "sha256": "496b6694acf002bce88b5b7e5d0bdaffd611b67b2e83b79e623c0de3977e9a3d",
+      "bytes": 26861,
+      "actor": "tin",
+      "part": "body",
+      "offset_u": [
+        6.444444444444443,
+        82.0
+      ],
+      "size_u": [
+        167.77777777777777,
+        240.0
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_body_surprise",
+      "file": "visual_v22/poses/people/tin_body_surprise.png",
+      "sha256": "23d2ea5e25810d093098e8e894f9df60c0d35c498472546cb044d45d41332825",
+      "bytes": 33163,
+      "actor": "tin",
+      "part": "body",
+      "offset_u": [
+        -16.0,
+        59.55555555555556
+      ],
+      "size_u": [
+        213.11111111111111,
+        262.44444444444446
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_body_hold",
+      "file": "visual_v22/poses/people/tin_body_hold.png",
+      "sha256": "3a891fffc39f636ff9cabe5dbcd43bfd1bb33f034554544eebc391b15ad6b333",
+      "bytes": 33208,
+      "actor": "tin",
+      "part": "body",
+      "offset_u": [
+        2.8888888888888857,
+        46.66666666666667
+      ],
+      "size_u": [
+        188.22222222222223,
+        275.3333333333333
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_body_back",
+      "file": "visual_v22/poses/people/tin_body_back.png",
+      "sha256": "1eb3d138640af86fe0cc69bfcf3120330be4b4cc76e765ae890a6cdb0fb68c20",
+      "bytes": 26282,
+      "actor": "tin",
+      "part": "body",
+      "offset_u": [
+        10.666666666666671,
+        82.88888888888889
+      ],
+      "size_u": [
+        158.66666666666666,
+        239.11111111111111
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_body_rear34",
+      "file": "visual_v22/poses/people/tin_body_rear34.png",
+      "sha256": "d3c5f448a081e97093d2e73f81cfdd259683f4b36aeadf0ca8116a3be377e34f",
+      "bytes": 24311,
+      "actor": "tin",
+      "part": "body",
+      "offset_u": [
+        12.888888888888886,
+        79.33333333333334
+      ],
+      "size_u": [
+        152.44444444444446,
+        242.66666666666666
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_body_front_listen",
+      "file": "visual_v22/poses/people/tin_body_front_listen.png",
+      "sha256": "4c60c3bb7d558f993d9068d01ae638798f6a2b029617c0813a0827bab30810cf",
+      "bytes": 30657,
+      "actor": "tin",
+      "part": "body",
+      "offset_u": [
+        10.666666666666671,
+        82.88888888888889
+      ],
+      "size_u": [
+        158.66666666666666,
+        239.11111111111111
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_body_front_talk",
+      "file": "visual_v22/poses/people/tin_body_front_talk.png",
+      "sha256": "a38c4bbf377a35739bfc5f13b09a7f4b7a3cc9601ee46576f5f8b5d63a12ab80",
+      "bytes": 34339,
+      "actor": "tin",
+      "part": "body",
+      "offset_u": [
+        10.666666666666671,
+        82.88888888888889
+      ],
+      "size_u": [
+        209.33333333333334,
+        239.11111111111111
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_body_front_point",
+      "file": "visual_v22/poses/people/tin_body_front_point.png",
+      "sha256": "94ad486bfd91e1669320885a0842b171fca977f716925197012219252f8286b1",
+      "bytes": 35230,
+      "actor": "tin",
+      "part": "body",
+      "offset_u": [
+        3.7777777777777715,
+        82.88888888888889
+      ],
+      "size_u": [
+        246.66666666666666,
+        239.11111111111111
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_body_front_worry",
+      "file": "visual_v22/poses/people/tin_body_front_worry.png",
+      "sha256": "1e516c7e05d6a289a70882af9e5ecadcfb93717d5612464a0c13adf215dfdb8c",
+      "bytes": 28885,
+      "actor": "tin",
+      "part": "body",
+      "offset_u": [
+        7.111111111111114,
+        82.88888888888889
+      ],
+      "size_u": [
+        164.44444444444446,
+        239.11111111111111
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_body_front_hold",
+      "file": "visual_v22/poses/people/tin_body_front_hold.png",
+      "sha256": "7c89a060141b4785c7af0dabc69219fd3dfdd1d068012acd78da36b07e5e94d6",
+      "bytes": 35767,
+      "actor": "tin",
+      "part": "body",
+      "offset_u": [
+        3.7777777777777715,
+        51.55555555555556
+      ],
+      "size_u": [
+        184.66666666666666,
+        270.44444444444446
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_body_side_listen",
+      "file": "visual_v22/poses/people/tin_body_side_listen.png",
+      "sha256": "a77a5ea13d222db76560f2ecdc61f0522696762071f938b09db778cc9378ee13",
+      "bytes": 19881,
+      "actor": "tin",
+      "part": "body",
+      "offset_u": [
+        42.888888888888886,
+        82.88888888888889
+      ],
+      "size_u": [
+        113.11111111111111,
+        239.11111111111111
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_body_side_talk",
+      "file": "visual_v22/poses/people/tin_body_side_talk.png",
+      "sha256": "7ae575c6a662c99c407b702ca05de94e4a535d1f23741d3a9e5455fda36ff923",
+      "bytes": 21315,
+      "actor": "tin",
+      "part": "body",
+      "offset_u": [
+        42.888888888888886,
+        82.88888888888889
+      ],
+      "size_u": [
+        139.11111111111111,
+        239.11111111111111
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_body_side_point",
+      "file": "visual_v22/poses/people/tin_body_side_point.png",
+      "sha256": "64c1b1d1c144396341f1d3cf829a67b08f0bacdf3296c59f7827ef4815170769",
+      "bytes": 21627,
+      "actor": "tin",
+      "part": "body",
+      "offset_u": [
+        42.888888888888886,
+        82.88888888888889
+      ],
+      "size_u": [
+        169.77777777777777,
+        239.11111111111111
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_body_side_worry",
+      "file": "visual_v22/poses/people/tin_body_side_worry.png",
+      "sha256": "05f750b835276502903c56210f45d09cc02c1136a23d3b10c8110a2047c3ca0d",
+      "bytes": 21033,
+      "actor": "tin",
+      "part": "body",
+      "offset_u": [
+        42.888888888888886,
+        82.88888888888889
+      ],
+      "size_u": [
+        126.66666666666667,
+        239.11111111111111
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_body_side_hold",
+      "file": "visual_v22/poses/people/tin_body_side_hold.png",
+      "sha256": "8426d21aad573eed0f893c7045b81ad26edf8324b8957691a1b565a1c1007326",
+      "bytes": 22852,
+      "actor": "tin",
+      "part": "body",
+      "offset_u": [
+        42.888888888888886,
+        67.33333333333333
+      ],
+      "size_u": [
+        132.44444444444446,
+        254.66666666666666
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_body_side_walk",
+      "file": "visual_v22/poses/people/tin_body_side_walk.png",
+      "sha256": "269c172e620ed5ddb28565f55831603dcc1dc7ee88166caca2259e39baf0c94b",
+      "bytes": 23004,
+      "actor": "tin",
+      "part": "body",
+      "offset_u": [
+        24.888888888888886,
+        82.88888888888889
+      ],
+      "size_u": [
+        158.22222222222223,
+        239.11111111111111
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_head_neutral",
+      "file": "visual_v22/poses/people/tin_head_neutral.png",
+      "sha256": "8c1e2d1c03783404533554a40b4003672345f47ebe4b18eef5285d7d65e704b0",
+      "bytes": 14396,
+      "actor": "tin",
+      "part": "head",
+      "offset_u": [
+        26.0,
+        0.8888888888888857
+      ],
+      "size_u": [
+        123.11111111111111,
+        94.22222222222223
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_head_talk",
+      "file": "visual_v22/poses/people/tin_head_talk.png",
+      "sha256": "451286eecad690a1eb2cbf3955d1d7f71bae2ef557054a3cdea9bc6f58eccff1",
+      "bytes": 15476,
+      "actor": "tin",
+      "part": "head",
+      "offset_u": [
+        26.0,
+        0.8888888888888857
+      ],
+      "size_u": [
+        123.11111111111111,
+        94.22222222222223
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_head_smile",
+      "file": "visual_v22/poses/people/tin_head_smile.png",
+      "sha256": "a766f8174953ca92704d9eb84a64c06dbf87e64425c24bab80f727c92821eed2",
+      "bytes": 14444,
+      "actor": "tin",
+      "part": "head",
+      "offset_u": [
+        26.0,
+        0.8888888888888857
+      ],
+      "size_u": [
+        123.11111111111111,
+        94.22222222222223
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_head_worry",
+      "file": "visual_v22/poses/people/tin_head_worry.png",
+      "sha256": "53de8e916dbf57a2cefab0cce56052a52b1228887891b3f9b1ad05eddcd10557",
+      "bytes": 14662,
+      "actor": "tin",
+      "part": "head",
+      "offset_u": [
+        26.0,
+        0.8888888888888857
+      ],
+      "size_u": [
+        123.11111111111111,
+        94.22222222222223
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_head_surprise",
+      "file": "visual_v22/poses/people/tin_head_surprise.png",
+      "sha256": "4ed852dbefc19736dbd21040d131ec9b525451327bc87dbb4a8ff67fa2103f59",
+      "bytes": 14634,
+      "actor": "tin",
+      "part": "head",
+      "offset_u": [
+        26.0,
+        0.8888888888888857
+      ],
+      "size_u": [
+        123.11111111111111,
+        94.22222222222223
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_head_closed",
+      "file": "visual_v22/poses/people/tin_head_closed.png",
+      "sha256": "1f447d11fe8f6110ff44858037087b365f94d48e963092458466b685c9d566dc",
+      "bytes": 13076,
+      "actor": "tin",
+      "part": "head",
+      "offset_u": [
+        26.0,
+        0.8888888888888857
+      ],
+      "size_u": [
+        123.11111111111111,
+        94.22222222222223
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_head_back",
+      "file": "visual_v22/poses/people/tin_head_back.png",
+      "sha256": "53dc89caf9c366b0464325f69bc0e1f849eed91be4632745950aef4510a5670c",
+      "bytes": 10302,
+      "actor": "tin",
+      "part": "head",
+      "offset_u": [
+        30.0,
+        -2.8888888888888857
+      ],
+      "size_u": [
+        120.0,
+        98.88888888888889
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_head_rear34",
+      "file": "visual_v22/poses/people/tin_head_rear34.png",
+      "sha256": "6b1ed95e55fb93b419159ec475b5f5f5140dd897524d7cbd77c15429efdb3b0e",
+      "bytes": 10914,
+      "actor": "tin",
+      "part": "head",
+      "offset_u": [
+        26.0,
+        0.0
+      ],
+      "size_u": [
+        120.0,
+        97.33333333333333
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_head_front_neutral",
+      "file": "visual_v22/poses/people/tin_head_front_neutral.png",
+      "sha256": "4aa258dc6d09a9568fde133c0fc797d679dc7bcc63aeb55345aece3535f6090c",
+      "bytes": 16039,
+      "actor": "tin",
+      "part": "head",
+      "offset_u": [
+        27.33333333333333,
+        -7.777777777777779
+      ],
+      "size_u": [
+        125.33333333333333,
+        108.22222222222223
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_head_front_talk",
+      "file": "visual_v22/poses/people/tin_head_front_talk.png",
+      "sha256": "040ae0fa0ac20bdabd5b32a5b638138b59136bbbfb8e3b361aa0c6f01beda7b5",
+      "bytes": 16490,
+      "actor": "tin",
+      "part": "head",
+      "offset_u": [
+        27.33333333333333,
+        -7.777777777777779
+      ],
+      "size_u": [
+        125.33333333333333,
+        108.22222222222223
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_head_front_smile",
+      "file": "visual_v22/poses/people/tin_head_front_smile.png",
+      "sha256": "9050c06015e2eefc386e4dfe55cbcb92727ebc32da47576708a2dcf5074cd8e9",
+      "bytes": 16099,
+      "actor": "tin",
+      "part": "head",
+      "offset_u": [
+        27.33333333333333,
+        -7.777777777777779
+      ],
+      "size_u": [
+        125.33333333333333,
+        108.22222222222223
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_head_front_worry",
+      "file": "visual_v22/poses/people/tin_head_front_worry.png",
+      "sha256": "e91cc16defe77d2f2fa8b30c7f947a7a7f1e37bfe3f99374470baf8cc8a5acff",
+      "bytes": 16371,
+      "actor": "tin",
+      "part": "head",
+      "offset_u": [
+        27.33333333333333,
+        -7.777777777777779
+      ],
+      "size_u": [
+        125.33333333333333,
+        108.22222222222223
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_head_front_surprise",
+      "file": "visual_v22/poses/people/tin_head_front_surprise.png",
+      "sha256": "5907c9610a745c6d791207c733673374eb381c25717726c66f9415395c20e431",
+      "bytes": 16577,
+      "actor": "tin",
+      "part": "head",
+      "offset_u": [
+        27.33333333333333,
+        -7.777777777777779
+      ],
+      "size_u": [
+        125.33333333333333,
+        108.22222222222223
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_head_front_closed",
+      "file": "visual_v22/poses/people/tin_head_front_closed.png",
+      "sha256": "14bd68c8d49ad7f95b0c76654c02861d5e0d7e7a5e0942ea4dfbd89693faad54",
+      "bytes": 13759,
+      "actor": "tin",
+      "part": "head",
+      "offset_u": [
+        27.33333333333333,
+        -7.777777777777779
+      ],
+      "size_u": [
+        125.33333333333333,
+        108.22222222222223
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_head_side_neutral",
+      "file": "visual_v22/poses/people/tin_head_side_neutral.png",
+      "sha256": "9048597385a290a832e21d85fc2a527531f269e37de5bf842e2e63d251072baf",
+      "bytes": 12028,
+      "actor": "tin",
+      "part": "head",
+      "offset_u": [
+        39.111111111111114,
+        -6.444444444444443
+      ],
+      "size_u": [
+        126.22222222222223,
+        105.77777777777777
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_head_side_talk",
+      "file": "visual_v22/poses/people/tin_head_side_talk.png",
+      "sha256": "9356a29f8c6d413913732d1b4bc829f73e9302e0ba525f3cf28e424b37ca361b",
+      "bytes": 12192,
+      "actor": "tin",
+      "part": "head",
+      "offset_u": [
+        39.111111111111114,
+        -6.444444444444443
+      ],
+      "size_u": [
+        126.22222222222223,
+        105.77777777777777
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_head_side_smile",
+      "file": "visual_v22/poses/people/tin_head_side_smile.png",
+      "sha256": "a74fb1071b4e23b70a404e1439abbd6044bd04a203f3b6cf771e2de587373877",
+      "bytes": 12061,
+      "actor": "tin",
+      "part": "head",
+      "offset_u": [
+        39.111111111111114,
+        -6.444444444444443
+      ],
+      "size_u": [
+        126.22222222222223,
+        105.77777777777777
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_head_side_worry",
+      "file": "visual_v22/poses/people/tin_head_side_worry.png",
+      "sha256": "40774fd092970f42e9f0c10386a4df6438f80fa189f48b11627dac18b47f5ae1",
+      "bytes": 12297,
+      "actor": "tin",
+      "part": "head",
+      "offset_u": [
+        39.111111111111114,
+        -6.444444444444443
+      ],
+      "size_u": [
+        126.22222222222223,
+        105.77777777777777
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_head_side_surprise",
+      "file": "visual_v22/poses/people/tin_head_side_surprise.png",
+      "sha256": "f6eb4d799fba74068ef9364857b058698be66816c0639cffdfe0584353861393",
+      "bytes": 12288,
+      "actor": "tin",
+      "part": "head",
+      "offset_u": [
+        39.111111111111114,
+        -6.444444444444443
+      ],
+      "size_u": [
+        126.22222222222223,
+        105.77777777777777
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "tin_head_side_closed",
+      "file": "visual_v22/poses/people/tin_head_side_closed.png",
+      "sha256": "a0cdc93013be7cadea522084cca1ab8581790e0e33b7eabc68e2999e1360043c",
+      "bytes": 11136,
+      "actor": "tin",
+      "part": "head",
+      "offset_u": [
+        39.111111111111114,
+        -6.444444444444443
+      ],
+      "size_u": [
+        126.22222222222223,
+        105.77777777777777
+      ],
+      "height_u": 327,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/tin.png"
+    },
+    {
+      "id": "lam_body_stand",
+      "file": "visual_v22/poses/people/lam_body_stand.png",
+      "sha256": "a4d6706a426bb8ba6be048f65ccf016da5e67dd42f7fd33a20652c2c026ddb85",
+      "bytes": 28450,
+      "actor": "lam",
+      "part": "body",
+      "offset_u": [
+        22.66666666666667,
+        84.0
+      ],
+      "size_u": [
+        135.33333333333334,
+        264.0
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_body_listen",
+      "file": "visual_v22/poses/people/lam_body_listen.png",
+      "sha256": "fdfb9ce588f914713ec1e214d7c6b925dd9c3791f4f500e208504a5867927e16",
+      "bytes": 26284,
+      "actor": "lam",
+      "part": "body",
+      "offset_u": [
+        36.0,
+        84.0
+      ],
+      "size_u": [
+        122.0,
+        264.0
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_body_talk",
+      "file": "visual_v22/poses/people/lam_body_talk.png",
+      "sha256": "ce135dedda82a601e2ee5f5e0522bcc9461bce630a3349ff330a35aad083459c",
+      "bytes": 30546,
+      "actor": "lam",
+      "part": "body",
+      "offset_u": [
+        36.0,
+        84.0
+      ],
+      "size_u": [
+        180.66666666666666,
+        264.0
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_body_point",
+      "file": "visual_v22/poses/people/lam_body_point.png",
+      "sha256": "e72c19395f8af8ccd37d0823363a8be3760e4699651a1773498eba81c067488b",
+      "bytes": 32539,
+      "actor": "lam",
+      "part": "body",
+      "offset_u": [
+        22.66666666666667,
+        84.0
+      ],
+      "size_u": [
+        225.33333333333334,
+        264.0
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_body_think",
+      "file": "visual_v22/poses/people/lam_body_think.png",
+      "sha256": "0fa00d6b4a31865842aaf98a9341f00339dc186f8cfc1e90e0111f1f115591b5",
+      "bytes": 29157,
+      "actor": "lam",
+      "part": "body",
+      "offset_u": [
+        27.555555555555557,
+        84.0
+      ],
+      "size_u": [
+        140.44444444444446,
+        264.0
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_body_worry",
+      "file": "visual_v22/poses/people/lam_body_worry.png",
+      "sha256": "3b7c6d164a82e4f0457b95d9bc83f63090733759af1a1b05941d4b663ac34d23",
+      "bytes": 26786,
+      "actor": "lam",
+      "part": "body",
+      "offset_u": [
+        26.22222222222223,
+        84.0
+      ],
+      "size_u": [
+        138.22222222222223,
+        264.0
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_body_surprise",
+      "file": "visual_v22/poses/people/lam_body_surprise.png",
+      "sha256": "9b615d319c04932247e3336be504ebc3d08f0e6f326fbd634eb12288303904d1",
+      "bytes": 34445,
+      "actor": "lam",
+      "part": "body",
+      "offset_u": [
+        0.44444444444444287,
+        69.11111111111111
+      ],
+      "size_u": [
+        189.77777777777777,
+        278.8888888888889
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_body_hold",
+      "file": "visual_v22/poses/people/lam_body_hold.png",
+      "sha256": "cfcf22a278d1e09d0e2b39b2c889aa7a40b71013c129496a9df6af59dca629fa",
+      "bytes": 31864,
+      "actor": "lam",
+      "part": "body",
+      "offset_u": [
+        22.66666666666667,
+        84.0
+      ],
+      "size_u": [
+        159.33333333333334,
+        264.0
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_body_back",
+      "file": "visual_v22/poses/people/lam_body_back.png",
+      "sha256": "0e46cfcc7efe4edb210f90ce0c370a4cecb69779d97b5b6561b2f9057c4309d5",
+      "bytes": 24919,
+      "actor": "lam",
+      "part": "body",
+      "offset_u": [
+        31.111111111111114,
+        78.88888888888889
+      ],
+      "size_u": [
+        129.77777777777777,
+        269.1111111111111
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_body_rear34",
+      "file": "visual_v22/poses/people/lam_body_rear34.png",
+      "sha256": "a8fd26ed2ad7b60371768c44c3cebcd7c27274efe0f4c449f030f9d86c4c0225",
+      "bytes": 22631,
+      "actor": "lam",
+      "part": "body",
+      "offset_u": [
+        36.0,
+        84.0
+      ],
+      "size_u": [
+        122.0,
+        264.0
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_body_front_listen",
+      "file": "visual_v22/poses/people/lam_body_front_listen.png",
+      "sha256": "e309c2ce004f43b21df0b7d98855e0bea8fd9646cf4267fa772878b437d7c7d3",
+      "bytes": 29984,
+      "actor": "lam",
+      "part": "body",
+      "offset_u": [
+        31.111111111111114,
+        78.88888888888889
+      ],
+      "size_u": [
+        129.77777777777777,
+        269.1111111111111
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_body_front_talk",
+      "file": "visual_v22/poses/people/lam_body_front_talk.png",
+      "sha256": "b7ccf2f42cb8e9f80d37290980ef0ac0d55350e0e459c2b7c337460b0cc358ba",
+      "bytes": 34507,
+      "actor": "lam",
+      "part": "body",
+      "offset_u": [
+        31.111111111111114,
+        78.88888888888889
+      ],
+      "size_u": [
+        184.22222222222223,
+        269.1111111111111
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_body_front_point",
+      "file": "visual_v22/poses/people/lam_body_front_point.png",
+      "sha256": "2623c526f0ad5c6f6cc11fd436dfcfbf1105d58aed8dbd97f70e8fca5065f842",
+      "bytes": 35698,
+      "actor": "lam",
+      "part": "body",
+      "offset_u": [
+        24.0,
+        78.88888888888889
+      ],
+      "size_u": [
+        222.66666666666666,
+        269.1111111111111
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_body_front_worry",
+      "file": "visual_v22/poses/people/lam_body_front_worry.png",
+      "sha256": "80c0d6a37e907a9c8a88aa76e3a50ca83450d8a55ec947f5a9303da3a71d91cb",
+      "bytes": 30114,
+      "actor": "lam",
+      "part": "body",
+      "offset_u": [
+        27.555555555555557,
+        78.88888888888889
+      ],
+      "size_u": [
+        135.77777777777777,
+        269.1111111111111
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_body_front_hold",
+      "file": "visual_v22/poses/people/lam_body_front_hold.png",
+      "sha256": "52278b74bdb9930f635073c41b4d58a2be6a8f08a71127479b36092681ef07cd",
+      "bytes": 34906,
+      "actor": "lam",
+      "part": "body",
+      "offset_u": [
+        24.0,
+        78.88888888888889
+      ],
+      "size_u": [
+        156.66666666666666,
+        269.1111111111111
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_body_side_listen",
+      "file": "visual_v22/poses/people/lam_body_side_listen.png",
+      "sha256": "d6ea3eb58b428bae1a54857c4bbc3e5e80757c5ee095821f8cd9c6a57657ce06",
+      "bytes": 20375,
+      "actor": "lam",
+      "part": "body",
+      "offset_u": [
+        50.44444444444446,
+        78.88888888888889
+      ],
+      "size_u": [
+        106.66666666666667,
+        269.1111111111111
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_body_side_talk",
+      "file": "visual_v22/poses/people/lam_body_side_talk.png",
+      "sha256": "496b58162a01e6f8c7571bfc1aed57907de8b429d469d80534b275f07272903d",
+      "bytes": 22365,
+      "actor": "lam",
+      "part": "body",
+      "offset_u": [
+        50.44444444444446,
+        78.88888888888889
+      ],
+      "size_u": [
+        139.55555555555554,
+        269.1111111111111
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_body_side_point",
+      "file": "visual_v22/poses/people/lam_body_side_point.png",
+      "sha256": "1a1c07ca9ca947b6312c9a230009d8936e0bf77081a82c17e073b14fdd5e510e",
+      "bytes": 22661,
+      "actor": "lam",
+      "part": "body",
+      "offset_u": [
+        50.44444444444446,
+        78.88888888888889
+      ],
+      "size_u": [
+        171.11111111111111,
+        269.1111111111111
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_body_side_worry",
+      "file": "visual_v22/poses/people/lam_body_side_worry.png",
+      "sha256": "97c4597ed324bad9ce3f59a1a23a8f02067973a2a5c1db6d3275f6202cdafd22",
+      "bytes": 21829,
+      "actor": "lam",
+      "part": "body",
+      "offset_u": [
+        50.44444444444446,
+        78.88888888888889
+      ],
+      "size_u": [
+        124.44444444444444,
+        269.1111111111111
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_body_side_hold",
+      "file": "visual_v22/poses/people/lam_body_side_hold.png",
+      "sha256": "2a412a1a41d8e31cd3311a1676547b0b6aabbf1f44925c658f622e6d4fcf8891",
+      "bytes": 22594,
+      "actor": "lam",
+      "part": "body",
+      "offset_u": [
+        50.44444444444446,
+        78.88888888888889
+      ],
+      "size_u": [
+        130.44444444444446,
+        269.1111111111111
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_body_side_walk",
+      "file": "visual_v22/poses/people/lam_body_side_walk.png",
+      "sha256": "e8e0404e814c75b3667e62cda08b7ce35df43ece14ce7a694943b3e86ac98c54",
+      "bytes": 24603,
+      "actor": "lam",
+      "part": "body",
+      "offset_u": [
+        36.0,
+        78.88888888888889
+      ],
+      "size_u": [
+        148.0,
+        269.1111111111111
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_head_neutral",
+      "file": "visual_v22/poses/people/lam_head_neutral.png",
+      "sha256": "4beb6a4c73a9eab78b8a9deb56901d848f98ff579aadfc67920ed0f3cc30c9fc",
+      "bytes": 17031,
+      "actor": "lam",
+      "part": "head",
+      "offset_u": [
+        8.0,
+        2.0
+      ],
+      "size_u": [
+        148.0,
+        116.0
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_head_talk",
+      "file": "visual_v22/poses/people/lam_head_talk.png",
+      "sha256": "9a720c0229024af8eac870d9629bc363fce8846215336ac1ad132edf43e4f6dc",
+      "bytes": 17549,
+      "actor": "lam",
+      "part": "head",
+      "offset_u": [
+        8.0,
+        2.0
+      ],
+      "size_u": [
+        148.0,
+        116.0
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_head_smile",
+      "file": "visual_v22/poses/people/lam_head_smile.png",
+      "sha256": "4b3ab051fe4be4f8db4054d65914ce69b22f7b24487dfb9ccc23d964e67130d8",
+      "bytes": 17107,
+      "actor": "lam",
+      "part": "head",
+      "offset_u": [
+        8.0,
+        2.0
+      ],
+      "size_u": [
+        148.0,
+        116.0
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_head_worry",
+      "file": "visual_v22/poses/people/lam_head_worry.png",
+      "sha256": "cc2c5fcd19074173f620c42a0899553e1c8f2ec94ea85a132d5f488800716292",
+      "bytes": 17358,
+      "actor": "lam",
+      "part": "head",
+      "offset_u": [
+        8.0,
+        2.0
+      ],
+      "size_u": [
+        148.0,
+        116.0
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_head_surprise",
+      "file": "visual_v22/poses/people/lam_head_surprise.png",
+      "sha256": "db08825ca9aa552940fe1e6bc47e503e3c07e23834841201c2c013c57370ea15",
+      "bytes": 17223,
+      "actor": "lam",
+      "part": "head",
+      "offset_u": [
+        8.0,
+        2.0
+      ],
+      "size_u": [
+        148.0,
+        116.0
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_head_closed",
+      "file": "visual_v22/poses/people/lam_head_closed.png",
+      "sha256": "e2e83881571358101f86bc5495f6f31c8fdec3b3971a7d44cac8023453538942",
+      "bytes": 15667,
+      "actor": "lam",
+      "part": "head",
+      "offset_u": [
+        8.0,
+        2.0
+      ],
+      "size_u": [
+        148.0,
+        116.0
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_head_back",
+      "file": "visual_v22/poses/people/lam_head_back.png",
+      "sha256": "0ee84ffb49f8dd2a062588a16e439a8b221fe7d5082b21bf2bea2d16124d845d",
+      "bytes": 12479,
+      "actor": "lam",
+      "part": "head",
+      "offset_u": [
+        24.0,
+        0.0
+      ],
+      "size_u": [
+        144.0,
+        123.11111111111111
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_head_rear34",
+      "file": "visual_v22/poses/people/lam_head_rear34.png",
+      "sha256": "80e156c27ee48b9d9eecae277461c71cb7554ce8e6bfb44214b9a02373cec300",
+      "bytes": 12025,
+      "actor": "lam",
+      "part": "head",
+      "offset_u": [
+        8.0,
+        2.0
+      ],
+      "size_u": [
+        132.0,
+        120.0
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_head_front_neutral",
+      "file": "visual_v22/poses/people/lam_head_front_neutral.png",
+      "sha256": "3913a33f04f5b307ccedd9cf42828e990d24ee1f6b2857cb0f04e214ca3d0144",
+      "bytes": 17550,
+      "actor": "lam",
+      "part": "head",
+      "offset_u": [
+        22.0,
+        -2.8888888888888857
+      ],
+      "size_u": [
+        148.0,
+        118.44444444444444
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_head_front_talk",
+      "file": "visual_v22/poses/people/lam_head_front_talk.png",
+      "sha256": "43dd05f7fa983ac81c207de59a520257ccde4c9bdee33045069ae36101ccdf8e",
+      "bytes": 18073,
+      "actor": "lam",
+      "part": "head",
+      "offset_u": [
+        22.0,
+        -2.8888888888888857
+      ],
+      "size_u": [
+        148.0,
+        118.44444444444444
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_head_front_smile",
+      "file": "visual_v22/poses/people/lam_head_front_smile.png",
+      "sha256": "652c9c7d332f97dc2bfd584284cf11d953ef2f36d92d96c913fb026db1ef3fec",
+      "bytes": 17573,
+      "actor": "lam",
+      "part": "head",
+      "offset_u": [
+        22.0,
+        -2.8888888888888857
+      ],
+      "size_u": [
+        148.0,
+        118.44444444444444
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_head_front_worry",
+      "file": "visual_v22/poses/people/lam_head_front_worry.png",
+      "sha256": "45942cad0b7a80b9ada16081d7551526a2c755f2a8635673b4e970af27fdf150",
+      "bytes": 17904,
+      "actor": "lam",
+      "part": "head",
+      "offset_u": [
+        22.0,
+        -2.8888888888888857
+      ],
+      "size_u": [
+        148.0,
+        118.44444444444444
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_head_front_surprise",
+      "file": "visual_v22/poses/people/lam_head_front_surprise.png",
+      "sha256": "7b3653ad207efe94fd6be0aa2421280554ee4f29742f0f521d05c7a282592904",
+      "bytes": 18236,
+      "actor": "lam",
+      "part": "head",
+      "offset_u": [
+        22.0,
+        -2.8888888888888857
+      ],
+      "size_u": [
+        148.0,
+        118.44444444444444
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_head_front_closed",
+      "file": "visual_v22/poses/people/lam_head_front_closed.png",
+      "sha256": "3aec95caf42ff2ee227c2b7b0fc9eb42f2061332899048171a2b48461097f536",
+      "bytes": 15978,
+      "actor": "lam",
+      "part": "head",
+      "offset_u": [
+        22.0,
+        -2.8888888888888857
+      ],
+      "size_u": [
+        148.0,
+        118.44444444444444
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_head_side_neutral",
+      "file": "visual_v22/poses/people/lam_head_side_neutral.png",
+      "sha256": "93360e083b12fc67f858aa2e4ab03539bd04547b7adac54e55ae578b8cdbb8fa",
+      "bytes": 14470,
+      "actor": "lam",
+      "part": "head",
+      "offset_u": [
+        19.77777777777777,
+        -5.111111111111114
+      ],
+      "size_u": [
+        120.88888888888889,
+        124.88888888888889
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_head_side_talk",
+      "file": "visual_v22/poses/people/lam_head_side_talk.png",
+      "sha256": "dcfe70d50cc6e9981a2832ba08cb1f7024a3611c35a6dc973eb026150c60d4e8",
+      "bytes": 14696,
+      "actor": "lam",
+      "part": "head",
+      "offset_u": [
+        19.77777777777777,
+        -5.111111111111114
+      ],
+      "size_u": [
+        120.88888888888889,
+        124.88888888888889
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_head_side_smile",
+      "file": "visual_v22/poses/people/lam_head_side_smile.png",
+      "sha256": "9fe9256a41d2b9b5dca67bd6fd17fa853c6b52e69c5c7930e365425b0b3d9a81",
+      "bytes": 14491,
+      "actor": "lam",
+      "part": "head",
+      "offset_u": [
+        19.77777777777777,
+        -5.111111111111114
+      ],
+      "size_u": [
+        120.88888888888889,
+        124.88888888888889
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_head_side_worry",
+      "file": "visual_v22/poses/people/lam_head_side_worry.png",
+      "sha256": "7e3da9f8e0d6a29f5d4f213f96832cf8b296728d500531f870bd2000e236e7a4",
+      "bytes": 14753,
+      "actor": "lam",
+      "part": "head",
+      "offset_u": [
+        19.77777777777777,
+        -5.111111111111114
+      ],
+      "size_u": [
+        120.88888888888889,
+        124.88888888888889
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_head_side_surprise",
+      "file": "visual_v22/poses/people/lam_head_side_surprise.png",
+      "sha256": "c55844b8c24d3bcd59e644850318f8b0bc9967613c0b5c3983a5c61c8cc44bc6",
+      "bytes": 14761,
+      "actor": "lam",
+      "part": "head",
+      "offset_u": [
+        19.77777777777777,
+        -5.111111111111114
+      ],
+      "size_u": [
+        120.88888888888889,
+        124.88888888888889
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "lam_head_side_closed",
+      "file": "visual_v22/poses/people/lam_head_side_closed.png",
+      "sha256": "618c1bece30b426fea94cf3e7ec0d0da2e4bc627f6682163fe5100da5c0241eb",
+      "bytes": 13598,
+      "actor": "lam",
+      "part": "head",
+      "offset_u": [
+        19.77777777777777,
+        -5.111111111111114
+      ],
+      "size_u": [
+        120.88888888888889,
+        124.88888888888889
+      ],
+      "height_u": 354,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/lam.png"
+    },
+    {
+      "id": "dau_body_stand",
+      "file": "visual_v22/poses/people/dau_body_stand.png",
+      "sha256": "9ee8f72e8e0580297974a3b60629d153316db2c27f8e88ea6cc6421d04ff03ee",
+      "bytes": 29924,
+      "actor": "dau",
+      "part": "body",
+      "offset_u": [
+        -3.1111111111111143,
+        80.0
+      ],
+      "size_u": [
+        137.55555555555554,
+        268.0
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_body_listen",
+      "file": "visual_v22/poses/people/dau_body_listen.png",
+      "sha256": "73805252f72f4a5474461943a628ba2b583d23f4992ea67b1608a6c278eb68ae",
+      "bytes": 27503,
+      "actor": "dau",
+      "part": "body",
+      "offset_u": [
+        7.7777777777777715,
+        80.0
+      ],
+      "size_u": [
+        126.44444444444444,
+        268.0
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_body_talk",
+      "file": "visual_v22/poses/people/dau_body_talk.png",
+      "sha256": "96506d8b6dfc6acef3886259d132f917839a62305b16d3fa88b4fbdb257303ff",
+      "bytes": 30822,
+      "actor": "dau",
+      "part": "body",
+      "offset_u": [
+        7.7777777777777715,
+        80.0
+      ],
+      "size_u": [
+        186.88888888888889,
+        268.0
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_body_point",
+      "file": "visual_v22/poses/people/dau_body_point.png",
+      "sha256": "94a93950ecf2a77853254b119879ed98a8e261791d8d35d1552fc619f8a298eb",
+      "bytes": 33404,
+      "actor": "dau",
+      "part": "body",
+      "offset_u": [
+        -3.1111111111111143,
+        80.0
+      ],
+      "size_u": [
+        229.11111111111111,
+        268.0
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_body_think",
+      "file": "visual_v22/poses/people/dau_body_think.png",
+      "sha256": "8f4640382e5633682986a1b37957b51f008fa54a5e8348f78779fae0be195bfb",
+      "bytes": 29911,
+      "actor": "dau",
+      "part": "body",
+      "offset_u": [
+        1.5555555555555571,
+        80.0
+      ],
+      "size_u": [
+        142.44444444444446,
+        268.0
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_body_worry",
+      "file": "visual_v22/poses/people/dau_body_worry.png",
+      "sha256": "104448304d7fa0678fa9a62adab7652e4827998665479538fb0c381ee6f84f74",
+      "bytes": 28342,
+      "actor": "dau",
+      "part": "body",
+      "offset_u": [
+        0.44444444444444287,
+        80.0
+      ],
+      "size_u": [
+        140.0,
+        268.0
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_body_surprise",
+      "file": "visual_v22/poses/people/dau_body_surprise.png",
+      "sha256": "18a815c4a95efc9da62cd4452716780e91e0ea3b2203390cbaba72a4b70a684a",
+      "bytes": 34776,
+      "actor": "dau",
+      "part": "body",
+      "offset_u": [
+        -27.555555555555557,
+        55.111111111111114
+      ],
+      "size_u": [
+        195.77777777777777,
+        292.8888888888889
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_body_hold",
+      "file": "visual_v22/poses/people/dau_body_hold.png",
+      "sha256": "65a0bbe260cc8f8146728d679733745f5ce30b67f5a9100534db85cdfae04bf3",
+      "bytes": 33305,
+      "actor": "dau",
+      "part": "body",
+      "offset_u": [
+        -3.1111111111111143,
+        80.0
+      ],
+      "size_u": [
+        164.44444444444446,
+        268.0
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_body_back",
+      "file": "visual_v22/poses/people/dau_body_back.png",
+      "sha256": "72575f9ca65e46878922123229dca02a5e2d95bcbb20e63e34d409a51a9632bd",
+      "bytes": 26848,
+      "actor": "dau",
+      "part": "body",
+      "offset_u": [
+        11.333333333333329,
+        82.0
+      ],
+      "size_u": [
+        132.88888888888889,
+        266.0
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_body_rear34",
+      "file": "visual_v22/poses/people/dau_body_rear34.png",
+      "sha256": "e95ea4a3059d6aaff258277e77398f61391a0607de5281b9e4422e88667884ec",
+      "bytes": 26781,
+      "actor": "dau",
+      "part": "body",
+      "offset_u": [
+        7.7777777777777715,
+        77.33333333333333
+      ],
+      "size_u": [
+        125.33333333333333,
+        270.6666666666667
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_body_front_listen",
+      "file": "visual_v22/poses/people/dau_body_front_listen.png",
+      "sha256": "7dfc7a37ce36a37e27808b28d429beaf5435a5d6a329fbacaac2e9915f2c0c67",
+      "bytes": 29391,
+      "actor": "dau",
+      "part": "body",
+      "offset_u": [
+        11.333333333333329,
+        82.0
+      ],
+      "size_u": [
+        132.88888888888889,
+        266.0
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_body_front_talk",
+      "file": "visual_v22/poses/people/dau_body_front_talk.png",
+      "sha256": "e2502504bd51614612a1f3e9f6646262144728e340b7b57f8bde2f66ada4359b",
+      "bytes": 33193,
+      "actor": "dau",
+      "part": "body",
+      "offset_u": [
+        11.333333333333329,
+        82.0
+      ],
+      "size_u": [
+        189.55555555555554,
+        266.0
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_body_front_point",
+      "file": "visual_v22/poses/people/dau_body_front_point.png",
+      "sha256": "4ed41b8a9187bbd4f0e87e319d2039d52fc2358a84ab853e321650613c49ddbe",
+      "bytes": 34490,
+      "actor": "dau",
+      "part": "body",
+      "offset_u": [
+        4.666666666666671,
+        82.0
+      ],
+      "size_u": [
+        227.33333333333334,
+        266.0
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_body_front_worry",
+      "file": "visual_v22/poses/people/dau_body_front_worry.png",
+      "sha256": "aadbb27c47abcd1e97fa1aa836e228ea0df67c5184e74a6dc6b363ec2e450a2e",
+      "bytes": 28908,
+      "actor": "dau",
+      "part": "body",
+      "offset_u": [
+        8.222222222222229,
+        82.0
+      ],
+      "size_u": [
+        138.44444444444446,
+        266.0
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_body_front_hold",
+      "file": "visual_v22/poses/people/dau_body_front_hold.png",
+      "sha256": "bce2369316ac14619088355fd42a73f5dc2fa4e45b80b3f64d1ab74ccbe8f30e",
+      "bytes": 34083,
+      "actor": "dau",
+      "part": "body",
+      "offset_u": [
+        4.666666666666671,
+        82.0
+      ],
+      "size_u": [
+        162.88888888888889,
+        266.0
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_body_side_listen",
+      "file": "visual_v22/poses/people/dau_body_side_listen.png",
+      "sha256": "0b745bb44803cc79cb911c113ea7fde27b2c9bcf6e93bfe935049ff1aab5fa93",
+      "bytes": 20998,
+      "actor": "dau",
+      "part": "body",
+      "offset_u": [
+        39.111111111111114,
+        82.0
+      ],
+      "size_u": [
+        102.0,
+        266.0
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_body_side_talk",
+      "file": "visual_v22/poses/people/dau_body_side_talk.png",
+      "sha256": "d3eddf052e71c7efe37aab2cba1aca3cfbe896060ed769d2947b06a87ae97edf",
+      "bytes": 22998,
+      "actor": "dau",
+      "part": "body",
+      "offset_u": [
+        39.111111111111114,
+        82.0
+      ],
+      "size_u": [
+        132.88888888888889,
+        266.0
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_body_side_point",
+      "file": "visual_v22/poses/people/dau_body_side_point.png",
+      "sha256": "07c41c576dc1cc62158d54d69dc77570e128b6488c69506c517da1460d381d93",
+      "bytes": 23086,
+      "actor": "dau",
+      "part": "body",
+      "offset_u": [
+        39.111111111111114,
+        82.0
+      ],
+      "size_u": [
+        164.44444444444446,
+        266.0
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_body_side_worry",
+      "file": "visual_v22/poses/people/dau_body_side_worry.png",
+      "sha256": "275deacae0073a0a2a530428280bfc5fe14b4ff006fb00568f9e55140bfe1d1a",
+      "bytes": 22993,
+      "actor": "dau",
+      "part": "body",
+      "offset_u": [
+        39.111111111111114,
+        82.0
+      ],
+      "size_u": [
+        119.11111111111111,
+        266.0
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_body_side_hold",
+      "file": "visual_v22/poses/people/dau_body_side_hold.png",
+      "sha256": "979595cf08773feee883faf5060eae003a6a5af60da021146a8687b6c13dd040",
+      "bytes": 23454,
+      "actor": "dau",
+      "part": "body",
+      "offset_u": [
+        39.111111111111114,
+        82.0
+      ],
+      "size_u": [
+        125.33333333333333,
+        266.0
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_body_side_walk",
+      "file": "visual_v22/poses/people/dau_body_side_walk.png",
+      "sha256": "562e2dd3170a4b24e2e14337b5e02efaa65fecbd3a3bd9bc5524b83a5b19590a",
+      "bytes": 24478,
+      "actor": "dau",
+      "part": "body",
+      "offset_u": [
+        16.0,
+        82.0
+      ],
+      "size_u": [
+        152.0,
+        266.0
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_head_neutral",
+      "file": "visual_v22/poses/people/dau_head_neutral.png",
+      "sha256": "aa219d1c31cf01699c0a1a60afb16060b6dfde0bd9898f9551067ce061e47095",
+      "bytes": 11524,
+      "actor": "dau",
+      "part": "head",
+      "offset_u": [
+        28.0,
+        0.8888888888888857
+      ],
+      "size_u": [
+        108.0,
+        93.11111111111111
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_head_talk",
+      "file": "visual_v22/poses/people/dau_head_talk.png",
+      "sha256": "163ef56fc4afc21345088bca18d03c984699b6a2fa21f3058298bfcfd173298a",
+      "bytes": 11981,
+      "actor": "dau",
+      "part": "head",
+      "offset_u": [
+        28.0,
+        0.8888888888888857
+      ],
+      "size_u": [
+        108.0,
+        93.11111111111111
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_head_smile",
+      "file": "visual_v22/poses/people/dau_head_smile.png",
+      "sha256": "2e2f8110f60e4ecfababe92b1c8da9d512f8ada09ebdf35b92c79a973db60744",
+      "bytes": 11578,
+      "actor": "dau",
+      "part": "head",
+      "offset_u": [
+        28.0,
+        0.8888888888888857
+      ],
+      "size_u": [
+        108.0,
+        93.11111111111111
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_head_worry",
+      "file": "visual_v22/poses/people/dau_head_worry.png",
+      "sha256": "b2c2062846d1fe28a8267052c21fb8e7de4281c06c43ccbc9f1fa016ba9d8b57",
+      "bytes": 11710,
+      "actor": "dau",
+      "part": "head",
+      "offset_u": [
+        28.0,
+        0.8888888888888857
+      ],
+      "size_u": [
+        108.0,
+        93.11111111111111
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_head_surprise",
+      "file": "visual_v22/poses/people/dau_head_surprise.png",
+      "sha256": "072b508941bb727f229851ac6eccf54f511262104fa8d044e375aa265dcbbab3",
+      "bytes": 11763,
+      "actor": "dau",
+      "part": "head",
+      "offset_u": [
+        28.0,
+        0.8888888888888857
+      ],
+      "size_u": [
+        108.0,
+        93.11111111111111
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_head_closed",
+      "file": "visual_v22/poses/people/dau_head_closed.png",
+      "sha256": "a287bc9a6628ffe214a7f8c9c479af82a6fc11c4a0d7f3a380f074c59ee5a036",
+      "bytes": 10192,
+      "actor": "dau",
+      "part": "head",
+      "offset_u": [
+        28.0,
+        0.8888888888888857
+      ],
+      "size_u": [
+        108.0,
+        93.11111111111111
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_head_back",
+      "file": "visual_v22/poses/people/dau_head_back.png",
+      "sha256": "4dcf8a4e4c60a0a3043cf18f478e5d829056eaf8ff2977da4d5419ac7dd7044e",
+      "bytes": 10350,
+      "actor": "dau",
+      "part": "head",
+      "offset_u": [
+        21.111111111111114,
+        -4.0
+      ],
+      "size_u": [
+        113.77777777777777,
+        100.0
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_head_rear34",
+      "file": "visual_v22/poses/people/dau_head_rear34.png",
+      "sha256": "082a4e521d276e074d2054974ae9d5c5a877ed52838109146a64814d826bccaf",
+      "bytes": 10494,
+      "actor": "dau",
+      "part": "head",
+      "offset_u": [
+        26.0,
+        -1.1111111111111143
+      ],
+      "size_u": [
+        110.0,
+        97.11111111111111
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_head_front_neutral",
+      "file": "visual_v22/poses/people/dau_head_front_neutral.png",
+      "sha256": "0d8770e5b92b7a3b4060b781c1144348294f1de3268f22f0877b5e91618fffda",
+      "bytes": 13206,
+      "actor": "dau",
+      "part": "head",
+      "offset_u": [
+        19.33333333333333,
+        -11.555555555555557
+      ],
+      "size_u": [
+        117.33333333333333,
+        108.88888888888889
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_head_front_talk",
+      "file": "visual_v22/poses/people/dau_head_front_talk.png",
+      "sha256": "94a21ad0df608cf9629a6403b60f0bb9749f587156d6e51c926f85e5f9c1467c",
+      "bytes": 13710,
+      "actor": "dau",
+      "part": "head",
+      "offset_u": [
+        19.33333333333333,
+        -11.555555555555557
+      ],
+      "size_u": [
+        117.33333333333333,
+        108.88888888888889
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_head_front_smile",
+      "file": "visual_v22/poses/people/dau_head_front_smile.png",
+      "sha256": "1cc86ad1478082b2a2dc8507b135dbae18fd4e408599bb2cc8468347acf2654b",
+      "bytes": 13254,
+      "actor": "dau",
+      "part": "head",
+      "offset_u": [
+        19.33333333333333,
+        -11.555555555555557
+      ],
+      "size_u": [
+        117.33333333333333,
+        108.88888888888889
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_head_front_worry",
+      "file": "visual_v22/poses/people/dau_head_front_worry.png",
+      "sha256": "09bfb47613ffa91818f224fb0697bf5dc440e7d3a09544de62ec2a9f492c52a2",
+      "bytes": 13429,
+      "actor": "dau",
+      "part": "head",
+      "offset_u": [
+        19.33333333333333,
+        -11.555555555555557
+      ],
+      "size_u": [
+        117.33333333333333,
+        108.88888888888889
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_head_front_surprise",
+      "file": "visual_v22/poses/people/dau_head_front_surprise.png",
+      "sha256": "4a97563d7eb211509dad30e1b039dcdf998880763b588c21f4c29dbb2c2e6476",
+      "bytes": 13512,
+      "actor": "dau",
+      "part": "head",
+      "offset_u": [
+        19.33333333333333,
+        -11.555555555555557
+      ],
+      "size_u": [
+        117.33333333333333,
+        108.88888888888889
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_head_front_closed",
+      "file": "visual_v22/poses/people/dau_head_front_closed.png",
+      "sha256": "36783e08dbb769be09912db475da1e7a029d2df24bdefc528b238c4307564589",
+      "bytes": 12112,
+      "actor": "dau",
+      "part": "head",
+      "offset_u": [
+        19.33333333333333,
+        -11.555555555555557
+      ],
+      "size_u": [
+        117.33333333333333,
+        108.88888888888889
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_head_side_neutral",
+      "file": "visual_v22/poses/people/dau_head_side_neutral.png",
+      "sha256": "5506a6a95e4df22d7a1c4c52cfcbae5ac7699a0676ae7efc41e409bccdee2d45",
+      "bytes": 11533,
+      "actor": "dau",
+      "part": "head",
+      "offset_u": [
+        22.0,
+        -11.555555555555557
+      ],
+      "size_u": [
+        108.66666666666667,
+        110.22222222222223
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_head_side_talk",
+      "file": "visual_v22/poses/people/dau_head_side_talk.png",
+      "sha256": "893eb9c5c7274313b6b21101a582f5465d6228fc1948ff2a81a88464fcb04241",
+      "bytes": 11727,
+      "actor": "dau",
+      "part": "head",
+      "offset_u": [
+        22.0,
+        -11.555555555555557
+      ],
+      "size_u": [
+        108.66666666666667,
+        110.22222222222223
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_head_side_smile",
+      "file": "visual_v22/poses/people/dau_head_side_smile.png",
+      "sha256": "958e6794f08e2b77d7fd4f850d445113256d83182afb82175944ea06318b7a28",
+      "bytes": 11535,
+      "actor": "dau",
+      "part": "head",
+      "offset_u": [
+        22.0,
+        -11.555555555555557
+      ],
+      "size_u": [
+        108.66666666666667,
+        110.22222222222223
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_head_side_worry",
+      "file": "visual_v22/poses/people/dau_head_side_worry.png",
+      "sha256": "33029cb9459b46ffebfbee00c3e942a0b1da89ad5c59dcb4029565cce664a97f",
+      "bytes": 11726,
+      "actor": "dau",
+      "part": "head",
+      "offset_u": [
+        22.0,
+        -11.555555555555557
+      ],
+      "size_u": [
+        108.66666666666667,
+        110.22222222222223
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_head_side_surprise",
+      "file": "visual_v22/poses/people/dau_head_side_surprise.png",
+      "sha256": "8d01cc9a2f9b77e0c55557b5218cbbaea2b16aab2e590bc6c48fbb9a2cee6dc1",
+      "bytes": 11907,
+      "actor": "dau",
+      "part": "head",
+      "offset_u": [
+        22.0,
+        -11.555555555555557
+      ],
+      "size_u": [
+        108.66666666666667,
+        110.22222222222223
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "dau_head_side_closed",
+      "file": "visual_v22/poses/people/dau_head_side_closed.png",
+      "sha256": "86a05627aa01caaa0b33d36a2e47ee791b901b181deb9aa94aebbeada85dc9e3",
+      "bytes": 10625,
+      "actor": "dau",
+      "part": "head",
+      "offset_u": [
+        22.0,
+        -11.555555555555557
+      ],
+      "size_u": [
+        108.66666666666667,
+        110.22222222222223
+      ],
+      "height_u": 348,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/dau.png"
+    },
+    {
+      "id": "nhip_body_stand",
+      "file": "visual_v22/poses/people/nhip_body_stand.png",
+      "sha256": "e3be87e8d435bd86ccb09d19aaea98f5daefe72c97e6a211d3cb09af44246383",
+      "bytes": 28058,
+      "actor": "nhip",
+      "part": "body",
+      "offset_u": [
+        16.0,
+        82.0
+      ],
+      "size_u": [
+        139.11111111111111,
+        248.0
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_body_listen",
+      "file": "visual_v22/poses/people/nhip_body_listen.png",
+      "sha256": "054eceed7c4e9c44659aad0dc29a75f00a8afa39ddbbb7055ee3b6d7e0d5b7ba",
+      "bytes": 28440,
+      "actor": "nhip",
+      "part": "body",
+      "offset_u": [
+        26.66666666666667,
+        82.0
+      ],
+      "size_u": [
+        128.44444444444446,
+        248.0
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_body_talk",
+      "file": "visual_v22/poses/people/nhip_body_talk.png",
+      "sha256": "f4fdced064805e1e637431d2160c65fc56239eef053755cfcb082ae3419a4682",
+      "bytes": 30969,
+      "actor": "nhip",
+      "part": "body",
+      "offset_u": [
+        26.66666666666667,
+        82.0
+      ],
+      "size_u": [
+        176.22222222222223,
+        248.0
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_body_point",
+      "file": "visual_v22/poses/people/nhip_body_point.png",
+      "sha256": "19df7a62b2dceae73746d9b170490acb19aace9950f255f9a972a5148302153a",
+      "bytes": 32072,
+      "actor": "nhip",
+      "part": "body",
+      "offset_u": [
+        16.0,
+        82.0
+      ],
+      "size_u": [
+        216.22222222222223,
+        248.0
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_body_think",
+      "file": "visual_v22/poses/people/nhip_body_think.png",
+      "sha256": "f6b5e46249bb241d3aea294e207a072eed35c5f8a79d07148f9f6835662d6907",
+      "bytes": 28285,
+      "actor": "nhip",
+      "part": "body",
+      "offset_u": [
+        20.444444444444443,
+        82.0
+      ],
+      "size_u": [
+        134.66666666666666,
+        248.0
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_body_worry",
+      "file": "visual_v22/poses/people/nhip_body_worry.png",
+      "sha256": "b2c83fd664b7ec00ed55664f85e1561b13939dbb6c7196b1a58e31783aef0ed7",
+      "bytes": 27208,
+      "actor": "nhip",
+      "part": "body",
+      "offset_u": [
+        19.33333333333333,
+        82.0
+      ],
+      "size_u": [
+        135.77777777777777,
+        248.0
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_body_surprise",
+      "file": "visual_v22/poses/people/nhip_body_surprise.png",
+      "sha256": "08cf6fb51276534c2b9f1c33179b2b397462e68b421c506e4a7b0b5ef47982f1",
+      "bytes": 34013,
+      "actor": "nhip",
+      "part": "body",
+      "offset_u": [
+        -8.444444444444443,
+        62.22222222222223
+      ],
+      "size_u": [
+        185.77777777777777,
+        267.77777777777777
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_body_hold",
+      "file": "visual_v22/poses/people/nhip_body_hold.png",
+      "sha256": "a9942d9454ae071351b88d1ebdc40192989e988e2047ebc4ee291c4935db7d4d",
+      "bytes": 31240,
+      "actor": "nhip",
+      "part": "body",
+      "offset_u": [
+        16.0,
+        82.0
+      ],
+      "size_u": [
+        154.0,
+        248.0
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_body_back",
+      "file": "visual_v22/poses/people/nhip_body_back.png",
+      "sha256": "c570dfaa84485aafa42191040bfe01c2c3c3fb627148d7f4615a9d51f39bb557",
+      "bytes": 27366,
+      "actor": "nhip",
+      "part": "body",
+      "offset_u": [
+        22.0,
+        78.88888888888889
+      ],
+      "size_u": [
+        124.88888888888889,
+        251.11111111111111
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_body_rear34",
+      "file": "visual_v22/poses/people/nhip_body_rear34.png",
+      "sha256": "31cd9500f192c956d96188199a0caf5b7d542ffcdf838f801ab8a059af25d1fe",
+      "bytes": 27814,
+      "actor": "nhip",
+      "part": "body",
+      "offset_u": [
+        26.66666666666667,
+        82.0
+      ],
+      "size_u": [
+        128.44444444444446,
+        248.0
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_body_front_listen",
+      "file": "visual_v22/poses/people/nhip_body_front_listen.png",
+      "sha256": "eb0c43a1291a5dca36e28f03ec7d158c154a0c834eb995b2d5b04dc4d4f5bf53",
+      "bytes": 28804,
+      "actor": "nhip",
+      "part": "body",
+      "offset_u": [
+        22.0,
+        78.88888888888889
+      ],
+      "size_u": [
+        124.88888888888889,
+        251.11111111111111
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_body_front_talk",
+      "file": "visual_v22/poses/people/nhip_body_front_talk.png",
+      "sha256": "cb2cf6485cfae01d1443fb355a5bb21a732d13307c73d684abe3723745b0ee88",
+      "bytes": 32076,
+      "actor": "nhip",
+      "part": "body",
+      "offset_u": [
+        22.0,
+        78.88888888888889
+      ],
+      "size_u": [
+        179.55555555555554,
+        251.11111111111111
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_body_front_point",
+      "file": "visual_v22/poses/people/nhip_body_front_point.png",
+      "sha256": "94c50387c9287a2d5fa8a70839565342860a567b8ba441e34d0e741b9e1519d4",
+      "bytes": 31764,
+      "actor": "nhip",
+      "part": "body",
+      "offset_u": [
+        19.111111111111114,
+        78.88888888888889
+      ],
+      "size_u": [
+        211.77777777777777,
+        251.11111111111111
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_body_front_worry",
+      "file": "visual_v22/poses/people/nhip_body_front_worry.png",
+      "sha256": "864d9a3fc8c35db13498c74ef57e05259d498510dd0aeca6b7d20f97bdb027fd",
+      "bytes": 26998,
+      "actor": "nhip",
+      "part": "body",
+      "offset_u": [
+        22.0,
+        78.88888888888889
+      ],
+      "size_u": [
+        126.22222222222223,
+        251.11111111111111
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_body_front_hold",
+      "file": "visual_v22/poses/people/nhip_body_front_hold.png",
+      "sha256": "6dc678e5f2d5957336ab900f59472b75cee9c53ddc4e81aa12db839df63901dc",
+      "bytes": 31016,
+      "actor": "nhip",
+      "part": "body",
+      "offset_u": [
+        19.111111111111114,
+        78.88888888888889
+      ],
+      "size_u": [
+        149.77777777777777,
+        251.11111111111111
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_body_side_listen",
+      "file": "visual_v22/poses/people/nhip_body_side_listen.png",
+      "sha256": "d59094226b7f78635dae1493d19535e10ddc5b34e73ca16696d66845921b206f",
+      "bytes": 19893,
+      "actor": "nhip",
+      "part": "body",
+      "offset_u": [
+        51.77777777777777,
+        78.88888888888889
+      ],
+      "size_u": [
+        96.22222222222223,
+        251.11111111111111
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_body_side_talk",
+      "file": "visual_v22/poses/people/nhip_body_side_talk.png",
+      "sha256": "294d0251bd4ce40be5324940f1b5cd2b1a2e6708a4b19f361cfb731af3d8db0c",
+      "bytes": 21550,
+      "actor": "nhip",
+      "part": "body",
+      "offset_u": [
+        51.77777777777777,
+        78.88888888888889
+      ],
+      "size_u": [
+        124.22222222222223,
+        251.11111111111111
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_body_side_point",
+      "file": "visual_v22/poses/people/nhip_body_side_point.png",
+      "sha256": "787fffda4a30c543621ee961a947388ca388e0fd1c659541cd0e596f36a22b2a",
+      "bytes": 21908,
+      "actor": "nhip",
+      "part": "body",
+      "offset_u": [
+        51.77777777777777,
+        78.88888888888889
+      ],
+      "size_u": [
+        153.77777777777777,
+        251.11111111111111
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_body_side_worry",
+      "file": "visual_v22/poses/people/nhip_body_side_worry.png",
+      "sha256": "65b985e05476564448c216104fa1443506663d6777f15e79a547bd29ef97280c",
+      "bytes": 20970,
+      "actor": "nhip",
+      "part": "body",
+      "offset_u": [
+        51.77777777777777,
+        78.88888888888889
+      ],
+      "size_u": [
+        109.55555555555556,
+        251.11111111111111
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_body_side_hold",
+      "file": "visual_v22/poses/people/nhip_body_side_hold.png",
+      "sha256": "55bd0acd3545c25b9b16b0b194cc335860e54f9c6742d161efd4e57fbf9a9a0c",
+      "bytes": 21697,
+      "actor": "nhip",
+      "part": "body",
+      "offset_u": [
+        51.77777777777777,
+        78.88888888888889
+      ],
+      "size_u": [
+        114.88888888888889,
+        251.11111111111111
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_body_side_walk",
+      "file": "visual_v22/poses/people/nhip_body_side_walk.png",
+      "sha256": "fabdb13672a23ce06df4ea25bba68beadbdc6714000d5e50c625c973d33d3330",
+      "bytes": 23974,
+      "actor": "nhip",
+      "part": "body",
+      "offset_u": [
+        24.888888888888886,
+        78.88888888888889
+      ],
+      "size_u": [
+        150.22222222222223,
+        251.11111111111111
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_head_neutral",
+      "file": "visual_v22/poses/people/nhip_head_neutral.png",
+      "sha256": "73ddd4a03cce653eb4f7c835eeca81c465cd71a6a4471b438cd2c4f61a9523c4",
+      "bytes": 13460,
+      "actor": "nhip",
+      "part": "head",
+      "offset_u": [
+        0.0,
+        0.0
+      ],
+      "size_u": [
+        132.0,
+        93.33333333333333
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_head_talk",
+      "file": "visual_v22/poses/people/nhip_head_talk.png",
+      "sha256": "c7d688dd1cee2887f9dfe2a5cfb0f2f52bf44c0bcd8b649b1f187859c05b57ec",
+      "bytes": 13910,
+      "actor": "nhip",
+      "part": "head",
+      "offset_u": [
+        0.0,
+        0.0
+      ],
+      "size_u": [
+        132.0,
+        93.33333333333333
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_head_smile",
+      "file": "visual_v22/poses/people/nhip_head_smile.png",
+      "sha256": "09c247da76bf8c367e8da4477ccea4e2aebbb28e84fcb829bc3145191d344f42",
+      "bytes": 13520,
+      "actor": "nhip",
+      "part": "head",
+      "offset_u": [
+        0.0,
+        0.0
+      ],
+      "size_u": [
+        132.0,
+        93.33333333333333
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_head_worry",
+      "file": "visual_v22/poses/people/nhip_head_worry.png",
+      "sha256": "1bffe249df3029f2afc9a1d2936c3d815f677377eb495a0fb71764ecc0f59dea",
+      "bytes": 13670,
+      "actor": "nhip",
+      "part": "head",
+      "offset_u": [
+        0.0,
+        0.0
+      ],
+      "size_u": [
+        132.0,
+        93.33333333333333
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_head_surprise",
+      "file": "visual_v22/poses/people/nhip_head_surprise.png",
+      "sha256": "72414d94a92cc23e05d5420137e1c6543f0f11ea02c2a50b6687cbc3476a23d4",
+      "bytes": 13693,
+      "actor": "nhip",
+      "part": "head",
+      "offset_u": [
+        0.0,
+        0.0
+      ],
+      "size_u": [
+        132.0,
+        93.33333333333333
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_head_closed",
+      "file": "visual_v22/poses/people/nhip_head_closed.png",
+      "sha256": "b0ba5c3b99e58639cdb3c6d4a187481762bee363e9c718844b672451890802df",
+      "bytes": 12355,
+      "actor": "nhip",
+      "part": "head",
+      "offset_u": [
+        0.0,
+        0.0
+      ],
+      "size_u": [
+        132.0,
+        93.33333333333333
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_head_back",
+      "file": "visual_v22/poses/people/nhip_head_back.png",
+      "sha256": "0eee44c83e4eb78c0e9ab3b64a9bc9946463b79e1e7be09baf901c0f9c229fcb",
+      "bytes": 10650,
+      "actor": "nhip",
+      "part": "head",
+      "offset_u": [
+        29.111111111111114,
+        6.0
+      ],
+      "size_u": [
+        113.77777777777777,
+        120.0
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_head_rear34",
+      "file": "visual_v22/poses/people/nhip_head_rear34.png",
+      "sha256": "40a5e0ed0759fc4338d3f811d3f097bf633cf1738168be4c50b193c6ab746097",
+      "bytes": 12420,
+      "actor": "nhip",
+      "part": "head",
+      "offset_u": [
+        -2.0,
+        0.0
+      ],
+      "size_u": [
+        132.0,
+        93.11111111111111
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_head_front_neutral",
+      "file": "visual_v22/poses/people/nhip_head_front_neutral.png",
+      "sha256": "321fd8e15b07744a918430053b553b25a7be55ae4e8d582ad82ae2b27605681f",
+      "bytes": 14500,
+      "actor": "nhip",
+      "part": "head",
+      "offset_u": [
+        31.77777777777777,
+        -13.555555555555557
+      ],
+      "size_u": [
+        132.22222222222223,
+        108.0
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_head_front_talk",
+      "file": "visual_v22/poses/people/nhip_head_front_talk.png",
+      "sha256": "b5a7ba10c8095e9727e298022d895c7d47bd0865f57b41e3e8f93e890aab7f5d",
+      "bytes": 15033,
+      "actor": "nhip",
+      "part": "head",
+      "offset_u": [
+        31.77777777777777,
+        -13.555555555555557
+      ],
+      "size_u": [
+        132.22222222222223,
+        108.0
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_head_front_smile",
+      "file": "visual_v22/poses/people/nhip_head_front_smile.png",
+      "sha256": "3a5f8b2343b5b63de162d4cae5dcfc51f18c0f6430292806d17086e099cf0fc7",
+      "bytes": 14542,
+      "actor": "nhip",
+      "part": "head",
+      "offset_u": [
+        31.77777777777777,
+        -13.555555555555557
+      ],
+      "size_u": [
+        132.22222222222223,
+        108.0
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_head_front_worry",
+      "file": "visual_v22/poses/people/nhip_head_front_worry.png",
+      "sha256": "e1d8a325235e5fcf10b37171a00bfd05899960c1f2c68f7194debc52ced13fdf",
+      "bytes": 14851,
+      "actor": "nhip",
+      "part": "head",
+      "offset_u": [
+        31.77777777777777,
+        -13.555555555555557
+      ],
+      "size_u": [
+        132.22222222222223,
+        108.0
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_head_front_surprise",
+      "file": "visual_v22/poses/people/nhip_head_front_surprise.png",
+      "sha256": "ef243d3b46302f09d10369a6bfdb7840305fdf6eb929cd02299941556bb1e70e",
+      "bytes": 14914,
+      "actor": "nhip",
+      "part": "head",
+      "offset_u": [
+        31.77777777777777,
+        -13.555555555555557
+      ],
+      "size_u": [
+        132.22222222222223,
+        108.0
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_head_front_closed",
+      "file": "visual_v22/poses/people/nhip_head_front_closed.png",
+      "sha256": "2df50a5920fe2e106e984d9ad1ac1ad9525cf8c0865fb52b75b934e55657bdff",
+      "bytes": 12842,
+      "actor": "nhip",
+      "part": "head",
+      "offset_u": [
+        31.77777777777777,
+        -13.555555555555557
+      ],
+      "size_u": [
+        132.22222222222223,
+        108.0
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_head_side_neutral",
+      "file": "visual_v22/poses/people/nhip_head_side_neutral.png",
+      "sha256": "d2ff41aae2ca3893ad2d1a3f960ccd898e293983253957125bccf30bc4fa7b87",
+      "bytes": 14345,
+      "actor": "nhip",
+      "part": "head",
+      "offset_u": [
+        -10.222222222222229,
+        -11.333333333333336
+      ],
+      "size_u": [
+        143.33333333333334,
+        106.88888888888889
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_head_side_talk",
+      "file": "visual_v22/poses/people/nhip_head_side_talk.png",
+      "sha256": "145025329b4a4ae17586e320c62c22f3c681e8cbb097c3c517995f932812865b",
+      "bytes": 14578,
+      "actor": "nhip",
+      "part": "head",
+      "offset_u": [
+        -10.222222222222229,
+        -11.333333333333336
+      ],
+      "size_u": [
+        143.33333333333334,
+        106.88888888888889
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_head_side_smile",
+      "file": "visual_v22/poses/people/nhip_head_side_smile.png",
+      "sha256": "779544ad2221f215b46f551f7ee98c245f51ecbdda2fdc873a8370d01f60aa26",
+      "bytes": 14344,
+      "actor": "nhip",
+      "part": "head",
+      "offset_u": [
+        -10.222222222222229,
+        -11.333333333333336
+      ],
+      "size_u": [
+        143.33333333333334,
+        106.88888888888889
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_head_side_worry",
+      "file": "visual_v22/poses/people/nhip_head_side_worry.png",
+      "sha256": "488f452e008ce81dd20a661b7d1c2960f049d6213998e1e257dda99a6bdbdabf",
+      "bytes": 14481,
+      "actor": "nhip",
+      "part": "head",
+      "offset_u": [
+        -10.222222222222229,
+        -11.333333333333336
+      ],
+      "size_u": [
+        143.33333333333334,
+        106.88888888888889
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_head_side_surprise",
+      "file": "visual_v22/poses/people/nhip_head_side_surprise.png",
+      "sha256": "a167af669cc7c2044ea6df176e28e885b5244062655a191acced07f75a97fb87",
+      "bytes": 14699,
+      "actor": "nhip",
+      "part": "head",
+      "offset_u": [
+        -10.222222222222229,
+        -11.333333333333336
+      ],
+      "size_u": [
+        143.33333333333334,
+        106.88888888888889
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "nhip_head_side_closed",
+      "file": "visual_v22/poses/people/nhip_head_side_closed.png",
+      "sha256": "3e2cbd98b4e77dd479f1e8442724adc7f8e9cd8a90fbbb2e57de655e99ac58ad",
+      "bytes": 13401,
+      "actor": "nhip",
+      "part": "head",
+      "offset_u": [
+        -10.222222222222229,
+        -11.333333333333336
+      ],
+      "size_u": [
+        143.33333333333334,
+        106.88888888888889
+      ],
+      "height_u": 331,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/nhip.png"
+    },
+    {
+      "id": "mam_body_stand",
+      "file": "visual_v22/poses/people/mam_body_stand.png",
+      "sha256": "b9e04ad7355f48c58da0c71e3d1101a72a97583f30af91c1fa8733a8c91e4e6d",
+      "bytes": 25044,
+      "actor": "mam",
+      "part": "body",
+      "offset_u": [
+        -8.0,
+        104.0
+      ],
+      "size_u": [
+        130.44444444444446,
+        208.66666666666666
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_body_listen",
+      "file": "visual_v22/poses/people/mam_body_listen.png",
+      "sha256": "a93bc82b91d5d96c78210dfd1ebcc71670064f7cddd2f58672997bc34fc8e823",
+      "bytes": 25157,
+      "actor": "mam",
+      "part": "body",
+      "offset_u": [
+        -8.0,
+        104.0
+      ],
+      "size_u": [
+        129.11111111111111,
+        208.66666666666666
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_body_talk",
+      "file": "visual_v22/poses/people/mam_body_talk.png",
+      "sha256": "c4a3f28e99f93e09b8e2669eec0b911cb17ee9feca048f4fc45a1f26ebff3d0c",
+      "bytes": 26951,
+      "actor": "mam",
+      "part": "body",
+      "offset_u": [
+        -8.0,
+        104.0
+      ],
+      "size_u": [
+        183.11111111111111,
+        208.66666666666666
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_body_point",
+      "file": "visual_v22/poses/people/mam_body_point.png",
+      "sha256": "25ae1d2a2bbab6fff4737639b9a83b84e6defc7b89f9ebc7fd08ee61a7450e52",
+      "bytes": 27101,
+      "actor": "mam",
+      "part": "body",
+      "offset_u": [
+        -8.0,
+        104.0
+      ],
+      "size_u": [
+        210.66666666666666,
+        208.66666666666666
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_body_think",
+      "file": "visual_v22/poses/people/mam_body_think.png",
+      "sha256": "0a8b487383d4aeed9bcb8cd0eaf1a3611b4a2652636f42228b454db8b8816e10",
+      "bytes": 24515,
+      "actor": "mam",
+      "part": "body",
+      "offset_u": [
+        -8.0,
+        104.0
+      ],
+      "size_u": [
+        139.33333333333334,
+        208.66666666666666
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_body_worry",
+      "file": "visual_v22/poses/people/mam_body_worry.png",
+      "sha256": "ddeb6e9396aedee4633fb32c995b7a5860f504d10bb70660a54eec06bdde3cb2",
+      "bytes": 24042,
+      "actor": "mam",
+      "part": "body",
+      "offset_u": [
+        -8.0,
+        104.0
+      ],
+      "size_u": [
+        136.22222222222223,
+        208.66666666666666
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_body_surprise",
+      "file": "visual_v22/poses/people/mam_body_surprise.png",
+      "sha256": "46cd3a4478d255fce59d27bf740eea33e6ba5d33452242125cc350667b2d1dfe",
+      "bytes": 27162,
+      "actor": "mam",
+      "part": "body",
+      "offset_u": [
+        -8.0,
+        87.55555555555554
+      ],
+      "size_u": [
+        158.44444444444446,
+        225.11111111111111
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_body_hold",
+      "file": "visual_v22/poses/people/mam_body_hold.png",
+      "sha256": "e1fc932abc1fc7cf9c6139242c94818c6c5115d25769fb4f0a77b6bd2477e7dd",
+      "bytes": 26084,
+      "actor": "mam",
+      "part": "body",
+      "offset_u": [
+        -8.0,
+        104.0
+      ],
+      "size_u": [
+        162.44444444444446,
+        208.66666666666666
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_body_back",
+      "file": "visual_v22/poses/people/mam_body_back.png",
+      "sha256": "42dad4bab2fba1ecc29fda992d5064ca67921438ac45a944bf16747da94db5d1",
+      "bytes": 23912,
+      "actor": "mam",
+      "part": "body",
+      "offset_u": [
+        -13.111111111111114,
+        104.0
+      ],
+      "size_u": [
+        151.33333333333334,
+        208.66666666666666
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_body_rear34",
+      "file": "visual_v22/poses/people/mam_body_rear34.png",
+      "sha256": "7ec36fac901af87ab5790b3b74586575be242d2bff1ae7048c11a9413ee65109",
+      "bytes": 24391,
+      "actor": "mam",
+      "part": "body",
+      "offset_u": [
+        2.8888888888888857,
+        104.0
+      ],
+      "size_u": [
+        145.77777777777777,
+        208.66666666666666
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_body_front_listen",
+      "file": "visual_v22/poses/people/mam_body_front_listen.png",
+      "sha256": "efc90f6197097b2254fd5ffea7f54aba54d0f780cd3f2e44de21f9dd81c347bd",
+      "bytes": 25734,
+      "actor": "mam",
+      "part": "body",
+      "offset_u": [
+        -13.111111111111114,
+        104.0
+      ],
+      "size_u": [
+        151.33333333333334,
+        208.66666666666666
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_body_front_talk",
+      "file": "visual_v22/poses/people/mam_body_front_talk.png",
+      "sha256": "a4d8fc2af9270812af26f8ce1f6e9bc6fe7e301f0e90e1905e7cb2a5edd35315",
+      "bytes": 28512,
+      "actor": "mam",
+      "part": "body",
+      "offset_u": [
+        -13.111111111111114,
+        104.0
+      ],
+      "size_u": [
+        187.77777777777777,
+        208.66666666666666
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_body_front_point",
+      "file": "visual_v22/poses/people/mam_body_front_point.png",
+      "sha256": "5eeb798d65a2447722173923840d32166e0f0bd91d564071f3f9f7b58b543730",
+      "bytes": 29096,
+      "actor": "mam",
+      "part": "body",
+      "offset_u": [
+        -13.111111111111114,
+        104.0
+      ],
+      "size_u": [
+        215.33333333333334,
+        208.66666666666666
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_body_front_worry",
+      "file": "visual_v22/poses/people/mam_body_front_worry.png",
+      "sha256": "d541e67630803453d5fd990ee3a9e61487be1e6197f13b4c9d55bfee1298d7a7",
+      "bytes": 25730,
+      "actor": "mam",
+      "part": "body",
+      "offset_u": [
+        -13.111111111111114,
+        104.0
+      ],
+      "size_u": [
+        151.33333333333334,
+        208.66666666666666
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_body_front_hold",
+      "file": "visual_v22/poses/people/mam_body_front_hold.png",
+      "sha256": "c501117e313e1e6437d6dc431a7e69554274b471be482d422ebe44aca0a4f8b2",
+      "bytes": 27436,
+      "actor": "mam",
+      "part": "body",
+      "offset_u": [
+        -13.111111111111114,
+        104.0
+      ],
+      "size_u": [
+        167.11111111111111,
+        208.66666666666666
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_body_side_listen",
+      "file": "visual_v22/poses/people/mam_body_side_listen.png",
+      "sha256": "6093cb8a29782ef58b2b32fcd197b286ff304cc4d93ca65d1ac49f39f36af569",
+      "bytes": 18476,
+      "actor": "mam",
+      "part": "body",
+      "offset_u": [
+        20.888888888888886,
+        104.0
+      ],
+      "size_u": [
+        110.22222222222223,
+        208.66666666666666
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_body_side_talk",
+      "file": "visual_v22/poses/people/mam_body_side_talk.png",
+      "sha256": "861b1f9afe43c473bb4485a2a8f001e7cdec5fd0cd450acfabbf6309862d2b15",
+      "bytes": 22245,
+      "actor": "mam",
+      "part": "body",
+      "offset_u": [
+        20.888888888888886,
+        104.0
+      ],
+      "size_u": [
+        129.33333333333334,
+        208.66666666666666
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_body_side_point",
+      "file": "visual_v22/poses/people/mam_body_side_point.png",
+      "sha256": "6f7185118a6b1b4b112ef3c9acdb269215beda3974cc77df1417257c72c92c5c",
+      "bytes": 22754,
+      "actor": "mam",
+      "part": "body",
+      "offset_u": [
+        20.888888888888886,
+        104.0
+      ],
+      "size_u": [
+        156.88888888888889,
+        208.66666666666666
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_body_side_worry",
+      "file": "visual_v22/poses/people/mam_body_side_worry.png",
+      "sha256": "55c4c615fcdbee4a26f4ddd7b30e69f9e93ed15a18b01d95f055173e072dbe9c",
+      "bytes": 21048,
+      "actor": "mam",
+      "part": "body",
+      "offset_u": [
+        20.888888888888886,
+        104.0
+      ],
+      "size_u": [
+        116.22222222222223,
+        208.66666666666666
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_body_side_hold",
+      "file": "visual_v22/poses/people/mam_body_side_hold.png",
+      "sha256": "e64bc01acb6e60cfcb3ab8940b20c3b93d04426b4158a110ed69812ce1870546",
+      "bytes": 21209,
+      "actor": "mam",
+      "part": "body",
+      "offset_u": [
+        20.888888888888886,
+        104.0
+      ],
+      "size_u": [
+        124.66666666666667,
+        208.66666666666666
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_body_side_walk",
+      "file": "visual_v22/poses/people/mam_body_side_walk.png",
+      "sha256": "462a86d0394b015017a06238fb0577bbed426e97093ea20498b8ff99992384b7",
+      "bytes": 21950,
+      "actor": "mam",
+      "part": "body",
+      "offset_u": [
+        -2.0,
+        104.0
+      ],
+      "size_u": [
+        160.0,
+        208.66666666666666
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_head_neutral",
+      "file": "visual_v22/poses/people/mam_head_neutral.png",
+      "sha256": "71e8c3390db62b5eb36fefc1ff3c0fa3ce70568434b2768a7cfdcbbe716ed891",
+      "bytes": 15882,
+      "actor": "mam",
+      "part": "head",
+      "offset_u": [
+        2.0,
+        0.0
+      ],
+      "size_u": [
+        120.0,
+        120.0
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_head_talk",
+      "file": "visual_v22/poses/people/mam_head_talk.png",
+      "sha256": "55c60a37ea4c5dc09b6d8657fa2dc90f390faed806aa8f6e0e364eb517fc0564",
+      "bytes": 16517,
+      "actor": "mam",
+      "part": "head",
+      "offset_u": [
+        2.0,
+        0.0
+      ],
+      "size_u": [
+        120.0,
+        120.0
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_head_smile",
+      "file": "visual_v22/poses/people/mam_head_smile.png",
+      "sha256": "21a01851c1fe6fd32ba9b10bef07ada0ef9e4447cb838aa983f05041b64c32fb",
+      "bytes": 15958,
+      "actor": "mam",
+      "part": "head",
+      "offset_u": [
+        2.0,
+        0.0
+      ],
+      "size_u": [
+        120.0,
+        120.0
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_head_worry",
+      "file": "visual_v22/poses/people/mam_head_worry.png",
+      "sha256": "a536a32ebed7696bfa133f8b07dd20bf65f237c71e329e1d9825397a3de4ae18",
+      "bytes": 16103,
+      "actor": "mam",
+      "part": "head",
+      "offset_u": [
+        2.0,
+        0.0
+      ],
+      "size_u": [
+        120.0,
+        120.0
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_head_surprise",
+      "file": "visual_v22/poses/people/mam_head_surprise.png",
+      "sha256": "27b44f78be49dc1bdbe7fecf2c1ad0e3ec8fdd01d8fc61054d4098a6a220f23a",
+      "bytes": 16237,
+      "actor": "mam",
+      "part": "head",
+      "offset_u": [
+        2.0,
+        0.0
+      ],
+      "size_u": [
+        120.0,
+        120.0
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_head_closed",
+      "file": "visual_v22/poses/people/mam_head_closed.png",
+      "sha256": "bc7a4192e29f0acf89135dba4923c79cd2859fbd93a2efc780a4def813dbc4e1",
+      "bytes": 14675,
+      "actor": "mam",
+      "part": "head",
+      "offset_u": [
+        2.0,
+        0.0
+      ],
+      "size_u": [
+        120.0,
+        120.0
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_head_back",
+      "file": "visual_v22/poses/people/mam_head_back.png",
+      "sha256": "082d04b5e13e47cdd554d4afa4200e0e50688a91bb39beeabfb7e0291acf00b7",
+      "bytes": 14042,
+      "actor": "mam",
+      "part": "head",
+      "offset_u": [
+        4.0,
+        -2.0
+      ],
+      "size_u": [
+        120.0,
+        125.77777777777777
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_head_rear34",
+      "file": "visual_v22/poses/people/mam_head_rear34.png",
+      "sha256": "2a55beb215e7dd273edd146ce83d3e73bad297b70c3430b794bb40141764d026",
+      "bytes": 14044,
+      "actor": "mam",
+      "part": "head",
+      "offset_u": [
+        14.0,
+        -2.0
+      ],
+      "size_u": [
+        104.0,
+        119.55555555555556
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_head_front_neutral",
+      "file": "visual_v22/poses/people/mam_head_front_neutral.png",
+      "sha256": "b09f18e92f515595199f946a23ed770e2549c0d32292fe77ee7a27954aec927e",
+      "bytes": 19414,
+      "actor": "mam",
+      "part": "head",
+      "offset_u": [
+        5.333333333333329,
+        -6.222222222222221
+      ],
+      "size_u": [
+        117.33333333333333,
+        125.55555555555556
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_head_front_talk",
+      "file": "visual_v22/poses/people/mam_head_front_talk.png",
+      "sha256": "3eae76cd836f1fd6e2a57ab8ee3851e64176742fd2296e6c4cd00031a5ea5178",
+      "bytes": 19956,
+      "actor": "mam",
+      "part": "head",
+      "offset_u": [
+        5.333333333333329,
+        -6.222222222222221
+      ],
+      "size_u": [
+        117.33333333333333,
+        125.55555555555556
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_head_front_smile",
+      "file": "visual_v22/poses/people/mam_head_front_smile.png",
+      "sha256": "fd13b00d813684e609cbe243a2d5d3a534ec9223503ff8b11be123e9f9ceb43a",
+      "bytes": 19429,
+      "actor": "mam",
+      "part": "head",
+      "offset_u": [
+        5.333333333333329,
+        -6.222222222222221
+      ],
+      "size_u": [
+        117.33333333333333,
+        125.55555555555556
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_head_front_worry",
+      "file": "visual_v22/poses/people/mam_head_front_worry.png",
+      "sha256": "1d7d7df694c17c99b2dad0cf3b32b6a25a6785d33ee8e1ab5383384b80f1c53b",
+      "bytes": 19629,
+      "actor": "mam",
+      "part": "head",
+      "offset_u": [
+        5.333333333333329,
+        -6.222222222222221
+      ],
+      "size_u": [
+        117.33333333333333,
+        125.55555555555556
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_head_front_surprise",
+      "file": "visual_v22/poses/people/mam_head_front_surprise.png",
+      "sha256": "47481f0bb88cd32cb1c6dbb5a52ad8097e03221b4111df89545601ec86273de9",
+      "bytes": 19874,
+      "actor": "mam",
+      "part": "head",
+      "offset_u": [
+        5.333333333333329,
+        -6.222222222222221
+      ],
+      "size_u": [
+        117.33333333333333,
+        125.55555555555556
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_head_front_closed",
+      "file": "visual_v22/poses/people/mam_head_front_closed.png",
+      "sha256": "2736a83f9d295b761aef727464a32cb9112b3b0d7af7adc2eb987552a7f6777f",
+      "bytes": 17663,
+      "actor": "mam",
+      "part": "head",
+      "offset_u": [
+        5.333333333333329,
+        -6.222222222222221
+      ],
+      "size_u": [
+        117.33333333333333,
+        125.55555555555556
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_head_side_neutral",
+      "file": "visual_v22/poses/people/mam_head_side_neutral.png",
+      "sha256": "3160120ed4c379ca1f4b40a431ee6dfa360ce1dc6b5da9679818bf846819d773",
+      "bytes": 16353,
+      "actor": "mam",
+      "part": "head",
+      "offset_u": [
+        -12.888888888888886,
+        -10.666666666666664
+      ],
+      "size_u": [
+        129.55555555555554,
+        131.33333333333334
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_head_side_talk",
+      "file": "visual_v22/poses/people/mam_head_side_talk.png",
+      "sha256": "d8657813ec10c9a7ac832217166c1f5337b3aa4be2821bfbeb3af466a86ce55e",
+      "bytes": 16600,
+      "actor": "mam",
+      "part": "head",
+      "offset_u": [
+        -12.888888888888886,
+        -10.666666666666664
+      ],
+      "size_u": [
+        129.55555555555554,
+        131.33333333333334
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_head_side_smile",
+      "file": "visual_v22/poses/people/mam_head_side_smile.png",
+      "sha256": "e7dfcc98a544a2451dbce5ee7d0b9d40b292a42a442d4fe7a68030d346ff214e",
+      "bytes": 16356,
+      "actor": "mam",
+      "part": "head",
+      "offset_u": [
+        -12.888888888888886,
+        -10.666666666666664
+      ],
+      "size_u": [
+        129.55555555555554,
+        131.33333333333334
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_head_side_worry",
+      "file": "visual_v22/poses/people/mam_head_side_worry.png",
+      "sha256": "e0f8bcce2e0d52937c5eaaf648e2aab699305a650485417eaa39dab048431265",
+      "bytes": 16364,
+      "actor": "mam",
+      "part": "head",
+      "offset_u": [
+        -12.888888888888886,
+        -10.666666666666664
+      ],
+      "size_u": [
+        129.55555555555554,
+        131.33333333333334
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_head_side_surprise",
+      "file": "visual_v22/poses/people/mam_head_side_surprise.png",
+      "sha256": "d75fcf28119118604d6ff7b2071314fbf7f4dcdea62500ac1b11aee21ff7be25",
+      "bytes": 16696,
+      "actor": "mam",
+      "part": "head",
+      "offset_u": [
+        -12.888888888888886,
+        -10.666666666666664
+      ],
+      "size_u": [
+        129.55555555555554,
+        131.33333333333334
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "mam_head_side_closed",
+      "file": "visual_v22/poses/people/mam_head_side_closed.png",
+      "sha256": "5a54d44495e1b77688c7c19e22c05113ae16eba0080219b9074b10cc2c4a09aa",
+      "bytes": 15601,
+      "actor": "mam",
+      "part": "head",
+      "offset_u": [
+        -12.888888888888886,
+        -10.666666666666664
+      ],
+      "size_u": [
+        129.55555555555554,
+        131.33333333333334
+      ],
+      "height_u": 312,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/mam.png"
+    },
+    {
+      "id": "vien_body_stand",
+      "file": "visual_v22/poses/people/vien_body_stand.png",
+      "sha256": "ed57c7c62263e3e738a97624492156ba4f73ab2b35d7dd06589567a9e50800c9",
+      "bytes": 32794,
+      "actor": "vien",
+      "part": "body",
+      "offset_u": [
+        -17.33333333333333,
+        76.0
+      ],
+      "size_u": [
+        154.0,
+        304.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_body_listen",
+      "file": "visual_v22/poses/people/vien_body_listen.png",
+      "sha256": "7c9ac0ae4629129cb7e45a7ef09f3493640c46cfcbe54194b7ac82199ba7e4ae",
+      "bytes": 30664,
+      "actor": "vien",
+      "part": "body",
+      "offset_u": [
+        -2.8888888888888857,
+        76.0
+      ],
+      "size_u": [
+        137.77777777777777,
+        304.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_body_talk",
+      "file": "visual_v22/poses/people/vien_body_talk.png",
+      "sha256": "12d6a2cd6c72e0588f3b11eba1c05d31968a836a6556ef9e939ce7b753e78591",
+      "bytes": 34946,
+      "actor": "vien",
+      "part": "body",
+      "offset_u": [
+        -2.8888888888888857,
+        76.0
+      ],
+      "size_u": [
+        201.33333333333334,
+        304.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_body_point",
+      "file": "visual_v22/poses/people/vien_body_point.png",
+      "sha256": "6276d631af11f9d2057e337fe30146cf6ff8a16201e44550a21f109f52680ee7",
+      "bytes": 37375,
+      "actor": "vien",
+      "part": "body",
+      "offset_u": [
+        -17.33333333333333,
+        76.0
+      ],
+      "size_u": [
+        249.77777777777777,
+        304.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_body_think",
+      "file": "visual_v22/poses/people/vien_body_think.png",
+      "sha256": "985533b7227a3e56ba0882ecbb060bc36e9d5f50962d85451e30511a6670773d",
+      "bytes": 33479,
+      "actor": "vien",
+      "part": "body",
+      "offset_u": [
+        -12.0,
+        76.0
+      ],
+      "size_u": [
+        160.0,
+        304.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_body_worry",
+      "file": "visual_v22/poses/people/vien_body_worry.png",
+      "sha256": "ada92eb27afdfec4adf11c9787a316c3c98b2f20db2015527022185393a74a98",
+      "bytes": 31664,
+      "actor": "vien",
+      "part": "body",
+      "offset_u": [
+        -13.333333333333329,
+        76.0
+      ],
+      "size_u": [
+        157.33333333333334,
+        304.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_body_surprise",
+      "file": "visual_v22/poses/people/vien_body_surprise.png",
+      "sha256": "84625d530f6e6d8a70285ffbce071486b98a4cd7604f52f06afe3bc60d6ef089",
+      "bytes": 38335,
+      "actor": "vien",
+      "part": "body",
+      "offset_u": [
+        -40.0,
+        65.11111111111111
+      ],
+      "size_u": [
+        210.66666666666666,
+        314.8888888888889
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_body_hold",
+      "file": "visual_v22/poses/people/vien_body_hold.png",
+      "sha256": "139110d486b748ae586bd42ad842d7afe20d1b785792065014591d70a9454099",
+      "bytes": 36644,
+      "actor": "vien",
+      "part": "body",
+      "offset_u": [
+        -17.33333333333333,
+        76.0
+      ],
+      "size_u": [
+        193.77777777777777,
+        304.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_body_back",
+      "file": "visual_v22/poses/people/vien_body_back.png",
+      "sha256": "c83d672ea51e41986fa6624add39a414bcb07e4eee1399f2c5c29cbce9ec7e9f",
+      "bytes": 27165,
+      "actor": "vien",
+      "part": "body",
+      "offset_u": [
+        -7.111111111111114,
+        74.0
+      ],
+      "size_u": [
+        150.22222222222223,
+        306.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_body_rear34",
+      "file": "visual_v22/poses/people/vien_body_rear34.png",
+      "sha256": "cb0f307bb385d06ea109951008724ed5bb73ddab6fe30186260cc48425b97b2d",
+      "bytes": 28322,
+      "actor": "vien",
+      "part": "body",
+      "offset_u": [
+        -2.8888888888888857,
+        76.0
+      ],
+      "size_u": [
+        136.88888888888889,
+        304.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_body_front_listen",
+      "file": "visual_v22/poses/people/vien_body_front_listen.png",
+      "sha256": "4db61ddd63d3a42c01b33688cb8aa87d5c92c821e3da10ba9e51c3083c673b3d",
+      "bytes": 30174,
+      "actor": "vien",
+      "part": "body",
+      "offset_u": [
+        -7.111111111111114,
+        74.0
+      ],
+      "size_u": [
+        150.22222222222223,
+        306.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_body_front_talk",
+      "file": "visual_v22/poses/people/vien_body_front_talk.png",
+      "sha256": "bf71ea965f1127278f503943ff581d6cf3848b0a407617fa6092081025d5e578",
+      "bytes": 35061,
+      "actor": "vien",
+      "part": "body",
+      "offset_u": [
+        -7.111111111111114,
+        74.0
+      ],
+      "size_u": [
+        207.11111111111111,
+        306.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_body_front_point",
+      "file": "visual_v22/poses/people/vien_body_front_point.png",
+      "sha256": "fdd3b5762f651ae318ac43ea0847f33bb9a53a29465956ac2a0b7e5eec4701cc",
+      "bytes": 36467,
+      "actor": "vien",
+      "part": "body",
+      "offset_u": [
+        -14.888888888888886,
+        74.0
+      ],
+      "size_u": [
+        248.88888888888889,
+        306.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_body_front_worry",
+      "file": "visual_v22/poses/people/vien_body_front_worry.png",
+      "sha256": "9454569bacdfcdc0907031fea69e6418d9f93e4b63a872881fc91e9b8d68906c",
+      "bytes": 30134,
+      "actor": "vien",
+      "part": "body",
+      "offset_u": [
+        -11.111111111111114,
+        74.0
+      ],
+      "size_u": [
+        156.66666666666666,
+        306.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_body_front_hold",
+      "file": "visual_v22/poses/people/vien_body_front_hold.png",
+      "sha256": "9c3de95a2a56ca8d5295131e1a2f053d3c45232fe1cdc09439b2c6140b26a82d",
+      "bytes": 35635,
+      "actor": "vien",
+      "part": "body",
+      "offset_u": [
+        -14.888888888888886,
+        74.0
+      ],
+      "size_u": [
+        192.88888888888889,
+        306.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_body_side_listen",
+      "file": "visual_v22/poses/people/vien_body_side_listen.png",
+      "sha256": "7fd69842e6dba49fbaf3eb850e119cd69b2c2add01ea06ee3ca09d6bfbc589ba",
+      "bytes": 21727,
+      "actor": "vien",
+      "part": "body",
+      "offset_u": [
+        21.77777777777777,
+        74.0
+      ],
+      "size_u": [
+        111.33333333333333,
+        306.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_body_side_talk",
+      "file": "visual_v22/poses/people/vien_body_side_talk.png",
+      "sha256": "51538705d15ef5110518b9c51a1ff9076331f6c7e7353c34b39635667533425a",
+      "bytes": 24163,
+      "actor": "vien",
+      "part": "body",
+      "offset_u": [
+        21.77777777777777,
+        74.0
+      ],
+      "size_u": [
+        145.77777777777777,
+        306.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_body_side_point",
+      "file": "visual_v22/poses/people/vien_body_side_point.png",
+      "sha256": "3ea9e27cfdfaa4f0753189c679e1dbeb2e4f62affa7eb0d77ce30ed431229d2d",
+      "bytes": 24602,
+      "actor": "vien",
+      "part": "body",
+      "offset_u": [
+        21.77777777777777,
+        74.0
+      ],
+      "size_u": [
+        180.44444444444446,
+        306.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_body_side_worry",
+      "file": "visual_v22/poses/people/vien_body_side_worry.png",
+      "sha256": "a19206939f466cca9adef5b381479737b1998cf3bca0ed452b9e4bf0cda54a10",
+      "bytes": 23720,
+      "actor": "vien",
+      "part": "body",
+      "offset_u": [
+        21.77777777777777,
+        74.0
+      ],
+      "size_u": [
+        131.11111111111111,
+        306.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_body_side_hold",
+      "file": "visual_v22/poses/people/vien_body_side_hold.png",
+      "sha256": "67be58efbc11083b70accad17240ac362b1280bfc929589138e4627faadc6ae0",
+      "bytes": 25285,
+      "actor": "vien",
+      "part": "body",
+      "offset_u": [
+        21.77777777777777,
+        74.0
+      ],
+      "size_u": [
+        144.44444444444446,
+        306.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_body_side_walk",
+      "file": "visual_v22/poses/people/vien_body_side_walk.png",
+      "sha256": "bab965f8a378faef87146237c8fbdffa1e18ce4244bb5243b815c497ee0fd977",
+      "bytes": 26101,
+      "actor": "vien",
+      "part": "body",
+      "offset_u": [
+        4.0,
+        74.0
+      ],
+      "size_u": [
+        156.0,
+        306.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_head_neutral",
+      "file": "visual_v22/poses/people/vien_head_neutral.png",
+      "sha256": "d968a76a95e99a3526a6f92fadbe455546953465e9045ef6c131e90dd8158905",
+      "bytes": 11452,
+      "actor": "vien",
+      "part": "head",
+      "offset_u": [
+        10.0,
+        0.0
+      ],
+      "size_u": [
+        102.0,
+        86.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_head_talk",
+      "file": "visual_v22/poses/people/vien_head_talk.png",
+      "sha256": "8b6fa4d08c912e76587bb3c3328a8a3ef0f6af293e7c58feca8527c75e96a7f4",
+      "bytes": 11930,
+      "actor": "vien",
+      "part": "head",
+      "offset_u": [
+        10.0,
+        0.0
+      ],
+      "size_u": [
+        102.0,
+        86.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_head_smile",
+      "file": "visual_v22/poses/people/vien_head_smile.png",
+      "sha256": "3560968a71206c4767b51c014b67e0b258ce1441c27b05aee49a5afb74b45a9c",
+      "bytes": 11521,
+      "actor": "vien",
+      "part": "head",
+      "offset_u": [
+        10.0,
+        0.0
+      ],
+      "size_u": [
+        102.0,
+        86.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_head_worry",
+      "file": "visual_v22/poses/people/vien_head_worry.png",
+      "sha256": "bc6415c5ab10b57fe1e43ce78116abfa8ce1cea6575aa3d9f6450fec60d0afd7",
+      "bytes": 11755,
+      "actor": "vien",
+      "part": "head",
+      "offset_u": [
+        10.0,
+        0.0
+      ],
+      "size_u": [
+        102.0,
+        86.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_head_surprise",
+      "file": "visual_v22/poses/people/vien_head_surprise.png",
+      "sha256": "1d0032880ba605b1c74d7eb615d71511b365fa23d16e4b789eee95f468d36b4c",
+      "bytes": 11719,
+      "actor": "vien",
+      "part": "head",
+      "offset_u": [
+        10.0,
+        0.0
+      ],
+      "size_u": [
+        102.0,
+        86.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_head_closed",
+      "file": "visual_v22/poses/people/vien_head_closed.png",
+      "sha256": "71463ca212945900f717f13caf134960364b41816bd63fc99705db38a77608de",
+      "bytes": 10665,
+      "actor": "vien",
+      "part": "head",
+      "offset_u": [
+        10.0,
+        0.0
+      ],
+      "size_u": [
+        102.0,
+        86.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_head_back",
+      "file": "visual_v22/poses/people/vien_head_back.png",
+      "sha256": "68845a076b9adb0e6a6b0f58d94eeaba9267aedbc611eb5223eadb2e14167850",
+      "bytes": 9768,
+      "actor": "vien",
+      "part": "head",
+      "offset_u": [
+        11.111111111111114,
+        -5.111111111111114
+      ],
+      "size_u": [
+        113.77777777777777,
+        93.11111111111111
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_head_rear34",
+      "file": "visual_v22/poses/people/vien_head_rear34.png",
+      "sha256": "69632db4b065fe287725d6b15693b3a4ab430d9ee2193685bed4a61d6e5fbae1",
+      "bytes": 8938,
+      "actor": "vien",
+      "part": "head",
+      "offset_u": [
+        12.0,
+        -2.0
+      ],
+      "size_u": [
+        98.0,
+        92.0
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_head_front_neutral",
+      "file": "visual_v22/poses/people/vien_head_front_neutral.png",
+      "sha256": "db3aef1847b59e5e769f0a298fd8ce7f9ef41c0e75269113a1a05d0e11d517ef",
+      "bytes": 14599,
+      "actor": "vien",
+      "part": "head",
+      "offset_u": [
+        12.444444444444443,
+        -13.777777777777779
+      ],
+      "size_u": [
+        111.11111111111111,
+        104.44444444444444
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_head_front_talk",
+      "file": "visual_v22/poses/people/vien_head_front_talk.png",
+      "sha256": "cdf0a03cba1d53bb768e2a320f53966770936ba40d04e8379ea368eee8241e60",
+      "bytes": 15103,
+      "actor": "vien",
+      "part": "head",
+      "offset_u": [
+        12.444444444444443,
+        -13.777777777777779
+      ],
+      "size_u": [
+        111.11111111111111,
+        104.44444444444444
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_head_front_smile",
+      "file": "visual_v22/poses/people/vien_head_front_smile.png",
+      "sha256": "7eb6c8f175ce180c9479ff27aa543cac7327c058d8921902a07ba40200ea4106",
+      "bytes": 14672,
+      "actor": "vien",
+      "part": "head",
+      "offset_u": [
+        12.444444444444443,
+        -13.777777777777779
+      ],
+      "size_u": [
+        111.11111111111111,
+        104.44444444444444
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_head_front_worry",
+      "file": "visual_v22/poses/people/vien_head_front_worry.png",
+      "sha256": "ac3680fb7d0644513491aab46f1b00309a13cdaf63e58b8cbf110a304678427a",
+      "bytes": 14800,
+      "actor": "vien",
+      "part": "head",
+      "offset_u": [
+        12.444444444444443,
+        -13.777777777777779
+      ],
+      "size_u": [
+        111.11111111111111,
+        104.44444444444444
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_head_front_surprise",
+      "file": "visual_v22/poses/people/vien_head_front_surprise.png",
+      "sha256": "47dd72556a3d268666ab2aad8aa135c9b79ba2ef247fc16686c39b595e611dcc",
+      "bytes": 14760,
+      "actor": "vien",
+      "part": "head",
+      "offset_u": [
+        12.444444444444443,
+        -13.777777777777779
+      ],
+      "size_u": [
+        111.11111111111111,
+        104.44444444444444
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_head_front_closed",
+      "file": "visual_v22/poses/people/vien_head_front_closed.png",
+      "sha256": "b13cfac8ab93ef15e88b43c43c878e001991ea38d29cc5820417cf9b1d277e59",
+      "bytes": 12955,
+      "actor": "vien",
+      "part": "head",
+      "offset_u": [
+        12.444444444444443,
+        -13.777777777777779
+      ],
+      "size_u": [
+        111.11111111111111,
+        104.44444444444444
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_head_side_neutral",
+      "file": "visual_v22/poses/people/vien_head_side_neutral.png",
+      "sha256": "e978283506ac51172dc03ff32485ae82f2f0022c492087e59a0449b8338bad83",
+      "bytes": 12215,
+      "actor": "vien",
+      "part": "head",
+      "offset_u": [
+        14.888888888888886,
+        -13.777777777777779
+      ],
+      "size_u": [
+        107.33333333333333,
+        104.44444444444444
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_head_side_talk",
+      "file": "visual_v22/poses/people/vien_head_side_talk.png",
+      "sha256": "ef155407fef6dfdbc43a20130f9949174494eeda796548b74a96166860e535b9",
+      "bytes": 12426,
+      "actor": "vien",
+      "part": "head",
+      "offset_u": [
+        14.888888888888886,
+        -13.777777777777779
+      ],
+      "size_u": [
+        107.33333333333333,
+        104.44444444444444
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_head_side_smile",
+      "file": "visual_v22/poses/people/vien_head_side_smile.png",
+      "sha256": "be51b9923fe9ea015af54b1a0581a917b49c2c6a007a4091e81e6a642cb671b8",
+      "bytes": 12220,
+      "actor": "vien",
+      "part": "head",
+      "offset_u": [
+        14.888888888888886,
+        -13.777777777777779
+      ],
+      "size_u": [
+        107.33333333333333,
+        104.44444444444444
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_head_side_worry",
+      "file": "visual_v22/poses/people/vien_head_side_worry.png",
+      "sha256": "8e135924ea00bcaa2213f4ff80fd214e85db45dd932bb8f55176c828b5dce03c",
+      "bytes": 12318,
+      "actor": "vien",
+      "part": "head",
+      "offset_u": [
+        14.888888888888886,
+        -13.777777777777779
+      ],
+      "size_u": [
+        107.33333333333333,
+        104.44444444444444
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_head_side_surprise",
+      "file": "visual_v22/poses/people/vien_head_side_surprise.png",
+      "sha256": "559db1854171976013fc416167ba88566c7babe1f73c3902e8da12b13488b3ad",
+      "bytes": 12287,
+      "actor": "vien",
+      "part": "head",
+      "offset_u": [
+        14.888888888888886,
+        -13.777777777777779
+      ],
+      "size_u": [
+        107.33333333333333,
+        104.44444444444444
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    },
+    {
+      "id": "vien_head_side_closed",
+      "file": "visual_v22/poses/people/vien_head_side_closed.png",
+      "sha256": "4ff77ab65526a9672b04af2931ce5f91ad38aac4dedceb802ac119685b59a3f7",
+      "bytes": 11543,
+      "actor": "vien",
+      "part": "head",
+      "offset_u": [
+        14.888888888888886,
+        -13.777777777777779
+      ],
+      "size_u": [
+        107.33333333333333,
+        104.44444444444444
+      ],
+      "height_u": 384,
+      "status": "draft_awaiting_owner_approval",
+      "source": "visual_v22/art/people.py, theo characters/cast_v3/vien.png"
+    }
+  ]
+}

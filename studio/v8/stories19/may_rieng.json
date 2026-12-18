@@ -1,0 +1,149 @@
+{
+  "slug": "may_rieng",
+  "title": "Có chạy thoát mưa được không?",
+  "mood": "comedy",
+  "sources": [
+    "Truyện giả tưởng của Cục Lạ Studio"
+  ],
+  "story": {
+    "mode": "what_if",
+    "premise": "Một đám mây chỉ mưa trên đầu Cục Lạ",
+    "goal": "Mang quần khô về nhà",
+    "question": "Có chạy thoát mưa được không?",
+    "answer": "Chạy không thoát",
+    "gag": "Mây tạnh, quần còn nhỏ nước",
+    "initial_state": "khô"
+  },
+  "beats": [
+    {
+      "place": "ridge",
+      "act": "hook",
+      "move": "startle",
+      "seconds": 3,
+      "weather": "rain",
+      "intensity": 0.65,
+      "copy": [
+        "NẾU MƯA",
+        "CHỈ THEO MÌNH?"
+      ],
+      "caption": "Cả đồi khô ráo.",
+      "spoken": "Nếu chỉ mình Cục Lạ bị mưa đuổi thì sao?",
+      "cause": "khô",
+      "result": "trúng mưa",
+      "personal_cloud": true,
+      "position": 460
+    },
+    {
+      "place": "ridge",
+      "act": "problem",
+      "move": "inspect",
+      "seconds": 3,
+      "weather": "rain",
+      "intensity": 0.75,
+      "copy": [
+        "VỪA PHƠI",
+        "XONG MÀ!"
+      ],
+      "caption": "Quần mới khô được một phút.",
+      "spoken": "Cái quần vừa khô. Phải chạy khỏi đây thôi!",
+      "cause": "trúng mưa",
+      "result": "muốn chạy",
+      "personal_cloud": true,
+      "position": 460
+    },
+    {
+      "place": "ridge",
+      "act": "explore",
+      "move": "brace",
+      "seconds": 3,
+      "weather": "rain",
+      "intensity": 0.9,
+      "copy": [
+        "CHẠY SANG",
+        "BÊN TRÁI"
+      ],
+      "caption": "Để mưa lại phía sau.",
+      "spoken": "Cục Lạ phóng sang trái. Mưa cũng sang trái.",
+      "cause": "muốn chạy",
+      "result": "mây theo trái",
+      "step": "attempt",
+      "personal_cloud": true,
+      "position": 320
+    },
+    {
+      "place": "ridge",
+      "act": "explore",
+      "move": "startle",
+      "seconds": 3,
+      "weather": "rain",
+      "intensity": 1,
+      "copy": [
+        "QUAY NGOẮT",
+        "SANG PHẢI"
+      ],
+      "caption": "Vẫn trúng ngay đầu.",
+      "spoken": "Quay ngoắt lại! Ơ, nó cũng quay theo!",
+      "cause": "mây theo trái",
+      "result": "mây theo phải",
+      "step": "consequence",
+      "personal_cloud": true,
+      "position": 630
+    },
+    {
+      "place": "ridge",
+      "act": "explore",
+      "move": "notice",
+      "seconds": 3.6,
+      "weather": "rain",
+      "intensity": 0.8,
+      "copy": [
+        "MÌNH ĐI ĐÂU",
+        "MƯA Ở ĐÓ"
+      ],
+      "caption": "Khoảng cách chẳng đổi.",
+      "spoken": "Ra là đám mây cứ giữ đúng vị trí trên đầu mình.",
+      "cause": "mây theo phải",
+      "result": "hiểu quy luật",
+      "step": "insight",
+      "personal_cloud": true,
+      "position": 490
+    },
+    {
+      "place": "ridge",
+      "act": "explore",
+      "move": "wait",
+      "seconds": 3.2,
+      "weather": "rain",
+      "intensity": 0.4,
+      "copy": [
+        "ĐỨNG IM",
+        "THỬ XEM"
+      ],
+      "caption": "Nó cũng đứng im.",
+      "spoken": "Cục Lạ đứng im. Nó cũng đứng im.",
+      "cause": "hiểu quy luật",
+      "result": "đã thử đứng",
+      "step": "verify",
+      "personal_cloud": true,
+      "position": 490
+    },
+    {
+      "place": "ridge",
+      "act": "conclusion",
+      "move": "tug",
+      "seconds": 3.5,
+      "weather": "clear",
+      "intensity": 0,
+      "copy": [
+        "MƯA TẠNH",
+        "QUẦN CHƯA TẠNH"
+      ],
+      "caption": "Tí tách…",
+      "spoken": "Chạy không thoát. Mưa tạnh rồi mà quần vẫn còn mưa!",
+      "cause": "đã thử đứng",
+      "result": "ướt sau mưa",
+      "personal_cloud": true,
+      "position": 490
+    }
+  ]
+}

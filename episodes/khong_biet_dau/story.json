@@ -1,0 +1,1185 @@
+{
+  "slug": "khong_biet_dau",
+  "title": "Nếu con người không còn cảm thấy đau?",
+  "version": 2,
+  "mood": "mystery",
+  "set": "pain_sets",
+  "logic41": true,
+  "library_schema": 1,
+  "series_id": "human",
+  "learning_applied": [
+    "L002",
+    "L006",
+    "L009",
+    "L012",
+    "L015",
+    "L016",
+    "L019",
+    "L020",
+    "L021"
+  ],
+  "sources": [
+    {
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK481553/",
+      "locator": "GeneReviews, Congenital Insensitivity to Pain Overview, revision 2020; clinical characteristics, surveillance",
+      "finding": "Congenital inability to perceive pain can cause painless fractures, joint injury, burns and oral injuries; surveillance includes daily checks for unrecognized injury."
+    },
+    {
+      "url": "https://medlineplus.gov/genetics/condition/channelopathy-associated-congenital-insensitivity-to-pain/",
+      "locator": "MedlinePlus Genetics, Channelopathy-associated congenital insensitivity to pain",
+      "finding": "SCN9A variants disrupt normal nociceptive signalling in a rare congenital condition."
+    }
+  ],
+  "science": {
+    "assumptions": [
+      "Fictional sudden loss of pain in mascot; other sensory abilities are not assumed lost."
+    ],
+    "limits": [
+      "Congenital insensitivity to pain is rare and distinct from sudden acquired loss; no diagnostic or self-testing instructions.",
+      "Fracture may impair walking despite lack of pain; the story depicts one hypothetical case, not all fractures.",
+      "Daily checks and gym changes are hypothetical social adaptations. Alarm is a metaphor. Final gag is figurative."
+    ],
+    "review_hash": "de593cdfd60191e46ab22bd141c9c83aaff8b214ec3fd1e9c6fcc805698d1cf2"
+  },
+  "story": {
+    "mode": "storytelling",
+    "premise": "Bác sĩ phát hiện gãy xương sau cú ngã nhưng Cục Lạ không thấy đau.",
+    "goal": "Giải thích chức năng cảnh báo của cảm giác đau.",
+    "question": "Nếu con người không còn cảm thấy đau?",
+    "answer": "một trong những cơ chế giúp chúng ta sống sót",
+    "gag": "đau ví tiền",
+    "initial_state": "Bác sĩ đang đọc phim X-quang"
+  },
+  "cover": {
+    "template": "bright_v1",
+    "top": "KHÔNG CÒN",
+    "box": "BIẾT ĐAU?!",
+    "mascot": {
+      "x": 350,
+      "y": 1595,
+      "pose": "turn_front",
+      "u": 0.94
+    }
+  },
+  "cover_title": "Nếu con người không còn cảm thấy đau?",
+  "distribution": {
+    "fb": "Một ca gãy xương không đau: siêu năng lực hay hệ thống cảnh báo bị mất?",
+    "yt_title": "Nếu con người không còn cảm thấy đau?",
+    "yt_desc": "Một câu chuyện giả định về cảm giác đau và chứng mất cảm giác đau bẩm sinh. Tham khảo GeneReviews và MedlinePlus Genetics.",
+    "tiktok": "Cục Lạ gãy xương mà chẳng thấy đau. Siêu năng lực thật sao?"
+  },
+  "beats": [
+    {
+      "act": "hook",
+      "move": "startle",
+      "seconds": 3.3,
+      "copy": [
+        "GÃY XƯƠNG",
+        "KHÔNG ĐAU?"
+      ],
+      "spoken": "Bác sĩ vừa thông báo Cục Lạ bị gãy xương.",
+      "caption": "GÃY XƯƠNG · KHÔNG ĐAU?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "Bác sĩ đang đọc phim X-quang",
+      "result": "GÃY XƯƠNG KHÔNG ĐAU?",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "clinic",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "pain_clinic"
+      ],
+      "pose_intent": "Diễn xuất theo câu thoại: KHÔNG ĐAU?",
+      "continuity": {
+        "world": "story",
+        "location": "clinic",
+        "transition": "open",
+        "why": "Chuyển cảnh theo lời đọc, gãy xương"
+      },
+      "camera_intent": "push",
+      "camera_reason": "Tập trung vào không đau?",
+      "audio_intent": "reveal"
+    },
+    {
+      "act": "problem",
+      "move": "notice",
+      "seconds": 3.2,
+      "copy": [
+        "BÁC SĨ",
+        "ĐANG ĐÙA?"
+      ],
+      "spoken": "Nhưng Cục Lạ lại tưởng bác sĩ đang đùa.",
+      "caption": "BÁC SĨ · ĐANG ĐÙA?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "GÃY XƯƠNG KHÔNG ĐAU?",
+      "result": "BÁC SĨ ĐANG ĐÙA?",
+      "sound": "comic",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "clinic",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "pain_clinic"
+      ],
+      "pose_intent": "Diễn xuất theo câu thoại: ĐANG ĐÙA?",
+      "continuity": {
+        "world": "story",
+        "location": "clinic",
+        "transition": "same",
+        "why": "Tiếp tục cùng tình huống"
+      },
+      "camera_intent": "reaction",
+      "camera_reason": "Tập trung vào đang đùa?",
+      "audio_intent": "comic",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "problem",
+      "move": "brace",
+      "seconds": 4.6,
+      "copy": [
+        "HÔM QUA",
+        "TRƯỢT CHÂN"
+      ],
+      "spoken": "Hôm qua, trong lúc xuống cầu thang, Cục Lạ bị trượt chân.",
+      "caption": "HÔM QUA · TRƯỢT CHÂN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "BÁC SĨ ĐANG ĐÙA?",
+      "result": "HÔM QUA TRƯỢT CHÂN",
+      "sound": "impact",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "stairs",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "pain_stairs"
+      ],
+      "pose_intent": "Diễn xuất theo câu thoại: TRƯỢT CHÂN",
+      "continuity": {
+        "world": "story",
+        "location": "stairs",
+        "transition": "cutaway",
+        "why": "Hồi tưởng sự cố ngày hôm qua"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Tập trung vào trượt chân",
+      "audio_intent": "impact",
+      "pose41": "slip_fall",
+      "stair_style": "descent_v2"
+    },
+    {
+      "act": "problem",
+      "move": "recover",
+      "seconds": 4.3,
+      "copy": [
+        "KHÔNG ĐAU",
+        "VẪN ĐI LÀM"
+      ],
+      "spoken": "Vì chẳng thấy đau nên vẫn đứng dậy đi làm bình thường.",
+      "caption": "KHÔNG ĐAU · VẪN ĐI LÀM",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "HÔM QUA TRƯỢT CHÂN",
+      "result": "KHÔNG ĐAU VẪN ĐI LÀM",
+      "sound": "step",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "office",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "pain_office"
+      ],
+      "pose_intent": "Diễn xuất theo câu thoại: VẪN ĐI LÀM",
+      "continuity": {
+        "world": "story",
+        "location": "office",
+        "transition": "cutaway",
+        "why": "Chuyển cảnh theo lời đọc, không đau"
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Tập trung vào vẫn đi làm",
+      "audio_intent": "step",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "problem",
+      "move": "inspect",
+      "seconds": 5.8,
+      "copy": [
+        "CỔ CHÂN",
+        "SƯNG TO"
+      ],
+      "spoken": "Mãi đến sáng hôm sau, khi cổ chân sưng to, Cục Lạ mới chịu đến bệnh viện.",
+      "caption": "CỔ CHÂN · SƯNG TO",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "KHÔNG ĐAU VẪN ĐI LÀM",
+      "result": "CỔ CHÂN SƯNG TO",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "clinic",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "pain_clinic"
+      ],
+      "pose_intent": "Diễn xuất theo câu thoại: SƯNG TO",
+      "continuity": {
+        "world": "story",
+        "location": "clinic",
+        "transition": "return",
+        "why": "Chuyển cảnh theo lời đọc, cổ chân"
+      },
+      "camera_intent": "push",
+      "camera_reason": "Tập trung vào sưng to",
+      "audio_intent": "chime",
+      "pose41": "magnify"
+    },
+    {
+      "act": "problem",
+      "move": "notice",
+      "seconds": 4.1,
+      "copy": [
+        "MẤT CẢM GIÁC",
+        "ĐAU ĐỚN"
+      ],
+      "spoken": "Hóa ra, Cục Lạ đã mất khả năng cảm nhận đau đớn.",
+      "caption": "MẤT CẢM GIÁC · ĐAU ĐỚN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "CỔ CHÂN SƯNG TO",
+      "result": "MẤT CẢM GIÁC ĐAU ĐỚN",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "clinic",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "pain_clinic"
+      ],
+      "pose_intent": "Diễn xuất theo câu thoại: ĐAU ĐỚN",
+      "continuity": {
+        "world": "story",
+        "location": "clinic",
+        "transition": "same",
+        "why": "Tiếp tục cùng tình huống"
+      },
+      "camera_intent": "reaction",
+      "camera_reason": "Tập trung vào đau đớn",
+      "audio_intent": "reveal",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "explore",
+      "move": "recover",
+      "seconds": 4,
+      "copy": [
+        "SIÊU NĂNG LỰC",
+        "TƯỞNG TƯỢNG"
+      ],
+      "spoken": "Nghe có vẻ giống một siêu năng lực.",
+      "caption": "SIÊU NĂNG LỰC · TƯỞNG TƯỢNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "MẤT CẢM GIÁC ĐAU ĐỚN",
+      "result": "SIÊU NĂNG LỰC TƯỞNG TƯỢNG",
+      "sound": "comic",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "hero",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "pain_hero"
+      ],
+      "pose_intent": "Diễn xuất theo câu thoại: TƯỞNG TƯỢNG",
+      "continuity": {
+        "world": "visual_metaphor",
+        "location": "hero",
+        "transition": "cutaway",
+        "why": "Chuyển cảnh theo lời đọc, siêu năng lực"
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Tập trung vào tưởng tượng",
+      "audio_intent": "comic",
+      "pose41": "butt_wiggle",
+      "step": "attempt",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 5.9,
+      "copy": [
+        "KHÔNG SỢ",
+        "ĐAU NHỨC"
+      ],
+      "spoken": "Không còn sợ đau răng, đau lưng, thậm chí chẳng còn đau nhức sau khi tập gym.",
+      "caption": "KHÔNG SỢ · ĐAU NHỨC",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "SIÊU NĂNG LỰC TƯỞNG TƯỢNG",
+      "result": "KHÔNG SỢ ĐAU NHỨC",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "gym",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "pain_gym"
+      ],
+      "pose_intent": "Diễn xuất theo câu thoại: ĐAU NHỨC",
+      "continuity": {
+        "world": "story",
+        "location": "gym",
+        "transition": "cutaway",
+        "why": "Chuyển cảnh theo lời đọc, không sợ"
+      },
+      "camera_intent": "push",
+      "camera_reason": "Tập trung vào đau nhức",
+      "audio_intent": "chime",
+      "pose41": "turn_front",
+      "step": "attempt",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 3.7,
+      "copy": [
+        "TỔN THƯƠNG",
+        "VẪN XẢY RA"
+      ],
+      "spoken": "Nhưng cơ thể vẫn bị tổn thương như bình thường.",
+      "caption": "TỔN THƯƠNG · VẪN XẢY RA",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "KHÔNG SỢ ĐAU NHỨC",
+      "result": "TỔN THƯƠNG VẪN XẢY RA",
+      "sound": "swish",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "clinic",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "pain_clinic"
+      ],
+      "pose_intent": "Diễn xuất theo câu thoại: VẪN XẢY RA",
+      "continuity": {
+        "world": "story",
+        "location": "clinic",
+        "transition": "return",
+        "why": "Chuyển cảnh theo lời đọc, tổn thương"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Tập trung vào vẫn xảy ra",
+      "audio_intent": "swish",
+      "pose41": "look_back",
+      "step": "consequence",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 3.6,
+      "copy": [
+        "MẤT ĐI",
+        "CẢNH BÁO"
+      ],
+      "spoken": "Chỉ có điều, lần này chẳng có ai báo động.",
+      "caption": "MẤT ĐI · CẢNH BÁO",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "TỔN THƯƠNG VẪN XẢY RA",
+      "result": "MẤT ĐI CẢNH BÁO",
+      "sound": "hush",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "nerve",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "pain_nerve"
+      ],
+      "pose_intent": "Diễn xuất theo câu thoại: CẢNH BÁO",
+      "continuity": {
+        "world": "visual_metaphor",
+        "location": "nerve",
+        "transition": "cutaway",
+        "why": "Chuyển cảnh theo lời đọc, mất đi"
+      },
+      "camera_intent": "push",
+      "camera_reason": "Tập trung vào cảnh báo",
+      "audio_intent": "hush",
+      "pose41": "turn_back",
+      "step": "insight",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 5.4,
+      "copy": [
+        "CHUÔNG",
+        "BÁO CHÁY"
+      ],
+      "spoken": "Hãy tưởng tượng cảm giác đau giống như hệ thống báo cháy trong một ngôi nhà.",
+      "caption": "CHUÔNG · BÁO CHÁY",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "MẤT ĐI CẢNH BÁO",
+      "result": "CHUÔNG BÁO CHÁY",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "alarm",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "pain_alarm"
+      ],
+      "pose_intent": "Diễn xuất theo câu thoại: BÁO CHÁY",
+      "continuity": {
+        "world": "visual_metaphor",
+        "location": "alarm",
+        "transition": "cutaway",
+        "why": "Chuyển cảnh theo lời đọc, chuông"
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Tập trung vào báo cháy",
+      "audio_intent": "chime",
+      "pose41": "magnify",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 4.7,
+      "copy": [
+        "CHUÔNG IM",
+        "LỬA VẪN CHÁY"
+      ],
+      "spoken": "Tắt chuông báo cháy không có nghĩa là đám cháy đã được dập tắt.",
+      "caption": "CHUÔNG IM · LỬA VẪN CHÁY",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "CHUÔNG BÁO CHÁY",
+      "result": "CHUÔNG IM LỬA VẪN CHÁY",
+      "sound": "swish",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "alarm",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "pain_alarm"
+      ],
+      "pose_intent": "Diễn xuất theo câu thoại: LỬA VẪN CHÁY",
+      "continuity": {
+        "world": "visual_metaphor",
+        "location": "alarm",
+        "transition": "same",
+        "why": "Tiếp tục cùng tình huống"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Tập trung vào lửa vẫn cháy",
+      "audio_intent": "swish",
+      "pose41": "facepalm",
+      "step": "consequence"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 6.8,
+      "copy": [
+        "NGOÀI ĐỜI",
+        "CÓ THẬT"
+      ],
+      "spoken": "Và điều kỳ lạ là ngoài đời thực, có những người sinh ra đã không thể cảm nhận được đau đớn.",
+      "caption": "NGOÀI ĐỜI · CÓ THẬT",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "CHUÔNG IM LỬA VẪN CHÁY",
+      "result": "NGOÀI ĐỜI CÓ THẬT",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "clinic",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "pain_clinic"
+      ],
+      "pose_intent": "Diễn xuất theo câu thoại: CÓ THẬT",
+      "continuity": {
+        "world": "story",
+        "location": "clinic",
+        "transition": "return",
+        "why": "Chuyển cảnh theo lời đọc, ngoài đời"
+      },
+      "camera_intent": "push",
+      "camera_reason": "Tập trung vào có thật",
+      "audio_intent": "reveal",
+      "pose41": "camera",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 6.8,
+      "copy": [
+        "BIẾN THỂ GENE",
+        "TÍN HIỆU ĐAU"
+      ],
+      "spoken": "Một số người mang biến thể gene khiến hệ thống truyền tín hiệu đau của cơ thể không hoạt động bình thường.",
+      "caption": "BIẾN THỂ GENE · TÍN HIỆU ĐAU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "NGOÀI ĐỜI CÓ THẬT",
+      "result": "BIẾN THỂ GENE TÍN HIỆU ĐAU",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "nerve",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "pain_nerve"
+      ],
+      "pose_intent": "Diễn xuất theo câu thoại: TÍN HIỆU ĐAU",
+      "continuity": {
+        "world": "visual_metaphor",
+        "location": "nerve",
+        "transition": "cutaway",
+        "why": "Chuyển cảnh theo lời đọc, biến thể gene"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Tập trung vào tín hiệu đau",
+      "audio_intent": "chime",
+      "pose41": "magnify",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 6.1,
+      "copy": [
+        "CHẤN THƯƠNG",
+        "KHÓ NHẬN RA"
+      ],
+      "spoken": "Họ có thể bị bỏng, gãy xương, thậm chí tự cắn tổn thương lưỡi mà không hề hay biết.",
+      "caption": "CHẤN THƯƠNG · KHÓ NHẬN RA",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "BIẾN THỂ GENE TÍN HIỆU ĐAU",
+      "result": "CHẤN THƯƠNG KHÓ NHẬN RA",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "injury",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "pain_injury"
+      ],
+      "pose_intent": "Diễn xuất theo câu thoại: KHÓ NHẬN RA",
+      "continuity": {
+        "world": "visual_metaphor",
+        "location": "injury",
+        "transition": "cutaway",
+        "why": "Chuyển cảnh theo lời đọc, chấn thương"
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Tập trung vào khó nhận ra",
+      "audio_intent": "air",
+      "pose41": "turn_back",
+      "step": "consequence",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 7.4,
+      "copy": [
+        "KIỂM TRA",
+        "MỖI NGÀY"
+      ],
+      "spoken": "Nếu toàn bộ nhân loại đều mất cảm giác đau, việc kiểm tra cơ thể có lẽ sẽ trở thành thói quen hằng ngày,",
+      "caption": "KIỂM TRA · MỖI NGÀY",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "reason": "Giả định xã hội dựa trên nguy cơ chấn thương không được nhận ra và khuyến nghị kiểm tra hằng ngày đối với CIP; không dự báo chắc chắn."
+      },
+      "cause": "CHẤN THƯƠNG KHÓ NHẬN RA",
+      "result": "KIỂM TRA MỖI NGÀY",
+      "sound": "step",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "home",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "pain_home"
+      ],
+      "pose_intent": "Diễn xuất theo câu thoại: MỖI NGÀY",
+      "continuity": {
+        "world": "story",
+        "location": "home",
+        "transition": "cutaway",
+        "why": "Chuyển cảnh theo lời đọc, kiểm tra"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Tập trung vào mỗi ngày",
+      "audio_intent": "step",
+      "pose41": "map",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 2.1,
+      "copy": [
+        "THÓI QUEN",
+        "BUỔI SÁNG"
+      ],
+      "spoken": "giống như đánh răng mỗi sáng.",
+      "caption": "THÓI QUEN · BUỔI SÁNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "reason": "Giả định xã hội dựa trên nguy cơ chấn thương không được nhận ra và khuyến nghị kiểm tra hằng ngày đối với CIP; không dự báo chắc chắn."
+      },
+      "cause": "KIỂM TRA MỖI NGÀY",
+      "result": "THÓI QUEN BUỔI SÁNG",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "home",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "pain_home"
+      ],
+      "pose_intent": "Diễn xuất theo câu thoại: BUỔI SÁNG",
+      "continuity": {
+        "world": "story",
+        "location": "home",
+        "transition": "same",
+        "why": "Tiếp tục cùng tình huống"
+      },
+      "camera_intent": "reaction",
+      "camera_reason": "Tập trung vào buổi sáng",
+      "audio_intent": "chime",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 3.8,
+      "copy": [
+        "PHÒNG GYM",
+        "THAY ĐỔI"
+      ],
+      "spoken": "Các phòng gym cũng phải thay đổi cách tập luyện,",
+      "caption": "PHÒNG GYM · THAY ĐỔI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "reason": "Giả định xã hội dựa trên nguy cơ chấn thương không được nhận ra và khuyến nghị kiểm tra hằng ngày đối với CIP; không dự báo chắc chắn."
+      },
+      "cause": "THÓI QUEN BUỔI SÁNG",
+      "result": "PHÒNG GYM THAY ĐỔI",
+      "sound": "step",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "gym",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "pain_gym"
+      ],
+      "pose_intent": "Diễn xuất theo câu thoại: THAY ĐỔI",
+      "continuity": {
+        "world": "story",
+        "location": "gym",
+        "transition": "cutaway",
+        "why": "Chuyển cảnh theo lời đọc, phòng gym"
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Tập trung vào thay đổi",
+      "audio_intent": "step",
+      "pose41": "tape",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 4.7,
+      "copy": [
+        "TẬP LUYỆN",
+        "CẦN KIỂM TRA"
+      ],
+      "spoken": "bởi chẳng còn ai biết mình đang bị chấn thương thông qua cảm giác đau.",
+      "caption": "TẬP LUYỆN · CẦN KIỂM TRA",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "reason": "Giả định xã hội dựa trên nguy cơ chấn thương không được nhận ra và khuyến nghị kiểm tra hằng ngày đối với CIP; không dự báo chắc chắn."
+      },
+      "cause": "PHÒNG GYM THAY ĐỔI",
+      "result": "TẬP LUYỆN CẦN KIỂM TRA",
+      "sound": "hush",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "gym",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "pain_gym"
+      ],
+      "pose_intent": "Diễn xuất theo câu thoại: CẦN KIỂM TRA",
+      "continuity": {
+        "world": "story",
+        "location": "gym",
+        "transition": "same",
+        "why": "Tiếp tục cùng tình huống"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Tập trung vào cần kiểm tra",
+      "audio_intent": "hush",
+      "pose41": "look_back",
+      "step": "insight",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "explore",
+      "move": "wait",
+      "seconds": 1.8,
+      "copy": [
+        "TRỚ TRÊU",
+        "CẢM GIÁC ĐAU"
+      ],
+      "spoken": "Thật trớ trêu.",
+      "caption": "TRỚ TRÊU · CẢM GIÁC ĐAU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "TẬP LUYỆN CẦN KIỂM TRA",
+      "result": "TRỚ TRÊU CẢM GIÁC ĐAU",
+      "sound": "hush",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "nerve",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "pain_nerve"
+      ],
+      "pose_intent": "Diễn xuất theo câu thoại: CẢM GIÁC ĐAU",
+      "continuity": {
+        "world": "visual_metaphor",
+        "location": "nerve",
+        "transition": "cutaway",
+        "why": "Chuyển cảnh theo lời đọc, trớ trêu"
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Tập trung vào cảm giác đau",
+      "audio_intent": "hush",
+      "step": "verify"
+    },
+    {
+      "act": "conclusion",
+      "move": "recover",
+      "seconds": 6.7,
+      "copy": [
+        "CƠ CHẾ",
+        "SINH TỒN"
+      ],
+      "spoken": "Thứ mà con người luôn muốn loại bỏ lại chính là một trong những cơ chế giúp chúng ta sống sót.",
+      "caption": "CƠ CHẾ · SINH TỒN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "TRỚ TRÊU CẢM GIÁC ĐAU",
+      "result": "CƠ CHẾ SINH TỒN",
+      "sound": "chime",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "nerve",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "pain_nerve"
+      ],
+      "pose_intent": "Diễn xuất theo câu thoại: SINH TỒN",
+      "continuity": {
+        "world": "visual_metaphor",
+        "location": "nerve",
+        "transition": "same",
+        "why": "Tiếp tục cùng tình huống"
+      },
+      "camera_intent": "pull",
+      "camera_reason": "Tập trung vào sinh tồn",
+      "audio_intent": "chime",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "conclusion",
+      "move": "tug",
+      "seconds": 7.4,
+      "copy": [
+        "HÓA ĐƠN",
+        "CẢM GIÁC ĐAU"
+      ],
+      "spoken": "Riêng Cục Lạ, sau khi nhận hóa đơn bệnh viện, cuối cùng cũng tìm lại được cảm giác đau. Đau ví tiền.",
+      "caption": "HÓA ĐƠN · CẢM GIÁC ĐAU",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "CƠ CHẾ SINH TỒN",
+      "result": "HÓA ĐƠN ĐAU VÍ TIỀN",
+      "sound": "comic",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "checkout",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "scene_ids": [
+        "pain_checkout"
+      ],
+      "pose_intent": "Diễn xuất theo câu thoại: ĐAU VÍ TIỀN",
+      "continuity": {
+        "world": "story",
+        "location": "checkout",
+        "transition": "return",
+        "why": "Chuyển cảnh theo lời đọc, hóa đơn"
+      },
+      "camera_intent": "reaction",
+      "camera_reason": "Tập trung vào đau ví tiền",
+      "audio_intent": "comic",
+      "pose41": "facepalm",
+      "epilogue": true,
+      "humor": {
+        "kind": "reversal",
+        "reason": "Đau ví tiền là lối chơi chữ, không phải hồi phục cảm giác đau."
+      },
+      "reveal_phrase": "Đau ví tiền.",
+      "reveal_copy": [
+        "HÓA ĐƠN",
+        "ĐAU VÍ TIỀN"
+      ]
+    }
+  ],
+  "selective_revision": {
+    "base_run": 49073896522,
+    "base_version": 1,
+    "base_master_sha256": "f1cc44e0d7460e82eabac4f7b8b4342b773e54acc4e5485c84b6acf5ab6d89e2",
+    "base_voice_sha256": "f0fa9d26a7bcca1a7f9d3ea01f1af2669d3e1e6ace82b01c24e7653926eeb14b",
+    "changed_beats": [
+      "b02",
+      "b03",
+      "b04",
+      "b06",
+      "b07",
+      "b08",
+      "b09",
+      "b10",
+      "b15",
+      "b19",
+      "b21",
+      "b22"
+    ]
+  }
+}

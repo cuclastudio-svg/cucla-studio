@@ -1,0 +1,55 @@
+name: Incursion • Direct opening and owner thumbnail
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/incursion-cut.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  cut:
+    if: github.repository == 'cuclastudio-svg/cucla-studio' && github.event.repository.private && github.run_attempt == 1 && contains(github.event.head_commit.message, '[incursion-cut]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 49088610562
+          github-token: ${{ github.token }}
+          name: cucla-longform-master
+          path: input
+      - run: |
+          echo '62a0118e914d835bc48dc36c60b4d56c63beb3c2c3fcc2ccfcb094da152a8d43  input/master.mp4' | sha256sum -c -
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          cp longform/incursion/intro48.mp4 intro.mp4
+          python3 -B -m longform.incursion.open48 input/master.mp4
+          ln output/Cucla_48h_Final.mp4 master.mp4
+          ln master.mp4 output/Cucla_48h.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cucla-longform-master
+          path: master.mp4
+          compression-level: 0
+          retention-days: 14
+      - name: Send original thumbnail to owner
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_OWNER_USER_ID: ${{ secrets.TELEGRAM_OWNER_USER_ID }}
+        run: python3 -Bu -m longform.incursion.telegram48 cover
+      - name: Prepare streamable cut and landscape preview
+        run: |
+          python3 -Bu -m longform.incursion.finish48 mobile
+          ffmpeg -v error -y -i longform/incursion/cover48.jpg -vf 'scale=320:180,setsar=1' -q:v 2 output/thumb.jpg
+      - name: Send cut to owner
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_OWNER_USER_ID: ${{ secrets.TELEGRAM_OWNER_USER_ID }}
+        run: python3 -Bu -m longform.incursion.telegram48
+      - uses: actions/upload-artifact@v4
+        with:
+          name: final-receipt
+          path: telegram.json

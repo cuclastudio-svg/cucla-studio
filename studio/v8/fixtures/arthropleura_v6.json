@@ -1,0 +1,1184 @@
+{
+  "slug": "arthropleura",
+  "title": "Nếu cuốn chiếu dài hơn một chiếc ô tô?",
+  "version": 6,
+  "mood": "mystery",
+  "set": "fossil_sets",
+  "quiet33": true,
+  "library_schema": 1,
+  "series_id": "prehistoric",
+  "learning_applied": [
+    "L001",
+    "L002",
+    "L006",
+    "L009",
+    "L010",
+    "L012",
+    "L019",
+    "L020",
+    "L022",
+    "L046",
+    "L047",
+    "L048"
+  ],
+  "voice_tone": "short_comedy",
+  "voice_style_note": "Hài tò mò, nhấn mạnh cú lộ Arthropleura; nhanh ở đoạn đo kích thước, hạ giọng khi nói về giới hạn hóa thạch.",
+  "sources": [
+    {
+      "url": "https://www.cam.ac.uk/research/news/fossil-of-giant-millipede-found-on-beach-in-northumberland",
+      "locator": "University of Cambridge Research, 20/12/2021",
+      "finding": "Mẫu Arthropleura được ước tính dài khoảng 2,63 m và sống khoảng 326 triệu năm trước."
+    },
+    {
+      "url": "https://www.lyellcollection.org/doi/10.1144/jgs2021-115",
+      "locator": "Davies et al., Journal of the Geological Society 178, 2021",
+      "finding": "Hóa thạch cho thấy Arthropleura là chân khớp khổng lồ thời Carboniferous; kích thước được ước tính từ các mảnh hóa thạch."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11463278/",
+      "locator": "Lhéritier et al., Science Advances 10 (41), 2024, DOI 10.1126/sciadv.adp6362",
+      "finding": "Mẫu non bảo tồn 3D cho thấy đầu dưới tấm giáp cổ, râu và mắt có cuống, phần thân có diplosegmentation; phục dựng con trưởng thành còn bất định."
+    },
+    {
+      "url": "https://www.repository.cam.ac.uk/items/030d9d3f-4689-46e8-8a00-e64fc31d9c89",
+      "locator": "Davies et al., Journal of the Geological Society 179 (3), 2022",
+      "finding": "Mẫu thân ước tính rộng 55 cm, dài tới 2,63 m; bối cảnh trầm tích cổ xích đạo."
+    }
+  ],
+  "science": {
+    "assumptions": [
+      "Cục Lạ và cảnh phát hiện hóa thạch là hư cấu.",
+      "Hình Arthropleura là minh họa 2.5D, không tái dựng màu thật.",
+      "V6 là phục dựng minh họa dựa trên hình thái đã công bố; màu, số tấm giáp minh họa và dáng đi là giả định."
+    ],
+    "limits": [
+      "Kích thước hơn 2,5 m là ước tính từ hóa thạch, không phải số đo nguyên con.",
+      "Dữ kiện dùng không đủ để chốt khẩu phần chính hay hành vi săn mồi.",
+      "Cụm lớn nhất trên cạn dùng theo nghĩa kỷ lục chân khớp trên cạn được biết đến trong nguồn.",
+      "Mỗi đốt giải phẫu không đồng nhất với một tấm giáp lưng kép; minh họa vùng thân có hai đôi chân trên một đơn vị giáp kép; số lượng tấm giáp không được suy ra từ hình."
+    ],
+    "review_hash": "04c0cfc498ac128af51e652a1958835dd8341513b1333b8fdb096b5cb4bd971f"
+  },
+  "story": {
+    "mode": "what_if",
+    "premise": "Một mảnh đá chứa dấu vết của chân khớp dài hơn Cục Lạ.",
+    "goal": "Tìm ra sinh vật nào để lại hàng đốt và chân trong hóa thạch.",
+    "question": "Nếu cuốn chiếu dài hơn một chiếc ô tô?",
+    "answer": "động vật chân khớp lớn nhất từng sống trên cạn",
+    "gag": "Cục Lạ phải xin đường cho cuốn chiếu khổng lồ.",
+    "initial_state": "Cục Lạ vừa nhấc mảnh đá và nền đất rung lên."
+  },
+  "cover": {
+    "template": "bright_v1",
+    "top": "CUỐN CHIẾU",
+    "box": "KHỔNG LỒ?!",
+    "mascot": {
+      "x": 350,
+      "y": 1595,
+      "pose": "turn_front",
+      "u": 0.94
+    }
+  },
+  "cover_title": "Arthropleura · Cuốn chiếu khổng lồ",
+  "distribution": {
+    "fb": "Một hóa thạch tiết lộ Arthropleura, cuốn chiếu khổng lồ dài hơn 2,5 mét và sống từ thời Carboniferous.",
+    "yt_title": "Arthropleura: Cuốn chiếu khổng lồ dài hơn 2,5 mét",
+    "yt_desc": "Cục Lạ lần theo hóa thạch để tìm Arthropleura, một chân khớp khổng lồ khoảng 326 triệu năm trước. Video phân biệt dữ kiện chắc chắn với điều hóa thạch chưa cho biết.",
+    "tiktok": "Cuốn chiếu dài hơn 2,5 mét từng bò trên Trái Đất thật đó!"
+  },
+  "beats": [
+    {
+      "act": "hook",
+      "move": "startle",
+      "seconds": 5,
+      "copy": [
+        "MẢNH ĐÁ",
+        "RUNG RẦM"
+      ],
+      "spoken": "Cục Lạ vừa nhấc mảnh đá lên, cả nền đất bên dưới bỗng rung rầm.",
+      "caption": "Mảnh đá này đang rung?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "Cục Lạ vừa nhấc mảnh đá và nền đất rung lên.",
+      "result": "b01",
+      "sound": "impact",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "fossil_site"
+      ],
+      "pose_intent": "Nhấc mẫu đá và phản ứng với rung động tại điểm khảo sát.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "recoil",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ chủ thể và bằng chứng rõ trong khung dọc.",
+      "audio_intent": "impact",
+      "hit": "surprise",
+      "shot": "site",
+      "continuity": {
+        "world": "fossil_fieldwork",
+        "location": "fossil_site",
+        "transition": "open",
+        "why": "Nhấc mẫu đá và phản ứng với rung động tại điểm khảo sát."
+      },
+      "pose41": "shiver"
+    },
+    {
+      "act": "problem",
+      "move": "brace",
+      "seconds": 4.4,
+      "copy": [
+        "ĐÁNH THỨC",
+        "QUÁI VẬT?"
+      ],
+      "spoken": "Cậu tưởng mình vừa đánh thức một con quái vật dưới lòng đất.",
+      "caption": "Có gì dưới lòng đất?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis"
+      },
+      "cause": "b01",
+      "result": "b02",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "fossil_site"
+      ],
+      "pose_intent": "Vẫn ở điểm khảo sát, phản ứng với rung động.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "brace",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chủ thể và bằng chứng rõ trong khung dọc.",
+      "audio_intent": "air",
+      "hit": "question",
+      "shot": "site",
+      "continuity": {
+        "world": "fossil_fieldwork",
+        "location": "fossil_site",
+        "transition": "same",
+        "why": "Vẫn ở điểm khảo sát, phản ứng với rung động."
+      },
+      "pose41": "look_back"
+    },
+    {
+      "act": "problem",
+      "move": "notice",
+      "seconds": 4.4,
+      "copy": [
+        "VỆT ĐỐT",
+        "DÀI NGOẰNG"
+      ],
+      "spoken": "Nhưng thứ lộ ra chỉ là một vệt đốt dài ngoằng trong đá.",
+      "caption": "Đây là dấu gì?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b02",
+      "result": "b03",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "fossil_site"
+      ],
+      "pose_intent": "Nhìn gần phần vết đốt mới lộ trên mẫu đá.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ chủ thể và bằng chứng rõ trong khung dọc.",
+      "audio_intent": "reveal",
+      "hit": "question",
+      "shot": "site",
+      "continuity": {
+        "world": "fossil_fieldwork",
+        "location": "fossil_site",
+        "transition": "same",
+        "why": "Nhìn gần phần vết đốt mới lộ trên mẫu đá."
+      },
+      "pose41": "turn_back"
+    },
+    {
+      "act": "problem",
+      "move": "inspect",
+      "seconds": 4.7,
+      "copy": [
+        "DẤU CHÂN",
+        "NHỎ LI TI"
+      ],
+      "spoken": "Mỗi đốt có dấu chân nhỏ, mà hàng dấu kéo dài khỏi khung hình.",
+      "caption": "Chân ở đâu ra?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "b03",
+      "result": "b04",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "fossil_site"
+      ],
+      "pose_intent": "Soi các dấu nhỏ dọc hai mép mẫu.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chủ thể và bằng chứng rõ trong khung dọc.",
+      "audio_intent": "air",
+      "pose41": "magnify",
+      "hit": "question",
+      "shot": "site",
+      "continuity": {
+        "world": "fossil_fieldwork",
+        "location": "fossil_site",
+        "transition": "same",
+        "why": "Soi các dấu nhỏ dọc hai mép mẫu."
+      }
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 5,
+      "copy": [
+        "CÓ PHẢI",
+        "KHỦNG LONG?"
+      ],
+      "spoken": "Câu hỏi là: sinh vật nào từng bò qua đây với thân dài như vậy?",
+      "caption": "Dài đến mức nào?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis"
+      },
+      "cause": "b04",
+      "result": "b05",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "fossil_site"
+      ],
+      "pose_intent": "Quan sát chiều dài phần hóa thạch còn khuất.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "measure",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chủ thể và bằng chứng rõ trong khung dọc.",
+      "audio_intent": "air",
+      "step": "attempt",
+      "hit": "wow",
+      "shot": "site",
+      "continuity": {
+        "world": "fossil_fieldwork",
+        "location": "fossil_site",
+        "transition": "same",
+        "why": "Quan sát chiều dài phần hóa thạch còn khuất."
+      },
+      "pose41": "tape"
+    },
+    {
+      "act": "explore",
+      "move": "wait",
+      "seconds": 4.2,
+      "copy": [
+        "KHÔNG PHẢI",
+        "XƯƠNG"
+      ],
+      "spoken": "Đây không phải đường ray, cũng chẳng phải xương khủng long.",
+      "caption": "Không phải khủng long.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "b05",
+      "result": "b06",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "fossil_site"
+      ],
+      "pose_intent": "So hình dáng mẫu đá, loại trừ nhận diện ban đầu.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chủ thể và bằng chứng rõ trong khung dọc.",
+      "audio_intent": "air",
+      "step": "attempt",
+      "hit": "explain",
+      "shot": "site",
+      "continuity": {
+        "world": "fossil_fieldwork",
+        "location": "fossil_site",
+        "transition": "same",
+        "why": "So hình dáng mẫu đá, loại trừ nhận diện ban đầu."
+      },
+      "pose41": "turn_front"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 4.5,
+      "copy": [
+        "MỘT CHÂN KHỚP",
+        "KHỔNG LỒ"
+      ],
+      "spoken": "Một hóa thạch chân khớp đang giấu cả câu chuyện.",
+      "caption": "Chân khớp cổ đại.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "b06",
+      "result": "b07",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "fossil_site"
+      ],
+      "pose_intent": "Tập trung vào bằng chứng chân khớp trên mẫu.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ chủ thể và bằng chứng rõ trong khung dọc.",
+      "audio_intent": "reveal",
+      "step": "attempt",
+      "hit": "explain",
+      "shot": "site",
+      "continuity": {
+        "world": "fossil_fieldwork",
+        "location": "fossil_site",
+        "transition": "same",
+        "why": "Tập trung vào bằng chứng chân khớp trên mẫu."
+      },
+      "pose41": "camera"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 4.7,
+      "copy": [
+        "HỌ HÀNG XA",
+        "CUỐN CHIẾU"
+      ],
+      "spoken": "Dấu đốt và chân cho thấy nó thuộc họ hàng xa của cuốn chiếu.",
+      "caption": "Họ hàng rất xa.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "b07",
+      "result": "b08",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "fossil_site"
+      ],
+      "pose_intent": "Soi phần đốt để nhận diện quan hệ họ hàng.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chủ thể và bằng chứng rõ trong khung dọc.",
+      "audio_intent": "air",
+      "step": "attempt",
+      "hit": "reveal",
+      "shot": "site",
+      "continuity": {
+        "world": "fossil_fieldwork",
+        "location": "fossil_site",
+        "transition": "same",
+        "why": "Soi phần đốt để nhận diện quan hệ họ hàng."
+      },
+      "pose41": "magnify"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 4.5,
+      "copy": [
+        "ĐỪNG PHÓNG ĐẠI",
+        "CUỐN CHIẾU"
+      ],
+      "spoken": "Nhưng đừng hình dung một con cuốn chiếu bé xíu phóng đại lên.",
+      "caption": "Không phải bản phóng đại đơn giản.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b08"
+        ],
+        "reason": "Hình hóa thạch cho thấy chân khớp cổ đại; bằng chứng này không đủ để coi nó chỉ là cuốn chiếu hiện đại phóng đại."
+      },
+      "cause": "b08",
+      "result": "b09",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "fossil_site"
+      ],
+      "pose_intent": "So cấu trúc hóa thạch, không giả định hình dáng hiện đại.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ chủ thể và bằng chứng rõ trong khung dọc.",
+      "audio_intent": "reveal",
+      "step": "insight",
+      "pose41": "facepalm",
+      "hit": "reveal",
+      "shot": "site",
+      "continuity": {
+        "world": "fossil_fieldwork",
+        "location": "fossil_site",
+        "transition": "same",
+        "why": "So cấu trúc hóa thạch, không giả định hình dáng hiện đại."
+      }
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 4,
+      "copy": [
+        "ĐO THỬ",
+        "MỘT CHÚT"
+      ],
+      "spoken": "Cục Lạ áp thước, rồi lùi lại một bước.",
+      "caption": "Đo thử nhé.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b09",
+      "result": "b10",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "fossil_site"
+      ],
+      "pose_intent": "Đặt thước cạnh mẫu, giữ Cục Lạ trên nền đất.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "measure",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chủ thể và bằng chứng rõ trong khung dọc.",
+      "audio_intent": "air",
+      "step": "insight",
+      "pose41": "tape",
+      "hit": "explain",
+      "shot": "site",
+      "continuity": {
+        "world": "fossil_fieldwork",
+        "location": "fossil_site",
+        "transition": "same",
+        "why": "Đặt thước cạnh mẫu, giữ Cục Lạ trên nền đất."
+      }
+    },
+    {
+      "act": "explore",
+      "move": "startle",
+      "seconds": 4,
+      "copy": [
+        "VẪN CHƯA",
+        "THẤY ĐẦU"
+      ],
+      "spoken": "Mảnh hóa thạch dài hơn cậu, còn đầu mút vẫn chưa thấy.",
+      "caption": "Vẫn còn dài nữa?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "b10",
+      "result": "b11",
+      "sound": "impact",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "fossil_site"
+      ],
+      "pose_intent": "Lùi khỏi mẫu để nhìn chiều dài phần đá.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "recoil",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chủ thể và bằng chứng rõ trong khung dọc.",
+      "audio_intent": "impact",
+      "step": "insight",
+      "pose41": "turn_front",
+      "hit": "explain",
+      "shot": "site",
+      "continuity": {
+        "world": "fossil_fieldwork",
+        "location": "fossil_site",
+        "transition": "same",
+        "why": "Lùi khỏi mẫu để nhìn chiều dài phần đá."
+      }
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 4.2,
+      "copy": [
+        "VÀ ĐÂY",
+        "LÀ..."
+      ],
+      "spoken": "Và đây là Arthropleura.",
+      "caption": "Arthropleura.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "b11",
+      "result": "b12",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "fossil_forest"
+      ],
+      "pose_intent": "Chuyển sang minh họa phục dựng sinh vật trong rừng cổ, chỉ hiện sau cue tên. Cú hé lộ ngắn theo giọng thật; nếu dưới 2 giây dùng pose idea đơn giản.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          },
+          {
+            "name": "arthropleura",
+            "surface": "ground",
+            "action": "walk",
+            "rig": "shared_arthropleura"
+          }
+        ]
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ chủ thể và bằng chứng rõ trong khung dọc.",
+      "audio_intent": "reveal",
+      "step": "consequence",
+      "subject": "arthropleura",
+      "protected_reveal": "Arthropleura.",
+      "reveal_phrase": "Arthropleura.",
+      "hit": "wow",
+      "shot": "creature",
+      "continuity": {
+        "world": "prehistoric_reconstruction",
+        "location": "carboniferous_forest",
+        "transition": "cutaway",
+        "why": "Chuyển sang minh họa phục dựng sinh vật trong rừng cổ, chỉ hiện sau cue tên."
+      },
+      "pose41": "look_back",
+      "quick_reveal": true,
+      "reveal_copy": [
+        "ARTHROPLEURA",
+        "XUẤT HIỆN"
+      ],
+      "paleo_visual": "arthropleura_paleo_v6"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 4,
+      "copy": [
+        "HƠN 2,5 MÉT",
+        "TRÊN CẠN"
+      ],
+      "spoken": "Có mẫu được ước tính dài hơn hai mét rưỡi.",
+      "caption": "Hơn 2,5 mét.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "b12",
+      "result": "b13",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "fossil_forest"
+      ],
+      "pose_intent": "Cùng rừng phục dựng, so chiều dài thân với nhân vật.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "measure",
+            "rig": "shared_leg_joints"
+          },
+          {
+            "name": "arthropleura",
+            "surface": "ground",
+            "action": "walk",
+            "rig": "shared_arthropleura"
+          }
+        ]
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chủ thể và bằng chứng rõ trong khung dọc.",
+      "audio_intent": "air",
+      "step": "insight",
+      "subject": "arthropleura",
+      "hit": "explain",
+      "shot": "creature",
+      "continuity": {
+        "world": "prehistoric_reconstruction",
+        "location": "carboniferous_forest",
+        "transition": "same",
+        "why": "Cùng rừng phục dựng, so chiều dài thân với nhân vật."
+      },
+      "pose41": "tape",
+      "paleo_visual": "arthropleura_paleo_v6",
+      "paleo_scale": true
+    },
+    {
+      "act": "explore",
+      "move": "wait",
+      "seconds": 4.7,
+      "copy": [
+        "326 TRIỆU",
+        "NĂM TRƯỚC"
+      ],
+      "spoken": "Nó sống khoảng ba trăm hai mươi sáu triệu năm trước, trong rừng ẩm.",
+      "caption": "Khoảng 326 triệu năm trước.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "b13",
+      "result": "b14",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "fossil_forest"
+      ],
+      "pose_intent": "Toàn cảnh môi trường sống cổ đại; sinh vật vẫn ở nền đất.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chủ thể và bằng chứng rõ trong khung dọc.",
+      "audio_intent": "air",
+      "step": "verify",
+      "pose41": "map",
+      "hit": "reveal",
+      "shot": "forest",
+      "continuity": {
+        "world": "prehistoric_reconstruction",
+        "location": "carboniferous_forest",
+        "transition": "same",
+        "why": "Toàn cảnh môi trường sống cổ đại; sinh vật vẫn ở nền đất."
+      }
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 4,
+      "copy": [
+        "RỪNG THAN ĐÁ",
+        "ẨM ƯỚT"
+      ],
+      "spoken": "Khi ấy, rừng than đá phủ kín những vùng đất thấp.",
+      "caption": "Rừng than đá.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "b14",
+      "result": "b15",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "fossil_forest"
+      ],
+      "pose_intent": "Cùng khu rừng, nhấn thảm thực vật thời cổ.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chủ thể và bằng chứng rõ trong khung dọc.",
+      "audio_intent": "air",
+      "step": "verify",
+      "pose41": "turn_back",
+      "hit": "explain",
+      "shot": "forest",
+      "continuity": {
+        "world": "prehistoric_reconstruction",
+        "location": "carboniferous_forest",
+        "transition": "same",
+        "why": "Cùng khu rừng, nhấn thảm thực vật thời cổ."
+      }
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 4.2,
+      "copy": [
+        "GIÁP KÉP",
+        "HAI ĐÔI CHÂN"
+      ],
+      "spoken": "Thân nó có rất nhiều đốt, mỗi đốt mang một đôi chân.",
+      "caption": "Đốt nối tiếp, chân nối tiếp.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "b15",
+      "result": "b16",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "fossil_forest"
+      ],
+      "pose_intent": "Cận cảnh thân đốt trong cùng môi trường phục dựng.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          },
+          {
+            "name": "arthropleura",
+            "surface": "ground",
+            "action": "walk",
+            "rig": "shared_arthropleura"
+          }
+        ]
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ chủ thể và bằng chứng rõ trong khung dọc.",
+      "audio_intent": "reveal",
+      "step": "verify",
+      "subject": "arthropleura",
+      "hit": "explain",
+      "shot": "creature",
+      "continuity": {
+        "world": "prehistoric_reconstruction",
+        "location": "carboniferous_forest",
+        "transition": "same",
+        "why": "Cận cảnh thân đốt trong cùng môi trường phục dựng."
+      },
+      "pose41": "magnify",
+      "paleo_visual": "arthropleura_paleo_v6",
+      "paleo_detail": true
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 4,
+      "copy": [
+        "KHÔNG PHẢI",
+        "QUÁI VẬT SĂN MỒI"
+      ],
+      "spoken": "Vì thế, nó không phải quái vật săn mồi trong phim.",
+      "caption": "Đừng biến nó thành quái vật.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b16"
+        ],
+        "reason": "Hình thái chân khớp và bằng chứng hóa thạch không ủng hộ cách kể nó như quái vật phim; đây là diễn giải, không phải quan sát trực tiếp hành vi."
+      },
+      "cause": "b16",
+      "result": "b17",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "fossil_forest"
+      ],
+      "pose_intent": "Cùng rừng, Cục Lạ phản ứng khi sinh vật bò qua.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "brace",
+            "rig": "shared_leg_joints"
+          },
+          {
+            "name": "arthropleura",
+            "surface": "ground",
+            "action": "walk",
+            "rig": "shared_arthropleura"
+          }
+        ]
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chủ thể và bằng chứng rõ trong khung dọc.",
+      "audio_intent": "air",
+      "step": "verify",
+      "subject": "arthropleura",
+      "hit": "twist",
+      "shot": "creature",
+      "continuity": {
+        "world": "prehistoric_reconstruction",
+        "location": "carboniferous_forest",
+        "transition": "same",
+        "why": "Cùng rừng, Cục Lạ phản ứng khi sinh vật bò qua."
+      },
+      "pose41": "shiver",
+      "paleo_visual": "arthropleura_paleo_v6"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 7,
+      "copy": [
+        "ĂN GÌ",
+        "CHƯA CHẮC"
+      ],
+      "spoken": "Các hóa thạch gợi ý một động vật ăn thực vật hoặc mùn bã, nhưng khẩu phần chính vẫn chưa chắc.",
+      "caption": "Khẩu phần còn bỏ ngỏ.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b17"
+        ],
+        "reason": "Tập giữ giới hạn khoa học: dữ kiện dùng ở đây không đủ để chốt khẩu phần chính."
+      },
+      "cause": "b17",
+      "result": "b18",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "fossil_site"
+      ],
+      "pose_intent": "Trở về mẫu đá để nhấn giới hạn bằng chứng khẩu phần.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chủ thể và bằng chứng rõ trong khung dọc.",
+      "audio_intent": "air",
+      "step": "verify",
+      "pose41": "magnify",
+      "hit": "explain",
+      "shot": "site",
+      "continuity": {
+        "world": "fossil_fieldwork",
+        "location": "fossil_site",
+        "transition": "return",
+        "why": "Trở về mẫu đá để nhấn giới hạn bằng chứng khẩu phần."
+      }
+    },
+    {
+      "act": "conclusion",
+      "move": "recover",
+      "seconds": 5,
+      "copy": [
+        "ĐIỀU CHẮC",
+        "NHẤT LÀ..."
+      ],
+      "spoken": "Điều chắc nhất: Arthropleura là động vật chân khớp lớn nhất từng sống trên cạn.",
+      "caption": "Kỷ lục của Arthropleura.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "b18",
+      "result": "b19",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "fossil_site"
+      ],
+      "pose_intent": "Cùng địa điểm khảo sát, kết luận từ hóa thạch.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chủ thể và bằng chứng rõ trong khung dọc.",
+      "audio_intent": "air",
+      "step": "verify",
+      "pose41": "turn_front",
+      "protected_reveal": "lớn nhất từng sống trên cạn.",
+      "reveal_phrase": "lớn nhất từng sống trên cạn.",
+      "hit": "reveal",
+      "shot": "site",
+      "continuity": {
+        "world": "fossil_fieldwork",
+        "location": "fossil_site",
+        "transition": "same",
+        "why": "Cùng địa điểm khảo sát, kết luận từ hóa thạch."
+      },
+      "reveal_copy": [
+        "LỚN NHẤT",
+        "TRÊN CẠN"
+      ]
+    },
+    {
+      "act": "conclusion",
+      "move": "tug",
+      "seconds": 8,
+      "copy": [
+        "XIN ĐƯỜNG",
+        "CHO CUỐN CHIẾU"
+      ],
+      "spoken": "Cục Lạ hỏi: Nếu nó đi ngang, mình có cần xin đường không? Bíp rung đuôi, trượt vào khe đá.",
+      "caption": "Xin đường cho Arthropleura.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b19",
+      "result": "b20",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "scene_ids": [
+        "fossil_site"
+      ],
+      "pose_intent": "Cùng điểm khảo sát, Bíp chạy theo rung động tới khe đá.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "inspect",
+            "rig": "shared_leg_joints"
+          },
+          {
+            "name": "bip",
+            "surface": "ground",
+            "action": "follow_vibration",
+            "rig": "skin_v3"
+          }
+        ]
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chủ thể và bằng chứng rõ trong khung dọc.",
+      "audio_intent": "comic",
+      "pose41": "slip_fall",
+      "epilogue": true,
+      "hit": "gag",
+      "shot": "gag",
+      "continuity": {
+        "world": "fossil_fieldwork",
+        "location": "fossil_site",
+        "transition": "same",
+        "why": "Cùng điểm khảo sát, Bíp chạy theo rung động tới khe đá."
+      },
+      "cast": [
+        {
+          "id": "bip",
+          "action": "follow_vibration"
+        }
+      ],
+      "humor": {
+        "kind": "physical",
+        "reason": "Bíp trượt vào khe đá khi Cục Lạ còn đang xin đường."
+      }
+    }
+  ],
+  "mise_goma": {
+    "enabled": false,
+    "reason": "tự tắt bởi preflight --fix: HOLD misegoma: 11: cảnh tạo đà dài quá 2,5 s (4.0/4.0)"
+  },
+  "ancient_life": true,
+  "paleo_realism": {
+    "mode": "reconstruction",
+    "subjects": [
+      {
+        "name": "Arthropleura sp. (phục dựng tổng hợp)",
+        "references": [
+          "https://pmc.ncbi.nlm.nih.gov/articles/PMC11463278/",
+          "https://www.repository.cam.ac.uk/items/030d9d3f-4689-46e8-8a00-e64fc31d9c89",
+          "https://www.nhm.ac.uk/discover/news/2024/october/largest-ever-millipede-head-revealed.html"
+        ],
+        "anatomy": "Thân dẹt rộng với các tấm giáp lưng chồng nhau, các thùy bên, đầu nhỏ nằm dưới giáp cổ, râu phân đốt, mắt có cuống và chân phân khớp dưới thân; hai đôi chân dưới một đơn vị giáp kép ở vùng thân điển hình, số tấm nhìn thấy chỉ minh họa.",
+        "material": "Vỏ cứng nâu ô liu, mặt giáp nổi, cạnh tối, gờ và hạt nhỏ có quy luật, ánh sáng trên trái; màu chỉ là giả định.",
+        "motion": "Sóng pha chân, chân trụ bám mặt đất khi thân tiến; chân nhấc ở pha hồi, thân nặng và ít lắc; chuyển động mô hình không phải dáng đi hóa thạch đã xác định.",
+        "scale": "Dùng ước tính 2,63 m x 0,55 m từ Davies; thanh tỷ lệ 1 m và đường đo 2,63 m trên cùng mặt phẳng hình chiếu, không gán chiều cao thật cho mascot.",
+        "habitat": "Môi trường Carboniferous xích đạo với cây thạch tùng thân cao vân vỏ, dương xỉ và mộc tặc, đất ẩm, không hoa/cỏ hiện đại; minh họa rừng đất thấp, không coi mọi mẫu đều sống đầm lầy.",
+        "uncertainty": "Hóa thạch đầu là cá thể non; ngoại suy con lớn, màu vỏ, mô mềm, số giáp hoàn chỉnh và dáng đi còn chưa biết. Cảnh tái dựng, không phải ảnh quay thật."
+      }
+    ]
+  }
+}

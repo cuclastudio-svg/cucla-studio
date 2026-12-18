@@ -1,0 +1,28 @@
+name: Cục Lạ · TikTok Inbox health
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/tiktok-inbox-health.yml']
+permissions:
+  contents: read
+jobs:
+  health:
+    runs-on: ubuntu-24.04
+    environment: cucla-control
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: distribution
+      - name: Read latest TikTok upload state (no posting)
+        working-directory: distribution
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import bootstrap, json
+          r=bootstrap.call('https://cucla-review.cucla-studio.workers.dev/v1/tt-health',{},bootstrap.internal('job'))
+          print(json.dumps(r,ensure_ascii=False))
+          PY

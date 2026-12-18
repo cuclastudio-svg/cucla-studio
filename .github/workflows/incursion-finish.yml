@@ -1,0 +1,92 @@
+name: Incursion • Assemble private master and verify 16x9
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/incursion-finish.yml']
+permissions:
+  contents: read
+  actions: read
+jobs:
+  finish:
+    if: github.repository == 'cuclastudio-svg/cucla-studio' && github.event.repository.private && contains(github.event.head_commit.message, '[incursion-finish]')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - name: Check all seven approved source reels
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for n in {1..60}; do
+            status=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs/49088367870" -q '[.head_sha,.status,.conclusion]|join(" ")')
+            [[ "$status" == "99fddfcc1f2fcd6506927d5a131757ee65fa8898 "* ]] || exit 1
+            if [[ "$status" == *" completed "* ]]; then [[ "$status" == *" success" ]] || exit 1; break; fi
+            sleep 15
+          done
+          [[ "$status" == *" success" ]]
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 49088367870
+          github-token: ${{ github.token }}
+          pattern: reel-*
+          path: reels
+      - name: Join pictures, master audio and verify every frame
+        run: |
+          for i in {0..6}; do mv "reels/reel-$i" "reels/$i"; done
+          python3 -Bu -m longform.incursion.finish48
+          ln output/Cucla_48h.mp4 master.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cucla-longform-master
+          path: master.mp4
+          compression-level: 0
+          retention-days: 14
+      - uses: actions/upload-artifact@v4
+        with:
+          name: timing-and-subtitles
+          path: |
+            output/Cucla_48h.srt
+            output/review.json
+          retention-days: 14
+      - name: Render inline 16x9
+        run: python3 -Bu -m longform.incursion.finish48 mobile
+      - name: Verified private owner only
+        if: github.run_attempt == 1
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_OWNER_USER_ID: ${{ secrets.TELEGRAM_OWNER_USER_ID }}
+        run: python3 -Bu -m longform.incursion.telegram48
+      - uses: actions/upload-artifact@v4
+        if: always() && hashFiles('telegram.json') != ''
+        with:
+          name: inline16x9-receipt
+          path: telegram.json
+          retention-days: 14
+  store:
+    needs: finish
+    if: github.run_attempt == 1
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@v4
+        with:
+          name: cucla-longform-master
+          path: input
+      - run: sudo apt-get update -qq && sudo apt-get install -y ffmpeg
+      - run: python3 -B -m longform.delivery store
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_OWNER_USER_ID: ${{ secrets.TELEGRAM_OWNER_USER_ID }}
+          TELEGRAM_LONGFORM_ARCHIVE_CHAT_ID: ${{ secrets.TELEGRAM_LONGFORM_ARCHIVE_CHAT_ID }}
+      - uses: actions/upload-artifact@v4
+        if: always() && hashFiles('checkpoint/index.json') != ''
+        with:
+          name: private-index
+          path: checkpoint/index.json
+          retention-days: 14

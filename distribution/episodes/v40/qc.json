@@ -1,0 +1,428 @@
+{
+  "status": "HOLD",
+  "publish": false,
+  "technical": {
+    "sha256": "3e0cb528aeabd07564a4bcee757cec2956bc3f1082db0d1e5ab6c63ae9a15f90",
+    "decode_ok": true,
+    "decoded_frames": 2976,
+    "checked_lead_frames": 2976,
+    "expected_frames": 2976,
+    "expected_s": 99.2,
+    "decoded_audio_samples_per_channel": 4761600,
+    "decoded_audio_s": 99.2,
+    "max_audio_pts_error_ms": 0.0003,
+    "video_s": 99.2,
+    "audio_s": 99.2,
+    "fps": "30/1",
+    "resolution": [
+      1080,
+      1920
+    ],
+    "max_pts_error_ms": 0.0003,
+    "video": {
+      "codec_name": "h264",
+      "pix_fmt": "yuv420p",
+      "width": 1080,
+      "height": 1920,
+      "nb_frames": "2976",
+      "avg_frame_rate": "30/1"
+    },
+    "audio": {
+      "codec_name": "aac",
+      "sample_rate": "48000",
+      "channels": 2,
+      "channel_layout": "stereo"
+    },
+    "loudnorm_input": {
+      "input_i": "-15.52",
+      "input_tp": "-2.20",
+      "input_lra": "3.20",
+      "input_thresh": "-26.18"
+    },
+    "black_frames": [],
+    "freeze_frames": [],
+    "unexpected_freezes": [],
+    "motion": {
+      "start_frame": 0,
+      "end_exclusive": 2976,
+      "intervals": 2975,
+      "mean_y_delta": 0.50092,
+      "median_y_delta": 0.06175,
+      "max_y_delta": 17.6049,
+      "scene_candidates": 0,
+      "low_motion_review": [
+        [
+          187,
+          212
+        ],
+        [
+          213,
+          240
+        ],
+        [
+          578,
+          602
+        ],
+        [
+          2529,
+          2557
+        ]
+      ],
+      "scenes": [
+        {
+          "scene_id": "s1",
+          "start_frame": 0,
+          "end_exclusive": 514,
+          "intervals": 513,
+          "mean_y_delta": 1.60997,
+          "median_y_delta": 0.77792,
+          "max_y_delta": 17.6049,
+          "scene_candidates": 0,
+          "low_motion_review": [
+            [
+              187,
+              212
+            ],
+            [
+              213,
+              240
+            ]
+          ]
+        },
+        {
+          "scene_id": "s2",
+          "start_frame": 514,
+          "end_exclusive": 2458,
+          "intervals": 1943,
+          "mean_y_delta": 0.29461,
+          "median_y_delta": 0.08319,
+          "max_y_delta": 8.20797,
+          "scene_candidates": 0,
+          "low_motion_review": [
+            [
+              578,
+              602
+            ]
+          ]
+        },
+        {
+          "scene_id": "s3",
+          "start_frame": 2458,
+          "end_exclusive": 2564,
+          "intervals": 105,
+          "mean_y_delta": 0.09375,
+          "median_y_delta": 0.0192,
+          "max_y_delta": 1.97141,
+          "scene_candidates": 0,
+          "low_motion_review": [
+            [
+              2529,
+              2557
+            ]
+          ]
+        },
+        {
+          "scene_id": "s4",
+          "start_frame": 2564,
+          "end_exclusive": 2672,
+          "intervals": 107,
+          "mean_y_delta": 0.11877,
+          "median_y_delta": 0.03858,
+          "max_y_delta": 1.84375,
+          "scene_candidates": 0,
+          "low_motion_review": []
+        },
+        {
+          "scene_id": "s5",
+          "start_frame": 2672,
+          "end_exclusive": 2976,
+          "intervals": 303,
+          "mean_y_delta": 0.11373,
+          "median_y_delta": 0.02979,
+          "max_y_delta": 3.39363,
+          "scene_candidates": 0,
+          "low_motion_review": []
+        }
+      ],
+      "beats": [
+        {
+          "beat_id": "b01",
+          "scene_id": "s1",
+          "start_frame": 0,
+          "end_exclusive": 116,
+          "intervals": 115,
+          "mean_y_delta": 0.13777,
+          "median_y_delta": 0.03524,
+          "max_y_delta": 2.98917,
+          "scene_candidates": 0,
+          "low_motion_review": []
+        },
+        {
+          "beat_id": "b02",
+          "scene_id": "s1",
+          "start_frame": 116,
+          "end_exclusive": 249,
+          "intervals": 132,
+          "mean_y_delta": 0.09594,
+          "median_y_delta": 0.01734,
+          "max_y_delta": 1.79599,
+          "scene_candidates": 0,
+          "low_motion_review": [
+            [
+              187,
+              212
+            ],
+            [
+              213,
+              240
+            ]
+          ]
+        },
+        {
+          "beat_id": "b03",
+          "scene_id": "s1",
+          "start_frame": 249,
+          "end_exclusive": 324,
+          "intervals": 74,
+          "mean_y_delta": 3.24668,
+          "median_y_delta": 3.80175,
+          "max_y_delta": 6.31318,
+          "scene_candidates": 0,
+          "low_motion_review": []
+        },
+        {
+          "beat_id": "b04",
+          "scene_id": "s1",
+          "start_frame": 324,
+          "end_exclusive": 514,
+          "intervals": 189,
+          "mean_y_delta": 2.81521,
+          "median_y_delta": 3.2883,
+          "max_y_delta": 5.38438,
+          "scene_candidates": 0,
+          "low_motion_review": []
+        },
+        {
+          "beat_id": "b05",
+          "scene_id": "s2",
+          "start_frame": 514,
+          "end_exclusive": 694,
+          "intervals": 179,
+          "mean_y_delta": 0.15443,
+          "median_y_delta": 0.03589,
+          "max_y_delta": 4.53479,
+          "scene_candidates": 0,
+          "low_motion_review": [
+            [
+              578,
+              602
+            ]
+          ]
+        },
+        {
+          "beat_id": "b06",
+          "scene_id": "s2",
+          "start_frame": 694,
+          "end_exclusive": 894,
+          "intervals": 199,
+          "mean_y_delta": 0.12193,
+          "median_y_delta": 0.03082,
+          "max_y_delta": 2.78083,
+          "scene_candidates": 0,
+          "low_motion_review": []
+        },
+        {
+          "beat_id": "b07",
+          "scene_id": "s2",
+          "start_frame": 894,
+          "end_exclusive": 1036,
+          "intervals": 141,
+          "mean_y_delta": 0.10563,
+          "median_y_delta": 0.0326,
+          "max_y_delta": 1.57885,
+          "scene_candidates": 0,
+          "low_motion_review": []
+        },
+        {
+          "beat_id": "b08",
+          "scene_id": "s2",
+          "start_frame": 1036,
+          "end_exclusive": 1221,
+          "intervals": 184,
+          "mean_y_delta": 0.09955,
+          "median_y_delta": 0.03353,
+          "max_y_delta": 2.16363,
+          "scene_candidates": 0,
+          "low_motion_review": []
+        },
+        {
+          "beat_id": "b09",
+          "scene_id": "s2",
+          "start_frame": 1221,
+          "end_exclusive": 1334,
+          "intervals": 112,
+          "mean_y_delta": 0.14523,
+          "median_y_delta": 0.04203,
+          "max_y_delta": 2.41431,
+          "scene_candidates": 0,
+          "low_motion_review": []
+        },
+        {
+          "beat_id": "b10",
+          "scene_id": "s2",
+          "start_frame": 1334,
+          "end_exclusive": 1474,
+          "intervals": 139,
+          "mean_y_delta": 0.13977,
+          "median_y_delta": 0.03286,
+          "max_y_delta": 2.85769,
+          "scene_candidates": 0,
+          "low_motion_review": []
+        },
+        {
+          "beat_id": "b11",
+          "scene_id": "s2",
+          "start_frame": 1474,
+          "end_exclusive": 1628,
+          "intervals": 153,
+          "mean_y_delta": 0.17767,
+          "median_y_delta": 0.11384,
+          "max_y_delta": 2.59076,
+          "scene_candidates": 0,
+          "low_motion_review": []
+        },
+        {
+          "beat_id": "b12",
+          "scene_id": "s2",
+          "start_frame": 1628,
+          "end_exclusive": 1725,
+          "intervals": 96,
+          "mean_y_delta": 0.30851,
+          "median_y_delta": 0.27468,
+          "max_y_delta": 2.72844,
+          "scene_candidates": 0,
+          "low_motion_review": []
+        },
+        {
+          "beat_id": "b13",
+          "scene_id": "s2",
+          "start_frame": 1725,
+          "end_exclusive": 1875,
+          "intervals": 149,
+          "mean_y_delta": 0.83246,
+          "median_y_delta": 0.93592,
+          "max_y_delta": 3.63922,
+          "scene_candidates": 0,
+          "low_motion_review": []
+        },
+        {
+          "beat_id": "b14",
+          "scene_id": "s2",
+          "start_frame": 1875,
+          "end_exclusive": 2007,
+          "intervals": 131,
+          "mean_y_delta": 0.13872,
+          "median_y_delta": 0.04439,
+          "max_y_delta": 2.38972,
+          "scene_candidates": 0,
+          "low_motion_review": []
+        },
+        {
+          "beat_id": "b15",
+          "scene_id": "s2",
+          "start_frame": 2007,
+          "end_exclusive": 2072,
+          "intervals": 64,
+          "mean_y_delta": 0.13701,
+          "median_y_delta": 0.03204,
+          "max_y_delta": 2.66523,
+          "scene_candidates": 0,
+          "low_motion_review": []
+        },
+        {
+          "beat_id": "b16",
+          "scene_id": "s2",
+          "start_frame": 2072,
+          "end_exclusive": 2264,
+          "intervals": 191,
+          "mean_y_delta": 0.5128,
+          "median_y_delta": 0.51318,
+          "max_y_delta": 2.88755,
+          "scene_candidates": 0,
+          "low_motion_review": []
+        },
+        {
+          "beat_id": "b17",
+          "scene_id": "s2",
+          "start_frame": 2264,
+          "end_exclusive": 2458,
+          "intervals": 193,
+          "mean_y_delta": 0.49845,
+          "median_y_delta": 0.487,
+          "max_y_delta": 2.94047,
+          "scene_candidates": 0,
+          "low_motion_review": []
+        },
+        {
+          "beat_id": "b18",
+          "scene_id": "s3",
+          "start_frame": 2458,
+          "end_exclusive": 2564,
+          "intervals": 105,
+          "mean_y_delta": 0.09375,
+          "median_y_delta": 0.0192,
+          "max_y_delta": 1.97141,
+          "scene_candidates": 0,
+          "low_motion_review": [
+            [
+              2529,
+              2557
+            ]
+          ]
+        },
+        {
+          "beat_id": "b19",
+          "scene_id": "s4",
+          "start_frame": 2564,
+          "end_exclusive": 2672,
+          "intervals": 107,
+          "mean_y_delta": 0.11877,
+          "median_y_delta": 0.03858,
+          "max_y_delta": 1.84375,
+          "scene_candidates": 0,
+          "low_motion_review": []
+        },
+        {
+          "beat_id": "b20",
+          "scene_id": "s5",
+          "start_frame": 2672,
+          "end_exclusive": 2976,
+          "intervals": 303,
+          "mean_y_delta": 0.11373,
+          "median_y_delta": 0.02979,
+          "max_y_delta": 3.39363,
+          "scene_candidates": 0,
+          "low_motion_review": []
+        }
+      ],
+      "peaks": []
+    },
+    "checks": {
+      "decoded_audio_timing": true,
+      "lead_coverage": true,
+      "resolution": true,
+      "streams": true,
+      "frame_count": true,
+      "fps": true,
+      "duration": true,
+      "sync": true,
+      "faststart": true,
+      "no_black": true,
+      "no_freeze": true,
+      "loudness": true,
+      "true_peak": true
+    },
+    "errors": []
+  },
+  "voice_sha256": "5b5fa00efa16b4e7258c9ade1579e3e139afca6909387273a6d3b357c2b634d5"
+}

@@ -1,0 +1,115 @@
+{
+  "slug": "quan_tinh",
+  "title": "Sao tàu phanh mà người lao tới?",
+  "mood": "rush",
+  "sources": [
+    "https://openstax.org/books/physics/pages/4-2-newtons-first-law-of-motion-inertia"
+  ],
+  "beats": [
+    {
+      "role": "hook",
+      "seconds": 2.5,
+      "place": "tram",
+      "action": "ride",
+      "sound": "train",
+      "hit": 0.18,
+      "copy": [
+        "TÀU PHANH",
+        "AI ĐẨY MÌNH?"
+      ],
+      "caption": "Có ai đứng sau đâu!",
+      "spoken": "Tàu phanh, sao mình lại chúi tới?",
+      "energy": 0.78
+    },
+    {
+      "role": "setup",
+      "seconds": 2.5,
+      "place": "tram",
+      "action": "cruise",
+      "sound": "ding",
+      "hit": 0.35,
+      "copy": [
+        "TÀU ĐANG CHẠY",
+        "MÌNH CŨNG VẬY"
+      ],
+      "caption": "Đứng im so với toa tàu.",
+      "spoken": "Mình đứng yên trong toa, nhưng vẫn đi cùng tàu.",
+      "energy": 0.42
+    },
+    {
+      "role": "turn",
+      "seconds": 2.3,
+      "place": "tram",
+      "action": "brake",
+      "sound": "brake",
+      "hit": 0.13,
+      "copy": [
+        "PHANH GẤP!",
+        "ÚI DA…"
+      ],
+      "caption": "Sàn tàu chậm lại.",
+      "spoken": "Tàu phanh gấp. Úi da!",
+      "energy": 1
+    },
+    {
+      "role": "detail",
+      "seconds": 2.9,
+      "place": "tram",
+      "action": "shoe",
+      "sound": "slide",
+      "hit": 0.22,
+      "copy": [
+        "CHÂN CHẬM LẠI",
+        "THEO SÀN"
+      ],
+      "caption": "Nhờ ma sát dưới đế giày.",
+      "spoken": "Ma sát với sàn làm chân mình chậm lại.",
+      "energy": 0.58
+    },
+    {
+      "role": "explain",
+      "seconds": 3.1,
+      "place": "tram",
+      "action": "drift",
+      "sound": "swish",
+      "hit": 0.44,
+      "copy": [
+        "THÂN TRÊN",
+        "VẪN LAO TỚI"
+      ],
+      "caption": "Cơ thể có xu hướng giữ vận tốc cũ.",
+      "spoken": "Thân trên vẫn có xu hướng giữ vận tốc lúc nãy.",
+      "energy": 0.82
+    },
+    {
+      "role": "explain",
+      "seconds": 2.6,
+      "place": "tram",
+      "action": "recover",
+      "sound": "thump",
+      "hit": 0.21,
+      "copy": [
+        "ĐÓ LÀ",
+        "QUÁN TÍNH"
+      ],
+      "caption": "Chẳng có ai đẩy từ sau.",
+      "spoken": "Đó là quán tính. Chẳng ai đẩy cả.",
+      "energy": 0.4
+    },
+    {
+      "role": "payoff",
+      "seconds": 3.1,
+      "place": "tram",
+      "action": "tug",
+      "sound": "fabric",
+      "hit": 0.41,
+      "copy": [
+        "GIỮ ĐƯỢC",
+        "CÁI QUẦN!"
+      ],
+      "caption": "Lần sau nhớ bám tay vịn.",
+      "spoken": "May mà giữ được quần! Lần sau nhớ bám tay vịn.",
+      "energy": 0.89
+    }
+  ]
+}

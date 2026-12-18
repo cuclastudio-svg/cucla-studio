@@ -1,0 +1,46 @@
+name: Cục Lạ · Cập nhật riêng bìa đã duyệt
+on:
+  push:
+    branches: [main]
+    paths: ['production/cover_delivery_retry.json']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: cover-only-review
+  cancel-in-progress: false
+jobs:
+  deliver:
+    if: github.repository == 'cuclastudio-svg/cucla-studio'
+    runs-on: ubuntu-24.04
+    environment: cucla-control
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify explicit cover-only retry and download already generated JPEG
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python -c 'import json; d=json.load(open("production/cover_delivery_retry.json")); assert d["run_id"]==49362325201 and d["slug"]=="arthropleura" and d["version"]==7 and not d["publish_now"]'
+          mkdir -p work/cover-revision
+          gh run download 49362325201 -n arthropleura-v7-cover-only -D work/cover-revision
+          python - <<'PY'
+          import json,hashlib
+          from pathlib import Path
+          p=Path("work/cover-revision")
+          m=json.loads((p/"request.json").read_text())["manifest"]
+          assert m["episode"]=="arthropleura" and m["version"]==7 and m["sha256"]=="5ac0608f989cbb5487b73376f9aaf34675ae78108ea43b11b277c973bc70809d"
+          assert hashlib.sha256((p/"cover.jpg").read_bytes()).hexdigest()==m["media"]["thumbnail"]["sha256"]
+          PY
+      - name: Register cover only with protected deployment credential
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python studio/v8/tools/cover_revision.py register
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cover-retry-receipt
+          path: work/cover-revision/receipt.json
+          if-no-files-found: ignore

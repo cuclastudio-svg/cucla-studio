@@ -1,0 +1,644 @@
+{
+  "schema": 1,
+  "version": "1.1",
+  "date": "2026-12-16",
+  "production_enabled": false,
+  "view_convention": "left/right = character's own anatomical side shown to camera; angles measured from front; pitch separate from yaw",
+  "asset_contract": {
+    "format": "RGBA PNG or editable SVG",
+    "alpha": true,
+    "ground_anchor": "per-sprite normalized coordinates",
+    "required": [
+      "source_sha",
+      "view",
+      "pose",
+      "anchor",
+      "approval",
+      "qc"
+    ],
+    "no_mirror_asymmetric": true,
+    "no_squash_to_fake_view": true
+  },
+  "characters": {
+    "cucla": {
+      "name": "Cục Lạ",
+      "height_cm": 110,
+      "source": "studio/v8/avatar.py",
+      "source_sha": "199c8019b3195da0210c4f1a6d7795f6a8ec3511",
+      "approved_reference": [
+        "visual_v22/review/cucla_v21_reference.jpg",
+        "visual_v22/review/approved_10_angles.jpg"
+      ],
+      "status": "retired_v1_registry",
+      "poses": [
+        "idle",
+        "sit",
+        "sleep_side",
+        "sleep_back",
+        "crouch",
+        "walk",
+        "run",
+        "point",
+        "look_back",
+        "reach",
+        "lean",
+        "fall"
+      ],
+      "views": {
+        "front": {
+          "status": "HOLD",
+          "file": null
+        },
+        "front_left_45": {
+          "status": "HOLD",
+          "file": null
+        },
+        "left_90": {
+          "status": "HOLD",
+          "file": null
+        },
+        "rear_left_135": {
+          "status": "HOLD",
+          "file": null
+        },
+        "back": {
+          "status": "HOLD",
+          "file": null
+        },
+        "rear_right_135": {
+          "status": "HOLD",
+          "file": null
+        },
+        "right_90": {
+          "status": "HOLD",
+          "file": null
+        },
+        "front_right_45": {
+          "status": "HOLD",
+          "file": null
+        },
+        "high_30": {
+          "status": "HOLD",
+          "file": null
+        },
+        "low_30": {
+          "status": "HOLD",
+          "file": null
+        },
+        "top_90": {
+          "status": "HOLD",
+          "file": null
+        },
+        "over_shoulder": {
+          "status": "HOLD",
+          "file": null
+        }
+      },
+      "legacy_view": {
+        "status": "retired_no_fallback",
+        "renderer": "studio/v8/player14.py"
+      },
+      "anatomy_lock": {
+        "eye_count": 1,
+        "mouth_count": 0,
+        "expression_channels": [
+          "single_eye_gaze",
+          "single_eyelid",
+          "head_tilt",
+          "body_gesture"
+        ],
+        "rear_view_eye_occlusion_allowed": true
+      }
+    },
+    "bip": {
+      "name": "Bíp",
+      "height_cm": 40,
+      "source": "characters/cast_v3/bip.png",
+      "source_sha": "87b605acbacebb18eb0f26c734b387b86e27ca89",
+      "status": "concept_sheet_pending_QC_not_imported",
+      "poses": [
+        "stand",
+        "sit",
+        "lie",
+        "sleep",
+        "walk",
+        "run",
+        "jump",
+        "sniff",
+        "tail_wag",
+        "alert",
+        "look_up"
+      ],
+      "views": {
+        "front": {
+          "status": "HOLD",
+          "file": null
+        },
+        "front_left_45": {
+          "status": "HOLD",
+          "file": null
+        },
+        "left_90": {
+          "status": "HOLD",
+          "file": null
+        },
+        "rear_left_135": {
+          "status": "HOLD",
+          "file": null
+        },
+        "back": {
+          "status": "HOLD",
+          "file": null
+        },
+        "rear_right_135": {
+          "status": "HOLD",
+          "file": null
+        },
+        "right_90": {
+          "status": "HOLD",
+          "file": null
+        },
+        "front_right_45": {
+          "status": "HOLD",
+          "file": null
+        },
+        "high_30": {
+          "status": "HOLD",
+          "file": null
+        },
+        "low_30": {
+          "status": "HOLD",
+          "file": null
+        },
+        "top_90": {
+          "status": "HOLD",
+          "file": null
+        },
+        "over_shoulder": {
+          "status": "HOLD",
+          "file": null
+        }
+      },
+      "legacy_view": {
+        "status": "active_existing_renderer",
+        "renderer": "studio/v8/skin_v3.py"
+      },
+      "anatomy_lock": {
+        "leg_count": 4,
+        "locomotion": "quadruped",
+        "human_hands": false,
+        "bipedal_stance": false,
+        "occluded_legs_allowed": true,
+        "airborne_or_lifted_legs_during_natural_gait_allowed": true,
+        "gender": "unspecified"
+      }
+    },
+    "tin": {
+      "name": "Bác Tín",
+      "height_cm": 155,
+      "source": "characters/cast_v3/tin.png",
+      "source_sha": "42caabce7a46993b53e9559f8748b824964c137e",
+      "status": "source_verified_redraw_pending",
+      "poses": [
+        "stand",
+        "sit",
+        "walk",
+        "talk",
+        "listen",
+        "reach",
+        "lean",
+        "crouch"
+      ],
+      "views": {
+        "front": {
+          "status": "HOLD",
+          "file": null
+        },
+        "front_left_45": {
+          "status": "HOLD",
+          "file": null
+        },
+        "left_90": {
+          "status": "HOLD",
+          "file": null
+        },
+        "rear_left_135": {
+          "status": "HOLD",
+          "file": null
+        },
+        "back": {
+          "status": "HOLD",
+          "file": null
+        },
+        "rear_right_135": {
+          "status": "HOLD",
+          "file": null
+        },
+        "right_90": {
+          "status": "HOLD",
+          "file": null
+        },
+        "front_right_45": {
+          "status": "HOLD",
+          "file": null
+        },
+        "high_30": {
+          "status": "HOLD",
+          "file": null
+        },
+        "low_30": {
+          "status": "HOLD",
+          "file": null
+        },
+        "top_90": {
+          "status": "HOLD",
+          "file": null
+        },
+        "over_shoulder": {
+          "status": "HOLD",
+          "file": null
+        }
+      },
+      "legacy_view": {
+        "status": "active_existing_renderer",
+        "renderer": "studio/v8/skin_v3.py"
+      }
+    },
+    "lam": {
+      "name": "Chị Lam",
+      "height_cm": 168,
+      "source": "characters/cast_v3/lam.png",
+      "source_sha": "504e08d4c73390c497b6a1473a8d76475ca15caf",
+      "status": "source_verified_redraw_pending",
+      "poses": [
+        "stand",
+        "sit",
+        "walk",
+        "talk",
+        "listen",
+        "reach",
+        "lean",
+        "crouch"
+      ],
+      "views": {
+        "front": {
+          "status": "HOLD",
+          "file": null
+        },
+        "front_left_45": {
+          "status": "HOLD",
+          "file": null
+        },
+        "left_90": {
+          "status": "HOLD",
+          "file": null
+        },
+        "rear_left_135": {
+          "status": "HOLD",
+          "file": null
+        },
+        "back": {
+          "status": "HOLD",
+          "file": null
+        },
+        "rear_right_135": {
+          "status": "HOLD",
+          "file": null
+        },
+        "right_90": {
+          "status": "HOLD",
+          "file": null
+        },
+        "front_right_45": {
+          "status": "HOLD",
+          "file": null
+        },
+        "high_30": {
+          "status": "HOLD",
+          "file": null
+        },
+        "low_30": {
+          "status": "HOLD",
+          "file": null
+        },
+        "top_90": {
+          "status": "HOLD",
+          "file": null
+        },
+        "over_shoulder": {
+          "status": "HOLD",
+          "file": null
+        }
+      },
+      "legacy_view": {
+        "status": "active_existing_renderer",
+        "renderer": "studio/v8/skin_v3.py"
+      }
+    },
+    "dau": {
+      "name": "Anh Dấu",
+      "height_cm": 165,
+      "source": "characters/cast_v3/dau.png",
+      "source_sha": "cd4f9aa7c68383d9e8b4a0a09cf21e62f6bc3b1c",
+      "status": "source_verified_redraw_pending",
+      "poses": [
+        "stand",
+        "sit",
+        "walk",
+        "talk",
+        "listen",
+        "reach",
+        "lean",
+        "crouch"
+      ],
+      "views": {
+        "front": {
+          "status": "HOLD",
+          "file": null
+        },
+        "front_left_45": {
+          "status": "HOLD",
+          "file": null
+        },
+        "left_90": {
+          "status": "HOLD",
+          "file": null
+        },
+        "rear_left_135": {
+          "status": "HOLD",
+          "file": null
+        },
+        "back": {
+          "status": "HOLD",
+          "file": null
+        },
+        "rear_right_135": {
+          "status": "HOLD",
+          "file": null
+        },
+        "right_90": {
+          "status": "HOLD",
+          "file": null
+        },
+        "front_right_45": {
+          "status": "HOLD",
+          "file": null
+        },
+        "high_30": {
+          "status": "HOLD",
+          "file": null
+        },
+        "low_30": {
+          "status": "HOLD",
+          "file": null
+        },
+        "top_90": {
+          "status": "HOLD",
+          "file": null
+        },
+        "over_shoulder": {
+          "status": "HOLD",
+          "file": null
+        }
+      },
+      "legacy_view": {
+        "status": "active_existing_renderer",
+        "renderer": "studio/v8/skin_v3.py"
+      }
+    },
+    "nhip": {
+      "name": "Bé Nhịp",
+      "height_cm": 157,
+      "source": "characters/cast_v3/nhip.png",
+      "source_sha": "4465fb4f23ed6d27aeaf2b08e78d61eee0c817ed",
+      "status": "source_verified_redraw_pending",
+      "poses": [
+        "stand",
+        "sit",
+        "walk",
+        "talk",
+        "listen",
+        "reach",
+        "lean",
+        "crouch"
+      ],
+      "views": {
+        "front": {
+          "status": "HOLD",
+          "file": null
+        },
+        "front_left_45": {
+          "status": "HOLD",
+          "file": null
+        },
+        "left_90": {
+          "status": "HOLD",
+          "file": null
+        },
+        "rear_left_135": {
+          "status": "HOLD",
+          "file": null
+        },
+        "back": {
+          "status": "HOLD",
+          "file": null
+        },
+        "rear_right_135": {
+          "status": "HOLD",
+          "file": null
+        },
+        "right_90": {
+          "status": "HOLD",
+          "file": null
+        },
+        "front_right_45": {
+          "status": "HOLD",
+          "file": null
+        },
+        "high_30": {
+          "status": "HOLD",
+          "file": null
+        },
+        "low_30": {
+          "status": "HOLD",
+          "file": null
+        },
+        "top_90": {
+          "status": "HOLD",
+          "file": null
+        },
+        "over_shoulder": {
+          "status": "HOLD",
+          "file": null
+        }
+      },
+      "legacy_view": {
+        "status": "active_existing_renderer",
+        "renderer": "studio/v8/skin_v3.py"
+      }
+    },
+    "vien": {
+      "name": "Anh Viễn",
+      "height_cm": 182,
+      "source": "characters/cast_v3/vien.png",
+      "source_sha": "81cca399bf0835a3ee794dac06903baf7ee0750b",
+      "status": "source_verified_redraw_pending",
+      "poses": [
+        "stand",
+        "sit",
+        "walk",
+        "talk",
+        "listen",
+        "reach",
+        "lean",
+        "crouch"
+      ],
+      "views": {
+        "front": {
+          "status": "HOLD",
+          "file": null
+        },
+        "front_left_45": {
+          "status": "HOLD",
+          "file": null
+        },
+        "left_90": {
+          "status": "HOLD",
+          "file": null
+        },
+        "rear_left_135": {
+          "status": "HOLD",
+          "file": null
+        },
+        "back": {
+          "status": "HOLD",
+          "file": null
+        },
+        "rear_right_135": {
+          "status": "HOLD",
+          "file": null
+        },
+        "right_90": {
+          "status": "HOLD",
+          "file": null
+        },
+        "front_right_45": {
+          "status": "HOLD",
+          "file": null
+        },
+        "high_30": {
+          "status": "HOLD",
+          "file": null
+        },
+        "low_30": {
+          "status": "HOLD",
+          "file": null
+        },
+        "top_90": {
+          "status": "HOLD",
+          "file": null
+        },
+        "over_shoulder": {
+          "status": "HOLD",
+          "file": null
+        }
+      },
+      "legacy_view": {
+        "status": "active_existing_renderer",
+        "renderer": "studio/v8/skin_v3.py"
+      }
+    },
+    "mam": {
+      "name": "Bà Mầm",
+      "height_cm": 148,
+      "source": "characters/cast_v3/mam.png",
+      "source_sha": "5c093d148d395145af81c810ec54ca6452e525cb",
+      "status": "source_verified_redraw_pending",
+      "poses": [
+        "stand",
+        "sit",
+        "walk",
+        "talk",
+        "listen",
+        "reach",
+        "lean",
+        "crouch"
+      ],
+      "views": {
+        "front": {
+          "status": "HOLD",
+          "file": null
+        },
+        "front_left_45": {
+          "status": "HOLD",
+          "file": null
+        },
+        "left_90": {
+          "status": "HOLD",
+          "file": null
+        },
+        "rear_left_135": {
+          "status": "HOLD",
+          "file": null
+        },
+        "back": {
+          "status": "HOLD",
+          "file": null
+        },
+        "rear_right_135": {
+          "status": "HOLD",
+          "file": null
+        },
+        "right_90": {
+          "status": "HOLD",
+          "file": null
+        },
+        "front_right_45": {
+          "status": "HOLD",
+          "file": null
+        },
+        "high_30": {
+          "status": "HOLD",
+          "file": null
+        },
+        "low_30": {
+          "status": "HOLD",
+          "file": null
+        },
+        "top_90": {
+          "status": "HOLD",
+          "file": null
+        },
+        "over_shoulder": {
+          "status": "HOLD",
+          "file": null
+        }
+      },
+      "legacy_view": {
+        "status": "active_existing_renderer",
+        "renderer": "studio/v8/skin_v3.py"
+      }
+    }
+  },
+  "shorts_priority": [
+    "cucla",
+    "bip"
+  ],
+  "longform_cast": [
+    "cucla",
+    "bip",
+    "tin",
+    "lam",
+    "dau",
+    "nhip",
+    "vien",
+    "mam"
+  ],
+  "art_direction": {
+    "document": "characters/multiview_v1/ART_DIRECTION.md",
+    "status": "design_guideline_only",
+    "preserve_locked_character_sources": true
+  },
+  "status": "superseded_by_cucla_v22",
+  "active_manifest": "visual_v22/manifest.json"
+}

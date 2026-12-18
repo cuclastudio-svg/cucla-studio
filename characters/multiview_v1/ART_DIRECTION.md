@@ -1,0 +1,12 @@
+# RETIRED FOR CỤC LẠ — visual V2.2
+Dàn nhân vật/Bíp được bảo toàn; bản thiết kế Cục Lạ V1 đã rút khỏi main. Xem [registry mới](../../visual_v22/README.md). Các mô tả dưới đây chỉ là lịch sử, không nhập lại/không dùng cho tập mới.
+
+# Art direction — Cinematic 2D / Stylized Cel-Shading
+Owner feedback 2026-12-16. This is a design standard, not a new renderer or approved production asset.
+## Non-negotiable character anatomy
+Cục Lạ has exactly ONE eye and NO mouth in every pose, expression and angle. Rear/occluded views may hide the eye. Never draw a smile, teeth, tongue, mouth/lip-sync, second eye or two closed-eye arcs. Express speech with the single eye, eyelid, head tilt and body gesture; character dialogue box follows speech audio in Tần Số 47.
+Bíp has exactly FOUR legs, a quadruped stance and gait; never add limbs or human hands, never stand or walk as a biped. Natural occlusion, lifted paws in gait and airborne frames are valid; do not force all four paws visible or planted at once. Preserve yellow backward cap, yellow eyes, blue body, cream muzzle, gold chain, yellow markings and zigzag tail from locked bip.png. No gender labels. Reject previous mixed sheets changing cap/eyes or showing biped anatomy.
+## Visual direction
+Keep character geometry, proportions, palette and thick angular linework; no redesign or realistic 3D conversion. Improve the SET: painted/faceted 2D scenic backgrounds with foreground, midground, background, consistent horizon, vanishing points, scale and occlusion. Establish a location layout before drawing alternate camera angles. Use contact shadows and a motivated light direction matching all layers. Distant elements lower contrast/detail; foreground may frame or partially occlude actors. Use restrained parallax only when the camera moves; never use parallax instead of perspective. Alternate wide, medium, close and over-shoulder shots by story purpose. No row of actors facing camera without motivation.
+## Pilot proposal
+Same locked characters in three tests: shoreline discovery (wide and ground contact), radio room conversation (depth, eyelines and anchored dialogue), quiet sunset (rear views and atmosphere). Short 9:16 keeps its existing caption/brand/edit system; long 16:9 narrator has no subtitles and character speech has local text boxes. The sample scene illustrations are concept references, not actual renderer output. No global palette, editing or production changes until visual and motion QA passes. Existing production remains unchanged.

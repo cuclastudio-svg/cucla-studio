@@ -1,0 +1,86 @@
+name: Cục Lạ · Private longform master
+on:
+  push:
+    branches: [main]
+    paths: ['longform/archive-source.json']
+  workflow_dispatch:
+    inputs:
+      source_run:
+        description: "Run ID containing cucla-longform-master/master.mp4 (empty for restore)"
+        required: false
+        type: string
+      checkpoint_run:
+        description: "Previous archive run ID for resume or restore"
+        required: false
+        type: string
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: cucla-private-master
+  cancel-in-progress: false
+jobs:
+  master:
+    if: github.ref == 'refs/heads/main' && github.repository == 'cuclastudio-svg/cucla-studio' && github.event.repository.private
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - id: select
+        env:
+          REQUEST: ${{ inputs.source_run }}
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == push ]]; then
+            REQUEST=$(jq -er '.run | select(type=="number")' longform/archive-source.json)
+            [[ "$REQUEST" =~ ^[0-9]+$ ]] || exit 1
+          fi
+          echo "source=$REQUEST" >> "$GITHUB_OUTPUT"
+      - name: Check inputs and run offline tests
+        env:
+          SOURCE: ${{ steps.select.outputs.source }}
+          PREVIOUS: ${{ inputs.checkpoint_run }}
+        run: |
+          [[ -n "$SOURCE$PREVIOUS" && "$SOURCE" =~ ^[0-9]*$ && "$PREVIOUS" =~ ^[0-9]*$ ]] || exit 1
+          python -B -m unittest longform.test_archive longform.test_master
+      - if: steps.select.outputs.source != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: cucla-longform-master
+          path: input
+          github-token: ${{ github.token }}
+          run-id: ${{ steps.select.outputs.source }}
+      - if: inputs.checkpoint_run != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: private-index
+          path: checkpoint
+          github-token: ${{ github.token }}
+          run-id: ${{ inputs.checkpoint_run }}
+      - name: Archive or restore
+        env:
+          SOURCE: ${{ steps.select.outputs.source }}
+          PREVIOUS: ${{ inputs.checkpoint_run }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_OWNER_USER_ID: ${{ secrets.TELEGRAM_OWNER_USER_ID }}
+          TELEGRAM_LONGFORM_ARCHIVE_CHAT_ID: ${{ secrets.TELEGRAM_LONGFORM_ARCHIVE_CHAT_ID }}
+        run: |
+          if [[ -n "$PREVIOUS" ]]; then test -s checkpoint/index.json; fi
+          args=()
+          if [[ -n "$SOURCE" ]]; then args=(--source input/master.mp4); fi
+          python -B -m longform.master checkpoint/index.json restored.mp4 "${args[@]}"
+      - if: always() && hashFiles('checkpoint/index.json') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: private-index
+          path: checkpoint/index.json
+          retention-days: 14
+          overwrite: true
+      - if: success() && inputs.source_run == ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: restored-master
+          path: restored.mp4
+          retention-days: 1
+          compression-level: 0

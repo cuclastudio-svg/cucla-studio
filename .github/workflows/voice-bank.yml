@@ -1,0 +1,72 @@
+name: Elio · Kho giọng
+on:
+  push:
+    branches: [main]
+    paths: ['approved-voice/incursion/run-free-once.json']
+  workflow_dispatch:
+    inputs:
+      cast:
+        description: 'Giọng nhân vật phim dài: tên tập trong series/tan_so_47/phim (vd T01). Mỗi nhân vật một lượt cho trọn tập. Để trống = kho Elio như cũ'
+        default: ''
+        required: false
+        type: string
+      video:
+        description: Approved folder in approved-voice
+        default: vach_da
+        required: true
+        type: string
+      free:
+        description: Create once on miss after checking free quota
+        type: boolean
+        default: false
+concurrency:
+  group: cucla-gemini-project
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  store:
+    if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/cucla-v38-cal-orcko-20261212'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: voice-bank
+          path: voice-bank
+      - name: Giọng nhân vật phim dài
+        if: inputs.cast != ''
+        env:
+          CAST: ${{ inputs.cast }}
+          CUCLA_TTS_RPD: '40'  # chủ kênh cho mở 16/12/2026; Google báo 429 là dừng
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          [[ "$CAST" =~ ^T[0-9]{2}$ ]]
+          git -C voice-bank config user.name github-actions
+          git -C voice-bank config user.email github-actions[bot]@users.noreply.github.com
+          python -m unittest engine.test_cast_voice
+          python -m engine.cast_voice film "series/tan_so_47/phim/$CAST.txt"
+      - name: Verify, reserve, acquire and persist
+        if: inputs.cast == ''
+        env:
+          VIDEO: ${{ github.event_name == 'push' && 'incursion' || inputs.video }}
+          FREE: ${{ github.event_name == 'push' || inputs.free }}
+          GEMINI_API_KEY: ${{ (github.event_name == 'push' || inputs.free) && secrets.GEMINI_API_KEY || '' }}
+        run: |
+          git -C voice-bank config user.name github-actions
+          git -C voice-bank config user.email github-actions[bot]@users.noreply.github.com
+          python -m engine.voice_job
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: verified-voice
+          if-no-files-found: ignore
+          path: |
+            delivery
+            recovery
+            voice-bank/report.json
+            voice-bank/usage.jsonl
+          retention-days: 3

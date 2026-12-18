@@ -1,0 +1,539 @@
+{
+  "slug": "vach_da",
+  "mood": "mystery",
+  "title": "Nếu khủng long vẫn còn tồn tại, chúng có thể leo tường không?",
+  "quiet33": true,
+  "geo38": true,
+  "sources": [
+    {
+      "url": "https://geojournals.pgi.gov.pl/asgp/article/view/26132",
+      "locator": "Meyer et al. 2018, abstract",
+      "finding": "12.092 dấu riêng lẻ trên 465 đường dấu. Dấu Titanosauria và môi trường hồ."
+    },
+    {
+      "url": "https://gofossilhunting.com/sites/cal-orcko-parque-cretacico-sucre-bolivia",
+      "locator": "Cal Orck’o, Introduction",
+      "finding": "Mặt lớp chứa dấu chân ven hồ bị nghiêng trong quá trình tạo núi Andes."
+    },
+    {
+      "url": "https://whc.unesco.org/fr/listesindicatives/1816",
+      "locator": "Cal Orck’o, Footprints of time, dossier de la Bolivie",
+      "finding": "Tuổi ước tính khoảng 68 triệu năm."
+    }
+  ],
+  "science": {
+    "assumptions": [
+      "Cục Lạ và hành trình từ nhà là hư cấu."
+    ],
+    "limits": [
+      "Tuổi là xấp xỉ. Mặt cắt giản lược, không theo tỷ lệ. Số dấu không phải số cá thể. Không dự đoán nền nhà sẽ nâng lên."
+    ],
+    "review_hash": "13bbc0b97207f155315fd0daa7dc37735fa45852489f20557336c9712a2aecef"
+  },
+  "beats": [
+    {
+      "act": "hook",
+      "move": "startle",
+      "seconds": 4.6,
+      "copy": [
+        "KHỦNG LONG",
+        "LEO TƯỜNG?"
+      ],
+      "spoken": "Nếu khủng long vẫn còn tồn tại, chúng có thể leo tường không?",
+      "caption": "Chuyện gì đã xảy ra?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis"
+      },
+      "cause": "gặp câu hỏi",
+      "result": "KHỦNG LONG LEO TƯỜNG?",
+      "geo38": true,
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off"
+    },
+    {
+      "act": "problem",
+      "move": "inspect",
+      "seconds": 5.2,
+      "copy": [
+        "TRƯỚC CỬA NHÀ",
+        "MỘT DẤU CHÂN"
+      ],
+      "spoken": "Một buổi sáng, Cục Lạ phát hiện một dấu chân khủng long ngay trước cửa nhà.",
+      "caption": "Một buổi sáng…",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "KHỦNG LONG LEO TƯỜNG?",
+      "result": "TRƯỚC CỬA NHÀ MỘT DẤU CHÂN",
+      "geo38": true,
+      "sound": "step",
+      "reaction": "off",
+      "freeze": "off"
+    },
+    {
+      "act": "problem",
+      "move": "notice",
+      "seconds": 3.4,
+      "copy": [
+        "LẦN THEO",
+        "DẤU VẾT"
+      ],
+      "spoken": "Vì tò mò, cậu quyết định lần theo nó.",
+      "caption": "Dấu tiếp theo ở đâu?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "TRƯỚC CỬA NHÀ MỘT DẤU CHÂN",
+      "result": "LẦN THEO DẤU VẾT",
+      "geo38": true,
+      "sound": "step",
+      "reaction": "off",
+      "freeze": "off"
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 6.4,
+      "copy": [
+        "QUA SUỐI",
+        "XUYÊN RỪNG"
+      ],
+      "spoken": "Băng qua một con suối, đi xuyên qua một khu rừng, cuối cùng những dấu chân dẫn cậu đến một vách núi dựng đứng.",
+      "caption": "Đường mòn dừng ở chân núi.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "LẦN THEO DẤU VẾT",
+      "result": "QUA SUỐI XUYÊN RỪNG",
+      "geo38": true,
+      "sound": "step",
+      "reaction": "off",
+      "freeze": "off",
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "startle",
+      "seconds": 5.7,
+      "copy": [
+        "DẤU CHÂN",
+        "ĐI LÊN?"
+      ],
+      "spoken": "Và điều kỳ lạ là… Những dấu chân ấy vẫn tiếp tục đi lên trên vách núi.",
+      "caption": "Dấu vết vẫn tiếp tục.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "QUA SUỐI XUYÊN RỪNG",
+      "result": "DẤU CHÂN ĐI LÊN?",
+      "geo38": true,
+      "sound": "air",
+      "reaction": "deadpan",
+      "freeze": "on",
+      "step": "consequence",
+      "hit": 0.32
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 4.5,
+      "copy": [
+        "KHOAN ĐÃ…",
+        "LEO TƯỜNG À?"
+      ],
+      "spoken": "Cục Lạ từ từ ngước đầu lên. Khoan đã. Khủng long biết leo tường à?",
+      "caption": "Nhìn lên cao hơn nữa.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "DẤU CHÂN ĐI LÊN?",
+      "result": "KHOAN ĐÃ… LEO TƯỜNG À?",
+      "geo38": true,
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "wait",
+      "seconds": 4.1,
+      "copy": [
+        "CHUYỆN CÓ THẬT",
+        "Ở BOLIVIA"
+      ],
+      "spoken": "Nghe có vẻ vô lý, nhưng ngoài đời thực, người ta từng phát hiện một nơi như vậy.",
+      "caption": "Cal Orck’o · Gần Sucre",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "KHOAN ĐÃ… LEO TƯỜNG À?",
+      "result": "CHUYỆN CÓ THẬT Ở BOLIVIA",
+      "geo38": true,
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 6.2,
+      "copy": [
+        "12.092 DẤU CHÂN",
+        "465 ĐƯỜNG DẤU"
+      ],
+      "spoken": "Tại Bolivia, có một vách đá gần như dựng đứng mang trên mình hơn mười hai nghìn dấu chân khủng long.",
+      "caption": "Meyer và cộng sự · 2018",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "CHUYỆN CÓ THẬT Ở BOLIVIA",
+      "result": "12.092 DẤU CHÂN 465 ĐƯỜNG DẤU",
+      "geo38": true,
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 4.2,
+      "copy": [
+        "CÓ CẢ",
+        "KHỦNG LONG CỔ DÀI"
+      ],
+      "spoken": "Trong đó có cả dấu chân của những con khủng long cổ dài khổng lồ.",
+      "caption": "Dấu chân trước và sau.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "12.092 DẤU CHÂN 465 ĐƯỜNG DẤU",
+      "result": "CÓ CẢ KHỦNG LONG CỔ DÀI",
+      "geo38": true,
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 5.3,
+      "copy": [
+        "NẶNG HÀNG CHỤC TẤN",
+        "LEO BẰNG CÁCH NÀO?"
+      ],
+      "spoken": "Vậy bằng cách nào những sinh vật nặng hàng chục tấn có thể đi lại trên một bức tường?",
+      "caption": "Thử nhìn lại nơi này.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "CÓ CẢ KHỦNG LONG CỔ DÀI",
+      "result": "NẶNG HÀNG CHỤC TẤN LEO BẰNG CÁCH NÀO?",
+      "geo38": true,
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 5.4,
+      "copy": [
+        "QUAY NGƯỢC",
+        "68 TRIỆU NĂM"
+      ],
+      "spoken": "Để tìm ra câu trả lời, Cục Lạ phải quay ngược thời gian khoảng sáu mươi tám triệu năm.",
+      "caption": "Phục dựng minh họa",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          2
+        ]
+      },
+      "cause": "NẶNG HÀNG CHỤC TẤN LEO BẰNG CÁCH NÀO?",
+      "result": "QUAY NGƯỢC 68 TRIỆU NĂM",
+      "geo38": true,
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "startle",
+      "seconds": 3.3,
+      "copy": [
+        "VÁCH NÚI",
+        "ĐÂU RỒI?"
+      ],
+      "spoken": "Lúc này, trước mặt cậu chẳng có vách núi nào cả.",
+      "caption": "Vẫn là nơi ấy.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "QUAY NGƯỢC 68 TRIỆU NĂM",
+      "result": "VÁCH NÚI ĐÂU RỒI?",
+      "geo38": true,
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "wait",
+      "seconds": 6.3,
+      "copy": [
+        "MỘT HỒ NƯỚC",
+        "VEN BỜ LÀ BÙN"
+      ],
+      "spoken": "Chỉ có một hồ nước rộng lớn, với những đàn khủng long đang thong thả đi trên lớp bùn ven hồ.",
+      "caption": "Chân lún xuống bùn mềm.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "VÁCH NÚI ĐÂU RỒI?",
+      "result": "MỘT HỒ NƯỚC VEN BỜ LÀ BÙN",
+      "geo38": true,
+      "sound": "step",
+      "reaction": "off",
+      "freeze": "off",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 5.7,
+      "copy": [
+        "TỪ BÙN",
+        "THÀNH ĐÁ"
+      ],
+      "spoken": "Dấu chân của chúng được những lớp trầm tích phủ lên, lưu giữ và dần hóa thành đá.",
+      "caption": "Dấu chân được vùi lấp.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "MỘT HỒ NƯỚC VEN BỜ LÀ BÙN",
+      "result": "TỪ BÙN THÀNH ĐÁ",
+      "geo38": true,
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "wait",
+      "seconds": 3.1,
+      "copy": [
+        "HÀNG TRIỆU NĂM",
+        "TRÔI QUA"
+      ],
+      "spoken": "Rồi hàng triệu năm trôi qua.",
+      "caption": "Mặt cắt các lớp trầm tích.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "TỪ BÙN THÀNH ĐÁ",
+      "result": "HÀNG TRIỆU NĂM TRÔI QUA",
+      "geo38": true,
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 7.1,
+      "copy": [
+        "DÃY ANDES",
+        "DẦN NÂNG LÊN"
+      ],
+      "spoken": "Các mảng kiến tạo dịch chuyển. Những lớp đá bị ép lại, uốn cong và nâng lên trong quá trình hình thành dãy Andes.",
+      "caption": "Các lớp đá bị uốn nếp.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "HÀNG TRIỆU NĂM TRÔI QUA",
+      "result": "DÃY ANDES DẦN NÂNG LÊN",
+      "geo38": true,
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 7.5,
+      "copy": [
+        "CÙNG MỘT LỚP ĐÁ",
+        "ĐỔI ĐỘ NGHIÊNG"
+      ],
+      "spoken": "Mặt đất từng nằm ngang dưới chân khủng long cứ thế nghiêng dần, cho đến khi trở thành một vách đá gần như thẳng đứng.",
+      "caption": "Mô phỏng rút gọn",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "DÃY ANDES DẦN NÂNG LÊN",
+      "result": "CÙNG MỘT LỚP ĐÁ ĐỔI ĐỘ NGHIÊNG",
+      "geo38": true,
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "step": "insight"
+    },
+    {
+      "act": "conclusion",
+      "move": "recover",
+      "seconds": 4.7,
+      "copy": [
+        "KHỦNG LONG",
+        "ĐI TRÊN ĐẤT"
+      ],
+      "spoken": "Hóa ra, khủng long chưa bao giờ leo lên bức tường này.",
+      "caption": "Dấu chân ở nguyên trên lớp đá.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b08",
+          "b13",
+          "b17"
+        ],
+        "reason": "Bề mặt ven hồ đã nghiêng cùng với dấu in có từ trước."
+      },
+      "cause": "CÙNG MỘT LỚP ĐÁ ĐỔI ĐỘ NGHIÊNG",
+      "result": "KHỦNG LONG ĐI TRÊN ĐẤT",
+      "geo38": true,
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off"
+    },
+    {
+      "act": "conclusion",
+      "move": "test",
+      "seconds": 4.4,
+      "copy": [
+        "MẶT ĐẤT",
+        "DỰNG ĐỨNG LÊN"
+      ],
+      "spoken": "Chính mặt đất đã tự dựng đứng lên sau khi chúng rời đi.",
+      "caption": "Dấu chân xoay cùng lớp đá.",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b08",
+          "b13",
+          "b17"
+        ],
+        "reason": "Bề mặt ven hồ đã nghiêng cùng với dấu in có từ trước."
+      },
+      "cause": "KHỦNG LONG ĐI TRÊN ĐẤT",
+      "result": "MẶT ĐẤT DỰNG ĐỨNG LÊN",
+      "geo38": true,
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off"
+    },
+    {
+      "act": "conclusion",
+      "move": "tug",
+      "seconds": 6.9,
+      "copy": [
+        "CÒN NỀN NHÀ",
+        "CỦA MÌNH?"
+      ],
+      "spoken": "Cục Lạ cúi xuống nhìn đôi chân mình. Rồi nhìn căn nhà phía sau. “Ủa… vậy mấy chục triệu năm nữa, cái nền nhà mình có thành vách núi không ta?”",
+      "caption": "“Ủa… vậy còn nhà mình?”",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "MẶT ĐẤT DỰNG ĐỨNG LÊN",
+      "result": "CÒN NỀN NHÀ CỦA MÌNH?",
+      "geo38": true,
+      "sound": "air",
+      "reaction": "waistband",
+      "freeze": "off",
+      "epilogue": true
+    }
+  ],
+  "story": {
+    "mode": "what_if",
+    "premise": "Một vách đá có dấu khủng long ở Bolivia.",
+    "goal": "Tìm hiểu cách dấu chân lên vách đá.",
+    "question": "Nếu khủng long vẫn còn tồn tại, chúng có thể leo tường không?",
+    "answer": "mặt đất đã tự dựng đứng lên",
+    "gag": "lo cho nền nhà",
+    "initial_state": "gặp câu hỏi"
+  }
+}

@@ -1,0 +1,1161 @@
+{
+  "slug": "ngay_mat_ma_sat",
+  "title": "Ngày thế giới mất ma sát",
+  "version": 1,
+  "format": "short",
+  "mood": "mystery",
+  "set": "friction_sets",
+  "quiet33": true,
+  "library_schema": 1,
+  "series_id": "physics",
+  "editing_standard": "smooth_v2",
+  "learning_applied": [
+    "L019",
+    "L020",
+    "L042",
+    "L043",
+    "L046",
+    "L048",
+    "L049",
+    "L050",
+    "L051",
+    "L053",
+    "L054",
+    "L057",
+    "L060",
+    "L061",
+    "L062",
+    "L063"
+  ],
+  "voice_tone": "short_comedy",
+  "voice_style_note": "Tò mò, bất ngờ, tăng nhịp khi xe mất lực bám, ngắt nhẹ trước câu chốt. Giữ lời V1 đã duyệt.",
+  "sources": [
+    {
+      "url": "https://openstax.org/books/college-physics-2e/pages/5-1-friction",
+      "locator": "College Physics 2e §5.1 Friction",
+      "finding": "Ma sát nghỉ tạo lực bám; ma sát chống chuyển động tương đối hoặc xu hướng trượt."
+    },
+    {
+      "url": "https://openstax.org/books/university-physics-volume-1/pages/11-1-rolling-motion",
+      "locator": "University Physics Volume 1 §11.1 Rolling Motion",
+      "finding": "Ma sát tiếp xúc giữa bánh và mặt đường truyền lực kéo, giúp lăn không trượt."
+    },
+    {
+      "url": "https://openstax.org/books/physics/pages/4-2-newtons-first-law-of-motion-inertia",
+      "locator": "Physics §4.2 Newton’s First Law of Motion: Inertia",
+      "finding": "Vật giữ vận tốc khi hợp lực bằng không; lực cản không khí vẫn có thể làm giảm tốc."
+    }
+  ],
+  "science": {
+    "assumptions": [
+      "Giả định hệ số ma sát nghỉ và trượt giữa các bề mặt rắn bằng 0; lực cản không khí, trọng lực, phản lực pháp tuyến và liên kết vật chất vẫn tồn tại. Quần không có khóa hay dây siết, được giữ chủ yếu bằng ma sát.",
+      "Việc ma sát trở lại đột ngột là tình tiết hư cấu."
+    ],
+    "limits": [
+      "Không khẳng định mọi chuyển động đều bất khả thi. Vật có thể giảm tốc do lực cản không khí, va chạm hoặc lực khác; cảnh xe xét đường bằng phẳng, trong khoảng thời gian ngắn. Lực phanh bên trong bánh không tạo lực bám ngoài khi hệ số ma sát bằng 0. Cốc trơn được cầm bằng lực ép ngang."
+    ],
+    "review_hash": "9ec4ba2e88f19e9bb719e79c45d169c227b55aac734668aa967939b1c0a77f7b"
+  },
+  "story": {
+    "mode": "storytelling",
+    "premise": "Ma sát tiếp xúc biến mất trong thế giới giả định.",
+    "goal": "Tìm cách đi và dừng lại.",
+    "question": "Nếu ma sát biến mất, vì sao khó kiểm soát chuyển động?",
+    "answer": "một thứ biết giữ mình lại",
+    "gag": "Mà vì cuối cùng cũng giữ được quần!",
+    "initial_state": "Cục Lạ chuẩn bị bước xuống giường."
+  },
+  "cover": {
+    "template": "bright_v1",
+    "top": "MẤT MA SÁT",
+    "box": "THẾ GIỚI TÊ LIỆT",
+    "mascot": {
+      "pose": "look_back",
+      "x": 350,
+      "y": 1595,
+      "u": 0.94
+    }
+  },
+  "cover_title": "MẤT MA SÁT",
+  "distribution": {
+    "fb": "Cục Lạ trải nghiệm một thế giới không còn lực bám giữa các bề mặt rắn. Điều gì xảy ra với việc đi bộ, xe cộ và chiếc quần?",
+    "yt_title": "Ngày thế giới mất ma sát",
+    "yt_desc": "Thí nghiệm tưởng tượng về ma sát tiếp xúc và quán tính. Nguồn: OpenStax College Physics 2e §5.1, University Physics §11.1, Physics §4.2.",
+    "tiktok": "Khi cả thế giới bỗng mất lực bám"
+  },
+  "mise_goma": {
+    "enabled": false,
+    "reason": "Bảo toàn reveal và đồng hồ lời đọc."
+  },
+  "beats": [
+    {
+      "act": "hook",
+      "move": "tug",
+      "seconds": 5,
+      "copy": [
+        "BƯỚC XUỐNG",
+        "CHUYỆN GÌ THẾ?"
+      ],
+      "spoken": "Cục Lạ vừa bước xuống giường, chiếc quần đã trượt thẳng xuống chân!",
+      "caption": "BƯỚC XUỐNG · CHUYỆN GÌ THẾ?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "Cục Lạ chuẩn bị bước xuống giường.",
+      "result": "b01",
+      "hit": "surprise",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "bed",
+      "scene_ids": [
+        "friction_bedroom"
+      ],
+      "pose_intent": "Cục Lạ trên bề mặt chắc, hành động phù hợp đạo cụ và nhịp lời.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "friction_world",
+        "location": "friction_bedroom",
+        "transition": "open",
+        "why": "Cắt theo diễn biến; mô hình minh họa tại phòng thí nghiệm hoặc quan sát từ vỉa hè."
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ chân, đường trượt, vật thể và chữ trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "pants_drop",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "problem",
+      "move": "brace",
+      "seconds": 4.5,
+      "copy": [
+        "HAI CHÂN",
+        "TRƯỢT RA"
+      ],
+      "spoken": "Kéo quần lên chưa xong, hai chân lại trượt ra hai hướng.",
+      "caption": "HAI CHÂN · TRƯỢT RA",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b01",
+      "result": "b02",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "slip",
+      "scene_ids": [
+        "friction_bedroom"
+      ],
+      "pose_intent": "Cục Lạ trên bề mặt chắc, hành động phù hợp đạo cụ và nhịp lời.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "slide",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "friction_world",
+        "location": "friction_bedroom",
+        "transition": "same",
+        "why": "Cắt theo diễn biến; mô hình minh họa tại phòng thí nghiệm hoặc quan sát từ vỉa hè."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đường trượt, vật thể và chữ trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "slip_fall",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "problem",
+      "move": "inspect",
+      "seconds": 4.2,
+      "copy": [
+        "SÀN NHÀ",
+        "VẪN KHÔ"
+      ],
+      "spoken": "Sàn nhà chẳng hề có nước. Vậy chuyện gì đang xảy ra?",
+      "caption": "SÀN NHÀ · VẪN KHÔ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b02",
+      "result": "b03",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "dry",
+      "scene_ids": [
+        "friction_bedroom"
+      ],
+      "pose_intent": "Cục Lạ trên bề mặt chắc, hành động phù hợp đạo cụ và nhịp lời.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "friction_world",
+        "location": "friction_bedroom",
+        "transition": "same",
+        "why": "Cắt theo diễn biến; mô hình minh họa tại phòng thí nghiệm hoặc quan sát từ vỉa hè."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đường trượt, vật thể và chữ trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "magnify",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 4.5,
+      "copy": [
+        "NGUYÊN NHÂN",
+        "LÀ GÌ?"
+      ],
+      "spoken": "Thì ra, ma sát giữa các bề mặt rắn đã biến mất.",
+      "caption": "NGUYÊN NHÂN · LÀ GÌ?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b03",
+      "result": "b04",
+      "hit": "wow",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "reveal",
+      "scene_ids": [
+        "friction_bedroom"
+      ],
+      "pose_intent": "Cục Lạ trên bề mặt chắc, hành động phù hợp đạo cụ và nhịp lời.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "friction_world",
+        "location": "friction_bedroom",
+        "transition": "same",
+        "why": "Cắt theo diễn biến; mô hình minh họa tại phòng thí nghiệm hoặc quan sát từ vỉa hè."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đường trượt, vật thể và chữ trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter",
+      "step": "attempt",
+      "protected_reveal": "ma sát giữa các bề mặt rắn đã biến mất.",
+      "reveal_copy": [
+        "MẤT",
+        "MA SÁT"
+      ]
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 6.2,
+      "copy": [
+        "BÀN CHÂN",
+        "LỰC BÁM"
+      ],
+      "spoken": "Bình thường, bàn chân đẩy mặt đất về sau. Ma sát giúp cơ thể tiến về trước.",
+      "caption": "BÀN CHÂN · LỰC BÁM",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "b04",
+      "result": "b05",
+      "hit": "explain",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "traction",
+      "scene_ids": [
+        "gravity_lab"
+      ],
+      "pose_intent": "Cục Lạ trên bề mặt chắc, hành động phù hợp đạo cụ và nhịp lời.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "friction_world",
+        "location": "gravity_lab",
+        "transition": "cutaway",
+        "why": "Cắt theo diễn biến; mô hình minh họa tại phòng thí nghiệm hoặc quan sát từ vỉa hè."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đường trượt, vật thể và chữ trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "tape",
+      "turn_style": "grounded_quarter",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 5.8,
+      "copy": [
+        "CHẠY HẾT SỨC",
+        "VẪN TRƯỢT"
+      ],
+      "spoken": "Giờ đây, dù chạy hết sức, Cục Lạ cũng chẳng thể lấy đà như bình thường.",
+      "caption": "CHẠY HẾT SỨC · VẪN TRƯỢT",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b05",
+      "result": "b06",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "run",
+      "scene_ids": [
+        "friction_bedroom"
+      ],
+      "pose_intent": "Cục Lạ trên bề mặt chắc, hành động phù hợp đạo cụ và nhịp lời.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "slide",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "friction_world",
+        "location": "friction_bedroom",
+        "transition": "cutaway",
+        "why": "Cắt theo diễn biến; mô hình minh họa tại phòng thí nghiệm hoặc quan sát từ vỉa hè."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đường trượt, vật thể và chữ trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "slip_fall",
+      "turn_style": "grounded_quarter",
+      "step": "consequence"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 4.8,
+      "copy": [
+        "CHIẾC CỐC",
+        "TRƯỢT KHỎI TAY"
+      ],
+      "spoken": "Chiếc cốc cũng trượt khỏi tay, dù Cục Lạ cố bóp thật chặt.",
+      "caption": "CHIẾC CỐC · TRƯỢT KHỎI TAY",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b06",
+      "result": "b07",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "cup",
+      "scene_ids": [
+        "kitchen_daylight"
+      ],
+      "pose_intent": "Cục Lạ trên bề mặt chắc, hành động phù hợp đạo cụ và nhịp lời.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "friction_world",
+        "location": "kitchen_daylight",
+        "transition": "cutaway",
+        "why": "Cắt theo diễn biến; mô hình minh họa tại phòng thí nghiệm hoặc quan sát từ vỉa hè."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đường trượt, vật thể và chữ trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter",
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 5.3,
+      "copy": [
+        "BÁNH XE QUAY",
+        "KHÔNG TIẾN"
+      ],
+      "spoken": "Ngoài đường, hàng loạt bánh xe quay tít nhưng không thể kéo xe tiến lên.",
+      "caption": "BÁNH XE QUAY · KHÔNG TIẾN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b07",
+      "result": "b08",
+      "hit": "wow",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "wheel",
+      "scene_ids": [
+        "urban_transit"
+      ],
+      "pose_intent": "Cục Lạ trên bề mặt chắc, hành động phù hợp đạo cụ và nhịp lời.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "friction_world",
+        "location": "urban_transit",
+        "transition": "cutaway",
+        "why": "Cắt theo diễn biến; mô hình minh họa tại phòng thí nghiệm hoặc quan sát từ vỉa hè."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đường trượt, vật thể và chữ trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "camera",
+      "turn_style": "grounded_quarter",
+      "step": "consequence"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 4.1,
+      "copy": [
+        "XE ĐANG CHẠY",
+        "THÌ SAO?"
+      ],
+      "spoken": "Còn những chiếc xe đang chạy thì gặp vấn đề ngược lại.",
+      "caption": "XE ĐANG CHẠY · THÌ SAO?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b08",
+      "result": "b09",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "moving",
+      "scene_ids": [
+        "urban_transit"
+      ],
+      "pose_intent": "Cục Lạ trên bề mặt chắc, hành động phù hợp đạo cụ và nhịp lời.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "friction_world",
+        "location": "urban_transit",
+        "transition": "same",
+        "why": "Cắt theo diễn biến; mô hình minh họa tại phòng thí nghiệm hoặc quan sát từ vỉa hè."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đường trượt, vật thể và chữ trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "turn_back",
+      "turn_style": "grounded_quarter",
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 4,
+      "copy": [
+        "ĐẠP PHANH",
+        "VẪN TRƯỢT"
+      ],
+      "spoken": "Đạp phanh không giúp bánh xe bám đường để dừng lại.",
+      "caption": "ĐẠP PHANH · VẪN TRƯỢT",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b09",
+      "result": "b10",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "brake",
+      "scene_ids": [
+        "urban_transit"
+      ],
+      "pose_intent": "Cục Lạ trên bề mặt chắc, hành động phù hợp đạo cụ và nhịp lời.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "friction_world",
+        "location": "urban_transit",
+        "transition": "same",
+        "why": "Cắt theo diễn biến; mô hình minh họa tại phòng thí nghiệm hoặc quan sát từ vỉa hè."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đường trượt, vật thể và chữ trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter",
+      "step": "consequence"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 4,
+      "copy": [
+        "KHÚC CUA",
+        "HƯỚNG CŨ"
+      ],
+      "spoken": "Đến khúc cua, xe tiếp tục trượt theo hướng cũ.",
+      "caption": "KHÚC CUA · HƯỚNG CŨ",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b10",
+      "result": "b11",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "curve",
+      "scene_ids": [
+        "urban_transit"
+      ],
+      "pose_intent": "Cục Lạ trên bề mặt chắc, hành động phù hợp đạo cụ và nhịp lời.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "friction_world",
+        "location": "urban_transit",
+        "transition": "same",
+        "why": "Cắt theo diễn biến; mô hình minh họa tại phòng thí nghiệm hoặc quan sát từ vỉa hè."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đường trượt, vật thể và chữ trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "map",
+      "turn_style": "grounded_quarter",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 5.8,
+      "copy": [
+        "KIỂM SOÁT",
+        "CHUYỂN ĐỘNG"
+      ],
+      "spoken": "Thứ từng cản trở chuyển động hóa ra lại giúp chúng ta kiểm soát chuyển động.",
+      "caption": "KIỂM SOÁT · CHUYỂN ĐỘNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b11",
+      "result": "b12",
+      "hit": "wow",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "compare",
+      "scene_ids": [
+        "gravity_lab"
+      ],
+      "pose_intent": "Cục Lạ trên bề mặt chắc, hành động phù hợp đạo cụ và nhịp lời.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "friction_world",
+        "location": "gravity_lab",
+        "transition": "cutaway",
+        "why": "Cắt theo diễn biến; mô hình minh họa tại phòng thí nghiệm hoặc quan sát từ vỉa hè."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đường trượt, vật thể và chữ trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 3.8,
+      "copy": [
+        "MỘT CÁCH",
+        "DI CHUYỂN"
+      ],
+      "spoken": "Nhưng Cục Lạ chợt tìm được một cách di chuyển.",
+      "caption": "MỘT CÁCH · DI CHUYỂN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b12",
+      "result": "b13",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "idea",
+      "scene_ids": [
+        "gravity_lab"
+      ],
+      "pose_intent": "Cục Lạ trên bề mặt chắc, hành động phù hợp đạo cụ và nhịp lời.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "friction_world",
+        "location": "gravity_lab",
+        "transition": "same",
+        "why": "Cắt theo diễn biến; mô hình minh họa tại phòng thí nghiệm hoặc quan sát từ vỉa hè."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đường trượt, vật thể và chữ trong vùng an toàn.",
+      "audio_intent": "air",
+      "step": "attempt"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 5,
+      "copy": [
+        "ĐẨY VÀO",
+        "BỨC TƯỜNG"
+      ],
+      "spoken": "Chỉ cần đẩy vào bức tường, cơ thể sẽ trượt sang phía đối diện.",
+      "caption": "ĐẨY VÀO · BỨC TƯỜNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "hypothesis",
+        "sources": [
+          2
+        ]
+      },
+      "cause": "b13",
+      "result": "b14",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "push",
+      "scene_ids": [
+        "gravity_lab"
+      ],
+      "pose_intent": "Hai tay tì tường trái, chân trên sàn; rời tường và trượt ngang.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "friction_world",
+        "location": "gravity_lab",
+        "transition": "same",
+        "why": "Cắt theo diễn biến; mô hình minh họa tại phòng thí nghiệm hoặc quan sát từ vỉa hè."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đường trượt, vật thể và chữ trong vùng an toàn.",
+      "audio_intent": "air",
+      "step": "verify"
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 2.5,
+      "copy": [
+        "LÀM SAO",
+        "DỪNG LẠI?"
+      ],
+      "spoken": "Vấn đề là làm sao dừng lại?",
+      "caption": "LÀM SAO · DỪNG LẠI?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b14",
+      "result": "b15",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "glide",
+      "scene_ids": [
+        "gravity_lab"
+      ],
+      "pose_intent": "Trượt liên tục theo hướng cũ, không tạo lực bám bằng chân.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "slide",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "friction_world",
+        "location": "gravity_lab",
+        "transition": "same",
+        "why": "Cắt theo diễn biến; mô hình minh họa tại phòng thí nghiệm hoặc quan sát từ vỉa hè."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đường trượt, vật thể và chữ trong vùng an toàn.",
+      "audio_intent": "air",
+      "step": "consequence"
+    },
+    {
+      "act": "explore",
+      "move": "startle",
+      "seconds": 3.2,
+      "copy": [
+        "BỨC TƯỜNG",
+        "ĐANG ĐẾN GẦN"
+      ],
+      "spoken": "Bức tường bên kia đang đến gần!",
+      "caption": "BỨC TƯỜNG · ĐANG ĐẾN GẦN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b15",
+      "result": "b16",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "danger",
+      "scene_ids": [
+        "gravity_lab"
+      ],
+      "pose_intent": "Trượt liên tục theo hướng cũ, không tạo lực bám bằng chân.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "slide",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "friction_world",
+        "location": "gravity_lab",
+        "transition": "same",
+        "why": "Cắt theo diễn biến; mô hình minh họa tại phòng thí nghiệm hoặc quan sát từ vỉa hè."
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ chân, đường trượt, vật thể và chữ trong vùng an toàn.",
+      "audio_intent": "air",
+      "step": "consequence"
+    },
+    {
+      "act": "explore",
+      "move": "recover",
+      "seconds": 3.8,
+      "copy": [
+        "MAY MẮN",
+        "TRỞ LẠI"
+      ],
+      "spoken": "May mắn thay, ma sát bất ngờ quay trở lại.",
+      "caption": "MAY MẮN · TRỞ LẠI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b16",
+      "result": "b17",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "restore",
+      "scene_ids": [
+        "gravity_lab"
+      ],
+      "pose_intent": "Cục Lạ trên bề mặt chắc, hành động phù hợp đạo cụ và nhịp lời.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "slide",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "friction_world",
+        "location": "gravity_lab",
+        "transition": "same",
+        "why": "Cắt theo diễn biến; mô hình minh họa tại phòng thí nghiệm hoặc quan sát từ vỉa hè."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đường trượt, vật thể và chữ trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter",
+      "step": "verify"
+    },
+    {
+      "act": "conclusion",
+      "move": "test",
+      "seconds": 6,
+      "copy": [
+        "ĐI TỰ DO",
+        "CẦN LỰC BÁM"
+      ],
+      "spoken": "Hóa ra, để di chuyển tự do, chúng ta cũng cần một thứ biết giữ mình lại.",
+      "caption": "ĐI TỰ DO · CẦN LỰC BÁM",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1,
+          2
+        ]
+      },
+      "cause": "b17",
+      "result": "b18",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "answer",
+      "scene_ids": [
+        "gravity_lab"
+      ],
+      "pose_intent": "Cục Lạ trên bề mặt chắc, hành động phù hợp đạo cụ và nhịp lời.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "friction_world",
+        "location": "gravity_lab",
+        "transition": "same",
+        "why": "Cắt theo diễn biến; mô hình minh họa tại phòng thí nghiệm hoặc quan sát từ vỉa hè."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đường trượt, vật thể và chữ trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "conclusion",
+      "move": "notice",
+      "seconds": 3.5,
+      "copy": [
+        "CẢM ƠN",
+        "LỰC MA SÁT"
+      ],
+      "spoken": "Cục Lạ lập tức cảm ơn lực ma sát.",
+      "caption": "CẢM ƠN · LỰC MA SÁT",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b18",
+      "result": "b19",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "thanks",
+      "scene_ids": [
+        "friction_bedroom"
+      ],
+      "pose_intent": "Cục Lạ trên bề mặt chắc, hành động phù hợp đạo cụ và nhịp lời.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "friction_world",
+        "location": "friction_bedroom",
+        "transition": "cutaway",
+        "why": "Cắt theo diễn biến; mô hình minh họa tại phòng thí nghiệm hoặc quan sát từ vỉa hè."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đường trượt, vật thể và chữ trong vùng an toàn.",
+      "audio_intent": "air",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter",
+      "epilogue": true
+    },
+    {
+      "act": "conclusion",
+      "move": "wait",
+      "seconds": 2.8,
+      "copy": [
+        "KHÔNG PHẢI",
+        "VÌ THẾ GIỚI"
+      ],
+      "spoken": "Không phải vì cứu cả thế giới.",
+      "caption": "KHÔNG PHẢI · VÌ THẾ GIỚI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b19",
+      "result": "b20",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "pause",
+      "scene_ids": [
+        "friction_bedroom"
+      ],
+      "pose_intent": "Cục Lạ trên bề mặt chắc, hành động phù hợp đạo cụ và nhịp lời.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "friction_world",
+        "location": "friction_bedroom",
+        "transition": "same",
+        "why": "Cắt theo diễn biến; mô hình minh họa tại phòng thí nghiệm hoặc quan sát từ vỉa hè."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đường trượt, vật thể và chữ trong vùng an toàn.",
+      "audio_intent": "air",
+      "epilogue": true
+    },
+    {
+      "act": "conclusion",
+      "move": "tug",
+      "seconds": 3.5,
+      "copy": [
+        "MÀ VÌ",
+        "CUỐI CÙNG..."
+      ],
+      "spoken": "Mà vì cuối cùng cũng giữ được quần!",
+      "caption": "MÀ VÌ · CUỐI CÙNG...",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b20",
+      "result": "b21",
+      "hit": "gag",
+      "sound": "comic",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "gag",
+      "scene_ids": [
+        "friction_bedroom"
+      ],
+      "pose_intent": "Cục Lạ trên bề mặt chắc, hành động phù hợp đạo cụ và nhịp lời.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "friction_world",
+        "location": "friction_bedroom",
+        "transition": "same",
+        "why": "Cắt theo diễn biến; mô hình minh họa tại phòng thí nghiệm hoặc quan sát từ vỉa hè."
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ chân, đường trượt, vật thể và chữ trong vùng an toàn.",
+      "audio_intent": "comic",
+      "epilogue": true,
+      "protected_reveal": "giữ được quần!",
+      "reveal_copy": [
+        "GIỮ ĐƯỢC",
+        "QUẦN!"
+      ]
+    }
+  ]
+}

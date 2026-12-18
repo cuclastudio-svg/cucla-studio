@@ -1,0 +1,5 @@
+# LỊCH SỬ THIẾT KẾ — KHÔNG ÁP DỤNG MỸ THUẬT CŨ
+Từ 16/12/2026, dùng [Cục Lạ V2.2](../visual_v22/README.md). Giữ quy tắc kỹ thuật/âm thanh không xung đột; không tái sinh hình cảnh cũ hoặc chuyển động idle lặp.
+
+# CUCLA Cream Grid Standard
+Supersedes background palette and grain recommendations in PAPER_AND_SOUND.md. All Shorts and long videos use fixed smooth cream paper #FFF5E5, no grain, noise, wrinkles or rough texture. Subtle square grid in #2D3A7A at initial 9% opacity. Proposed Discovery Notebook accents: muted red margin #FF4D4D, yellow highlight #FFC700, navy ink #0B1220, cyan scientific effects #4CC9FF. Keep margins and accents outside caption safe areas. Scientific environments may appear as framed illustrations on the cream canvas, not replacement full-screen backgrounds. Grid and paper stay stationary; animate mascot, objects and doodles independently. Proposed optional small CUC LA LAB tag and field-note annotations; validate legibility and avoid clutter in pilot. Design specification only; renderer not yet implemented.

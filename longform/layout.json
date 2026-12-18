@@ -1,0 +1,54 @@
+{
+  "id": "longform_full_v1",
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30
+  },
+  "background": {
+    "native": true,
+    "full_bleed": true,
+    "side_panel": false,
+    "letterbox": false
+  },
+  "brand": {
+    "x": 1580,
+    "y": 44,
+    "width": 286,
+    "anchor": "top_right",
+    "contrast": "fixed_black",
+    "master": "shared_wordmark",
+    "color": "#000000",
+    "outline_px": 1.8
+  },
+  "subtitle": {
+    "x": 960,
+    "y": 1000,
+    "font": "Inter Medium",
+    "size": 42,
+    "max_width": 1500,
+    "min_size": 38,
+    "outline": 3,
+    "max_lines": 2,
+    "line_spacing": 48
+  },
+  "annotation": {
+    "x": 64,
+    "y": 64,
+    "max_width": 600,
+    "size": 40,
+    "font": "Maison Neue Extended Black",
+    "optional": true
+  },
+  "actor": {
+    "safe_bounds": [
+      64,
+      136,
+      1856,
+      930
+    ],
+    "flexible_composition": true
+  },
+  "palette": "existing_cucla",
+  "fps": 30
+}

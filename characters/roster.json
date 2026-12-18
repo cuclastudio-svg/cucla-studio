@@ -1,0 +1,124 @@
+{
+  "schema": 1,
+  "roster_version": 2,
+  "visual_lock": {
+    "id": "cast_v2_faceted_ordinary_vietnamese",
+    "status": "owner_approved",
+    "locked_fields": ["name", "class", "silhouette", "face", "palette", "power_limit"]
+  },
+  "selection": {
+    "max_recurring_per_longform": 4,
+    "anchor_required": "cucla",
+    "pet_power": "reaction_foreshadow_only",
+    "modes": [
+      "direct_adventure",
+      "investigation_reconstruction",
+      "narrated_life"
+    ]
+  },
+  "characters": [
+    {
+      "id": "cucla",
+      "name": "Cục Lạ",
+      "class": "anchor",
+      "domain": ["discovery", "observation", "story_connection"],
+      "name_hook": "thấy lạ là phải tới gần",
+      "strength": "curiosity_and_synthesis",
+      "blind_spot": "confuses_understanding_with_control",
+      "pressure": "acts_before_asking",
+      "silhouette": "round_black_head_one_amber_eye_brass_goggles_yellow_trousers_red_tail",
+      "palette": ["#0B1220", "#FFC700", "#FFF5E5", "#FF4D4D"]
+    },
+    {
+      "id": "lam",
+      "name": "Chị Lam",
+      "class": "rotating",
+      "domain": ["systems_engineering", "measurement", "field_models"],
+      "name_hook": "bản lam biến điều mơ hồ thành thứ đo được",
+      "strength": "controlled_tests",
+      "blind_spot": "trusts_models_over_people",
+      "pressure": "collects_more_data_and_tightens_process",
+      "silhouette": "tall_adult_vietnamese_woman_uneven_short_hair_foldable_meter",
+      "face": "ordinary_adult_vietnamese_woman_small_dark_brown_eyes_one_brow_higher_fuller_left_cheek_tired_lower_lids",
+      "palette": ["#1557B0", "#4CC9FF", "#FFF5E5", "#FFC700"]
+    },
+    {
+      "id": "tin",
+      "name": "Bác Tín",
+      "class": "rotating",
+      "domain": ["radio", "electricity", "repair", "local_infrastructure"],
+      "name_hook": "tín hiệu và giữ lời",
+      "strength": "repair_with_limited_materials",
+      "blind_spot": "clings_to_methods_that_once_worked",
+      "pressure": "fixes_a_machine_instead_of_speaking",
+      "silhouette": "short_round_chubby_older_vietnamese_man_single_antenna_radio_horizontal_brows",
+      "face": "ordinary_older_vietnamese_man_one_lower_eyelid_broad_crooked_nose_unequal_ears_uneven_moustache",
+      "palette": ["#FF5A1F", "#FFF5E5", "#192F54", "#FFC700"]
+    },
+    {
+      "id": "mam",
+      "name": "Cụ Mầm",
+      "class": "rotating",
+      "domain": ["field_biology", "ecology", "paleobiology"],
+      "name_hook": "nhìn sự sống từ lúc chưa ai để ý",
+      "strength": "reads_life_cycles_and_small_signs",
+      "blind_spot": "delays_painful_choices_to_protect_life",
+      "pressure": "slows_down_and_checks_the_nearest_living_thing",
+      "silhouette": "short_elegant_elderly_vietnamese_woman_leaf_scarf_single_scientific_cane",
+      "face": "ordinary_elderly_vietnamese_woman_one_smaller_eye_fuller_cheek_few_age_spots_asymmetric_smile_lines",
+      "palette": ["#6E9F18", "#B8D832", "#FFF5E5", "#8B5A2B"]
+    },
+    {
+      "id": "dau",
+      "name": "Anh Dấu",
+      "class": "rotating",
+      "domain": ["archaeology", "field_geology", "chronology"],
+      "name_hook": "không kể khi chưa thấy dấu vết",
+      "strength": "reconstructs_testable_sequences",
+      "blind_spot": "freezes_when_evidence_has_gaps",
+      "pressure": "returns_to_the_start_and_numbers_everything",
+      "silhouette": "medium_height_vietnamese_man_forward_lean_single_field_notebook",
+      "face": "ordinary_adult_vietnamese_man_receding_side_part_unequal_ears_mildly_crooked_nose_tired_lower_lids",
+      "palette": ["#FFC43D", "#E8711A", "#4CC9FF", "#8B5A2B"]
+    },
+    {
+      "id": "nhip",
+      "name": "Bé Nhịp",
+      "class": "rotating",
+      "domain": ["emergency_medicine", "physiology", "cognition", "care_ethics"],
+      "name_hook": "trước con số luôn có một cơ thể",
+      "strength": "reads_people_and_body_signals",
+      "blind_spot": "protects_people_beyond_their_choice",
+      "pressure": "slows_the_room_and_checks_the_most_vulnerable",
+      "silhouette": "twenty_year_old_vietnamese_woman_compact_stance_single_wrist_monitor",
+      "face": "ordinary_twenty_year_old_vietnamese_woman_one_smaller_eye_modest_low_medium_bridge_compact_round_nose_few_freckles_uneven_smile",
+      "palette": ["#FFF5E5", "#FF6B61", "#FFC700", "#192F54"]
+    },
+    {
+      "id": "vien",
+      "name": "Anh Viễn",
+      "class": "rotating",
+      "domain": ["astronomy", "planetary_science", "remote_sensing"],
+      "name_hook": "nhìn đủ xa để thấy mình đang ở đâu",
+      "strength": "sees_large_scales_and_slow_change",
+      "blind_spot": "misses_immediate_human_cost",
+      "pressure": "steps_back_to_find_the_largest_frame",
+      "silhouette": "very_tall_thin_vietnamese_man_plain_field_jacket_single_folding_telescope",
+      "face": "ordinary_tall_vietnamese_man_long_nose_under_eye_lines_uneven_brows_slightly_crooked_glasses",
+      "palette": ["#2D3A7A", "#4CC9FF", "#FFF5E5", "#D9A021"]
+    },
+    {
+      "id": "bip",
+      "name": "Bíp",
+      "class": "companion",
+      "domain": ["nonverbal_reaction", "physical_vibration", "foreshadow"],
+      "name_hook": "một tiếng báo ngắn trước điều bất thường",
+      "strength": "senses_ground_water_and_object_vibration",
+      "blind_spot": "chases_the_strongest_vibration_even_when_wrong",
+      "pressure": "waveform_tail_rises_and_body_flattens",
+      "silhouette": "small_faceted_signal_fish_polygon_head_wedge_snout_four_angular_fins_segmented_wave_tail_backward_cap_gold_chain",
+      "palette": ["#102639", "#315C78", "#F0A33A", "#FFF0CF"],
+      "power_limit": "reaction_foreshadow_only"
+    }
+  ]
+}

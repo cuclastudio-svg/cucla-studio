@@ -1,0 +1,1108 @@
+{
+  "slug": "cay_tu_suoi",
+  "title": "Loài cây có máy sưởi bên trong",
+  "version": 1,
+  "format": "short",
+  "mood": "mystery",
+  "set": "thermogenic_sets",
+  "quiet33": true,
+  "library_schema": 1,
+  "series_id": "micro",
+  "editing_standard": "smooth_v2",
+  "learning_applied": [
+    "L019",
+    "L020",
+    "L042",
+    "L043",
+    "L046",
+    "L048",
+    "L049",
+    "L050",
+    "L051",
+    "L053",
+    "L054",
+    "L057",
+    "L060",
+    "L061",
+    "L062"
+  ],
+  "voice_tone": "short_comedy",
+  "voice_style_note": "Tò mò, nhấn vào cú lật một cái cây, AOX và 0,26 watt; ngắt nhẹ trước câu chốt. Giữ nguyên lời duyệt V3.",
+  "sources": [
+    {
+      "url": "https://doi.org/10.1093/jxb/50.338.1525",
+      "locator": "Seymour & Blaylock, Journal of Experimental Botany 50(338), 1999, abstract",
+      "finding": "Spadix 2 g đạt tối đa 0,26 W trong nghiên cứu; carbohydrate là nhiên liệu, năng lượng từ rễ; hô hấp tăng khi nhiệt môi trường giảm, có ngưỡng thất bại."
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17930282/",
+      "locator": "Takahashi et al., Physical Review E 76, 031918, 2007, abstract",
+      "finding": "Spadix điều chỉnh khoảng 20°C trong thời kỳ nở hoa ngay cả dưới điểm đóng băng; mô hình feedback âm, không khẳng định mọi điều kiện."
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10349278/",
+      "locator": "Ecology and Evolution, 2023, introduction",
+      "finding": "Sinh nhiệt ở Symplocarpus liên quan đến hô hấp tăng và protein giải phóng năng lượng trong ty thể, bao gồm AOX, với đánh đổi giảm sản xuất ATP."
+    },
+    {
+      "url": "https://hort.extension.wisc.edu/articles/skunk-cabbage-symplocarpus-foetidus/",
+      "locator": "University of Wisconsin Extension, Skunk cabbage, flowering and pollination",
+      "finding": "Cụm hoa nở khi còn tuyết; mùi giống thịt phân hủy thu hút ruồi và côn trùng thụ phấn."
+    }
+  ],
+  "science": {
+    "assumptions": [
+      "Cục Lạ, máy dò, mô hình và mang cây về nhà là hư cấu. Phép chia 1000/0,26 giả định tất cả cụm hoa cùng duy trì công suất đo cực đại."
+    ],
+    "limits": [
+      "Chỉ cụm hoa (spadix) vào giai đoạn sinh sản sinh nhiệt mạnh, không phải cả cây; có thể mất điều nhiệt dưới ngưỡng lạnh. Hô hấp AOX không làm ATP bằng 0, có nhiều protein góp phần. Sơ đồ electron và nhiệt minh họa, không thể hiện tỷ lệ định lượng. Nghiên cứu 1999 không chứng minh nhiệt trực tiếp giúp thụ phấn; mùi thu hút côn trùng là hiện tượng riêng. Không lấy cây hoang làm máy sưởi."
+    ],
+    "review_hash": "16e360daf365570dac12d6fc017242a333b2b7e55ada04889d255603b30ac497"
+  },
+  "story": {
+    "mode": "storytelling",
+    "premise": "Điểm nóng giữa rừng tuyết là một cụm hoa.",
+    "goal": "Tìm cơ chế hô hấp sinh nhiệt và thử ý tưởng thay máy sưởi.",
+    "question": "Cây tạo nhiệt bằng cách nào và có thay máy sưởi được không?",
+    "answer": "gần bốn nghìn cụm hoa",
+    "gag": "Đóng tiền điện còn hơn mở trang trại nuôi ruồi.",
+    "initial_state": "Cục Lạ đang dò nhiệt trên nền rừng tuyết."
+  },
+  "cover": {
+    "template": "bright_v1",
+    "top": "CÂY",
+    "box": "TỰ SƯỞI?",
+    "mascot": {
+      "pose": "look_back",
+      "x": 350,
+      "y": 1595,
+      "u": 0.94
+    }
+  },
+  "cover_title": "CÂY TỰ SƯỞI?",
+  "distribution": {
+    "fb": "Một điểm nóng giữa rừng tuyết lại là một cụm hoa. Bí mật nằm trong ty thể và con đường hô hấp AOX.",
+    "yt_title": "Loài cây có máy sưởi bên trong",
+    "yt_desc": "Skunk cabbage, cơ chế AOX và phép so sánh công suất giả định 0,26 W với máy sưởi 1.000 W. Nguồn Seymour & Blaylock (1999), Takahashi et al. (2007), Ecology and Evolution (2023), Wisconsin Extension.",
+    "tiktok": "Cây tự sinh nhiệt giữa rừng tuyết?"
+  },
+  "mise_goma": {
+    "enabled": false,
+    "reason": "Giữ nhịp và reveal theo WAV thật."
+  },
+  "beats": [
+    {
+      "act": "hook",
+      "move": "startle",
+      "seconds": 5,
+      "copy": [
+        "MÁY DÒ NHIỆT",
+        "PHÁT HIỆN"
+      ],
+      "spoken": "Giữa khu rừng đóng băng, máy dò nhiệt của Cục Lạ bất ngờ phát hiện",
+      "caption": "MÁY DÒ NHIỆT · PHÁT HIỆN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "Cục Lạ đang dò nhiệt trên nền rừng tuyết.",
+      "result": "b01",
+      "hit": "surprise",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "scan",
+      "scene_ids": [
+        "snowy_wetland"
+      ],
+      "pose_intent": "Cục Lạ đứng trên nền tuyết chắc, quan sát điểm nóng và cụm hoa, không bước lên cây.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "skunk_cabbage",
+        "location": "snowy_wetland",
+        "transition": "open",
+        "why": "Trở lại hiện trường rừng ngập nước đầu xuân."
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ chân, đối tượng và chữ trong safe area.",
+      "audio_intent": "air",
+      "pose41": "camera",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "problem",
+      "move": "notice",
+      "seconds": 2,
+      "copy": [
+        "GIỮA TUYẾT",
+        "CÓ ĐIỂM NÓNG"
+      ],
+      "spoken": "một thứ đang tỏa nhiệt.",
+      "caption": "GIỮA TUYẾT · CÓ ĐIỂM NÓNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b01",
+      "result": "b02",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "scan",
+      "scene_ids": [
+        "snowy_wetland"
+      ],
+      "pose_intent": "Cục Lạ đứng trên nền tuyết chắc, quan sát điểm nóng và cụm hoa, không bước lên cây.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "skunk_cabbage",
+        "location": "snowy_wetland",
+        "transition": "same",
+        "why": "Trở lại hiện trường rừng ngập nước đầu xuân."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đối tượng và chữ trong safe area.",
+      "audio_intent": "air"
+    },
+    {
+      "act": "problem",
+      "move": "inspect",
+      "seconds": 4.2,
+      "copy": [
+        "DƯỚI LỚP TUYẾT",
+        "LÀ THỨ GÌ?"
+      ],
+      "spoken": "Chắc chắn có con gì dưới đó! Ủa? Một cái cây?",
+      "caption": "DƯỚI LỚP TUYẾT · LÀ THỨ GÌ?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b02",
+      "result": "b03",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "discover",
+      "scene_ids": [
+        "snowy_wetland"
+      ],
+      "pose_intent": "Cục Lạ đứng trên nền tuyết chắc, quan sát điểm nóng và cụm hoa, không bước lên cây.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "skunk_cabbage",
+        "location": "snowy_wetland",
+        "transition": "same",
+        "why": "Trở lại hiện trường rừng ngập nước đầu xuân."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đối tượng và chữ trong safe area.",
+      "audio_intent": "air",
+      "pose41": "magnify",
+      "turn_style": "grounded_quarter",
+      "protected_reveal": "Một cái cây?",
+      "reveal_copy": [
+        "ỦA?",
+        "MỘT CÁI CÂY?"
+      ]
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 6.3,
+      "copy": [
+        "NHIỆT ĐỘ",
+        "CỤM HOA"
+      ],
+      "spoken": "Đây là Skunk Cabbage, loài cây có thể giữ cụm hoa ở khoảng hai mươi độ C,",
+      "caption": "NHIỆT ĐỘ · CỤM HOA",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "b03",
+      "result": "b04",
+      "hit": "wow",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "temperature",
+      "scene_ids": [
+        "snowy_wetland"
+      ],
+      "pose_intent": "Cục Lạ đứng trên nền tuyết chắc, quan sát điểm nóng và cụm hoa, không bước lên cây.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "skunk_cabbage",
+        "location": "snowy_wetland",
+        "transition": "same",
+        "why": "Trở lại hiện trường rừng ngập nước đầu xuân."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đối tượng và chữ trong safe area.",
+      "audio_intent": "air",
+      "step": "attempt",
+      "pose41": "tape",
+      "turn_style": "grounded_quarter",
+      "protected_reveal": "khoảng hai mươi độ C,",
+      "reveal_copy": [
+        "CỤM HOA",
+        "KHOẢNG 20°C"
+      ]
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 2.7,
+      "copy": [
+        "BÊN NGOÀI",
+        "ĐÓNG BĂNG"
+      ],
+      "spoken": "ngay cả khi bên ngoài đóng băng.",
+      "caption": "BÊN NGOÀI · ĐÓNG BĂNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          1
+        ]
+      },
+      "cause": "b04",
+      "result": "b05",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "temperature",
+      "scene_ids": [
+        "snowy_wetland"
+      ],
+      "pose_intent": "Cục Lạ đứng trên nền tuyết chắc, quan sát điểm nóng và cụm hoa, không bước lên cây.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "skunk_cabbage",
+        "location": "snowy_wetland",
+        "transition": "same",
+        "why": "Trở lại hiện trường rừng ngập nước đầu xuân."
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ chân, đối tượng và chữ trong safe area.",
+      "audio_intent": "air",
+      "step": "consequence",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 4.1,
+      "copy": [
+        "NHIÊN LIỆU",
+        "NẰM Ở ĐÂU?"
+      ],
+      "spoken": "Bí mật bắt đầu từ lượng đường dự trữ dưới rễ.",
+      "caption": "NHIÊN LIỆU · NẰM Ở ĐÂU?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "b05",
+      "result": "b06",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "roots",
+      "scene_ids": [
+        "snowy_wetland"
+      ],
+      "pose_intent": "Cục Lạ đứng trên nền tuyết chắc, quan sát điểm nóng và cụm hoa, không bước lên cây.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "skunk_cabbage",
+        "location": "snowy_wetland",
+        "transition": "same",
+        "why": "Trở lại hiện trường rừng ngập nước đầu xuân."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đối tượng và chữ trong safe area.",
+      "audio_intent": "air",
+      "step": "insight",
+      "pose41": "turn_back",
+      "turn_style": "grounded_quarter",
+      "protected_reveal": "lượng đường dự trữ dưới rễ.",
+      "reveal_copy": [
+        "NHIÊN LIỆU",
+        "TỪ RỄ"
+      ]
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 5.8,
+      "copy": [
+        "TY THỂ",
+        "ĐƯỜNG + OXY"
+      ],
+      "spoken": "Bên trong tế bào, ty thể sử dụng đường và oxy để giải phóng năng lượng.",
+      "caption": "TY THỂ · ĐƯỜNG + OXY",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          2
+        ]
+      },
+      "cause": "b06",
+      "result": "b07",
+      "hit": "explain",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "cell",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng thí nghiệm bên mô hình phóng đại, không thu nhỏ thật hay đứng trong tế bào.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "skunk_cabbage",
+        "location": "optics_lab",
+        "transition": "cutaway",
+        "why": "Cắt sang mô hình khoa học tại phòng thí nghiệm, giữ mascot đứng trên sàn."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đối tượng và chữ trong safe area.",
+      "audio_intent": "air",
+      "step": "insight",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 6.6,
+      "copy": [
+        "DÂY CHUYỀN",
+        "NĂNG LƯỢNG"
+      ],
+      "spoken": "Hãy tưởng tượng electron đang chạy qua một dây chuyền sản xuất pin năng lượng, gọi là ATP.",
+      "caption": "DÂY CHUYỀN · NĂNG LƯỢNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          2
+        ]
+      },
+      "cause": "b07",
+      "result": "b08",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "normal",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng thí nghiệm bên mô hình phóng đại, không thu nhỏ thật hay đứng trong tế bào.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "skunk_cabbage",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cắt sang mô hình khoa học tại phòng thí nghiệm, giữ mascot đứng trên sàn."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đối tượng và chữ trong safe area.",
+      "audio_intent": "air",
+      "step": "insight",
+      "pose41": "magnify",
+      "turn_style": "grounded_quarter",
+      "protected_reveal": "ATP.",
+      "reveal_copy": [
+        "PIN NĂNG LƯỢNG",
+        "ATP"
+      ]
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 4.1,
+      "copy": [
+        "CÓ MỘT",
+        "ĐƯỜNG TẮT"
+      ],
+      "spoken": "Nhưng loài cây này có một đường tắt mang tên AOX.",
+      "caption": "CÓ MỘT · ĐƯỜNG TẮT",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          2
+        ]
+      },
+      "cause": "b08",
+      "result": "b09",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "bypass",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng thí nghiệm bên mô hình phóng đại, không thu nhỏ thật hay đứng trong tế bào.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "skunk_cabbage",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cắt sang mô hình khoa học tại phòng thí nghiệm, giữ mascot đứng trên sàn."
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ chân, đối tượng và chữ trong safe area.",
+      "audio_intent": "air",
+      "step": "insight",
+      "pose41": "look_back",
+      "turn_style": "grounded_quarter",
+      "protected_reveal": "AOX.",
+      "reveal_copy": [
+        "ĐƯỜNG TẮT",
+        "AOX"
+      ]
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 5.1,
+      "copy": [
+        "ELECTRON",
+        "ĐI ĐƯỜNG TẮT"
+      ],
+      "spoken": "Electron đi đường tắt, bỏ qua một số công đoạn tích trữ năng lượng.",
+      "caption": "ELECTRON · ĐI ĐƯỜNG TẮT",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          2
+        ]
+      },
+      "cause": "b09",
+      "result": "b10",
+      "hit": "explain",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "flow",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng thí nghiệm bên mô hình phóng đại, không thu nhỏ thật hay đứng trong tế bào.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "skunk_cabbage",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cắt sang mô hình khoa học tại phòng thí nghiệm, giữ mascot đứng trên sàn."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đối tượng và chữ trong safe area.",
+      "audio_intent": "air",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "recover",
+      "seconds": 7.3,
+      "copy": [
+        "ÍT ATP HƠN",
+        "NHIỆT THÌ SAO?"
+      ],
+      "spoken": "Kết quả là ít năng lượng được chuyển thành ATP hơn, nhiều năng lượng được giải phóng thành nhiệt hơn.",
+      "caption": "ÍT ATP HƠN · NHIỆT THÌ SAO?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          2
+        ]
+      },
+      "cause": "b10",
+      "result": "b11",
+      "hit": "wow",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "compare",
+      "scene_ids": [
+        "optics_lab"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn phòng thí nghiệm bên mô hình phóng đại, không thu nhỏ thật hay đứng trong tế bào.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "skunk_cabbage",
+        "location": "optics_lab",
+        "transition": "same",
+        "why": "Cắt sang mô hình khoa học tại phòng thí nghiệm, giữ mascot đứng trên sàn."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đối tượng và chữ trong safe area.",
+      "audio_intent": "air",
+      "step": "insight",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter",
+      "protected_reveal": "nhiều năng lượng được giải phóng thành nhiệt hơn.",
+      "reveal_copy": [
+        "ÍT ATP HƠN",
+        "NHIỀU NHIỆT HƠN"
+      ]
+    },
+    {
+      "act": "explore",
+      "move": "brace",
+      "seconds": 6.6,
+      "copy": [
+        "TRỜI LẠNH",
+        "HÔ HẤP TĂNG"
+      ],
+      "spoken": "Đặc biệt, khi trời lạnh đi, cụm hoa tăng tốc độ hô hấp để bù nhiệt thất thoát.",
+      "caption": "TRỜI LẠNH · HÔ HẤP TĂNG",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0,
+          1
+        ]
+      },
+      "cause": "b11",
+      "result": "b12",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "regulate",
+      "scene_ids": [
+        "snowy_wetland"
+      ],
+      "pose_intent": "Cục Lạ đứng trên nền tuyết chắc, quan sát điểm nóng và cụm hoa, không bước lên cây.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "skunk_cabbage",
+        "location": "snowy_wetland",
+        "transition": "return",
+        "why": "Trở lại hiện trường rừng ngập nước đầu xuân."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đối tượng và chữ trong safe area.",
+      "audio_intent": "air",
+      "step": "insight",
+      "pose41": "shiver",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "explore",
+      "move": "test",
+      "seconds": 3.3,
+      "copy": [
+        "TỰ ĐIỀU CHỈNH",
+        "CÔNG SUẤT"
+      ],
+      "spoken": "Giống như máy sưởi tự điều chỉnh công suất.",
+      "caption": "TỰ ĐIỀU CHỈNH · CÔNG SUẤT",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          1
+        ]
+      },
+      "cause": "b12",
+      "result": "b13",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "regulate",
+      "scene_ids": [
+        "snowy_wetland"
+      ],
+      "pose_intent": "Cục Lạ đứng trên nền tuyết chắc, quan sát điểm nóng và cụm hoa, không bước lên cây.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "skunk_cabbage",
+        "location": "snowy_wetland",
+        "transition": "same",
+        "why": "Trở lại hiện trường rừng ngập nước đầu xuân."
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ chân, đối tượng và chữ trong safe area.",
+      "audio_intent": "air",
+      "step": "insight"
+    },
+    {
+      "act": "explore",
+      "move": "notice",
+      "seconds": 4.1,
+      "copy": [
+        "NỞ HOA",
+        "GIỮA TUYẾT"
+      ],
+      "spoken": "Nhờ vậy, cây có thể nở hoa ngay giữa mùa tuyết.",
+      "caption": "NỞ HOA · GIỮA TUYẾT",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          3
+        ]
+      },
+      "cause": "b13",
+      "result": "b14",
+      "hit": "wow",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "bloom",
+      "scene_ids": [
+        "snowy_wetland"
+      ],
+      "pose_intent": "Cục Lạ đứng trên nền tuyết chắc, quan sát điểm nóng và cụm hoa, không bước lên cây.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "skunk_cabbage",
+        "location": "snowy_wetland",
+        "transition": "same",
+        "why": "Trở lại hiện trường rừng ngập nước đầu xuân."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đối tượng và chữ trong safe area.",
+      "audio_intent": "air",
+      "step": "insight",
+      "pose41": "camera",
+      "turn_style": "grounded_quarter"
+    },
+    {
+      "act": "explore",
+      "move": "inspect",
+      "seconds": 5.5,
+      "copy": [
+        "BÔNG HOA",
+        "CÓ MÙI GÌ?"
+      ],
+      "spoken": "Hoa còn phát ra mùi giống thịt thối để thu hút côn trùng thụ phấn.",
+      "caption": "BÔNG HOA · CÓ MÙI GÌ?",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          3
+        ]
+      },
+      "cause": "b14",
+      "result": "b15",
+      "hit": "twist",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "flies",
+      "scene_ids": [
+        "snowy_wetland"
+      ],
+      "pose_intent": "Cục Lạ đứng trên nền tuyết chắc, quan sát điểm nóng và cụm hoa, không bước lên cây.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "ground",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "skunk_cabbage",
+        "location": "snowy_wetland",
+        "transition": "same",
+        "why": "Trở lại hiện trường rừng ngập nước đầu xuân."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đối tượng và chữ trong safe area.",
+      "audio_intent": "air",
+      "step": "insight",
+      "pose41": "facepalm",
+      "turn_style": "grounded_quarter",
+      "protected_reveal": "mùi giống thịt thối để thu hút côn trùng thụ phấn.",
+      "reveal_copy": [
+        "MÙI THỊT THỐI",
+        "THU HÚT RUỒI"
+      ]
+    },
+    {
+      "act": "explore",
+      "move": "recover",
+      "seconds": 3.7,
+      "copy": [
+        "THỬ THAY",
+        "MÁY SƯỞI"
+      ],
+      "spoken": "Cục Lạ lập tức mang cây về thay máy sưởi.",
+      "caption": "THỬ THAY · MÁY SƯỞI",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b15",
+      "result": "b16",
+      "hit": "question",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "home",
+      "scene_ids": [
+        "living_room"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn khô; quan sát chậu cây, máy sưởi và mô hình số lượng, không chạm bề mặt nóng.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "skunk_cabbage",
+        "location": "living_room",
+        "transition": "time_jump",
+        "why": "Chuyển thời gian sang thử nghiệm hư cấu ở nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đối tượng và chữ trong safe area.",
+      "audio_intent": "air",
+      "step": "verify"
+    },
+    {
+      "act": "conclusion",
+      "move": "test",
+      "seconds": 6.3,
+      "copy": [
+        "CÔNG SUẤT",
+        "MỘT CỤM HOA"
+      ],
+      "spoken": "Nhưng một cụm hoa trong nghiên cứu chỉ sinh tối đa khoảng không phẩy hai sáu watt.",
+      "caption": "CÔNG SUẤT · MỘT CỤM HOA",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fact",
+        "sources": [
+          0
+        ]
+      },
+      "cause": "b16",
+      "result": "b17",
+      "hit": "reveal",
+      "sound": "air",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "power",
+      "scene_ids": [
+        "living_room"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn khô; quan sát chậu cây, máy sưởi và mô hình số lượng, không chạm bề mặt nóng.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "skunk_cabbage",
+        "location": "living_room",
+        "transition": "same",
+        "why": "Chuyển thời gian sang thử nghiệm hư cấu ở nhà."
+      },
+      "camera_intent": "push",
+      "camera_reason": "Giữ chân, đối tượng và chữ trong safe area.",
+      "audio_intent": "air",
+      "pose41": "turn_front",
+      "turn_style": "grounded_quarter",
+      "protected_reveal": "không phẩy hai sáu watt.",
+      "reveal_copy": [
+        "CÔNG SUẤT",
+        "0,26 W"
+      ]
+    },
+    {
+      "act": "conclusion",
+      "move": "notice",
+      "seconds": 4.8,
+      "copy": [
+        "MÁY SƯỞI",
+        "1.000 W"
+      ],
+      "spoken": "Muốn thay máy sưởi một nghìn watt, cần gần bốn nghìn cụm hoa.",
+      "caption": "MÁY SƯỞI · 1.000 W",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "inference",
+        "based_on": [
+          "b17"
+        ],
+        "reason": "1000/0,26 = 3846,15; gần 4000 cụm giả định cùng duy trì công suất tối đa."
+      },
+      "cause": "b17",
+      "result": "b18",
+      "hit": "wow",
+      "sound": "reveal",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "many",
+      "scene_ids": [
+        "living_room"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn khô; quan sát chậu cây, máy sưởi và mô hình số lượng, không chạm bề mặt nóng.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "skunk_cabbage",
+        "location": "living_room",
+        "transition": "same",
+        "why": "Chuyển thời gian sang thử nghiệm hư cấu ở nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đối tượng và chữ trong safe area.",
+      "audio_intent": "air",
+      "pose41": "tape",
+      "turn_style": "grounded_quarter",
+      "protected_reveal": "gần bốn nghìn cụm hoa.",
+      "reveal_copy": [
+        "CẦN GẦN",
+        "4.000 CỤM HOA"
+      ]
+    },
+    {
+      "act": "conclusion",
+      "move": "tug",
+      "seconds": 4.1,
+      "copy": [
+        "THÔI",
+        "ĐÓNG TIỀN ĐIỆN"
+      ],
+      "spoken": "Thôi. Đóng tiền điện còn hơn mở trang trại nuôi ruồi.",
+      "caption": "THÔI · ĐÓNG TIỀN ĐIỆN",
+      "place": "jungle",
+      "level": 0.35,
+      "claim": {
+        "kind": "fiction"
+      },
+      "cause": "b18",
+      "result": "b19",
+      "hit": "gag",
+      "sound": "comic",
+      "reaction": "off",
+      "freeze": "off",
+      "shot": "gag",
+      "scene_ids": [
+        "living_room"
+      ],
+      "pose_intent": "Cục Lạ đứng trên sàn khô; quan sát chậu cây, máy sưởi và mô hình số lượng, không chạm bề mặt nóng.",
+      "contact": {
+        "actors": [
+          {
+            "name": "cucla",
+            "surface": "indoor",
+            "action": "stand",
+            "rig": "shared_leg_joints"
+          }
+        ]
+      },
+      "continuity": {
+        "world": "skunk_cabbage",
+        "location": "living_room",
+        "transition": "same",
+        "why": "Chuyển thời gian sang thử nghiệm hư cấu ở nhà."
+      },
+      "camera_intent": "locked",
+      "camera_reason": "Giữ chân, đối tượng và chữ trong safe area.",
+      "audio_intent": "comic",
+      "pose41": "facepalm",
+      "turn_style": "grounded_quarter",
+      "protected_reveal": "mở trang trại nuôi ruồi.",
+      "reveal_copy": [
+        "MỞ TRANG TRẠI",
+        "NUÔI RUỒI!"
+      ],
+      "epilogue": true
+    }
+  ]
+}
