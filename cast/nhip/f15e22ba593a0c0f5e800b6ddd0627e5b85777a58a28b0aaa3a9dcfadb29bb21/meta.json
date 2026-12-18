@@ -1,0 +1,15 @@
+{
+ "key": "f15e22ba593a0c0f5e800b6ddd0627e5b85777a58a28b0aaa3a9dcfadb29bb21",
+ "who": "nhip",
+ "voice": "Achernar",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: an eighteen year old girl, gentle first-aid volunteer. Soft, youthful, kind, quick and steady when people are in danger.",
+ "lines": [
+  "Bãi đó chỉ lộ ra khi nước ròng. Hôm nay nước rút trễ hơn hôm qua, tầm hai giờ chiều.",
+  "Nước bắt đầu lên rồi! Mọi người về đi!",
+  "Anh lại mang giấy ra thuyền hả? Cất kỹ nha, nước bắn ướt hết bây giờ.",
+  "Đoạn cuối để dành. Hôm nào anh về sớm, em hát hết."
+ ],
+ "duration": 17.47,
+ "wav_sha256": "eab06699d7531898b387331bd98dd9deb6fdd9d52642995bc3ab4720b7fcf516"
+}
