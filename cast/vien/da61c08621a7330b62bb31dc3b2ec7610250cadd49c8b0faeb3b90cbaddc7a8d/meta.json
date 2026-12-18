@@ -1,0 +1,14 @@
+{
+ "key": "da61c08621a7330b62bb31dc3b2ec7610250cadd49c8b0faeb3b90cbaddc7a8d",
+ "who": "vien",
+ "voice": "Charon",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: a man of thirty five who has lived through a great loss. Mature, seasoned, low chest voice, calm authority, unhurried, few words, warm but reserved. Sounds older and steadier than the young people around him. Pauses before painful words. He must not sound like a villain and must not sound boyish.",
+ "lines": [
+  "Nghe nói mọi người tìm được thuyền của bác Khiêm. Có gì trong đó không?",
+  "Trang số mấy vậy?",
+  "Vậy à. Thôi, mọi người nghỉ đi."
+ ],
+ "duration": 10.73,
+ "wav_sha256": "d1ba4aefc3014fe666d64a36c518c3fac856b4fbf38f74f1dd7dff97d1dd7c8a"
+}

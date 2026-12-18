@@ -667,7 +667,7 @@
     "model": "gemini-3.8-flash-tts",
     "video": "cast_vien",
     "requests": 2,
-    "success": 1,
+    "success": 2,
     "failure": 0,
     "http429": 0,
     "hit": 1,
