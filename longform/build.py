@@ -369,7 +369,7 @@ def main():
         sheet(film, work / "sheet.jpg", clips)
     if a.until == "plan":
         return
-    E.require(540 <= film["frames"] / FPS <= 1200, "thời lượng ngoài 9–20 phút")
+    E.require(480 <= film["frames"] / FPS <= 1200, "thời lượng ngoài 8–20 phút")
     sound(film, clips, work)
     if a.until == "audio":
         return

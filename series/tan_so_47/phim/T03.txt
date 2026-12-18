@@ -2,7 +2,7 @@
 # Cú pháp như T01.txt. Hình nâng cấp 5 lớp (visual_v22/look.py) bật mặc định.
 
 == lookout dusk | cast=dau tag=Rạng sáng
-~ 2.4 [insert=dawn sfx=gulls]
+~ 4 [insert=dawn sfx=gulls]
 N [insert=dawn]: Sáng sớm, anh Dấu lên đồi chụp chim. Ống kính vừa lia xuống mũi đá thì khựng lại.
 N [insert=boat_far sfx=wave]: Mũi đá che khuất bãi đá này. Đứng dưới bến, không ai nhìn thấy được.
 dau [cam=close mood.dau=surprise]: Miếng vá tròn... giống hệt hình vẽ trên trang giấy.
@@ -56,7 +56,7 @@ cucla>lam [cam=ots pose.cucla=explain pose.dau=-]: Có khi nào trong đó còn 
 N [insert=pano sfx=shutter]: Anh Dấu chụp thêm một tấm toàn cảnh. Anh chưa thấy, trong tấm ảnh còn một thứ khác.
 nhip [insert=walkie2 sfx=static_up]: Nước bắt đầu lên rồi! Mọi người về đi!
 tin [cam=close mood.tin=worry pose.cucla=-]: Về thôi. Đi đúng lối cũ.
-~ 2.2 [insert=tide_in sfx=wave_big]
+~ 4 [insert=tide_in sfx=wave_big]
 
 == station dusk | cast=tin,cucla,bip tag=Chiều muộn
 N [cam=two mood.tin=smile]: Trong lúc chờ mở hộp, bác Tín gọi Cục Lạ ra một góc. Bác đưa cậu một tấm ảnh nhỏ.
@@ -79,15 +79,15 @@ lam [insert=touch4 sfx=touch]: Khoan, đừng chạm!
 N [insert=mem_boat sfx=sea_night]: Cục Lạ đang đứng trên con thuyền ấy. Nhưng đây là con thuyền của ba mươi năm trước.
 hanhxua [insert=mem_box sfx=sea_night]: Anh lại mang giấy ra thuyền hả? Cất kỹ nha, nước bắn ướt hết bây giờ.
 khiemxua [insert=mem_box sfx=sea_night]: Anh cất rồi. Em hát lại đoạn cuối cho anh nghe đi.
-~ 3.4 [insert=mem_sing sfx=motif]
+~ 4.4 [insert=mem_sing sfx=motif]
 hanhxua [insert=mem_sing sfx=sea_night]: Đoạn cuối để dành. Hôm nào anh về sớm, em hát hết.
 N [insert=mem_sing]: Cô hát ba nốt, rồi dừng lại. Đoạn cuối của bài hát, cô chưa hát bao giờ.
 cucla [insert=mem_turn sfx=sea_night]: Cô Hạnh?
 
 == station night | cast=lam,tin,cucla,bip,dau mood.lam=surprise mood.tin=surprise
-~ 2.2 [insert=frozen2 sfx=mem_hum]
+~ 3.5 [insert=frozen2 sfx=mem_hum]
 N [insert=pull2 sfx=mem_out]: Lần này, bác Tín tự tay kéo cậu ra.
-~ 4.4 [insert=forget_gift sfx=mem_out]
+~ 6 [insert=forget_gift sfx=mem_out]
 N [insert=forget_gift]: Và thêm một ký ức nữa, lặng lẽ đi mất.
 
 == station night | cast=lam,tin,cucla,bip,dau mood.lam=worry mood.tin=worry pose.cucla=sit
@@ -101,7 +101,7 @@ cucla>tin [cam=ots pose.cucla=think]: Con tin bác. Nhưng nghe kể lại khác
 tin>cucla [cam=close pose.cucla=- mood.tin=worry]: Không nhớ cũng không sao. Ảnh vẫn là của con.
 N [insert=labnote2 sfx=pencil]: Chị Lam ghi thêm một dòng vào sổ. Đây là lần thứ hai.
 lam [cam=close mood.lam=worry]: Hai lần, đều quên đúng chuyện vừa xảy ra trước khi chạm. Lần nào cũng là chuyện vui.
-~ 4 [insert=diary2 sfx=pencil]
+~ 5.5 [insert=diary2 sfx=pencil]
 
 == pier dusk | cast=mam,cucla,tin,bip map=pier note=Chiều tối, bến dọn hàng
 cucla>mam [cam=ots pose.cucla=explain]: Bà ơi! Con nghe một cô hát bài này, ở trên thuyền.
@@ -114,7 +114,7 @@ mam>cucla [cam=close mood.mam=smile pose.cucla=-]: Nó hát ru. Hát tới đó 
 cucla>mam [cam=ots pose.cucla=think]: Mà sao con lại biết bài đó hả bà?
 mam>cucla [cam=close mood.mam=worry pose.cucla=-]: Bà không biết, con à.
 mam>cucla [cam=close mood.mam=neutral]: Còn cái tên Cục Lạ... bà cứ thấy quen quen. Mà nghĩ hoài không ra.
-~ 2.6 [insert=mam_alone sfx=motif_tin]
+~ 4.5 [insert=mam_alone sfx=motif_tin]
 mam [insert=mam_alone sfx=wave]: Hạnh à...
 
 == station night | cast=lam,dau,cucla,bip pose.dau=hold
@@ -132,7 +132,7 @@ vien>lam [cam=close mood.vien=smile]: Trang số mấy vậy?
 N [cam=close focus=dau mood.dau=worry]: Chưa ai nói với anh Viễn rằng các trang giấy có đánh số.
 cucla>vien [cam=ots pose.cucla=explain]: Trang năm đó anh!
 vien [cam=close mood.vien=neutral pose.cucla=-]: Vậy à. Thôi, mọi người nghỉ đi.
-~ 2.2 [insert=safe_look sfx=steps]
+~ 3.5 [insert=safe_look sfx=steps]
 
 == station night | cast=lam,tin,cucla,bip,dau tag=Khuya
 N [insert=page5_zoom sfx=paper]: Trên trang năm, bác Khiêm vẽ một thứ giống chiếc tai đặt dưới nước, nối dây lên bờ. Mũi tên chỉ thẳng về phía hải đăng.
@@ -145,4 +145,4 @@ cucla [cam=close pose.cucla=think mood.tin=worry]: Nếu tiếng hát ở dướ
 ~ 2 [cam=close focus=tin mood.tin=worry pose.cucla=-]
 
 == black night | cast=
-~ 9 [insert=end_q sfx=end_boat]
+~ 11 [insert=end_q sfx=end_boat]

@@ -50,7 +50,7 @@
 3. Sửa hết lỗi chất lượng trong một lượt, chạy lại tới khi ra `PREFLIGHT OK`, xem `preview_contact.jpg`.
 4. Đưa lên `main` một lần. `produce.yml` tự làm giọng → căn lời → dựng → kiểm → gửi Telegram.
 
-## 4. Phim dài Tần Số 47 (ngang 16:9, 10–20 phút)
+## 4. Phim dài Tần Số 47 (ngang 16:9, 8–20 phút)
 
 ### Tệp của bộ phim (`series/tan_so_47/`)
 
