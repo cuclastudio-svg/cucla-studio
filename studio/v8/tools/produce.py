@@ -158,8 +158,8 @@ def gate(story_path, production=False):
     import reveal47
     reveal47.validate(data)
     plan = director14.direct(data, fmt_of(data))
-    if fmt_of(data) == "long" and not 540 <= plan["frames"] / 30 <= 1200:
-        raise ValueError(f"HOLD route: video dài phải 9–20 phút, dự kiến {plan['frames'] / 30:.0f}s")
+    if fmt_of(data) == "long" and not 480 <= plan["frames"] / 30 <= 1200:
+        raise ValueError(f"HOLD route: video dài phải 8–20 phút, dự kiến {plan['frames'] / 30:.0f}s")
     # Test actual thumbnail composition before spending TTS/render resources.
     if (data.get("cover") or {}).get("template") == "bright_v1":
         import cover

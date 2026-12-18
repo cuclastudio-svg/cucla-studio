@@ -27,7 +27,7 @@ def validate(p):
         need(type(c.get("seconds")) is int and 45<=c["seconds"]<=150,"chapter duration")
         need(all(isinstance(c.get(k),str) and c[k].strip() for k in ("title","story_goal","question","payoff","visual_direction")),"chapter story and art")
         total+=c["seconds"]
-    need(540<=total<=1200,"total 9–20 minutes")
+    need(480<=total<=1200,"total 8–20 minutes")
     need(p.get("duration_seconds")==total,"chapter total")
     need(p.get("approval") in ("draft","owner_approved"),"explicit story approval")
     fb=p.get("facebook",{})

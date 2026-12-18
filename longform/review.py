@@ -33,7 +33,7 @@ def main():
     meta=verify(video)
     sha=meta['sha256']
     duration=meta['frames']/30
-    require(sha==a['sha256'] and 540<=duration<=1200,'video')
+    require(sha==a['sha256'] and 480<=duration<=1200,'video')
     print('Verified master and archive',duration,len(a['parts']))
     health=api('wide-health',{})
     print('Connected', {k:health.get(k) is True for k in ('yt','fb','handle')})

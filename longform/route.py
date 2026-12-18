@@ -73,7 +73,7 @@ def deliver(work, data, master, srt, thumb, run_id, commit):
         return receipt
     meta = verify(master)
     duration = meta["frames"] / 30
-    need(540 <= duration <= 1200, f"thời lượng {duration:.0f}s ngoài 9–20 phút")
+    need(480 <= duration <= 1200, f"thời lượng {duration:.0f}s ngoài 8–20 phút")
     msg = preview(master, folder, (data.get("cover_title") or data["title"]) + (f" · bản {version}" if version > 1 else ""))
     remote = Telegram()
     index = folder / "index.json"

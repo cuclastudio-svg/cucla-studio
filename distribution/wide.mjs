@@ -4,7 +4,7 @@ import {request,data,bearer,jsonPost,graph,YT} from './oauth.mjs'
 export const wide=m=>m.kind==='longform'
 export function contract(m){
   const a=m.archive,c=m.captions
-  check(m.duration>=540 && m.duration<=1200 && m.privacy==='unlisted' &&
+  check(m.duration>=480 && m.duration<=1200 && m.privacy==='unlisted' &&
     m.preview>0 && Number.isSafeInteger(m.preview) && a?.sha256===m.sha256 &&
     a.size===m.media.master.size_bytes && a.verified===true && a.parts?.length>0 &&
     Array.isArray(a.parts) && a.parts.length<=128 && !m.media.review)
