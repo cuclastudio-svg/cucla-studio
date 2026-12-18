@@ -19,7 +19,7 @@ lam>cucla [cam=close mood.lam=neutral]: Giống thì chưa chắc đã là cùng
 tin>cucla [cam=close mood.tin=worry]: Thuyền anh Khiêm có một miếng vá tròn. Bác nhớ, vì chính bác đưa miếng gỗ cho anh ấy.
 cucla>tin [cam=ots pose.cucla=explain pose.bip=bip_happy]: Vậy mình ra xem đi bác!
 nhip [cam=close mood.nhip=neutral pose.cucla=-]: Bãi đó chỉ lộ ra khi nước ròng. Hôm nay nước rút trễ hơn hôm qua, tầm hai giờ chiều.
-N [insert=tide_in sfx=wave]: Mỗi ngày, nước rút muộn hơn hôm trước gần một tiếng. Muốn ra bãi đá, phải chờ tới chiều.
+N [insert=tide_clock sfx=wave]: Mỗi ngày, nước rút muộn hơn hôm trước gần một tiếng. Muốn ra bãi đá, phải chờ tới chiều.
 tin [cam=two mood.tin=neutral]: Trong lúc chờ, đi hỏi bà Mầm trước. Bác không muốn đoán bừa.
 lam [insert=safe sfx=key]: Giấy cũ từ giờ khóa trong tủ. Ra ngoài chỉ mang ảnh thôi.
 N [cam=close focus=lam mood.lam=worry]: Chị Lam chưa biết vì sao Cục Lạ quên. Nên chị không để cậu đứng gần giấy cũ nữa.
@@ -38,12 +38,13 @@ N [cam=two focus=mam mood.mam=neutral]: Bà không nói vì sao. Bà quay về v
 
 == shoal day | cast=tin,cucla,bip,lam,dau map=shoal note=Hai giờ chiều, nước ròng
 N [cam=wide walk=right sfx=steps,wave]: Nước ròng. Bác Tín dẫn cả nhóm men theo những tảng đá khô, vòng ra sau mũi đá.
+~ 3 [insert=boat_wedge sfx=wave]
 tin [cam=close mood.tin=worry]: Đứng hết trên tảng đá này. Không ai bước xuống cát.
 lam>dau [cam=ots pose.lam=hold]: Dấu, chụp lại mọi thứ trước khi mình đụng vào.
 dau>tin [insert=hull_k sfx=shutter]: Bác ơi, có chữ K!
 tin [cam=close mood.tin=surprise]: Đúng rồi. Thuyền anh Khiêm.
 N [cam=close focus=tin mood.tin=worry]: Bác Tín nói rất nhỏ. Ba mươi năm rồi, bác mới đứng gần chiếc thuyền này lần nữa.
-cucla>tin [cam=ots pose.cucla=think]: Ba mươi năm... sao giờ nó mới hiện ra vậy bác?
+cucla>tin [cam=two pose.cucla=think]: Ba mươi năm... sao giờ nó mới hiện ra vậy bác?
 lam>cucla [cam=close mood.lam=neutral pose.lam=- pose.cucla=-]: Có thể bão đêm qua đẩy nó lên. Chị chưa biết chắc.
 ~ 2 [cam=close focus=bip pose.bip=bip_sniff sfx=sneeze,bip1]
 
@@ -64,7 +65,7 @@ tin>cucla [insert=gift sfx=paper]: Bác nhờ Dấu in thêm một tấm. Tấm 
 N [insert=photo_back sfx=paper]: Mặt sau tấm ảnh, bác Tín viết một dòng: “Đi đâu cũng được. Nhớ đường về.”
 cucla>tin [cam=close pose.cucla=explain mood.tin=smile]: Con cũng có ảnh nhà mình rồi nè.
 ~ 1.6 [insert=pocket_pat sfx=cloth]
-N [cam=close focus=tin mood.tin=closed pose.cucla=-]: Cục Lạ cười tít mắt. Còn bác Tín quay đi, giả vờ lau bàn cho cậu khỏi thấy mắt bác đỏ lên.
+N [insert=tin_wipe sfx=cloth mood.tin=closed pose.cucla=-]: Cục Lạ cười tít mắt. Còn bác Tín quay đi, giả vờ lau bàn cho cậu khỏi thấy mắt bác đỏ lên.
 
 == station night | cast=lam,tin,cucla,bip,dau tag=Tối
 N [insert=open_tin sfx=key,paper]: Trong hộp là một trang giấy nữa. Góc trên đánh số năm.

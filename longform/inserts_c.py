@@ -41,28 +41,6 @@ def sand(c, y=760):
 
 
 # ---------- 1. phát hiện lúc rạng sáng
-@insert("dawn", live=True)
-def dawn(c, t, k, name):
-    """Qua ống ngắm: đàn chim → máy lia xuống mũi đá → khựng lại ở con thuyền."""
-    p = ez(k, .35, .4); c.save(); c.translate(0, -900 * p); sky(c, DAWN, 760); r = random.Random(2)
-    for i in range(9):
-        x = (200 + i * 170 + t * 60) % 2100 - 90; y = 260 + 50 * sin(i * 1.7); w = 18 * sin(t * 8 + i); stroke(c, [(x - 34, y - w), (x, y), (x + 34, y - w)], rgb("#26313D"), 7)
-    c.translate(0, 900); sky(c, DAWN, 260); sand(c, 640); cliff(c, 380, 900, 1.25); hull(c, 1260, 820, .95, -.10, False)
-    c.restore(); z = 1 + .25 * ez(k, .78, .2); c.set_source_rgba(0, 0, 0, 1); c.set_fill_rule(ca.FILL_RULE_EVEN_ODD); c.rectangle(0, 0, W, H); c.arc(960, 540, 470 * z, 0, 2 * pi); c.fill(); c.set_fill_rule(ca.FILL_RULE_WINDING)
-    c.arc(960, 540, 470 * z, 0, 2 * pi); c.set_source_rgb(*INK); c.set_line_width(14); c.stroke(); stroke(c, [(900, 540), (1020, 540)], (1, 1, 1), 4); stroke(c, [(960, 480), (960, 600)], (1, 1, 1), 4)
-    if k > .8:
-        a = ez(k, .82, .1); c.arc(960 + 60, 540 - 40, 120, 0, 2 * pi); c.set_source_rgba(*GOLD, a); c.set_line_width(10); c.stroke()
-
-
-@insert("boat_far", live=True)
-def boat_far(c, t, k, name):
-    sky(c, DAWN, 560); sand(c, 700); cliff(c, 260, 1000, 1.15); hull(c, 1180, 900, 1.05, -.10, False); fill(c, [(-20, 1100), (-20, 860), (300, 830), (700, 900), (900, 1100)], rgb("#5E6B4A"), 8); far_light(c, t, .4, pi + .3, 1700)
-    c.set_source_rgba(.95, .75, .55, .18); c.paint()
-
-
-SPOT["boat_far"] = (1300, 360)
-
-
 # ---------- 2. so ảnh, khóa giấy
 def photo(c, x, y, s, rot, draw):
     c.save(); c.translate(x, y); c.rotate(rot); c.scale(s, s); rect(c, -380, -290, 760, 600, "#FBF8F0", 8); c.rectangle(-340, -250, 680, 470); c.save(); c.clip(); draw(); c.restore(); c.rectangle(-340, -250, 680, 470); c.set_source_rgb(*INK); c.set_line_width(6); c.stroke(); c.restore()
@@ -101,15 +79,6 @@ def safe(c, t, k, name):
 
 
 # ---------- 3. bến cá: bà Mầm
-@insert("fish_drop", live=True)
-def fish_drop(c, t, k, name):
-    back(c, "#BFB29B", "#A79A83"); rect(c, 420, 640, 1080, 420, "#A5804F", 12); [stroke(c, [(440 + i * 70, 660), (480 + i * 70, 1040)], rgb("#86663C"), 7) for i in range(15)]
-    for i in range(7):
-        x, y = 560 + i * 130, 720 + (i % 2) * 40; fill(c, [(x - 60, y), (x, y - 26), (x + 60, y), (x, y + 26)], rgb("#9FB7C2"), 6); fill(c, [(x + 56, y), (x + 92, y - 26), (x + 92, y + 26)], rgb("#9FB7C2"), 6)
-    q = ez(t, .7, .45); y = 330 + 400 * q * q; x = 980; c.save(); c.translate(x, y); c.rotate(.9 * q); fill(c, [(-90, 0), (0, -36), (90, 0), (0, 36)], rgb("#C9D9E0"), 7); fill(c, [(84, 0), (134, -36), (134, 36)], rgb("#C9D9E0"), 7); oval(c, -50, -6, 7, 7, INK); c.restore()
-    s = (1 - q) * 1.0; hand(c, [(160, -100), (500, 120), (x - 130 + 60 * q, 300 + 60 * q)], SKIN2, MAM, 1.2); hand(c, [(1760, -100), (1420, 120), (x + 150 - 40 * q, 300 + 60 * q)], SKIN2, MAM, 1.2)
-
-
 @insert("wrist", live=True)
 def wrist(c, t, k, name):
     back(c, "#BFB29B", "#A79A83"); q = ez(t, .2, .6); hand(c, [(2000, 900), (1500, 700), (1050, 560)], TIN, ORANGE, 1.3); hand(c, [(-200, 300), (400, 450), (720 + 260 * q, 520 + 20 * q)], SKIN2, MAM, 1.25); g = .25 * ez(t, .7, .5); glow(c, 1000, 540, 300, (1, .8, .5), g)
@@ -147,7 +116,7 @@ def tin_sand(c, t, k, name):
     c.restore(); glow(c, 960, 600, 420, (1, .85, .5), .2 + .1 * sin(t * 2)); hand_tip(c, 1340, 820 - 20 * sin(t * 2), "#F6C9A0", 2.6, .95, LAM)
 
 
-@insert("pano", "pano2", live=True)
+@insert("pano2", live=True)
 def pano(c, t, k, name):
     """Ảnh toàn cảnh bãi đá. pano2: phóng to góc đồi, có chân máy ba chân và bóng người."""
     z = 1 if name == "pano" else 1 + 2.2 * ez(k, .1, .5); c.save(); c.translate(380, 250); c.scale(z, z); c.translate(-380, -250); sky(c, SKY, 560); sand(c, 700); cliff(c, 360, 960, 1.4); hull(c, 1320, 870, .78, -.08)
@@ -167,12 +136,6 @@ def walkie2(c, t, k, name):
 
 
 SPOT["walkie2"] = (520, 560)
-
-
-@insert("tide_in", live=True)
-def tide_in(c, t, k, name):
-    sky(c, SKY, 520); sand(c, 640); q = ez(k, .1, .8); fill(c, [(-20, 640)] + [(x, 640 + 360 * q + 20 * sin(x * .01 + t * 2)) for x in range(0, 1960, 60)] + [(1940, 640)], rgb("#5E93A4"), 0); stroke(c, [(x, 640 + 360 * q + 20 * sin(x * .01 + t * 2)) for x in range(0, 1960, 60)], rgb("#E9F2EF"), 10)
-    [oval(c, x, 960, 26, 12, (.35, .30, .26)) for x in (700, 820, 940)]
 
 
 # ---------- 6. món quà
@@ -212,8 +175,15 @@ def page5(c, x, y, s, rot=-.04, notes=True):
         [stroke(c, [(-330, -150 + i * 26), (220, -150 + i * 26)], rgb("#7A5B32"), 3) for i in range(5)]
         for i, (a, b) in enumerate(((-260, -150), (-150, -124), (-40, -98), (70, -124))):
             oval(c, a, b + 8, 20, 15, rgb("#7A5B32")); stroke(c, [(a + 18, b + 6), (a + 18, b - 70)], rgb("#7A5B32"), 5)
-    stroke(c, [(-300, 80), (-140, 80), (-140, 200)], rgb("#7A5B32"), 6); oval(c, -140, 220, 30, 22, rgb("#7A5B32"), 6); [stroke(c, [(-100 + i * 70, 220 + 30 * sin(i * 1.3)), (-30 + i * 70, 220 + 30 * sin(i * 1.3 + 1.3))], rgb("#7A5B32"), 5) for i in range(5)]
-    stroke(c, [(230, 180), (330, 80)], rgb("#7A5B32"), 6); fill(c, [(330, 80), (300, 92), (318, 110)], rgb("#7A5B32"), 0); c.restore()
+    B_ = rgb("#7A5B32"); [stroke(c, [(-400 + i * 50, 70 + 10 * sin(i * 1.6)), (-350 + i * 50, 70 + 10 * sin(i * 1.6 + 1.6))], B_, 4) for i in range(16)]          # mặt nước
+    fill(c, [(-420, 30), (-330, 20), (-300, 70), (-420, 75)], rgb("#C9B486"), 5)                                                                  # bờ
+    c.save(); c.translate(-120, 190); c.move_to(-10, -80); c.curve_to(70, -95, 95, -10, 50, 30); c.curve_to(25, 55, 35, 85, 0, 90); c.curve_to(-35, 92, -50, 60, -40, 40)
+    c.set_source_rgb(*B_); c.set_line_width(9); c.stroke(); c.move_to(5, -45); c.curve_to(45, -50, 50, 0, 15, 15); c.set_line_width(6); c.stroke(); c.restore()                   # chiếc tai dưới nước
+    stroke(c, [(-130, 112), (-200, 140), (-300, 120), (-360, 50)], B_, 5)                                                                   # dây lên bờ
+    for i in range(3):
+        y0 = -10 - i * 40; fill(c, [(330 - 20 + i * 3, y0), (330 - 17 + i * 3, y0 - 40), (330 + 17 - i * 3, y0 - 40), (330 + 20 - i * 3, y0)], (.91, .82, .63), 4)
+    fill(c, [(312, -130), (330, -150), (348, -130)], B_, 4)                                                                                     # hải đăng nhỏ
+    stroke(c, [(-20, 180), (120, 100), (240, 20)], B_, 6); fill(c, [(270, 0), (230, 10), (250, 40)], B_, 0); c.restore()
 
 
 @insert("open_tin", live=True)
@@ -344,18 +314,13 @@ def diary2(c, t, k, name):
 
 
 # ---------- 10. bến cá lúc chiều
-@insert("basket_drop", live=True)
-def basket_drop(c, t, k, name):
-    back(c, "#C9946A", "#8A6248"); fill(c, [(-20, 800), (1940, 780), (1940, 1100), (-20, 1100)], rgb("#8B7361"), 8); q = ez(t, .5, .35); y = 420 + 460 * q * q; c.save(); c.translate(960, y); c.rotate(.35 * q)
-    fill(c, [(-260, -40), (260, -40), (210, 170), (-210, 170)], rgb("#B08A5A"), 11); [stroke(c, [(-240 + i * 60, -36), (-200 + i * 50, 166)], rgb("#8A6A4C"), 6) for i in range(9)]; c.restore()
-    if q < 1:
-        hand(c, [(160, -100), (500, 160), (720, y - 40)], SKIN2, MAM, 1.2); hand(c, [(1760, -100), (1420, 160), (1200, y - 40)], SKIN2, MAM, 1.2)
-
-
 @insert("mam_alone", live=True)
 def mam_alone(c, t, k, name):
     g = ca.LinearGradient(0, 0, 0, 620); g.add_color_stop_rgb(0, .45, .38, .52); g.add_color_stop_rgb(1, .96, .64, .42); c.set_source(g); c.paint(); glow(c, 1500, 600, 300, (1, .7, .4), .7); fill(c, [(-20, 620), (1940, 620), (1940, 1100), (-20, 1100)], rgb("#4F6E86"), 0)
-    lighthouse(c, t, k, "lighthouse_far") if False else None; fill(c, [(1490, 600), (1500, 470), (1520, 470), (1530, 600)], rgb("#2E2830"), 0); far_light(c, t, .5, pi + .2, 1510) if False else None
+    fill(c, [(1340, 630), (1390, 585), (1470, 570), (1560, 578), (1640, 600), (1680, 630)], rgb("#5B5560"), 6)                      # đảo đá, hải đăng xa (đèn sáng đứng yên)
+    for i, col in enumerate(("#F0EADF", "#C9553C", "#F0EADF", "#C9553C")):
+        y0, y1 = 585 - i * 40, 585 - (i + 1) * 40; a, b = 26 - i * 2, 26 - (i + 1) * 2; fill(c, [(1510 - a, y0), (1510 - b, y1), (1510 + b, y1), (1510 + a, y0)], rgb(col), 5)
+    rect(c, 1494, 400, 32, 28, "#FFE27A", 5); fill(c, [(1486, 400), (1510, 374), (1534, 400)], rgb("#C9553C"), 5); glow(c, 1510, 414, 110, (1, .9, .55), .55)
     fill(c, [(-20, 1100), (-20, 820), (1940, 800), (1940, 1100)], rgb("#6B5646"), 8); person(c, "mam", "back", "back", 760, 1130, 2.6, 1)
     for i in range(2):
         u = (t * .4 + i / 2) % 1; oval(c, 800 + 120 * u, 500 - 200 * u, 18, 14, (1, .95, .85)); stroke(c, [(818 + 120 * u, 500 - 200 * u), (818 + 120 * u, 440 - 200 * u)], (1, .95, .85), 5)
@@ -383,10 +348,11 @@ def safe_look(c, t, k, name):
 @insert("page5_zoom", live=True)
 def page5_zoom(c, t, k, name):
     from longform.inserts_b import torch
-    back(c, "#1B1916", "#12110F"); z = 1.5 + .5 * k; c.save(); c.translate(960, 540); c.scale(z, z); c.translate(-960 + 140 * k, -540 - 200 * k); page5(c, 960, 540, 1.0, -.02, False); c.restore(); torch(c, 120, 900, -.45, .8)
-    a = ez(k, .55, .15)
-    if a:
-        c.arc(1300, 380, 170, 0, 2 * pi * a); c.set_source_rgb(*GOLD); c.set_line_width(13); c.stroke()
+    back(c, "#1B1916", "#12110F"); z = 1.35 + .25 * k; ox, oy = 60 * k, -120 * k; c.save(); c.translate(960, 540); c.scale(z, z); c.translate(-960 + ox, -540 + oy); page5(c, 960, 540, 1.0, -.02, False); c.restore(); torch(c, 120, 900, -.45, .8)
+    for (px, py), at in (((-110, 190), .15), ((330, -90), .6)):                       # vòng vàng: chiếc tai, rồi hải đăng
+        a = ez(k, at, .15)
+        if a:
+            c.arc(960 + z * (px + ox), 540 + z * (py + oy), 130, 0, 2 * pi * a); c.set_source_rgb(*GOLD); c.set_line_width(12); c.stroke()
 
 
 @insert("meter47", live=True)
@@ -409,3 +375,174 @@ def end_q(c, t, k, name):
     d = ez(u, 2.9, .7)
     if d:
         c.rectangle(134, 762, 8, 112 * d); c.set_source_rgba(*GOLD, 1); c.fill(); big(c, f"Tập {META['no'] + 1}", 168, 780, 40, "BFD7DF", d, "l", "inter"); big(c, META["next"], 166, 846, 70, "FFFFFF", d, "l")
+
+
+# ---------- bản sửa 18/12 theo góp ý chủ kênh (rõ hành động hơn)
+def viewfinder(c, t, focus=None, gold=0.0):
+    """Khung ngắm máy ảnh: góc vuông trắng, chấm REC, ô lấy nét."""
+    for (x, y, dx, dy) in ((110, 80, 1, 1), (1810, 80, -1, 1), (110, 1000, 1, -1), (1810, 1000, -1, -1)):
+        stroke(c, [(x, y + 90 * dy), (x, y), (x + 90 * dx, y)], (1, 1, 1), 9)
+    oval(c, 190, 150, 16, 16, (.9, .2, .2) if int(t * 1.5) % 2 == 0 else (.45, .1, .1), 0); text(c, "REC", 270, 152, 40, "FFFFFF", "inter")
+    rect(c, 1640, 128, 90, 44, (1, 1, 1), 4); rect(c, 1650, 136, 60, 28, "#9BE08A", 0)
+    fx, fy, s = focus or (960, 540, 120)
+    col = tuple(a * (1 - gold) + b * gold for a, b in zip((1, 1, 1), GOLD))
+    for dx, dy in ((1, 1), (-1, 1), (1, -1), (-1, -1)):
+        stroke(c, [(fx + s * dx, fy + s * dy - 40 * dy), (fx + s * dx, fy + s * dy), (fx + s * dx - 40 * dx, fy + s * dy)], col, 8)
+
+
+@insert("dawn", live=True)
+def dawn(c, t, k, name):
+    """Qua khung ngắm máy ảnh của anh Dấu: đàn chim bay → máy lia xuống mũi đá → khựng lại ở con thuyền mắc kẹt."""
+    p = 1080 * ez(k, .35, .4); sh = 6 * sin(t * 9) * (.35 < k < .75)
+    c.save(); c.translate(sh, -p)
+    c.save(); c.rectangle(0, 0, W, H); c.clip(); g = ca.LinearGradient(0, 0, 0, H); [g.add_color_stop_rgb(a, *rgb(col)) for a, col in ((0, "#55628F"), (.7, "#C99A8E"), (1, "#EBC9A6"))]; c.set_source(g); c.paint()
+    for i in range(9):
+        x = (300 + (i % 5) * 230 + (i // 5) * 115 + t * 90) % 2200 - 140; y = 330 + (i // 5) * 120 + 70 * abs((i % 5) - 2); w = 26 * sin(t * 7 + i)
+        stroke(c, [(x - 52, y - w), (x - 16, y - 6), (x, y), (x + 16, y - 6), (x + 52, y - w)], rgb("#26313D"), 10)
+    c.restore(); c.translate(0, H); c.save(); c.rectangle(0, 0, W, H); c.clip(); sky(c, DAWN, 330); sand(c, 640); scene_wedge(c, 1.0); c.restore(); c.restore()
+    g_ = ez(k, .8, .12); s = 120 - 30 * g_; viewfinder(c, t, (960 + (BX - 960) * ez(k, .72, .12), 540 + (BY - 540) * ez(k, .72, .12), s), g_)
+
+
+BX, BY = 1150, 755                                                # chỗ miếng vá trong scene_wedge (đã lia xong)
+
+
+def scene_wedge(c, s=1.0):
+    """Mũi đá bên trái, mũi thuyền cắm vào khe đá, thân thuyền nghiêng trên cát."""
+    c.save(); c.translate(1260, 860); c.scale(-1, 1); hull(c, 0, 0, .95, -.16, False); c.restore()
+    fill(c, [(-40, 1100), (-40, 120), (240, 60), (520, 220), (700, 470), (760, 640), (700, 760), (820, 900), (760, 1100)], rgb("#857C77"), 11)
+    fill(c, [(-40, 120), (240, 60), (520, 220), (470, 260), (230, 130), (-40, 190)], rgb("#7C9468"), 6)
+    [stroke(c, q, rgb("#5F5853"), 7) for q in ([(600, 560), (690, 640), (660, 720)], [(300, 400), (380, 520)], [(140, 700), (260, 820)])]
+    fill(c, [(680, 900), (740, 840), (860, 870), (890, 940), (780, 960)], rgb("#6F6863"), 8)
+    [stroke(c, [(x, 1010 + 8 * sin(x)), (x + 80, 1004)], rgb("#E9F2EF"), 6) for x in (900, 1200, 1500, 1750)]
+
+
+@insert("boat_far", live=True)
+def boat_far(c, t, k, name):
+    """Bản đồ nhìn từ trên: từ bến nhìn ra bị mũi đá che; từ đồi nhìn xuống thì thấy thuyền."""
+    c.set_source_rgb(*rgb("#5E93A4")); c.paint(); [stroke(c, [(x, y), (x + 70, y + 4)], rgb("#86B5C2"), 5) for x, y in ((200, 200), (700, 140), (1300, 220), (1650, 120), (500, 420), (1500, 380))]
+    fill(c, [(-20, 760), (300, 740), (820, 800), (900, 760), (1000, 820), (1400, 860), (1940, 820), (1940, 1100), (-20, 1100)], rgb("#C4B292"), 9)
+    fill(c, [(-20, 860), (600, 880), (1000, 940), (1940, 900), (1940, 1100), (-20, 1100)], rgb("#7C9468"), 8)
+    fill(c, [(860, 790), (900, 520), (960, 330), (1040, 300), (1080, 420), (1060, 620), (1090, 830)], rgb("#857C77"), 10)
+    fill(c, [(1110, 830), (1180, 700), (1480, 690), (1560, 800), (1420, 850)], rgb("#D8C9A8"), 7)
+    c.save(); c.translate(1330, 760); c.rotate(-.12); fill(c, [(-150, 0), (-100, -40), (120, -40), (170, 0), (120, 40), (-100, 40)], rgb("#4A3A2E"), 8); oval(c, 20, 0, 22, 22, rgb("#8A6A4C"), 6); c.restore()
+    rect(c, 330, 560, 70, 230, "#8A6A4C", 8); [rect(c, x, 900, 90, 70, "#E6D3B3", 7) for x in (90, 230, 520)]
+    fill(c, [(1520, 1100), (1600, 900), (1760, 860), (1940, 900), (1940, 1100)], rgb("#6E8A5C"), 8)
+    for s_, x, y in (("BẾN", 365, 520), ("MŨI ĐÁ", 970, 250), ("ĐỒI", 1780, 1010)):
+        text(c, s_, x, y, 54, "FFFFFF")
+    a = ez(k, .05, .3); x0, y0, x1, y1 = 400, 600, 880, 690
+    n = int(14 * a)
+    for i in range(n):
+        u0, u1 = i / 14, (i + .55) / 14; stroke(c, [(x0 + (x1 - x0) * u0, y0 + (y1 - y0) * u0), (x0 + (x1 - x0) * u1, y0 + (y1 - y0) * u1)], (1, 1, 1), 9)
+    if a >= 1:
+        stroke(c, [(855, 650), (905, 720)], rgb("#E0443A"), 16); stroke(c, [(905, 650), (855, 720)], rgb("#E0443A"), 16)
+    b = ez(k, .45, .3); xa, ya, xb, yb = 1720, 900, 1400, 770
+    for i in range(int(12 * b)):
+        u0, u1 = i / 12, (i + .55) / 12; stroke(c, [(xa + (xb - xa) * u0, ya + (yb - ya) * u0), (xa + (xb - xa) * u1, ya + (yb - ya) * u1)], rgb("#FFC400"), 9)
+    rect(c, 1700, 870, 70, 48, "#26313D", 5); oval(c, 1735, 894, 14, 14, rgb("#9BD0F0"), 3)
+    if b >= 1:
+        a_ = ez(k, .8, .1); c.arc(1340, 760, 120, 0, 2 * pi * a_); c.set_source_rgb(*GOLD); c.set_line_width(10); c.stroke()
+
+
+SPOT["boat_far"] = (1300, 360)
+
+
+@insert("tide_clock", live=True)
+def tide_clock(c, t, k, name):
+    """Ba tấm lịch: nước ròng muộn dần mỗi ngày gần một tiếng."""
+    board(c)
+    for i, (day, h) in enumerate((("HÔM QUA", 1), ("HÔM NAY", 2), ("NGÀY MAI", 3))):
+        a = ez(t, .3 + .5 * i, .5); x = 330 + 630 * i; y = 560 + 40 * (1 - a)
+        if not a:
+            continue
+        rect(c, x - 260, y - 330, 520, 640, "#FBF8F0", 9); text(c, day, x, y - 260, 52, "26313D")
+        oval(c, x, y - 40, 150, 150, rgb("#FFFFFF"), 9); [oval(c, x + 125 * cos(j * pi / 6), y - 40 + 125 * sin(j * pi / 6), 7, 7, INK) for j in range(12)]
+        an = -pi / 2 + h * pi / 6; stroke(c, [(x, y - 40), (x + 85 * cos(an), y - 40 + 85 * sin(an))], INK, 14); stroke(c, [(x, y - 40), (x, y - 160)], INK, 9)
+        text(c, f"{12 + h}:00", x, y + 180, 64, "2F5C8A"); fill(c, [(x - 200, y + 280), (x - 120, y + 240), (x + 120, y + 240), (x + 200, y + 280)], rgb("#C4B292"), 6)
+        if i == 1:
+            u = ez(t, 1.5, .4); c.set_source_rgba(*GOLD, u); c.set_line_width(14); c.rectangle(x - 270, y - 340, 540, 660); c.stroke()
+        if i:
+            fill(c, [(x - 345, y - 70), (x - 295, y - 40), (x - 345, y - 10)], rgb("#C9553C"), 0); text(c, "+1 tiếng", x - 315, y + 20, 30, "C9553C", "inter")
+
+
+@insert("tide_in", live=True)
+def tide_in(c, t, k, name):
+    """Nhìn ngang bãi đá: nước dâng nhanh phủ cát và chân thuyền; cả nhóm men theo lối đá cũ quay về."""
+    q = ez(k, .05, .9); sky(c, SKY, 520)
+    c.save(); c.rectangle(0, 520, W, 560); c.set_source_rgb(*rgb("#C4B292")); c.fill(); c.restore()
+    hull(c, 1420, 860, .62, -.08, False)
+    for x in range(120, 1300, 150):
+        fill(c, [(x - 60, 870), (x - 40, 820), (x + 40, 815), (x + 70, 870)], rgb("#857C77"), 7)
+    lvl = 960 - 230 * q; pts = [(x, lvl + 14 * sin(x * .012 + t * 3)) for x in range(-20, 1960, 40)]
+    c.save(); fill(c, [(-20, 1100)] + pts + [(1960, 1100)], (.37, .58, .64), 0); c.restore(); stroke(c, pts, rgb("#E9F2EF"), 9)
+    cliff(c, 120, 1020, .9)
+    for i, (who, col) in enumerate((("tin", None), ("lam", None), ("dau", None))):
+        x = 1100 - 300 * ez(k, .1, .9) - i * 150; person(c, who, "stand", "worry", x, 820, .55, -1)
+    actor(c, "cucla", "front", 1100 - 300 * ez(k, .1, .9) + 150, 822, 150, shadow=False)
+    a = .6 + .4 * sin(t * 4); stroke(c, [(1750, 900), (1750, 700)], (1, 1, 1), 16); fill(c, [(1715, 710), (1750, 650), (1785, 710)], (1, 1, 1), 0); c.set_source_rgba(1, 1, 1, a)
+
+
+@insert("fish_drop", live=True)
+def fish_drop(c, t, k, name):
+    """Cục Lạ chìa tấm ảnh có miếng vá tròn; bà Mầm đang cầm con cá thì buông tay, cá rơi vào rổ."""
+    back(c, "#BFB29B", "#A79A83"); rect(c, 820, 700, 900, 360, "#A5804F", 12); [stroke(c, [(840 + i * 70, 720), (870 + i * 70, 1040)], rgb("#86663C"), 7) for i in range(13)]
+    for i in range(6):
+        x, y = 940 + i * 120, 770 + (i % 2) * 40; fill(c, [(x - 60, y), (x, y - 26), (x + 60, y), (x, y + 26)], rgb("#9FB7C2"), 6)
+    def ph():
+        c.save(); c.translate(-960, -620); sky(c, SKY, 380); sand(c, 520); hull(c, 980, 760, .78, -.08, False); c.restore()
+        c.arc(135, -55, 70, 0, 2 * pi); c.set_source_rgb(*GOLD); c.set_line_width(12); c.stroke()
+    hand(c, [(250, 1200), (380, 900), (450, 690)], WHITE, None, .7); photo(c, 450, 430, .62, -.08, ph)
+    q = ez(t, .9, .5); fx, fy = 1270, 330 + 470 * q * q
+    c.save(); c.translate(fx, fy); c.rotate(.2 + 1.1 * q); fill(c, [(-140, 0), (0, -56), (140, 0), (0, 56)], rgb("#C9D9E0"), 8); fill(c, [(130, 0), (210, -56), (210, 56)], rgb("#C9D9E0"), 8); oval(c, -80, -10, 11, 11, INK); c.restore()
+    o = 60 * ez(t, .9, .3); hand(c, [(1960, 120), (1640, 220), (1400 + o, 300 - o * .5)], SKIN2, MAM, 1.2); hand(c, [(1960, 560), (1650, 470), (1420 + o, 400 + o)], SKIN2, MAM, 1.2)
+    if q >= 1:
+        u = ez(t, 1.4, .4); [stroke(c, [(fx + d * 40, 760), (fx + d * (80 + 60 * u), 700 - 50 * u)], (1, 1, 1), 7) for d in (-1, 1)]
+
+
+@insert("basket_drop", live=True)
+def basket_drop(c, t, k, name):
+    """Bến chiều: Cục Lạ ngân bài hát, bà Mầm đứng sững, chiếc rổ tuột khỏi tay rơi xuống ván, cá văng ra."""
+    g = ca.LinearGradient(0, 0, 0, 700); g.add_color_stop_rgb(0, .55, .42, .50); g.add_color_stop_rgb(1, .97, .68, .45); c.set_source(g); c.paint()
+    fill(c, [(-20, 640), (1940, 640), (1940, 1100), (-20, 1100)], rgb("#4F6E86"), 0); fill(c, [(-20, 900), (1940, 880), (1940, 1100), (-20, 1100)], rgb("#8B7361"), 8); [stroke(c, [(-20, y), (1940, y - 18)], rgb("#6F5A4B"), 5) for y in (950, 1010, 1070)]
+    q = ez(t, .9, .45); drop = q > 0
+    person(c, "mam", "surprise" if drop else "hold", "surprise" if drop else "neutral", 640, 1010, 2.3, 1)
+    hx, hy = 640 + 66 * 2.3, 1010 - 164 * 2.3; bx, by = hx + 60 + 80 * q, hy + 110 + (930 - hy - 110) * q * q
+    c.save(); c.translate(bx, by); c.rotate(.6 * q); fill(c, [(-130, -40), (130, -40), (100, 80), (-100, 80)], rgb("#B08A5A"), 9); [stroke(c, [(-115 + i * 38, -36), (-90 + i * 30, 76)], rgb("#8A6A4C"), 5) for i in range(7)]; c.restore()
+    if not drop:
+        stroke(c, [(hx, hy), (bx - 100, by - 40)], INK, 6); stroke(c, [(hx, hy), (bx + 100, by - 40)], INK, 6)
+    if q >= 1:
+        u = ez(t, 1.35, .5)
+        for i, (dx, rr) in enumerate(((-160, .4), (-60, -.3), (90, .6), (200, -.5))):
+            c.save(); c.translate(bx + dx * u, 930 + 20 * i % 40 - 60 * sin(pi * u)); c.rotate(rr); fill(c, [(-50, 0), (0, -20), (50, 0), (0, 20)], rgb("#9FB7C2"), 6); c.restore()
+    actor(c, "cucla", "front", 1450, 1010, 520, shadow=False)
+    for i in range(3):
+        u = (t * .5 + i / 3) % 1; x, y = 1500 - 500 * u, 520 - 80 * sin(pi * u); oval(c, x, y, 18, 14, (1, .95, .85)); stroke(c, [(x + 17, y), (x + 17, y - 60)], (1, .95, .85), 5)
+
+
+@insert("boat_wedge", live=True)
+def boat_wedge(c, t, k, name):
+    """Cận cảnh: mũi thuyền cắm vào khe mũi đá, thân nghiêng trên cát ướt."""
+    sky(c, SKY, 380); sand(c, 640); z = 1 + .05 * k; c.save(); c.translate(960, 540); c.scale(z, z); c.translate(-960, -540); scene_wedge(c); c.restore()
+    [stroke(c, [(x + 30 * sin(t + x), 1040), (x + 120 + 30 * sin(t + x), 1030)], rgb("#E9F2EF"), 6) for x in (900, 1250, 1600)]
+
+
+@insert("pano", live=True)
+def pano(c, t, k, name):
+    """Màn hình máy ảnh của anh Dấu: ảnh toàn cảnh bãi đá vừa chụp (nắp nhựa nhỏ nằm ở chân đá, chưa ai để ý)."""
+    back(c, "#C4B292", "#A9987F"); rect(c, 230, 110, 1460, 860, "#2B3036", 16); rect(c, 300, 170, 1150, 740, "#111111", 6)
+    c.save(); c.rectangle(310, 180, 1130, 720); c.clip(); c.translate(310, 180); c.scale(1130 / W, 720 / H); sky(c, SKY, 560); sand(c, 700); cliff(c, 380, 1000, 1.2); hull(c, 1320, 870, .78, -.08)
+    fill(c, [(680, 1000), (800, 970), (860, 1040), (720, 1070)], rgb("#857C77"), 6); oval(c, 790, 980, 20, 20, rgb("#26313D"), 3); c.restore()
+    oval(c, 1570, 420, 60, 60, rgb("#3D4048"), 8); oval(c, 1570, 640, 40, 40, rgb("#3D4048"), 8); text(c, "1/250  F8", 1220, 875, 30, "FFFFFF", "inter")
+    hand(c, [(1960, 1200), (1800, 1000), (1650, 900)], "#C98E5E", DAU, 1.1)
+    c.set_source_rgba(1, 1, 1, max(0, 1 - t / .35)); c.paint()
+
+
+@insert("tin_wipe", live=True)
+def tin_wipe(c, t, k, name):
+    """Bác Tín quay đi lau bàn: mắt đỏ hoe, một giọt nước mắt lăn xuống."""
+    room(c, "station", "close", "dusk", 1.1); c.set_source_rgba(.2, .12, .08, .25); c.paint()
+    u = 5.0; x, y = 900, 1950; person(c, "tin", "worry", "closed", x, y, u, -1)
+    for ex in (x - 11.4 * u, x - 36.4 * u):
+        g = ca.RadialGradient(ex, y - 262 * u, 0, ex, y - 262 * u, 70); g.add_color_stop_rgba(0, .95, .25, .2, .55); g.add_color_stop_rgba(1, .95, .25, .2, 0); c.set_source(g); c.arc(ex, y - 262 * u, 70, 0, 2 * pi); c.fill()
+    d = (t * .45) % 1; tx, ty = 905, 660 + 90 * d
+    c.save(); c.translate(tx, ty); fill(c, [(0, -26), (16, 4), (0, 20), (-16, 4)], (.75, .9, 1), 4); c.restore()
+    rect(c, -20, 920, 1960, 200, "#A5804F", 9); w = 110 * sin(t * 3); rect(c, 1150 + w, 900, 260, 90, "#D9D2C0", 7); hand(c, [(1960, 1200), (1600, 1050), (1270 + w, 950)], TIN, ORANGE, 1.1)
