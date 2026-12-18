@@ -1,0 +1,15 @@
+{
+ "key": "7707120b74a7db8be7cfaae183cef0dccb90c1bf8a04dc5eeb88ab5bfa0a691e",
+ "who": "cucla",
+ "voice": "Leda",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: a curious, brave small child who lost their memory. Bright, light, clear child voice, a little shy, quick wonder, honest emotions.",
+ "lines": [
+  "Bác vẽ cho con hả?",
+  "Bíp giỏi hơn cả radio của bác Tín!",
+  "Con chưa biết nhà cũ ở đâu. Nhưng con biết đường về nhà bác rồi.",
+  "Chị Lam… tay em có gì lạ. Em sợ bác Tín lo nên nãy giờ không nói."
+ ],
+ "duration": 19.42,
+ "wav_sha256": "2211bf65db8fdea023519d995fb5e4d26f6a5c634b2e0bf0591f866bec2947b2"
+}

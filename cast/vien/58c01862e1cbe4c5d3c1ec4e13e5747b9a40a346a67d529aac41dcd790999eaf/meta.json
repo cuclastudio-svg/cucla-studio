@@ -1,0 +1,15 @@
+{
+ "key": "58c01862e1cbe4c5d3c1ec4e13e5747b9a40a346a67d529aac41dcd790999eaf",
+ "who": "vien",
+ "voice": "Schedar",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: a thirty five year old astronomer. Even, warm, soft-spoken and polite, hiding deep grief; pauses before painful words. He must not sound like a villain.",
+ "lines": [
+  "Nó chỉ hướng bắc thôi. Em vẫn phải biết nhà nằm ở đâu.",
+  "Có những người anh đã đợi rất lâu.",
+  "Hai anh em chỉ có nhau.",
+  "Em biết cảm giác sợ quên giọng người mình thương không?"
+ ],
+ "duration": 15.43,
+ "wav_sha256": "cca433465edcfaecad9fda2c7f70e87b7c6fd05649b5580a6cf122d72a30ab16"
+}

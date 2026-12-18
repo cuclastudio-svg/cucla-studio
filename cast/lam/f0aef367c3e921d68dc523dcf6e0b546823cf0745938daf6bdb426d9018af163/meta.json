@@ -1,0 +1,21 @@
+{
+ "key": "f0aef367c3e921d68dc523dcf6e0b546823cf0745938daf6bdb426d9018af163",
+ "who": "lam",
+ "voice": "Erinome",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: a woman in her late twenties, a sound technician. Clear, calm, precise, quietly caring; serious but never cold.",
+ "lines": [
+  "Em có nhớ chút gì về nơi mình sống trước đây không?",
+  "Trước hết, em giúp chị đừng bấm vào cái gì nha.",
+  "Bốn mươi bảy héc. Vẫn đúng tần số đó.",
+  "Máy của chị chỉ thu được tiếng ù, không có giọng hát nào cả.",
+  "Chị muốn xem tiếng ù có quay lại theo quy luật nào không.",
+  "Em nói đúng, nhưng mình mới đo được vài lần, chưa đủ để chắc chắn.",
+  "Tiếng ù hết rồi. Chị sẽ đối chiếu với trạm khác.",
+  "Nhưng bác Tín ơi, hệ thống radio của làng đang mất liên lạc từng đợt. Nếu có thuyền gặp chuyện thì sao?",
+  "Nguồn điện của đèn riêng, bác ạ. Chỉ có đường dây liên lạc bị nhiễu thôi.",
+  "Những chữ này đã ở đây rất lâu rồi, nhưng chị chưa xác định được chính xác bao nhiêu năm."
+ ],
+ "duration": 47.05,
+ "wav_sha256": "c4d51cde9a9455e7da0d81a9bd1500b3a061d7df2c58ac25a51b227f1a8daa22"
+}

@@ -1,0 +1,15 @@
+{
+ "key": "7fa19301c9a493d044ddcf82edeb87fb327b116d9afa098af5006f02a840ae19",
+ "who": "tin",
+ "voice": "Algenib",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: a lighthouse keeper in his mid forties. Deep, slightly husky, slow and economical with words, gruff outside and warm inside, dry humor.",
+ "lines": [
+  "Nếu đi tìm bà Mầm thì theo đường này. Đừng đi sát mép nước.",
+  "Chứ để con đi lạc rồi bác lại phải tìm hả?",
+  "Anh ấy mất lâu rồi. Chỉ riêng đêm đó, bác không nhớ rõ.",
+  "Con không phải trả gì để được ở nhà này."
+ ],
+ "duration": 19.01,
+ "wav_sha256": "f34169972e64f5a68e5294da221250d9b842d775e0982a6e35a30156cf7bfb2b"
+}

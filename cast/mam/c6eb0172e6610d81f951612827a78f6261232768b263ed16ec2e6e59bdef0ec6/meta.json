@@ -1,0 +1,16 @@
+{
+ "key": "c6eb0172e6610d81f951612827a78f6261232768b263ed16ec2e6e59bdef0ec6",
+ "who": "mam",
+ "voice": "Gacrux",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: an elderly woman fish seller. Aged, slow, warm, slightly trembling voice of a Southern grandmother, with sadness behind her kindness.",
+ "lines": [
+  "Biết chứ. Hồi đó cô hay hát cho con nít ở bến nghe.",
+  "Bữa nay bà chưa hát được đâu con. Cô đi từ đêm đó, rồi không về nữa.",
+  "Thằng Tín vẽ cho con hả? Hồi nhỏ nó cũng hay vẽ đường cho người khác.",
+  "Sau đêm đó, tóc nó bạc dần. Lúc ấy nó mới mười bốn tuổi.",
+  "Có chuyện bà chưa nói được. Con chỉ cần nhớ một điều. Trời nổi gió thì đừng để bác Tín ở một mình nha."
+ ],
+ "duration": 37.4,
+ "wav_sha256": "fe00f6087e9654368109c86a36831feb2672afe2abff359e6b341a41d5ac892c"
+}

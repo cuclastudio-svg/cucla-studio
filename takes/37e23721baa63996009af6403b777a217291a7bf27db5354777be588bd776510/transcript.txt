@@ -1,0 +1,22 @@
+Cục Lạ bước vào một khách sạn. Lễ tân báo:
+“Xin lỗi, khách sạn đã kín phòng.”
+Cục Lạ chưa kịp quay đi, lễ tân lại nói, “Nhưng vẫn nhận thêm được một khách.”
+Ủa? Hết phòng rồi mà vẫn nhận thêm được?
+Đây là khách sạn Hilbert.
+Khách sạn này có số phòng là 1, 2, 3, 4… và kéo dài mãi mãi.
+Tức là phòng nào cũng đang có khách.
+Nhưng nếu chỉ cần thêm một người, mọi khách hiện tại chỉ việc chuyển sang phòng kế tiếp.
+Khách ở phòng 1 sang phòng 2. Phòng 2 sang phòng 3. Phòng 3 sang phòng 4.
+Thế là phòng số 1 trống ra.
+Cục Lạ tưởng vậy là hết điên.
+Ai ngờ có thêm một chiếc xe buýt vô hạn khách đến.
+Lễ tân vẫn bình tĩnh.
+Chỉ cần chuyển mỗi khách hiện tại sang phòng có số gấp đôi.
+Phòng 1 sang 2. 2 sang 4. 3 sang 6.
+Lúc đó, toàn bộ các phòng số lẻ sẽ trống.
+Phòng 1, 3, 5, 7… đủ chỗ cho vô hạn khách mới.
+Nghe như phép màu, nhưng thật ra chỉ là cách sắp xếp lại một tập vô hạn.
+Đây không phải khách sạn thật.
+Đây là cách toán học cho thấy: vô hạn cộng vô hạn vẫn có thể “nhét vừa” vào một vô hạn khác.
+Cục Lạ im lặng vài giây rồi hỏi nhẹ, “Cho hỏi… phòng gần thang máy còn không?”
+Lễ tân mỉm cười, “Còn. Nhưng đi thẳng đến vô cực rồi rẽ phải.”

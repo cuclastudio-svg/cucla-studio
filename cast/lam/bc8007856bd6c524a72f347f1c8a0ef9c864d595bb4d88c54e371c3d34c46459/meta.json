@@ -1,0 +1,20 @@
+{
+ "key": "bc8007856bd6c524a72f347f1c8a0ef9c864d595bb4d88c54e371c3d34c46459",
+ "who": "lam",
+ "voice": "Erinome",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: a woman in her late twenties, a sound technician. Clear, calm, precise, quietly caring; serious but never cold.",
+ "lines": [
+  "Không có điện thì không thể phát ra tiếng được.",
+  "Giọng giống một người, chưa có nghĩa là người đó đang ở đó đâu em.",
+  "Vậy phải ra đó kiểm tra. Chiều nay nước rút mình đi.",
+  "Đèn không hỏng. Vậy sao đêm qua nó lại tắt?",
+  "Khoan, đừng chạm!",
+  "Em kể chị nghe, chiều nay em còn nhớ những gì?",
+  "Chị chưa chắc. Nên từ giờ, em đừng chạm vào giấy cũ nữa.",
+  "Đọc được rồi. Chỉ có một câu thôi.",
+  "Chị nghĩ bác ấy không nói về nước."
+ ],
+ "duration": 33.45,
+ "wav_sha256": "3a799f78f2236a327cc8eb071f4aa21ea6f9a1d88b5c61a45c5cad4e3485270b"
+}

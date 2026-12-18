@@ -1,0 +1,18 @@
+{
+ "key": "c9976b61c0b04145ed17acf83961887ae0557d8322c8b55ad233716d7cecc682",
+ "who": "mam",
+ "voice": "Gacrux",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: an elderly woman fish seller. Aged, slow, warm, slightly trembling voice of a Southern grandmother, with sadness behind her kindness.",
+ "lines": [
+  "Tín ơi, bà có ít cá mới đem lên cho con nè.",
+  "Con tên vậy hả?",
+  "Cái tên hay đó con.",
+  "Bà xuống bến lại nghen, còn mấy rổ cá chưa xếp.",
+  "Chưa nghe ai hỏi hết, con à. Để bà hỏi thêm mấy người ngoài bến.",
+  "Cảm ơn con nha.",
+  "Để người ta biết lưới nằm ở đâu đó con."
+ ],
+ "duration": 24.04,
+ "wav_sha256": "48246fe4df36970f2e18a870202e85be94e7a4d3c82957f7ac3730aedb0066c7"
+}

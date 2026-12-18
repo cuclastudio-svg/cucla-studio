@@ -1,0 +1,18 @@
+{
+ "key": "d411f907b92f8479b14778c508cbde84881cbe2667bb644b3da0202e5616d429",
+ "who": "dau",
+ "voice": "Fenrir",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: a lively young man of twenty four. Fast, warm, slightly restless, friendly teasing; when hurt he becomes quiet and tense.",
+ "lines": [
+  "Ủa, bác tìm thấy em ấy ngoài biển thiệt hả bác? Con chưa thấy ai giống vậy bao giờ.",
+  "Anh chụp cho em với Bíp một tấm nha? Bác Tín có thể gửi cho người ở bến để hỏi xem có ai nhận ra hai đứa không.",
+  "Đây là tấm ảnh đầu tiên của hai vị khách mới ở Cửa Vọng.",
+  "Được chứ. Khi nào có nhiều ảnh, anh làm cho em một cuốn.",
+  "Hay mình chụp thêm một tấm chung làm kỷ niệm đi?",
+  "Khoan, bên cạnh còn chữ nữa kìa.",
+  "Tất nhiên rồi, anh đã hứa với em mà."
+ ],
+ "duration": 29.64,
+ "wav_sha256": "12ca7a0e0baee8ee3b0bfbbaec1e5cbe7c569507cc9b0c84ca8b9449f9fec1c1"
+}

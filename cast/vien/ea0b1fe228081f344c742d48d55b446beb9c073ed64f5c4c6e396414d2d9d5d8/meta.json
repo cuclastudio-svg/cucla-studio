@@ -1,0 +1,21 @@
+{
+ "key": "ea0b1fe228081f344c742d48d55b446beb9c073ed64f5c4c6e396414d2d9d5d8",
+ "who": "vien",
+ "voice": "Charon",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: a man of thirty five who has lived through a great loss. Mature, seasoned, low chest voice, calm authority, unhurried, few words, warm but reserved. Sounds older and steadier than the young people around him. Pauses before painful words. He must not sound like a villain and must not sound boyish.",
+ "lines": [
+  "Không sao đâu em, đừng cố quá.",
+  "Đây chỉ là bộ đo nhiễu thôi, không phát sóng đâu.",
+  "Anh dùng để nhìn những thứ ở rất xa.",
+  "Xa hơn nhiều. Tối nào trời quang, anh cũng lên đồi ngắm sao.",
+  "Được chứ.",
+  "Ừ, anh quen vậy rồi.",
+  "Được, nếu trời quang thì anh dẫn em đi.",
+  "Bíp thì không cần ghế đâu.",
+  "Cẩn thận bậc thứ mười hai nha.",
+  "Anh từng nghe kể thôi."
+ ],
+ "duration": 32.3,
+ "wav_sha256": "895e8901de6b459e6442c48851b8cb7cd2467adf9317f8e542c6ac5061e97d6a"
+}

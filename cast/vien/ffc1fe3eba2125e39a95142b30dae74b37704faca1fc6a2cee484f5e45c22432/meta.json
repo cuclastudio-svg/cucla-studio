@@ -1,0 +1,16 @@
+{
+ "key": "ffc1fe3eba2125e39a95142b30dae74b37704faca1fc6a2cee484f5e45c22432",
+ "who": "vien",
+ "voice": "Charon",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: a man of thirty five who has lived through a great loss. Mature, seasoned, low chest voice, calm authority, unhurried, few words, warm but reserved. Sounds older and steadier than the young people around him. Pauses before painful words. He must not sound like a villain and must not sound boyish.",
+ "lines": [
+  "Tối qua mây nhiều quá, không thấy gì. Anh sợ em chờ.",
+  "Sao Bắc Cực chỉ cho mình hướng bắc thôi. Em vẫn phải biết nhà mình nằm ở đâu.",
+  "Ừ. Có người anh đợi lâu lắm rồi.",
+  "Vậy hả? Có cần anh đọc giúp không?",
+  "Sương xuống rồi. Em về đi, nhớ đi đường trên nha."
+ ],
+ "duration": 21.92,
+ "wav_sha256": "9a0386d1d3cda80e90816ce8b57c9f6796b11ef80f7d90942a723414950ecd5b"
+}

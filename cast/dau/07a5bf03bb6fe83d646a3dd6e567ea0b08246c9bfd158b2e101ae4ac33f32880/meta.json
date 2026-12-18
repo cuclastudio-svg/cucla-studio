@@ -1,0 +1,15 @@
+{
+ "key": "07a5bf03bb6fe83d646a3dd6e567ea0b08246c9bfd158b2e101ae4ac33f32880",
+ "who": "dau",
+ "voice": "Fenrir",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: a lively young man of twenty four. Fast, warm, slightly restless, friendly teasing; when hurt he becomes quiet and tense.",
+ "lines": [
+  "Được, đội trưởng!",
+  "Từ trên bến làm sao thấy được chỗ này nhỉ?",
+  "Anh đã giúp em tìm từng trang. Anh không lấy.",
+  "Em có thể hỏi anh, nhưng đừng nói như thể em đã biết hết."
+ ],
+ "duration": 11.53,
+ "wav_sha256": "80e625a6595b19671be98033e5fb1c848193573824921e8e7d410db25ef24cbe"
+}

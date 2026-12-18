@@ -1,0 +1,15 @@
+{
+ "key": "77b699f3b40db246eb788ebad7a7019fde090c6b992828997183a001db235ac2",
+ "who": "lam",
+ "voice": "Erinome",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: a woman in her late twenties, a sound technician. Clear, calm, precise, quietly caring; serious but never cold.",
+ "lines": [
+  "Khoan, đừng chạm nữa!",
+  "Lạ thật. Nó không có vẻ khó chịu.",
+  "Chị ghi điều em kể, không ghi thay những gì chị không biết.",
+  "Em làm đúng khi nói với chị. Mình ngồi xuống đã, chị ở đây."
+ ],
+ "duration": 13.53,
+ "wav_sha256": "f06f610969f5b1a7ee9ef38b3bdb5f5d8042818876e568a3441a2a40e51e2944"
+}

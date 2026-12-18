@@ -1,0 +1,29 @@
+{
+ "key": "4fa98053cc43af481d6f1330bb0f75c75713be84972686f1b1d58d4e1b5ec69b",
+ "who": "elio",
+ "voice": "Elio",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak in natural Southern Vietnamese with a youthful, curious, playful and friendly personality. Use lively intonation, natural pauses, dynamic pacing and subtle humor. Avoid formal narration, robotic delivery and exaggerated emotions. Maintain a consistent vocal identity. Tên riêng Cục Lạ đọc rõ hai tiếng liền mạch. Cục như trong cục đá. Lạ như trong kỳ lạ, dấu nặng, kết thúc ở nguyên âm a, không thêm âm c, k hay ng. Chỉ đọc lời kể. Long-form narration: keep the same Elio identity but calmer and more serious, like a documentary storyteller. Measured pace, longer pauses between ideas, low-key warmth, minimal jokes; let tension and silence carry the story. Light humor only where the script marks it.",
+ "lines": [
+  "Cục Lạ tỉnh dậy trên bãi đá ướt. Bên cạnh là một sinh vật nhỏ màu xanh, giống cá thòi lòi, nhưng lại có bốn chân.",
+  "Người đàn ông ấy là bác Tín, thợ sửa radio ở Cửa Vọng. Bác dìu Cục Lạ ra khỏi chỗ đá trơn.",
+  "Bác báo cho người trực bến cá: vừa tìm thấy một vị khách rất lạ, chưa rõ từ đâu tới.",
+  "Trạm radio của bác Tín đầy những chiếc đồng hồ và linh kiện.",
+  "Bác mang ra hai bát cháo, vô thức ngân vài nốt nhạc.",
+  "Trên kệ có một khung ảnh úp mặt.",
+  "Nhịp xem cậu trả lời, giữ thăng bằng, rồi đi thử ba bước.",
+  "Chị Lam, kỹ sư âm thanh, bước vào với máy đo trên tay. Chị dừng lại khi thấy hai vị khách.",
+  "Chị Lam mở máy đo. Ba trạm thu bị nhiễu cùng một lúc.",
+  "Về đến trạm, Cục Lạ ngồi xếp những chiếc nắp chai.",
+  "Cục Lạ nghe thấy giai điệu từng vang lên trong bóng tối, trước khi cậu tỉnh lại.",
+  "Gần trạm, một người đàn ông đang thu gọn ống quan sát. Đó là anh Viễn, nhà thiên văn. Anh hỏi tiếng hát đến từ hướng nào.",
+  "Đường dây tới hải đăng có tín hiệu bất thường. Một nhánh dây cũ dẫn xuống khu nghiên cứu đã niêm phong.",
+  "Khi triều rút, một dải cát nối bờ với hải đăng hiện ra.",
+  "Cục Lạ lấy khăn lau vệt muối. Dưới lớp muối hiện ra một dòng chữ.",
+  "Dấu giữ chiếc thùng. Cục Lạ nâng một mép, vừa đủ để Bíp lách ra.",
+  "Tiếng rè phát ra từ chiếc radio, dù máy đã tắt.",
+  "Bác Tín rút dây điện. Tiếng rè vẫn tiếp tục."
+ ],
+ "duration": 94.34,
+ "wav_sha256": "233621e58ca63913e7451eb81254816a384d8c5a3cb1f6d82b0c51fd002e79ed"
+}

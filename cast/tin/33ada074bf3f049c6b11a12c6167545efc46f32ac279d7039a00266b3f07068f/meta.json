@@ -1,0 +1,30 @@
+{
+ "key": "33ada074bf3f049c6b11a12c6167545efc46f32ac279d7039a00266b3f07068f",
+ "who": "tin",
+ "voice": "Algenib",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: a lighthouse keeper in his mid forties. Deep, slightly husky, slow and economical with words, gruff outside and warm inside, dry humor.",
+ "lines": [
+  "Tín... Tín ơi...",
+  "Anh trai bác.",
+  "Không gọi được đâu con. Anh ấy mất ba mươi năm rồi.",
+  "Bài nào?",
+  "Bác có hát gì đâu.",
+  "Vợ anh Khiêm.",
+  "Bác không biết. Ăn đi con, nguội rồi.",
+  "Muốn hỏi chuyện ngày xưa thì tìm bà Mầm. Đi theo đường này, đừng xuống mép nước.",
+  "Chứ để con đi lạc, bác lại phải đi tìm hả?",
+  "Còn chuyện này nữa. Lúc có tiếng gọi, đèn hải đăng tắt mất ba giây.",
+  "Ra đó, con không được xuống tầng dưới. Không chạm vào cánh cửa sắt.",
+  "Dấu này... là của anh Khiêm.",
+  "Tín, nghe anh nói. Dù có chuyện gì, đừng tắt đèn. Đừng xuống dưới một mình.",
+  "Chìa khóa dự phòng, anh để sau mặt đồng hồ xanh.",
+  "Con có sao không? Bác gọi mà con không thưa.",
+  "Hai câu đầu, anh ấy dặn bác hoài. Còn chìa khóa... bác không hề nhớ chuyện đó.",
+  "Ừ. Con thấy thật. Đây là chìa mở cánh cửa sắt. Ba mươi năm nay bác tưởng nó mất rồi.",
+  "Chưa. Anh ấy dặn đừng xuống dưới. Bác phải biết vì sao đã.",
+  "Con tới vì lý do gì, thì tối nay con vẫn có chỗ ngủ ở đây."
+ ],
+ "duration": 84.68,
+ "wav_sha256": "7e431347e5da727e35da825b6650d2408108e18d47c2c6162e004b671aeedc2b"
+}

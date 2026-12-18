@@ -1,0 +1,14 @@
+{
+ "key": "51f02f77c0b95ec03749284e598493ce13de6811b09dbce940309a33005a34f3",
+ "who": "bin",
+ "voice": "Zephyr",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: a ten year old boy calling for help over a radio at sea. Small, breathy, frightened but trying to be brave. Not crying loudly.",
+ "lines": [
+  "Có ai nghe không… em thấy…",
+  "Đèn… em thấy đèn rồi…",
+  "Anh Hai… anh Hai ơi…"
+ ],
+ "duration": 7.28,
+ "wav_sha256": "e356687b53dc04a08a6a567111b6dd5190b9cc1ef55513189f47ab0c7f08e9d8"
+}

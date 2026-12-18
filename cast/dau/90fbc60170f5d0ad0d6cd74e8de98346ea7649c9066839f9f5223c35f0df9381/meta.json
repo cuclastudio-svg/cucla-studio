@@ -1,0 +1,20 @@
+{
+ "key": "90fbc60170f5d0ad0d6cd74e8de98346ea7649c9066839f9f5223c35f0df9381",
+ "who": "dau",
+ "voice": "Fenrir",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: a lively young man of twenty four. Fast, warm, slightly restless, friendly teasing; when hurt he becomes quiet and tense.",
+ "lines": [
+  "Nhưng cả bác Tín với Cục Lạ đều nghe thấy mà.",
+  "Được đó. Vậy em làm đội trưởng.",
+  "Đội Tìm Nhà nghe rõ, về liền đây!",
+  "Vậy mai mình mở cửa hả bác?",
+  "Đội trưởng ký tên đi nè.",
+  "Thôi, đừng đùa nữa.",
+  "Là em mà. Em đặt tên đó hồi chiều, trên hải đăng.",
+  "Biển sẽ đầy lại sau ba mươi năm.",
+  "Là năm nay."
+ ],
+ "duration": 24.04,
+ "wav_sha256": "142f2b9676df380b3ba4fb524e42398122df847b1d0a3619c4e86c6b4c915737"
+}

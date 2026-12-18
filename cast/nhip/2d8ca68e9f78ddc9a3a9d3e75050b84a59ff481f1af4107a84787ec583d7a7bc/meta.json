@@ -1,0 +1,13 @@
+{
+ "key": "2d8ca68e9f78ddc9a3a9d3e75050b84a59ff481f1af4107a84787ec583d7a7bc",
+ "who": "nhip",
+ "voice": "Achernar",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: an eighteen year old girl, gentle first-aid volunteer. Soft, youthful, kind, quick and steady when people are in danger.",
+ "lines": [
+  "Nhịp ở lại trực radio. Mọi người nhớ về trước khi nước lên nha!",
+  "Nước bắt đầu lên rồi! Mọi người về đi!"
+ ],
+ "duration": 6.25,
+ "wav_sha256": "7bea3706c06b0b1e83aa4fc2453770591aa33f0942964f50e6ab0eb6fa578ad1"
+}
