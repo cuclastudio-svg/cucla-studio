@@ -36,6 +36,11 @@ def uke(f, d=.9):
     return low(out, 4200) * np.minimum(1, (d - T(d)) / .08)
 
 
+def marimba(f, d=.8):
+    """Gõ gỗ ấm, tròn tiếng: tiếng vui sạch thay cho đàn gảy."""
+    t = T(d); return (np.sin(2 * np.pi * f * t) * np.exp(-t * 6) + .18 * np.sin(2 * np.pi * f * 4 * t) * np.exp(-t * 22)) * np.minimum(1, t / .003)
+
+
 def piano(f, d=1.6):
     t = T(d); x = sum(a * np.sin(2 * np.pi * f * k * t) * np.exp(-t * (2.2 + 1.1 * k)) for k, a in ((1, 1), (2, .4), (3, .15), (4, .05)))
     return x * np.minimum(1, t / .005) * np.minimum(1, (d - t) / .15)
@@ -90,17 +95,16 @@ def cue(kind, s, seed=0):
     out = np.zeros((int((s + 3) * SR), 2)); nb = int(np.ceil(s / bar)); var = seed % 2
     for b in range(nb):
         t0 = b * bar; d = prog[(b + var * 2) % 4]; ch = chord(root, major, d, 3); bn = degree(root, major, d, 2)
-        if kind in ("warm", "adventure"):                     # gảy hợp âm móc đơn: xuống-xuống-lên-lên-xuống-lên
-            for q, (acc, up) in enumerate(((1, 0), (0, 0), (.6, 1), (0, 0), (.6, 1), (1, 0), (.7, 1), (0, 0))):
-                if acc:
-                    for i, m in enumerate(ch[::-1] if up else ch):
-                        place(out, uke(hz(m + 12 * (i == 2)), .5), t0 + q * beat / 2 + i * .012, .11 * acc, .35 + .1 * i)
-            for q in (0, 2):
-                place(out, bassn(hz(bn), beat * 1.6), t0 + q * beat, .32)
-            for q in range(8):
-                place(out, shaker(.05, b * 8 + q), t0 + q * beat / 2, .05 if q % 2 else .025, .65)
+        if kind in ("warm", "adventure"):                     # gõ gỗ rải nốt móc đơn + bè trầm pizz + lắc khẽ phách lẻ
+            pat = (0, 2, 1, 2, 0, 2, 1, 2) if kind == "warm" else (0, 1, 2, 1, 0, 2, 1, 2)
+            for q, k in enumerate(pat):
+                place(out, marimba(hz(ch[k] + 12)), t0 + q * beat / 2, .20 if q % 2 == 0 else .13, .4 + .2 * (q % 2))
+            for q in range(4 if kind == "adventure" else 2):
+                place(out, pizz(hz(bn + (7 if q % 2 else 0)), .4), t0 + q * beat * (1 if kind == "adventure" else 2), .38, .5)
+            for q in range(4):
+                place(out, shaker(.04, b * 8 + q), t0 + q * beat + beat / 2, .025, .65)
             if kind == "adventure":
-                for q in (0, 2): place(out, kick(), t0 + q * beat, .35)
+                for q in (0, 2): place(out, kick(), t0 + q * beat, .25)
         elif kind == "comic":
             for q in range(4):
                 place(out, pizz(hz(bn if q % 2 == 0 else bn + 7)), t0 + q * beat, .4, .4)
@@ -124,7 +128,7 @@ def cue(kind, s, seed=0):
                 place(out, piano(hz(bn + 12), beat / 4 * .95), t0 + q * beat / 4, .22 if q % 4 == 0 else .12); place(out, bassn(hz(bn), beat * .9), t0 + q * beat / 4, .12) if q % 4 == 0 else None
             place(out, strings(hz(ch[2] + 12 + (b % 4)), bar + .1, .2), t0, .04, .6)
             for q in (0, 2): place(out, kick(), t0 + q * beat, .18)
-    lead = {"warm": (glock, 12, .22), "adventure": (lambda f, d: uke(f, d), 12, .2), "end": (piano, 12, .26), "sad": (piano, 12, .2), "wonder": (glock, 24, .14)}.get(kind)
+    lead = {"warm": (glock, 12, .18), "adventure": (glock, 12, .16), "end": (piano, 12, .26), "sad": (piano, 12, .2), "wonder": (glock, 24, .14)}.get(kind)
     if lead and s > bar * 2:                                   # giai điệu ru vào từ ô nhịp 2, nghỉ 2 ô rồi lặp
         inst, up, g = lead; tt = bar
         while tt + 8 * beat < s - 1:
