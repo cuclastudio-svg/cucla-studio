@@ -1,0 +1,30 @@
+{
+ "key": "832aa311b5606790adc79cdbdac32753de5e22b4b510ab45b78c5571f62090d6",
+ "who": "tin",
+ "voice": "Algenib",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: a lighthouse keeper in his mid forties. Deep, slightly husky, slow and economical with words, gruff outside and warm inside, dry humor.",
+ "lines": [
+  "Lùi lại đây với bác.",
+  "Nghe tiếng này, bác lại nhớ tới một chỗ ngoài kia. Có một cái rãnh rất sâu. Dân chài gọi là Rãnh Vọng.",
+  "Hồi bác còn nhỏ, người lớn dặn không được thả lưới ở đó. Ai đi ngang cũng bảo nghe như có tiếng vọng lên từ dưới đáy.",
+  "Bác không biết. Chưa ai dám.",
+  "Con lại hát bài đó hả?",
+  "Về ăn trưa đã.",
+  "Thấy con hay làm vậy thôi.",
+  "Nó đổi cá vải lấy cơm đó con.",
+  "Gấp góc này vào. Rồi lật lại. Hồi nhỏ bác hay gấp cho anh Khiêm.",
+  "Hôm qua, ngay ở bàn này. Con cười tít mắt, rồi cất vào túi.",
+  "Còn cái này thì sao?",
+  "Vậy mình cứ làm thêm thật nhiều chuyện nhỏ. Mất một cái, còn cái khác.",
+  "Con mang thuyền khăn vào phòng không?",
+  "Không sao. Nhìn bác này. Thở chậm thôi.",
+  "Dấu! Chạy ra bến gọi bà Mầm, nhanh lên!",
+  "Cửa đó khóa mấy chục năm rồi.",
+  "Rồi. Nhưng chuyện đêm ấy, bác không nhớ được gì.",
+  "Có những chuyện, phải đợi người ta muốn kể.",
+  "Mấy đêm trước, cái radio này cũng tự gọi tên bác như vậy."
+ ],
+ "duration": 79.08,
+ "wav_sha256": "bc4e03c50b931802634912cc643cf961bc827b5c13e71f5d6691f1ace26f4b32"
+}
