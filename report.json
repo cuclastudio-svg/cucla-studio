@@ -719,7 +719,7 @@
     "model": "gemini-3.8-flash-tts",
     "video": "cast_cucla",
     "requests": 1,
-    "success": 0,
+    "success": 1,
     "failure": 0,
     "http429": 0,
     "hit": 0,
