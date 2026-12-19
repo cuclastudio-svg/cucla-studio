@@ -1,0 +1,22 @@
+{
+ "key": "6072730400576d090fb0d178b5131789cace3612f5dd947c031431caa3046c5f",
+ "who": "dan",
+ "voice": "Algieba",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). A male storyteller around forty telling a mystery to a small audience at night by the sea. Warm, smooth, low and intimate voice; calm and measured, slightly slow, clear diction, gentle curiosity underneath. Short natural pause between sentences. Let quiet moments stay quiet; never sound like advertising, news reading or a cartoon. Exactly the same voice, age, distance and accent in every line. Tên riêng: Cục Lạ, Bíp, bác Tín, bà Mầm, anh Viễn, Cửa Vọng. Read only the supplied lines, each line as its own sentence with a clear pause after it.",
+ "lines": [
+  "Từ sáng sớm, chị Lam đã thả đầu thu xuống nước, đúng như hình vẽ trên trang năm. Tiếng dưới nước được phát ra chiếc loa nhỏ. Và Nhịp vừa nghe thấy một thứ không ai ngờ tới.",
+  "Nếu chị Lam đoán đúng, tiếng ù sẽ quay lại sau bốn mươi bảy phút nữa. Cả nhóm quyết định ngồi chờ.",
+  "Anh Dấu không nói gì. Nhưng anh nhớ, tối hôm qua, ô cửa sổ ấy cũng nhấp sáng đúng lúc máy đo kêu.",
+  "Trong lúc cả nhóm im lặng, Cục Lạ ngân ba nốt của bài ru. Cậu không hề định hát. Ba nốt ấy cứ tự vang lên.",
+  "Đèn trên đồi sáng đúng lúc tiếng ù vọng lên, hai lần liền. Và đài quan sát ấy là của anh Viễn.",
+  "Hai người chưa kể với ai, kể cả Cục Lạ. Vì anh Viễn là người cả nhóm vẫn quý và tin tưởng. Chưa chắc chắn thì không thể nghi oan cho anh.",
+  "Cái lạnh ngoài bờ đá quay trở lại. Và lần này, bàn tay Cục Lạ bắt đầu mờ đi.",
+  "Bàn tay Cục Lạ rõ lại trước. Rồi tới khuỷu tay. Rồi tới cả cánh tay.",
+  "Chiếc chìa khóa tìm được sau mặt đồng hồ xanh, từ đó bác Tín luôn giữ bên mình. Nhưng bác chưa một lần mở cánh cửa ấy.",
+  "Ba lần, đèn trên đồi sáng đúng lúc tiếng ù vọng lên. Chị Lam gạch dưới cột \"Đèn trên đồi\" hai lần.",
+  "Chín giờ hai mươi lăm. Đúng bốn mươi bảy phút sau lần trước. Ở chân hải đăng, cánh cửa sắt khẽ rung lên."
+ ],
+ "duration": 94.92,
+ "wav_sha256": "d8750eae6eece08068408cc573a6c84fa21a26cb0ef6c177e6539d6604b00eb0"
+}
