@@ -81,3 +81,24 @@ def thumb_t3(c, t, k, name):
     c.arc(qx, qy, 52, 0, 2 * pi); c.set_source_rgb(*GOLD); c.set_line_width(12); c.stroke()
     for i in range(7):
         u0, u1 = i / 7, (i + .55) / 7; stroke(c, [(qx + (px - qx) * u0, qy + (py - qy) * u0), (qx + (px - qx) * u1, qy + (py - qy) * u1)], GOLD, 10)
+
+
+@insert("thumb_t4")
+def thumb_t4(c, t, k, name):
+    """Bàn gỗ trong trạm, nắng chiều: bàn tay Cục Lạ đặt trên bàn đang mờ dần, nhìn xuyên thấy vân gỗ; máy đo bên cạnh dừng ở 47 Hz."""
+    from longform.inserts_d import screen
+    g = ca.LinearGradient(0, 0, 0, H); g.add_color_stop_rgb(0, *rgb("#3E4F6E")); g.add_color_stop_rgb(1, *rgb("#22304A")); c.set_source(g); c.paint()
+    for x in range(-40, 1960, 150): fill(c, [(x, -20), (x + 150, -20), (x + 150, 620), (x, 620)], rgb("#43557A" if (x // 150) % 2 else "#3C4D70"), 5)
+    glow(c, 700, 420, 800, (1, .72, .38), .45)
+    fill(c, [(-20, 600), (1940, 580), (1940, 1100), (-20, 1100)], rgb("#9A6A3E"), 9); [stroke(c, [(-20, y), (1940, y - 14)], rgb("#7E5430"), 5) for y in (680, 780, 880, 980)]
+    c.save(); c.translate(780, 150); c.scale(.36, .36); screen(c); c.restore()
+    from longform.inserts import big
+    big(c, "47 Hz", 780 + .36 * 1240, 150 + .36 * 230, 40, "FFC400", 1)
+    im = ca.ImageSurface(ca.FORMAT_ARGB32, W, H); g2 = ca.Context(im); g2.set_line_cap(1); g2.set_line_join(1)
+    hand(g2, [(1300, 1400), (1050, 1050), (820, 790)], "#F2F2F2", None, 2.4)
+    mk = ca.LinearGradient(1250, 1300, 820, 790); mk.add_color_stop_rgba(0, 0, 0, 0, 1); mk.add_color_stop_rgba(.72, 0, 0, 0, 1); mk.add_color_stop_rgba(.95, 0, 0, 0, .15)
+    c.set_source_surface(im, 0, 0); c.mask(mk)
+    r = random.Random(6)
+    for _ in range(22):
+        x, y = 800 + r.gauss(0, 110), 700 + r.gauss(0, 90); s = 4 + r.random() * 7; oval(c, x, y, s, s, (1, 1, 1), 0)
+    c.arc(830, 790, 230, 0, 2 * pi); c.set_source_rgb(*GOLD); c.set_line_width(13); c.stroke()

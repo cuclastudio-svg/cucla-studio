@@ -765,3 +765,4 @@ def bed_bowl(c, t, k, name):
 
 from longform import inserts_b  # noqa: E402,F401  kho cận cảnh 2, tự ghi vào REG
 from longform import inserts_c  # noqa: E402,F401  kho cận cảnh 3
+from longform import inserts_d  # noqa: E402,F401  kho cận cảnh 4
