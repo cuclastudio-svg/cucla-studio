@@ -23,7 +23,11 @@ def stars(c, n=140, top=560, seed=3):
 def thumb_t1(c, t, k, name):
     """Hoàng hôn bến cảng: ngay dưới mặt nước cạnh cầu gỗ, tảng đá khắc rõ chữ CỤC LẠ, khoanh vàng; vài vòng sóng nhỏ."""
     g = ca.LinearGradient(0, 0, 0, 560); [g.add_color_stop_rgb(a, *rgb(col)) for a, col in ((0, "#4C5A8C"), (.65, "#D89A82"), (1, "#F2C9A0"))]; c.set_source(g); c.paint()
-    fill(c, [(-20, 560), (1940, 560), (1940, 1100), (-20, 1100)], rgb("#3F7C8E"), 0)
+    glow(c, 1000, 560, 650, (1, .78, .45), .6); oval(c, 1000, 560, 100, 100, rgb("#FFE2A8"), 0)                         # mặt trời lặn
+    g = ca.LinearGradient(0, 560, 0, H); g.add_color_stop_rgb(0, *rgb("#5FA2AE")); g.add_color_stop_rgb(1, *rgb("#21566A")); c.set_source(g); c.rectangle(0, 560, W, 540); c.fill()
+    for i in range(14):                                                                                                     # vệt nắng trên mặt nước
+        y = 580 + i * 26; w = 200 - i * 9; c.set_source_rgba(1, .86, .6, .7 - i * .045); c.rectangle(1000 - w / 2 + 14 * sin(i * 1.7), y, w, 7); c.fill()
+    stroke(c, [(-20, 560), (1940, 560)], INK, 6)
     [stroke(c, [(x, y), (x + 110, y + 4)], rgb("#8FC3CC"), 5) for x, y in ((120, 600), (520, 640), (1500, 610), (1750, 690), (300, 980), (1650, 1000))]
     fill(c, [(1300, 560), (1360, 520), (1480, 510), (1560, 525), (1620, 560)], rgb("#6B6470"), 5)                       # đảo + hải đăng xa
     rect(c, 1452, 430, 26, 90, "#F0EADF", 5); rect(c, 1448, 418, 34, 16, "#C9553C", 4); glow(c, 1465, 420, 70, (1, .9, .6), .7)
@@ -44,8 +48,11 @@ def thumb_t1(c, t, k, name):
 @insert("thumb_t2")
 def thumb_t2(c, t, k, name):
     """Phòng đèn: hai tấm ảnh cùng một khung, tấm trái đủ cả nhóm, tấm phải trắng trơn chỉ còn nét viền; mũi tên vàng nối hai tấm."""
-    back(c, "#C9B596", "#A8936F"); [stroke(c, [(-20, y), (1940, y)], rgb("#B8A383"), 6) for y in (250, 520, 790)]
-    fill(c, [(-20, 900), (1940, 880), (1940, 1100), (-20, 1100)], rgb("#7A5536"), 9)
+    back(c, "#3F4F6E", "#2A3550")                                                                                           # tường gỗ xanh đêm, đèn vàng rọi
+    for x in range(-40, 1960, 150): fill(c, [(x, -20), (x + 150, -20), (x + 150, 900), (x, 900)], rgb("#43557A" if (x // 150) % 2 else "#3C4D70"), 5)
+    glow(c, 1500, 700, 760, (1, .66, .3), .32)
+    fill(c, [(-20, 880), (1940, 860), (1940, 1100), (-20, 1100)], rgb("#8A5A34"), 9); [stroke(c, [(-20, y), (1940, y - 14)], rgb("#6E4626"), 5) for y in (950, 1020)]
+    glow(c, 1360, 900, 700, (1, .75, .4), .35)
     def pic(x, y, rot, blank):
         c.save(); c.translate(x, y); c.rotate(rot); c.scale(.44, .44); rect(c, -580, -440, 1160, 780, "#FBF8F0", 10); team_pic(c)
         if blank:
