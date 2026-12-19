@@ -87,10 +87,10 @@ def thumb_t3(c, t, k, name):
 def thumb_t4(c, t, k, name):
     """Bàn gỗ trong trạm, nắng chiều: bàn tay Cục Lạ đặt trên bàn đang mờ dần, nhìn xuyên thấy vân gỗ; máy đo bên cạnh dừng ở 47 Hz."""
     from longform.inserts_d import screen
-    g = ca.LinearGradient(0, 0, 0, H); g.add_color_stop_rgb(0, *rgb("#3E4F6E")); g.add_color_stop_rgb(1, *rgb("#22304A")); c.set_source(g); c.paint()
-    for x in range(-40, 1960, 150): fill(c, [(x, -20), (x + 150, -20), (x + 150, 620), (x, 620)], rgb("#43557A" if (x // 150) % 2 else "#3C4D70"), 5)
-    glow(c, 700, 420, 800, (1, .72, .38), .45)
-    fill(c, [(-20, 600), (1940, 580), (1940, 1100), (-20, 1100)], rgb("#9A6A3E"), 9); [stroke(c, [(-20, y), (1940, y - 14)], rgb("#7E5430"), 5) for y in (680, 780, 880, 980)]
+    g = ca.LinearGradient(0, 0, 0, H); g.add_color_stop_rgb(0, *rgb("#FFD54A")); g.add_color_stop_rgb(1, *rgb("#F2A92E")); c.set_source(g); c.paint()          # tông vàng
+    for x in range(-40, 1960, 150): fill(c, [(x, -20), (x + 150, -20), (x + 150, 620), (x, 620)], rgb("#FFCF3F" if (x // 150) % 2 else "#F7C232"), 5)
+    glow(c, 800, 400, 760, (1, 1, .85), .55)
+    fill(c, [(-20, 600), (1940, 580), (1940, 1100), (-20, 1100)], rgb("#B7782E"), 9); [stroke(c, [(-20, y), (1940, y - 14)], rgb("#8E5A22"), 5) for y in (680, 780, 880, 980)]
     c.save(); c.translate(780, 150); c.scale(.36, .36); screen(c); c.restore()
     from longform.inserts import big
     big(c, "47 Hz", 780 + .36 * 1240, 150 + .36 * 230, 40, "FFC400", 1)
@@ -101,4 +101,4 @@ def thumb_t4(c, t, k, name):
     r = random.Random(6)
     for _ in range(22):
         x, y = 800 + r.gauss(0, 110), 700 + r.gauss(0, 90); s = 4 + r.random() * 7; oval(c, x, y, s, s, (1, 1, 1), 0)
-    c.arc(830, 790, 230, 0, 2 * pi); c.set_source_rgb(*GOLD); c.set_line_width(13); c.stroke()
+    c.arc(830, 790, 230, 0, 2 * pi); c.set_source_rgb(*INK); c.set_line_width(22); c.stroke_preserve(); c.set_source_rgb(1, 1, 1); c.set_line_width(11); c.stroke()

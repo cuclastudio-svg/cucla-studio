@@ -164,9 +164,9 @@ def make_art(spec, path):
     import longform.thumb_art  # noqa: F401  (đăng ký tranh nền)
     im = ca.ImageSurface(ca.FORMAT_RGB24, W, H); c = ca.Context(im); c.set_line_cap(1); c.set_line_join(1)
     c.save(); c.translate(spec.get('art_dx', 0), 0); I.REG[spec['art']](c, 2.0, .6, spec['art']); c.restore()
-    v = ca.RadialGradient(1100, 560, 500, 1100, 560, 1250); v.add_color_stop_rgba(0, 0, 0, 0, 0); v.add_color_stop_rgba(1, 0, 0, 0, .6); c.set_source(v); c.paint()
+    v = ca.RadialGradient(1100, 560, 500, 1100, 560, 1250); v.add_color_stop_rgba(0, 0, 0, 0, 0); v.add_color_stop_rgba(1, 0, 0, 0, spec.get('vignette', .6)); c.set_source(v); c.paint()
     ac = rgb(spec.get('accent', '#FFC400'))
-    gx = spec.get('cx', 400); g = ca.LinearGradient(gx, 0, gx + (900 if gx < 960 else -900), 0); g.add_color_stop_rgba(0, 0, 0, 0, .45); g.add_color_stop_rgba(1, 0, 0, 0, 0); c.set_source(g); c.paint()
+    gx = spec.get('cx', 400); g = ca.LinearGradient(gx, 0, gx + (900 if gx < 960 else -900), 0); g.add_color_stop_rgba(0, 0, 0, 0, spec.get('shade', .45)); g.add_color_stop_rgba(1, 0, 0, 0, 0); c.set_source(g); c.paint()
     I.glow(c, gx, 520, 620, ac, .35)
     C.paint_lit(c, lambda: I.actor(c, 'cucla', spec.get('pose', 'surprise'), spec.get('cx', 400), spec.get('cy', 1500), spec.get('ch', 1450), spec.get('flip', False), shadow=False), .35)
     if spec.get('dissolve'):

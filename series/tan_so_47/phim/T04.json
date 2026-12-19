@@ -19,14 +19,16 @@
    "TAY TÔI",
    "ĐANG MỜ?"
   ],
-  "accent": "#B8F0FF",
+  "accent": "#FFFFFF",
   "ep": 4,
   "pose": "surprise",
   "cx": 1560,
   "cy": 1330,
   "ch": 1100,
   "flip": true,
-  "title_side": "left"
+  "title_side": "left",
+  "vignette": 0.22,
+  "shade": 0.12
  },
  "distribution": {
   "yt_title": "Cứ 47 Phút Lại Có Tiếng Gọi Dưới Biển? | Tần Số 47 - Tập 4",
