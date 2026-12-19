@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [p for p in (str(ROOT), str(ROOT / "studio/v8")) if p not in sys.path]
 import cairocffi as ca  # noqa: E402
 import cv2  # noqa: E402
-from longform import film as F, soundtrack as X  # noqa: E402
+from longform import film as F, soundtrack as X, score as SC  # noqa: E402
 from visual_v22 import engine as E, place as P, stage as S  # noqa: E402
 
 FPS, W, H = 30, 1920, 1080
@@ -306,15 +306,16 @@ def sound(film, clips, work):
             put(fx, X.SFX[n](), t + .05, .9)
         if base(s):
             put(fx, X.SFX["glint"](), s["f0"] / FPS + 1.05, .7)
+    mus = np.zeros((N, 2), np.float32)                             # nhạc bản 2 (longform/score.py): mỗi cảnh một đoạn quanh giai điệu ru
     for i, (k, a, b) in enumerate(runs):
         if k != "none" and film.get("music", True):
-            put(bed, X.music(k, (b - a) / FPS, i), a / FPS)
+            x = SC.cue({"calm": "warm"}.get(k, k), (b - a) / FPS, i); n_ = min(len(x), N - int(a / FPS * X.SR)); mus[int(a / FPS * X.SR):int(a / FPS * X.SR) + n_] += x[:n_].astype(np.float32)
     seen = {}
     for s in film["shots"]:
         seen.setdefault(s["scene"]["id"], [s["scene"], s["f0"], 0])[2] = s["f0"] + s["n"]
     for i, (sc, a, b) in seen.items():
         put(fx, X.ambience(sc["scene"], sc["when"], (b - a) / FPS, i), a / FPS)
-    n = film["frames"] * X.SR // FPS; mix = X.duck(bed + fx[:, None] * .8, vo)[:n] * .95 + vo[:n, None]; mix = np.tanh(mix * .95) ; pk = np.abs(mix).max(); mix = mix / max(1, pk / .95)
+    n = film["frames"] * X.SR // FPS; mix = X.duck(bed + fx[:, None] * .8, vo)[:n] * .95 + X.duck(mus, vo, 11.0)[:n] + vo[:n, None]; mix = np.tanh(mix * .95) ; pk = np.abs(mix).max(); mix = mix / max(1, pk / .95)
     with wave.open(str(work / "mix.wav"), "wb") as w:
         w.setparams((2, 2, X.SR, 0, "NONE", "")); w.writeframes((mix * 32767).astype("<i2").tobytes())
 

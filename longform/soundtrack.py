@@ -236,3 +236,12 @@ def duck(bed, voice, db=7.0):
     for i, o in enumerate(on):
         v += (o - v) * (.25 if o > v else .035); g[i] = v
     g = 10 ** (-db * g / 20); return bed * np.interp(np.arange(len(bed)) / h, np.arange(len(g)), g)[:, None]
+
+
+def _sting(kind):
+    from longform.score import sting
+    return sting(kind).mean(1)
+
+
+SFX["sting"] = lambda: _sting("reveal")
+SFX["pop"] = lambda: _sting("pop")
