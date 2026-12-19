@@ -1,0 +1,20 @@
+{
+ "key": "74d451678814ff84ac4ceb806332da1ddc1f049d28ef1e91be3c0eac232f311c",
+ "who": "nhip",
+ "voice": "Achernar",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: an eighteen year old girl, gentle first-aid volunteer. Soft, youthful, kind, quick and steady when people are in danger.",
+ "lines": [
+  "Có ai gọi! Dưới nước có người gọi!",
+  "Giống như... có ai đang gọi một cái tên. Nhưng em nghe không ra chữ.",
+  "Cảm ơn Cục Lạ nha.",
+  "Lần tới, em không ngồi sát cái loa nữa đâu. Em sợ lắm.",
+  "Lúc Cục Lạ hát, em thấy dễ chịu hơn hẳn.",
+  "Nhưng em nghe rõ ràng là giọng người mà chị.",
+  "Em không chắc. Nó cứ kéo dài, như người đứng thật xa gọi với vào bờ.",
+  "Cục Lạ cứ thở đều thôi nha. Nhịp ngồi đây với Cục Lạ.",
+  "Tiếng ù ngoài kia chắc tắt rồi."
+ ],
+ "duration": 28.9,
+ "wav_sha256": "6e5522d27537bb0c570c8fffab609c19300bbeeb3af0216476af649ad84fe0d5"
+}
