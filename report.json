@@ -700,5 +700,18 @@
     "miss": 0,
     "saved": 0,
     "hold": 0
+  },
+  {
+    "day": "2026-12-19",
+    "model": "gemini-3.8-flash-tts",
+    "video": "cast_lam",
+    "requests": 1,
+    "success": 0,
+    "failure": 0,
+    "http429": 0,
+    "hit": 0,
+    "miss": 0,
+    "saved": 0,
+    "hold": 0
   }
 ]
