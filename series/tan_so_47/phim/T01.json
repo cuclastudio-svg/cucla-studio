@@ -26,17 +26,16 @@
  "thumb": {
   "art": "thumb_t1",
   "title": [
-   "AI GỌI",
+   "AI KHẮC",
    "TÊN TÔI?"
   ],
   "accent": "#5EF0FF",
   "ep": 1,
-  "pose": "surprise",
-  "cx": 1660,
-  "cy": 1300,
-  "ch": 980,
+  "pose": "point",
+  "cx": 1640,
+  "cy": 1330,
+  "ch": 1100,
   "flip": true,
-  "title_side": "left",
-  "art_dx": -210
+  "title_side": "left"
  }
 }

@@ -5,7 +5,7 @@ from math import cos, pi, sin
 
 import cairocffi as ca
 
-from longform.inserts import GOLD, glow, hand, insert, rect, text
+from longform.inserts import GOLD, back, glow, hand, insert, rect, text
 from longform.inserts_b import INK, team_pic
 from longform.inserts_c import DAWN, hull, photo, scene_wedge, sand, sky
 from visual_v22.engine import fill, oval, rgb, stroke
@@ -21,59 +21,40 @@ def stars(c, n=140, top=560, seed=3):
 
 @insert("thumb_t1")
 def thumb_t1(c, t, k, name):
-    """Biển đêm: vòng sóng âm xanh bùng lên từ đáy nước, nốt nhạc bay lên, tảng đá khắc tên phát sáng dưới mặt nước."""
-    g = ca.LinearGradient(0, 0, 0, H); [g.add_color_stop_rgb(a, *rgb(col)) for a, col in ((0, "#050A1C"), (.5, "#0C1E3A"), (.52, "#06263A"), (1, "#020C16"))]; c.set_source(g); c.paint(); stars(c)
-    glow(c, 1700, 140, 160, (.85, .9, 1), .5); oval(c, 1700, 140, 46, 46, rgb("#EEF3FF"), 0)
-    cx, cy = 1260, 760
-    glow(c, cx, cy, 760, (.25, .9, 1), .55)
-    for i in range(7):                                              # vòng sóng âm trên mặt nước (phối cảnh dẹt)
-        r = 120 + i * 120; c.save(); c.translate(cx, cy); c.scale(1, .32); c.arc(0, 0, r, 0, 2 * pi); c.restore()
-        c.set_source_rgba(.55, .97, 1, max(.1, .95 - i * .12)); c.set_line_width(16 - i * 1.6); c.stroke()
-    c.save(); c.translate(cx, cy + 40); c.rotate(-.06)                                     # tảng đá khắc tên dưới nước
-    fill(c, [(-260, -60), (-150, -120), (170, -110), (270, -40), (230, 70), (-220, 80)], rgb("#16405A"), 0)
-    text(c, "CỤC LẠ", 0, -12, 92, "B8FBFF"); c.restore()
-    c.set_source_rgba(.02, .2, .3, .38); c.rectangle(0, cy - 30, W, 200); c.fill()
-    for j in range(6):
-        y = cy - 20 + j * 28; c.new_path(); [c.line_to(x, y + 6 * sin(x * .03 + j)) for x in range(900, 1640, 12)]; c.set_source_rgba(.6, .95, 1, .35); c.set_line_width(4); c.stroke()
-    for i, (x, y, s) in enumerate(((980, 560, 1.1), (1240, 520, 1.4), (1520, 590, 1.0), (1700, 470, .9))):
-        glow(c, x, y, 90 * s, (.4, .95, 1), .5); oval(c, x, y, 26 * s, 20 * s, (.75, 1, 1), 0); stroke(c, [(x + 24 * s, y), (x + 24 * s, y - 90 * s)], (.75, 1, 1), 9 * s)
-        if i % 2: stroke(c, [(x + 24 * s, y - 90 * s), (x + 60 * s, y - 60 * s)], (.75, 1, 1), 9 * s)
-    g = ca.LinearGradient(cx - 170, 0, cx + 170, 0); g.add_color_stop_rgba(0, .4, .95, 1, 0); g.add_color_stop_rgba(.5, .7, 1, 1, .75); g.add_color_stop_rgba(1, .4, .95, 1, 0)
-    c.move_to(cx - 90, cy); c.line_to(cx - 260, -10); c.line_to(cx + 260, -10); c.line_to(cx + 90, cy); c.close_path(); c.set_source(g); c.fill()          # cột sáng phụt lên
-    g = ca.LinearGradient(cx - 60, 0, cx + 60, 0); g.add_color_stop_rgba(0, .8, 1, 1, 0); g.add_color_stop_rgba(.5, 1, 1, 1, .95); g.add_color_stop_rgba(1, .8, 1, 1, 0)
-    c.move_to(cx - 40, cy); c.line_to(cx - 80, -10); c.line_to(cx + 80, -10); c.line_to(cx + 40, cy); c.close_path(); c.set_source(g); c.fill(); glow(c, cx, cy, 260, (.8, 1, 1), .9)
-    for j, (al, lw) in enumerate(((.25, 34), (.5, 14), (1, 6))):                                                                               # sóng âm 47 Hz
-        c.new_path()
-        for x in range(-20, W + 20, 6):
-            e = max(0, 1 - ((x - cx) / 900) ** 2) ** 1.5; c.line_to(x, 600 + e * (130 * sin(x * .045) * sin(x * .006 + 1)))
-        c.set_source_rgba(1, .8, .2, al); c.set_line_width(lw); c.stroke()
-    r = random.Random(8)
-    for _ in range(40):                                                                                                                         # bọt nước bắn
-        a = -pi / 2 + r.gauss(0, .6); d = 60 + r.random() * 300; x, y = cx + d * cos(a), cy - 10 + d * sin(a) * .8
-        oval(c, x, y, 6 + r.random() * 10, 6 + r.random() * 10, (.8, 1, 1), 0)
-    fill(c, [(-20, 860), (640, 840), (660, 880), (-20, 900)], rgb("#2A1E1A"), 0)                 # cầu cảng tối
-    for x in (80, 260, 440, 600): rect(c, x, 860, 22, 230, "#1E1512", 0)
+    """Hoàng hôn bến cảng: ngay dưới mặt nước cạnh cầu gỗ, tảng đá khắc rõ chữ CỤC LẠ, khoanh vàng; vài vòng sóng nhỏ."""
+    g = ca.LinearGradient(0, 0, 0, 560); [g.add_color_stop_rgb(a, *rgb(col)) for a, col in ((0, "#4C5A8C"), (.65, "#D89A82"), (1, "#F2C9A0"))]; c.set_source(g); c.paint()
+    fill(c, [(-20, 560), (1940, 560), (1940, 1100), (-20, 1100)], rgb("#3F7C8E"), 0)
+    [stroke(c, [(x, y), (x + 110, y + 4)], rgb("#8FC3CC"), 5) for x, y in ((120, 600), (520, 640), (1500, 610), (1750, 690), (300, 980), (1650, 1000))]
+    fill(c, [(1300, 560), (1360, 520), (1480, 510), (1560, 525), (1620, 560)], rgb("#6B6470"), 5)                       # đảo + hải đăng xa
+    rect(c, 1452, 430, 26, 90, "#F0EADF", 5); rect(c, 1448, 418, 34, 16, "#C9553C", 4); glow(c, 1465, 420, 70, (1, .9, .6), .7)
+    cx, cy = 830, 790
+    for i in range(4):
+        c.save(); c.translate(cx, cy); c.scale(1, .3); c.arc(0, 0, 330 + i * 110, 0, 2 * pi); c.restore(); c.set_source_rgba(.85, .97, 1, .5 - i * .1); c.set_line_width(7); c.stroke()
+    c.save(); c.translate(cx, cy); c.rotate(-.04); c.scale(.78, .78)
+    fill(c, [(-330, -90), (-210, -150), (220, -140), (340, -60), (300, 90), (-290, 100)], rgb("#5E7A86"), 9)
+    text(c, "CỤC LẠ", 0, -18, 120, "1E3640"); c.restore()
+    c.set_source_rgba(.25, .55, .65, .35); c.rectangle(0, cy - 130, W, 240); c.fill()
+    for j in range(4):
+        y = cy - 95 + j * 55; c.new_path(); [c.line_to(x, y + 7 * sin(x * .025 + j)) for x in range(560, 1100, 12)]; c.set_source_rgba(.85, .97, 1, .45); c.set_line_width(5); c.stroke()
+    c.arc(cx, cy - 10, 290, 0, 2 * pi); c.set_source_rgb(*GOLD); c.set_line_width(14); c.stroke()
+    fill(c, [(1100, 700), (1940, 640), (1940, 760), (1100, 790)], rgb("#7A4A2C"), 9)                               # cầu gỗ bên phải
+    [rect(c, x, 760 - (x - 1100) * .07, 26, 340, "#5A3820", 6) for x in (1180, 1420, 1660, 1880)]
 
 
 @insert("thumb_t2")
 def thumb_t2(c, t, k, name):
-    """Tấm ảnh kỷ niệm cả nhóm: ngón tay Cục Lạ chạm vào góc ảnh, vòng sáng xanh lan ra, nửa nhóm bạn đang bị xóa trắng thành mảnh vụn."""
-    g = ca.RadialGradient(1250, 520, 0, 1250, 520, 1300); g.add_color_stop_rgb(0, .12, .22, .38); g.add_color_stop_rgb(1, .02, .03, .07); c.set_source(g); c.paint()
-    glow(c, 1250, 560, 820, (.45, .8, 1), .55)
-    s_ = .76; ox, oy, rot = 1340, 670, -.07
-    c.save(); c.translate(ox, oy); c.rotate(rot); c.scale(s_, s_)
-    rect(c, -580, -440, 1160, 780, "#FBF8F0", 0); team_pic(c)
-    c.rectangle(40, -400, 500, 660); g2 = ca.LinearGradient(-60, 0, 540, 0); g2.add_color_stop_rgba(0, 1, 1, 1, 0); g2.add_color_stop_rgba(.35, 1, 1, 1, .92); g2.add_color_stop_rgba(1, 1, 1, 1, 1); c.set_source(g2); c.fill()
-    c.restore()
-    r = random.Random(4)
-    for _ in range(140):                                          # mảnh ký ức bong ra bay lên
-        x, y = ox + 120 + abs(r.gauss(0, 330)), oy + r.gauss(-60, 260); s2 = 8 + r.random() * 30
-        if x > 1940: continue
-        c.save(); c.translate(x, y); c.rotate(r.random()); c.rectangle(-s2 / 2, -s2 / 2, s2, s2); c.restore(); c.set_source_rgba(1, 1, 1, .35 + .6 * r.random()); c.fill()
-    tx, ty = ox + 420, oy + 330
-    for i in range(4):
-        c.arc(tx, ty, 70 + i * 85, 0, 2 * pi); c.set_source_rgba(.6, .92, 1, .9 - i * .2); c.set_line_width(16 - i * 3); c.stroke()
-    hand(c, [(1960, 1260), (1800, 1080), (tx + 10, ty + 10)], "#F2F2F2", None, .8)
+    """Phòng đèn: hai tấm ảnh cùng một khung, tấm trái đủ cả nhóm, tấm phải trắng trơn chỉ còn nét viền; mũi tên vàng nối hai tấm."""
+    back(c, "#C9B596", "#A8936F"); [stroke(c, [(-20, y), (1940, y)], rgb("#B8A383"), 6) for y in (250, 520, 790)]
+    fill(c, [(-20, 900), (1940, 880), (1940, 1100), (-20, 1100)], rgb("#7A5536"), 9)
+    def pic(x, y, rot, blank):
+        c.save(); c.translate(x, y); c.rotate(rot); c.scale(.44, .44); rect(c, -580, -440, 1160, 780, "#FBF8F0", 10); team_pic(c)
+        if blank:
+            c.rectangle(-540, -400, 1080, 660); c.set_source_rgba(1, 1, 1, .93); c.fill()
+            for px in (-400, -190, 30, 245, 420): c.arc(px, 120, 60, 0, 2 * pi); c.set_source_rgba(.6, .6, .6, .6); c.set_line_width(6); c.set_dash([18, 14]); c.stroke(); c.set_dash([])
+        c.restore()
+    pic(1090, 720, -.06, False); pic(1640, 735, .05, True)
+    stroke(c, [(1330, 640), (1365, 610), (1400, 640)], GOLD, 16); fill(c, [(1420, 668), (1370, 628), (1428, 615)], GOLD, 0)
+    text(c, "HÔM QUA", 1090, 975, 50, "FBF3E0"); text(c, "HÔM NAY", 1640, 985, 50, "FBF3E0")
 
 
 @insert("thumb_t3")

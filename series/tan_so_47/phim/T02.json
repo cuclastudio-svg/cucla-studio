@@ -30,11 +30,10 @@
   ],
   "accent": "#7FC8FF",
   "ep": 2,
-  "pose": "surprise",
+  "pose": "think",
   "cx": 330,
-  "cy": 1640,
-  "ch": 1150,
-  "title_side": "left"
+  "cy": 1330,
+  "ch": 1100
  },
  "look": false
 }
