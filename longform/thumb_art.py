@@ -38,29 +38,42 @@ def thumb_t1(c, t, k, name):
     for i, (x, y, s) in enumerate(((980, 560, 1.1), (1240, 520, 1.4), (1520, 590, 1.0), (1700, 470, .9))):
         glow(c, x, y, 90 * s, (.4, .95, 1), .5); oval(c, x, y, 26 * s, 20 * s, (.75, 1, 1), 0); stroke(c, [(x + 24 * s, y), (x + 24 * s, y - 90 * s)], (.75, 1, 1), 9 * s)
         if i % 2: stroke(c, [(x + 24 * s, y - 90 * s), (x + 60 * s, y - 60 * s)], (.75, 1, 1), 9 * s)
+    g = ca.LinearGradient(cx - 170, 0, cx + 170, 0); g.add_color_stop_rgba(0, .4, .95, 1, 0); g.add_color_stop_rgba(.5, .7, 1, 1, .75); g.add_color_stop_rgba(1, .4, .95, 1, 0)
+    c.move_to(cx - 90, cy); c.line_to(cx - 260, -10); c.line_to(cx + 260, -10); c.line_to(cx + 90, cy); c.close_path(); c.set_source(g); c.fill()          # cột sáng phụt lên
+    g = ca.LinearGradient(cx - 60, 0, cx + 60, 0); g.add_color_stop_rgba(0, .8, 1, 1, 0); g.add_color_stop_rgba(.5, 1, 1, 1, .95); g.add_color_stop_rgba(1, .8, 1, 1, 0)
+    c.move_to(cx - 40, cy); c.line_to(cx - 80, -10); c.line_to(cx + 80, -10); c.line_to(cx + 40, cy); c.close_path(); c.set_source(g); c.fill(); glow(c, cx, cy, 260, (.8, 1, 1), .9)
+    for j, (al, lw) in enumerate(((.25, 34), (.5, 14), (1, 6))):                                                                               # sóng âm 47 Hz
+        c.new_path()
+        for x in range(-20, W + 20, 6):
+            e = max(0, 1 - ((x - cx) / 900) ** 2) ** 1.5; c.line_to(x, 600 + e * (130 * sin(x * .045) * sin(x * .006 + 1)))
+        c.set_source_rgba(1, .8, .2, al); c.set_line_width(lw); c.stroke()
+    r = random.Random(8)
+    for _ in range(40):                                                                                                                         # bọt nước bắn
+        a = -pi / 2 + r.gauss(0, .6); d = 60 + r.random() * 300; x, y = cx + d * cos(a), cy - 10 + d * sin(a) * .8
+        oval(c, x, y, 6 + r.random() * 10, 6 + r.random() * 10, (.8, 1, 1), 0)
     fill(c, [(-20, 860), (640, 840), (660, 880), (-20, 900)], rgb("#2A1E1A"), 0)                 # cầu cảng tối
     for x in (80, 260, 440, 600): rect(c, x, 860, 22, 230, "#1E1512", 0)
 
 
 @insert("thumb_t2")
 def thumb_t2(c, t, k, name):
-    """Phòng tối: tay Cục Lạ chạm tờ giấy, vòng sáng xanh bùng ra; tấm ảnh kỷ niệm bay lên và tan thành mảnh trắng."""
-    g = ca.RadialGradient(1250, 640, 0, 1250, 640, 1300); g.add_color_stop_rgb(0, .10, .18, .30); g.add_color_stop_rgb(1, .02, .03, .07); c.set_source(g); c.paint()
-    fill(c, [(-20, 820), (1940, 780), (1940, 1100), (-20, 1100)], rgb("#2B2019"), 0)
-    c.save(); c.translate(1450, 900); c.scale(1, .42); glow(c, 0, 0, 700, (.45, .8, 1), .8)
-    for i in range(5):
-        c.arc(0, 0, 180 + i * 150, 0, 2 * pi); c.set_source_rgba(.6, .9, 1, .9 - i * .16); c.set_line_width(22 - i * 3); c.stroke()
+    """Tấm ảnh kỷ niệm cả nhóm: ngón tay Cục Lạ chạm vào góc ảnh, vòng sáng xanh lan ra, nửa nhóm bạn đang bị xóa trắng thành mảnh vụn."""
+    g = ca.RadialGradient(1250, 520, 0, 1250, 520, 1300); g.add_color_stop_rgb(0, .12, .22, .38); g.add_color_stop_rgb(1, .02, .03, .07); c.set_source(g); c.paint()
+    glow(c, 1250, 560, 820, (.45, .8, 1), .55)
+    s_ = .76; ox, oy, rot = 1340, 670, -.07
+    c.save(); c.translate(ox, oy); c.rotate(rot); c.scale(s_, s_)
+    rect(c, -580, -440, 1160, 780, "#FBF8F0", 0); team_pic(c)
+    c.rectangle(40, -400, 500, 660); g2 = ca.LinearGradient(-60, 0, 540, 0); g2.add_color_stop_rgba(0, 1, 1, 1, 0); g2.add_color_stop_rgba(.35, 1, 1, 1, .92); g2.add_color_stop_rgba(1, 1, 1, 1, 1); c.set_source(g2); c.fill()
     c.restore()
-    c.save(); c.translate(1450, 900); c.scale(1, .42); fill(c, [(-330, -260), (330, -260), (330, 260), (-330, 260)], rgb("#F4EEDF"), 8); c.restore()
-    [stroke(c, [(1210, y), (1690 - (y % 3) * 40, y)], rgb("#8A8173"), 5) for y in (840, 870, 900, 930, 960)]
-    hand(c, [(1960, 1240), (1750, 1080), (1500, 920)], "#F2F2F2", None, .9)
-    s = .40; c.save(); c.translate(1000, 690); c.rotate(-.16); c.scale(s, s)                    # tấm ảnh kỷ niệm đang trắng dần
-    rect(c, -580, -440, 1160, 760, "#FBF8F0", 0); team_pic(c); c.set_source_rgba(1, 1, 1, .55); c.rectangle(-540, -400, 1080, 660); c.fill(); c.restore()
     r = random.Random(4)
-    for _ in range(70):                                          # mảnh ký ức bong ra
-        x, y = 1000 + r.gauss(0, 320), 690 + r.gauss(0, 170); s_ = 8 + r.random() * 26
-        if x < 640: continue
-        c.save(); c.translate(x, y); c.rotate(r.random()); c.rectangle(-s_ / 2, -s_ / 2, s_, s_); c.restore(); c.set_source_rgba(1, 1, 1, .4 + .5 * r.random()); c.fill()
+    for _ in range(140):                                          # mảnh ký ức bong ra bay lên
+        x, y = ox + 120 + abs(r.gauss(0, 330)), oy + r.gauss(-60, 260); s2 = 8 + r.random() * 30
+        if x > 1940: continue
+        c.save(); c.translate(x, y); c.rotate(r.random()); c.rectangle(-s2 / 2, -s2 / 2, s2, s2); c.restore(); c.set_source_rgba(1, 1, 1, .35 + .6 * r.random()); c.fill()
+    tx, ty = ox + 420, oy + 330
+    for i in range(4):
+        c.arc(tx, ty, 70 + i * 85, 0, 2 * pi); c.set_source_rgba(.6, .92, 1, .9 - i * .2); c.set_line_width(16 - i * 3); c.stroke()
+    hand(c, [(1960, 1260), (1800, 1080), (tx + 10, ty + 10)], "#F2F2F2", None, .8)
 
 
 @insert("thumb_t3")

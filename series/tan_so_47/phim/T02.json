@@ -31,13 +31,10 @@
   "accent": "#7FC8FF",
   "ep": 2,
   "pose": "surprise",
-  "cx": 1790,
-  "cy": 1560,
-  "ch": 1500,
-  "flip": true,
-  "title_side": "left",
-  "art_dx": -430,
-  "dissolve": true
+  "cx": 330,
+  "cy": 1640,
+  "ch": 1150,
+  "title_side": "left"
  },
  "look": false
 }
