@@ -188,8 +188,11 @@ def music(kind, s, seed=0):
 def ambience(scene, when, s, seed):
     s = int(s * SR) / SR
     n = noise(s, seed)
-    if scene in ("shore", "lookout", "pier", "sandbar"):
-        t = T(s); return (band(n, 150, 1900) * (.5 + .5 * np.sin(2 * np.pi * t / 6.4 + seed) ** 2) * .032 + low(n, 220) * .05) * env(t, .4, .4)
+    if scene in ("shore", "lookout", "pier", "sandbar", "shoal"):
+        t = T(s); x = (band(n, 150, 1900) * (.5 + .5 * np.sin(2 * np.pi * t / 6.4 + seed) ** 2) * .032 + low(n, 220) * .05)
+        if when == "day":
+            x = x + birds(s, seed)[:len(x)]
+        return x * env(t, .4, .4)
     if scene in ("station", "room"):                             # không nhạc nền nên giữ chút sống động: đồng hồ tích tắc, biển xa
         x = low(n, 170) * .024 + band(n, 200, 900) * (.5 + .5 * np.sin(2 * np.pi * T(s) / 7 + seed) ** 2) * .004
         if scene == "station":
@@ -262,3 +265,25 @@ def faster(x24, rate=1.15, sr=24000):
         fr = xp[c + d:c + d + N]; o = k * Hs; y[o:o + N] += fr * w; ws[o:o + N] += w
         prev = xp[c + d + Hs:c + d + Hs + N]; pos += Ha; k += 1
     ws[ws < 1e-3] = 1; return (y / ws)[:int(len(x) / rate)].astype(np.float32)
+
+
+def whoosh(d=.5, seed=3):
+    """Tiếng vút: ồn lọc dải quét lên rồi xuống (chạy, lia máy, vật bay)."""
+    t = T(d); n = noise(d, seed); u = t / d; y = np.zeros_like(n); h = int(.02 * SR)
+    for i in range(0, len(n), h):
+        f0 = 600 + 3200 * np.sin(np.pi * min(1, i / len(n))) ** 2; seg = band(n[max(0, i - 4 * h):i + h], f0 * .7, f0 * 1.4); y[i:i + h] = seg[-len(y[i:i + h]):]
+    return y * np.sin(np.pi * u) ** 1.5 * .5
+
+
+def birds(s, seed=12, g=.02):
+    """Chim hót xa, thưa (cảnh làng/bến ban ngày)."""
+    out = np.zeros(int(s * SR)); r = np.random.default_rng(seed); a = r.uniform(.3, 2.0)
+    while a < s - .5:
+        for k in range(int(r.integers(2, 5))):
+            d = r.uniform(.05, .12); t = T(d); f = r.uniform(2600, 4200) * (1 + .25 * np.sin(np.pi * t / d)); x = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.sin(np.pi * t / d)
+            b = int((a + k * .14) * SR); n = min(len(x), len(out) - b); out[b:b + n] += x[:n] * g * r.uniform(.5, 1)
+        a += r.uniform(1.5, 4.5)
+    return out
+
+
+SFX["whoosh"] = whoosh

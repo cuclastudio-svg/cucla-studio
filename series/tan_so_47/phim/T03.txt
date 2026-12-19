@@ -3,7 +3,7 @@
 
 == lookout dusk | cast=dau tag=Rạng sáng
 ~ 4 [music=mystery insert=dawn sfx=gulls]
-N [insert=dawn]: Sáng sớm, anh Dấu lên đồi chụp chim. Ống kính vừa lia xuống mũi đá thì khựng lại.
+N [insert=dawn sfx=whoosh]: Sáng sớm, anh Dấu lên đồi chụp chim. Ống kính vừa lia xuống mũi đá thì khựng lại.
 N [insert=boat_far sfx=wave]: Mũi đá che khuất bãi đá này. Đứng dưới bến, không ai nhìn thấy được.
 dau [cam=close mood.dau=surprise]: Miếng vá tròn... giống hệt hình vẽ trên trang giấy.
 dau>lam [cam=close pose.dau=hold mood.dau=worry sfx=static_up]: Chị Lam! Em thấy một con thuyền mắc cạn dưới mũi đá.
@@ -71,7 +71,7 @@ N [music=sad insert=tin_wipe sfx=cloth mood.tin=closed pose.cucla=-]: Cục Lạ
 N [music=mystery insert=open_tin sfx=key,paper]: Trong hộp là một trang giấy nữa. Góc trên đánh số năm.
 lam>cucla [insert=tape sfx=paper]: Trang năm. Cục Lạ, em đứng sau vạch này nha.
 cucla>lam [cam=close pose.cucla=front]: Em nhớ rồi. Không chạm.
-N [insert=slip sfx=paper]: Trang giấy tuột khỏi nhíp, rơi ngay trước mặt Cục Lạ.
+N [insert=slip sfx=paper,whoosh]: Trang giấy tuột khỏi nhíp, rơi ngay trước mặt Cục Lạ.
 cucla [music=none insert=touch3 sfx=motif]: Mấy nốt này giống...
 lam [insert=touch4 sfx=touch]: Khoan, đừng chạm!
 

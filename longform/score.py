@@ -1,122 +1,145 @@
-"""Nhạc nền phim dài (bản 2, 19/12/2026) — học cách phim hoạt hình kể chuyện dùng nhạc:
-  · nhạc theo từng cảnh, đoạn ngắn, có khoảng nghỉ; không trải suốt phim
-  · mọi bản đều xoay quanh giai điệu ru của cô Hạnh (SONG, bội số 47 Hz) chơi theo không khí khác nhau
-  · nhỏ dưới lời, to lên khi không có thoại; im trước cú lật; kết phim vang lên đủ dàn.
-Tự tổng hợp hoàn toàn, 48 kHz stereo."""
+"""Nhạc nền phim dài (bản 3, 19/12/2026) — dựng theo số đo phim mẫu "Bụi Đời Vườn Chuối":
+nốt chuẩn 12 cung (không dùng bội số 47 Hz cho nhạc nữa), cảnh vui 104–117 nhịp/phút giọng trưởng, cảnh buồn 80 nhịp/phút giọng thứ,
+mật độ 3–5 nốt/giây, mỗi bản chỉ 3–4 lớp sạch: bè trầm + hợp âm + giai điệu (+ gõ nhẹ ở cảnh vui).
+Giai điệu ru của cô Hạnh chuyển sang nốt chuẩn: bậc 3-5-2-1-2-3 của giọng. Tự tổng hợp, 48 kHz stereo."""
 import numpy as np
 
-from longform.soundtrack import SONG, SR, T, band, env, low, noise, reverb
+from longform.soundtrack import SR, T, band, env, low, noise, reverb
 
-F47 = 47.0
-# hợp âm trong hệ bội số 47 Hz (luôn hòa với tiếng 47 Hz của phim)
-PROG = {"major": ((8, 10, 12), (6, 8, 10), (9, 12, 15), (8, 10, 12)),
-        "minor": ((10, 12, 15), (8, 10, 12), (9, 12, 15), (10, 12, 15)),
-        "dark":  ((5, 6, 7.5), (4.5, 6, 7.5), (5, 6, 7.5), (4, 5, 6))}
+NOTE = {n: i for i, n in enumerate("C C# D D# E F F# G G# A A# B".split())}
+
+
+def hz(m):
+    return 440 * 2 ** ((m - 69) / 12)
+
+
+def midi(name, octv):
+    return 12 * (octv + 1) + NOTE[name]
 
 
 def pan(x, p):
     return np.stack([x * np.sqrt(1 - p), x * np.sqrt(p)], 1)
 
 
-def piano(f, d=2.4):
-    t = T(d); x = sum(a * np.sin(2 * np.pi * f * k * t + k) * np.exp(-t * (1.6 + .9 * k)) for k, a in ((1, 1), (2, .45), (3, .2), (4, .08)))
-    return x * np.minimum(1, t / .006) * np.minimum(1, (d - t) / .2)
-
-
-def pluck(f, d=1.6, seed=0):
-    n = int(SR / f); buf = np.random.default_rng(seed).uniform(-1, 1, n); out = np.zeros(int(d * SR)); i = 0
-    while i < len(out):
-        out[i:i + n] = buf[:min(n, len(out) - i)]; buf = .996 * .5 * (buf + np.roll(buf, -1)); i += n
-    return low(out, 3200) * np.minimum(1, (d - T(d)) / .15)
-
-
-def bell(f, d=3.0):
-    t = T(d); return sum(a * np.sin(2 * np.pi * f * k * t) * np.exp(-t * dd) for k, a, dd in ((1, 1, 1.4), (2.76, .3, 3), (5.4, .12, 5))) * np.minimum(1, t / .003)
-
-
-def strings(f, d, att=1.2):
-    t = T(d); x = 0
-    for det in (.996, 1.0, 1.004):
-        ph = (f * det * t) % 1; x = x + (2 * ph - 1)
-    x = low(low(x / 3, min(2400, f * 5)), 2600) * (1 + .04 * np.sin(2 * np.pi * 5.2 * t))
-    return x * env(t, att, min(1.5, d / 2))
-
-
-def bass(f, d=.5):
-    t = T(d); return (np.sin(2 * np.pi * f * t) + .3 * np.sin(4 * np.pi * f * t)) * np.exp(-t * 3) * np.minimum(1, t / .01)
-
-
-def shaker(d=.12, seed=0):
-    t = T(d); return band(noise(d, seed), 4000, 9000) * np.exp(-t * 40)
-
-
 def place(out, x, sec, g=1.0, p=.5):
     a = int(sec * SR)
-    if a >= len(out): return
+    if a >= len(out) or a < 0: return
     y = pan(x, p) if x.ndim == 1 else x; n = min(len(y), len(out) - a); out[a:a + n] += y[:n] * g
 
 
-def theme(out, start, inst, step, octv=1.0, g=1.0, p=.5, var=0):
-    """Giai điệu ru (SONG). var đổi câu sau cho đỡ lặp: 0 nguyên bản, 1 đảo lên, 2 chỉ ba nốt đầu."""
-    notes = list(SONG) if var != 2 else list(SONG[:3])
-    if var == 1: notes = [(n + (2 if i >= 3 else 0), d) for i, (n, d) in enumerate(notes)]
-    tt = start
-    for n, d in notes:
-        place(out, inst(F47 * n * octv), tt, g, p); tt += d * step
-    return tt
+# ---------- nhạc cụ (tiếng gọn, ít vang)
+def uke(f, d=.9):
+    """Đàn dây gảy sáng, tắt nhanh (kiểu ukulele/guitar mộc)."""
+    n = max(2, int(SR / f)); buf = np.random.default_rng(int(f)).uniform(-1, 1, n); out = np.zeros(int(d * SR)); i = 0
+    while i < len(out):
+        out[i:i + n] = buf[:min(n, len(out) - i)]; buf = .993 * .5 * (buf + np.roll(buf, -1)); i += n
+    return low(out, 4200) * np.minimum(1, (d - T(d)) / .08)
+
+
+def piano(f, d=1.6):
+    t = T(d); x = sum(a * np.sin(2 * np.pi * f * k * t) * np.exp(-t * (2.2 + 1.1 * k)) for k, a in ((1, 1), (2, .4), (3, .15), (4, .05)))
+    return x * np.minimum(1, t / .005) * np.minimum(1, (d - t) / .15)
+
+
+def glock(f, d=1.2):
+    t = T(d); return (np.sin(2 * np.pi * f * t) * np.exp(-t * 3.5) + .25 * np.sin(2 * np.pi * f * 2.76 * t) * np.exp(-t * 9)) * np.minimum(1, t / .002)
+
+
+def pizz(f, d=.35):
+    t = T(d); return (np.sin(2 * np.pi * f * t) + .5 * np.sin(4 * np.pi * f * t) + .2 * np.sin(6 * np.pi * f * t)) * np.exp(-t * 14) * np.minimum(1, t / .003)
+
+
+def strings(f, d, att=.35):
+    t = T(d); x = sum(np.sin(2 * np.pi * f * det * t + k) + .35 * np.sin(4 * np.pi * f * det * t) for k, det in enumerate((.997, 1.0, 1.003)))
+    return low(x / 3, 3000) * env(t, att, min(.6, d / 3))
+
+
+def bassn(f, d=.4):
+    t = T(d); return (np.sin(2 * np.pi * f * t) + .25 * np.sin(4 * np.pi * f * t)) * np.exp(-t * 4) * np.minimum(1, t / .008) * np.minimum(1, (d - t) / .05)
+
+
+def kick(d=.3):
+    t = T(d); return np.sin(2 * np.pi * np.cumsum(48 + 60 * np.exp(-t * 35)) / SR) * np.exp(-t * 12)
+
+
+def shaker(d=.06, seed=0):
+    t = T(d); return band(noise(d, seed), 5000, 10000) * np.exp(-t * 60)
+
+
+# ---------- các bản (giọng, nhịp/phút, vòng hợp âm theo bậc)
+KEYS = {  # tên: (chủ âm, trưởng/thứ, bpm, vòng hợp âm bậc)
+    "warm": ("C", 1, 104, (1, 5, 6, 4)), "adventure": ("D", 1, 116, (1, 4, 5, 4)), "comic": ("F", 1, 117, (1, 5, 1, 5)),
+    "wonder": ("F", 1, 100, (1, 3, 4, 5)), "sad": ("G", 0, 80, (1, 6, 3, 7)), "mystery": ("D", 0, 90, (1, 6, 1, 7)),
+    "tension": ("D", 0, 100, (1, 1, 6, 7)), "end": ("G", 1, 117, (1, 5, 6, 4))}
+MAJ, MIN = (0, 2, 4, 5, 7, 9, 11), (0, 2, 3, 5, 7, 8, 10)
+
+
+def degree(root, major, d, octv=4):
+    sc = MAJ if major else MIN; d -= 1; return midi(root, octv) + sc[d % 7] + 12 * (d // 7)
+
+
+def chord(root, major, d, octv=3):
+    return [degree(root, major, d + k, octv) for k in (0, 2, 4)]
+
+
+LULLABY = ((3, 1), (5, 1), (2, 2), (1, 1), (2, 1), (3, 2))          # bậc, số phách — giai điệu ru cô Hạnh trên nốt chuẩn
 
 
 def cue(kind, s, seed=0):
-    """Một đoạn nhạc cho một cảnh. kind: warm wonder mystery tension sad adventure comic end."""
-    out = np.zeros((int((s + 4) * SR), 2)); r = np.random.default_rng(seed + 101); var = seed % 3
-    bar = {"warm": 1.7, "wonder": 1.9, "mystery": 2.7, "tension": 1.3, "sad": 2.6, "adventure": 1.4, "comic": 1.2, "end": 2.1}[kind]
-    prog = PROG["minor" if kind in ("sad", "mystery") else "dark" if kind == "tension" else "major"]
-    nb = int(np.ceil(s / bar))
+    root, major, bpm, prog = KEYS.get(kind, KEYS["warm"]); beat = 60 / bpm; bar = 4 * beat
+    out = np.zeros((int((s + 3) * SR), 2)); nb = int(np.ceil(s / bar)); var = seed % 2
     for b in range(nb):
-        t0 = b * bar; ch = prog[(b + var) % 4]
-        if kind in ("warm", "end", "sad", "wonder", "mystery"):                                   # lớp đệm dây
-            for i, n in enumerate(ch):
-                place(out, strings(F47 * n * (.5 if kind != "wonder" else 1), bar + .3, .5 if kind != "mystery" else 1.0), t0, (.10 if kind in ("end", "sad") else .06), .3 + .2 * i)
-        if kind == "warm":                                                                      # guitar rải
+        t0 = b * bar; d = prog[(b + var * 2) % 4]; ch = chord(root, major, d, 3); bn = degree(root, major, d, 2)
+        if kind in ("warm", "adventure"):                     # gảy hợp âm móc đơn: xuống-xuống-lên-lên-xuống-lên
+            for q, (acc, up) in enumerate(((1, 0), (0, 0), (.6, 1), (0, 0), (.6, 1), (1, 0), (.7, 1), (0, 0))):
+                if acc:
+                    for i, m in enumerate(ch[::-1] if up else ch):
+                        place(out, uke(hz(m + 12 * (i == 2)), .5), t0 + q * beat / 2 + i * .012, .11 * acc, .35 + .1 * i)
+            for q in (0, 2):
+                place(out, bassn(hz(bn), beat * 1.6), t0 + q * beat, .32)
             for q in range(8):
-                n = ch[(0, 1, 2, 1, 0, 2, 1, 2)[q]]; place(out, pluck(F47 * n, 1.4, seed + q), t0 + q * bar / 8, .16, .35 + .3 * (q % 2))
-                if q % 2: place(out, shaker(.1, b * 8 + q), t0 + q * bar / 8, .05, .65)
-            place(out, bass(F47 * ch[0] / 4, .5), t0, .35)
-        if kind == "adventure":
+                place(out, shaker(.05, b * 8 + q), t0 + q * beat / 2, .05 if q % 2 else .025, .65)
+            if kind == "adventure":
+                for q in (0, 2): place(out, kick(), t0 + q * beat, .35)
+        elif kind == "comic":
+            for q in range(4):
+                place(out, pizz(hz(bn if q % 2 == 0 else bn + 7)), t0 + q * beat, .4, .4)
+                place(out, pizz(hz(ch[(q + 1) % 3] + 12)), t0 + q * beat + beat / 2, .25, .6)
+        elif kind in ("sad", "end", "wonder"):                # piano/chuông rải móc đơn + dây nền nhẹ
+            inst = glock if kind == "wonder" else piano
             for q in range(8):
-                place(out, pluck(F47 * ch[q % 3] * (2 if q % 4 == 3 else 1), .9, q), t0 + q * bar / 8, .17, .3 + .4 * (q % 2)); place(out, shaker(.12, b * 8 + q), t0 + q * bar / 8, .10 if q % 2 else .05, .6)
-            place(out, bass(F47 * ch[0] / 4, .6), t0, .5); place(out, bass(F47 * ch[0] / 4, .6), t0 + bar / 2, .4)
-        if kind == "tension":                                                                   # nhịp trầm dồn
+                m = ch[(0, 1, 2, 1, 2, 1, 0, 1)[q]] + 12 + (12 if q in (3, 4) and kind == "wonder" else 0)
+                place(out, inst(hz(m), 1.4), t0 + q * beat / 2, .16 if kind != "wonder" else .10, .35 + .3 * (q % 2))
+            for m in ch:
+                place(out, strings(hz(m), bar + .2), t0, .035 if kind != "end" else .05, .5)
+            place(out, bassn(hz(bn), bar * .9), t0, .22)
+            if kind == "end":
+                for q in (0, 2): place(out, kick(), t0 + q * beat, .22)
+        elif kind == "mystery":                               # nốt trầm piano móc đơn nhẹ + chuông thưa
             for q in range(8):
-                place(out, bass(F47 * ch[0] / 2, .3), t0 + q * bar / 8, .45 if q % 4 == 0 else .25)
-            place(out, strings(F47 * ch[1] * (1 + .03 * b), bar + .3, .3), t0, .05, .7)
-        if kind == "comic":
-            for q, k in enumerate((0, 2, 1, 2)):
-                place(out, pluck(F47 * ch[k] * 2, .3, q), t0 + q * bar / 4, .22, .3 + .4 * (q % 2))
-        if kind == "mystery" and b % 2 == 1:                                                   # nốt piano thưa, trầm
-            for q in range(3):
-                if r.random() < .8: place(out, piano(F47 * ch[int(r.integers(0, 3))] * .5, 3.0), t0 + q * bar / 3 + r.random() * .2, .22, .3 + .4 * r.random())
-        if kind == "wonder":
-            for q in range(6):
-                place(out, bell(F47 * ch[q % 3] * 2), t0 + q * bar / 6, .07, .2 + .6 * (q % 2))
-    # giai điệu chủ đề, mỗi kiểu một nhạc cụ, vào sau 1 ô nhịp để có khoảng thở
-    lead = {"warm": (piano, .32, 1.0, .32), "wonder": (bell, .3, 2.0, .16), "sad": (lambda f: strings(f, 1.7, .3), .52, 1.0, .16),
-            "end": (piano, .42, 1.0, .36), "mystery": (piano, .6, .5, .22), "adventure": (lambda f: pluck(f, .9, 3), .24, 2.0, .2)}.get(kind)
-    if lead and s > bar * 1.5:
-        inst, step, oc, g = lead; tt = bar; k = 0
-        while tt + 6 * step < s - 1.5:
-            tt = theme(out, tt, inst, step, oc, g, .45, (var + k) % 3) + bar * (1.5 if kind != "end" else .6); k += 1
-    if kind == "end":
-        theme(out, bar * .5, lambda f: strings(f, 2.4, .4), .7, 2.0, .10, .6, 0)
+                place(out, piano(hz(bn + 12 + (12 if q % 2 else 0)), .6), t0 + q * beat / 2, .14 if q % 2 else .2, .45)
+            if b % 2: place(out, glock(hz(ch[2] + 24), 2.0), t0 + beat * 2.5, .06, .7)
+        elif kind == "tension":                               # nhịp móc kép trầm + dây đi lên
+            for q in range(16):
+                place(out, piano(hz(bn + 12), beat / 4 * .95), t0 + q * beat / 4, .22 if q % 4 == 0 else .12); place(out, bassn(hz(bn), beat * .9), t0 + q * beat / 4, .12) if q % 4 == 0 else None
+            place(out, strings(hz(ch[2] + 12 + (b % 4)), bar + .1, .2), t0, .04, .6)
+            for q in (0, 2): place(out, kick(), t0 + q * beat, .18)
+    lead = {"warm": (glock, 12, .22), "adventure": (lambda f, d: uke(f, d), 12, .2), "end": (piano, 12, .26), "sad": (piano, 12, .2), "wonder": (glock, 24, .14)}.get(kind)
+    if lead and s > bar * 2:                                   # giai điệu ru vào từ ô nhịp 2, nghỉ 2 ô rồi lặp
+        inst, up, g = lead; tt = bar
+        while tt + 8 * beat < s - 1:
+            for dg, n in LULLABY:
+                place(out, inst(hz(degree(root, major, dg, 4) + up - 12), n * beat * 1.1), tt, g, .5); tt += n * beat
+            tt += bar * 2
     out = out[:int(s * SR)]
-    wet = np.stack([reverb(out[:, i], 1.8 if kind in ("sad", "mystery", "end", "wonder") else 1.1, .18, 7 + i)[:len(out)] for i in range(2)], 1)
-    e = env(T(s)[:len(wet)], min(1.8, s / 3), min(2.4, s / 3)); y = wet * e[:, None]
-    rms = np.sqrt((y ** 2).mean()) + 1e-9; return y * (10 ** (-24 / 20) / rms) * {"tension": 1.1, "end": 1.25, "comic": .9}.get(kind, 1.0)
+    wet = np.stack([reverb(out[:, i], 1.2, .12, 7 + i)[:len(out)] for i in range(2)], 1)
+    e = env(T(s)[:len(wet)], min(1.0, s / 4), min(1.6, s / 3)); y = wet * e[:, None]
+    rms = np.sqrt((y ** 2).mean()) + 1e-9; return y * (10 ** (-24 / 20) / rms)
 
 
 def sting(kind="reveal"):
-    """Tiếng nhấn đúng mốc: reveal (trầm + lấp lánh), pop (vui, ngắn)."""
+    """Tiếng nhấn: reveal (một hợp âm piano trầm + chuông), pop (hai nốt pizz vui)."""
     if kind == "pop":
-        return pan(np.concatenate([pluck(F47 * 12, .18, 1), pluck(F47 * 16, .5, 2)]), .5) * .5
-    t = T(3.0); x = np.sin(2 * np.pi * 47 * t) * np.exp(-t * 2.2) * .9 + sum(bell(F47 * n * 2, 3.0) * .12 for n in (10, 12, 15))
-    return np.stack([reverb(x, 2.8, .4, 3)[:len(t)], reverb(x, 2.8, .4, 4)[:len(t)]], 1) * .5
+        return pan(np.concatenate([pizz(hz(77), .12), pizz(hz(84), .4)]), .5) * .6
+    x = sum(piano(hz(m), 2.5) for m in (38, 50, 57, 62)) * .3 + glock(hz(86), 2.5)[:int(2.5 * SR)] * .15
+    return pan(x, .5) * .8
