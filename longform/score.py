@@ -46,10 +46,6 @@ def bass(f, d=.5):
     t = T(d); return (np.sin(2 * np.pi * f * t) + .3 * np.sin(4 * np.pi * f * t)) * np.exp(-t * 3) * np.minimum(1, t / .01)
 
 
-def kick(d=.35):
-    t = T(d); f = 50 + 70 * np.exp(-t * 30); return np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 9)
-
-
 def shaker(d=.12, seed=0):
     t = T(d); return band(noise(d, seed), 4000, 9000) * np.exp(-t * 40)
 
@@ -73,27 +69,14 @@ def theme(out, start, inst, step, octv=1.0, g=1.0, p=.5, var=0):
 def cue(kind, s, seed=0):
     """Một đoạn nhạc cho một cảnh. kind: warm wonder mystery tension sad adventure comic end."""
     out = np.zeros((int((s + 4) * SR), 2)); r = np.random.default_rng(seed + 101); var = seed % 3
-    bar = {"warm": 2.2, "wonder": 2.3, "mystery": 2.6, "tension": 1.6, "sad": 2.8, "adventure": 1.8, "comic": 1.4, "end": 2.4}[kind]
+    bar = {"warm": 1.7, "wonder": 1.9, "mystery": 2.7, "tension": 1.3, "sad": 2.6, "adventure": 1.4, "comic": 1.2, "end": 2.1}[kind]
     prog = PROG["minor" if kind in ("sad", "mystery") else "dark" if kind == "tension" else "major"]
     nb = int(np.ceil(s / bar))
     for b in range(nb):
         t0 = b * bar; ch = prog[(b + var) % 4]
         if kind in ("warm", "end", "sad", "wonder", "mystery"):                                   # lớp đệm dây
             for i, n in enumerate(ch):
-                place(out, strings(F47 * n * (.5 if kind != "wonder" else 1), bar + .4, .35 if kind != "mystery" else .8), t0, (.07 if kind in ("end", "sad") else .04), .3 + .2 * i)
-        arp = {"wonder": (bell, .06), "mystery": (lambda f: piano(f * .5, 1.2), .10), "sad": (lambda f: piano(f, 1.6), .12), "end": (lambda f: piano(f, 1.4), .13)}.get(kind)
-        if arp:                                                                                 # rải nốt móc đơn cho nhạc luôn chạy
-            inst, g = arp
-            for q in range(8):
-                place(out, inst(F47 * ch[(0, 1, 2, 1, 2, 1, 0, 1)[q]] * (2 if q in (3, 4) else 1)), t0 + q * bar / 8, g, .3 + .4 * (q % 2))
-        if kind in ("warm", "end", "adventure"):                                                # trống nhẹ phách 1, 3 và lắc móc đơn
-            for q in (0, 2):
-                place(out, kick(), t0 + q * bar / 4, .30)
-            for q in range(8):
-                place(out, shaker(.08, b * 16 + q), t0 + q * bar / 8, .06 if q % 2 else .03, .65)
-        if kind == "mystery":
-            for q in range(4):
-                place(out, shaker(.05, b * 4 + q), t0 + q * bar / 4 + bar / 8, .04, .7)
+                place(out, strings(F47 * n * (.5 if kind != "wonder" else 1), bar + .3, .5 if kind != "mystery" else 1.0), t0, (.10 if kind in ("end", "sad") else .06), .3 + .2 * i)
         if kind == "warm":                                                                      # guitar rải
             for q in range(8):
                 n = ch[(0, 1, 2, 1, 0, 2, 1, 2)[q]]; place(out, pluck(F47 * n, 1.4, seed + q), t0 + q * bar / 8, .16, .35 + .3 * (q % 2))
@@ -117,8 +100,8 @@ def cue(kind, s, seed=0):
             for q in range(6):
                 place(out, bell(F47 * ch[q % 3] * 2), t0 + q * bar / 6, .07, .2 + .6 * (q % 2))
     # giai điệu chủ đề, mỗi kiểu một nhạc cụ, vào sau 1 ô nhịp để có khoảng thở
-    lead = {"warm": (piano, .42, 1.0, .32), "wonder": (bell, .38, 2.0, .16), "sad": (lambda f: strings(f, 1.8, .25), .55, 1.0, .16),
-            "end": (piano, .45, 1.0, .36), "mystery": (piano, .6, .5, .22), "adventure": (lambda f: pluck(f, 1.0, 3), .3, 2.0, .2)}.get(kind)
+    lead = {"warm": (piano, .32, 1.0, .32), "wonder": (bell, .3, 2.0, .16), "sad": (lambda f: strings(f, 1.7, .3), .52, 1.0, .16),
+            "end": (piano, .42, 1.0, .36), "mystery": (piano, .6, .5, .22), "adventure": (lambda f: pluck(f, .9, 3), .24, 2.0, .2)}.get(kind)
     if lead and s > bar * 1.5:
         inst, step, oc, g = lead; tt = bar; k = 0
         while tt + 6 * step < s - 1.5:
@@ -126,7 +109,7 @@ def cue(kind, s, seed=0):
     if kind == "end":
         theme(out, bar * .5, lambda f: strings(f, 2.4, .4), .7, 2.0, .10, .6, 0)
     out = out[:int(s * SR)]
-    wet = np.stack([reverb(out[:, i], 2.6 if kind in ("sad", "mystery", "end", "wonder") else 1.6, .32, 7 + i)[:len(out)] for i in range(2)], 1)
+    wet = np.stack([reverb(out[:, i], 1.8 if kind in ("sad", "mystery", "end", "wonder") else 1.1, .18, 7 + i)[:len(out)] for i in range(2)], 1)
     e = env(T(s)[:len(wet)], min(1.8, s / 3), min(2.4, s / 3)); y = wet * e[:, None]
     rms = np.sqrt((y ** 2).mean()) + 1e-9; return y * (10 ** (-24 / 20) / rms) * {"tension": 1.1, "end": 1.25, "comic": .9}.get(kind, 1.0)
 
