@@ -247,20 +247,18 @@ SFX["sting"] = lambda: _sting("reveal")
 SFX["pop"] = lambda: _sting("pop")
 
 
-def tighten(x24, gap=.26, edge=.06, db=-38.0):
-    """Gọn lời đọc (24 kHz): bỏ lặng đầu/cuối, nén khoảng nghỉ dài giữa các cụm còn ~gap giây. Không đổi cao độ, không cắt chữ."""
-    h = 240; n = len(x24) // h
-    if n < 4:
+def faster(x24, rate=1.15, sr=24000):
+    """Đọc nhanh hơn mà giữ cao độ (WSOLA): khung 40 ms, chồng 50%, dò khớp ±12 ms. Không bỏ đoạn nào."""
+    if rate == 1 or len(x24) < 4000:
         return x24
-    e = np.sqrt((x24[:n * h].reshape(n, h).astype(np.float64) ** 2).mean(1)); on = e > (np.abs(x24).max() + 1e-9) * 10 ** (db / 20)
-    idx = np.where(on)[0]
-    if not len(idx):
-        return x24
-    a, b = max(0, idx[0] - int(edge * 100)), min(n, idx[-1] + 1 + int(edge * 100)); keep = np.ones(n, bool); keep[:a] = keep[b:] = False
-    run = 0; g = int(gap * 100)
-    for i in range(a, b):
-        run = run + 1 if not on[i] else 0
-        if run > g:
-            keep[i] = False
-    m = np.repeat(keep, h); y = x24[:n * h][m]
-    return y
+    x = np.asarray(x24, np.float64); N = int(.04 * sr); Hs = N // 2; Ha = int(Hs * rate); tol = int(.012 * sr); w = np.hanning(N)
+    n_out = int(len(x) / rate) + N; y = np.zeros(n_out); ws = np.zeros(n_out); xp = np.pad(x, (tol, N + tol + Ha)); prev = None; k = 0; pos = 0
+    while pos + N < len(x) and k * Hs + N < n_out:
+        c = pos + tol
+        if prev is None:
+            d = 0
+        else:
+            seg = xp[c - tol:c + tol + N]; r = np.correlate(seg, prev, "valid"); d = int(np.argmax(r)) - tol
+        fr = xp[c + d:c + d + N]; o = k * Hs; y[o:o + N] += fr * w; ws[o:o + N] += w
+        prev = xp[c + d + Hs:c + d + Hs + N]; pos += Ha; k += 1
+    ws[ws < 1e-3] = 1; return (y / ws)[:int(len(x) / rate)].astype(np.float32)
