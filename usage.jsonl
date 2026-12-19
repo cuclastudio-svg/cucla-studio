@@ -258,3 +258,4 @@
 {"at": 1797691151.9286802, "day": "2026-12-19", "model": "gemini-3.8-flash-tts", "video": "cast_cucla", "key": "cb102b1935c1cbe615aa122ff4eb3d28f11c44d3dbf98f271faca2b6d7549e86", "event": "requests", "units": 3358}
 {"at": 1797691177.2826064, "day": "2026-12-19", "model": "gemini-3.8-flash-tts", "video": "cast_cucla", "key": "cb102b1935c1cbe615aa122ff4eb3d28f11c44d3dbf98f271faca2b6d7549e86", "event": "success"}
 {"at": 1797691179.0686736, "day": "2026-12-19", "model": "gemini-3.8-flash-tts", "video": "cast_dau", "key": "0c726d5914bd5731fcad2b6486effd0120b2b1dde70ec22da43574c3ee2c6c17", "event": "requests", "units": 1844}
+{"at": 1797691194.8848455, "day": "2026-12-19", "model": "gemini-3.8-flash-tts", "video": "cast_dau", "key": "0c726d5914bd5731fcad2b6486effd0120b2b1dde70ec22da43574c3ee2c6c17", "event": "success"}

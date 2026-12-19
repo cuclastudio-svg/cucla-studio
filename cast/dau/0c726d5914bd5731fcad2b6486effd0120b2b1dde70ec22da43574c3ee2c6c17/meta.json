@@ -1,0 +1,26 @@
+{
+ "key": "0c726d5914bd5731fcad2b6486effd0120b2b1dde70ec22da43574c3ee2c6c17",
+ "who": "dau",
+ "voice": "Fenrir",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: a lively young man of twenty four. Fast, warm, slightly restless, friendly teasing; when hurt he becomes quiet and tense.",
+ "lines": [
+  "Cách nhau đều đặn quá.",
+  "Để anh canh đồng hồ cho. Còn đúng ba mươi phút nữa.",
+  "Đáy dốc đứng luôn. Sâu hơn hẳn chỗ xung quanh.",
+  "Lần này im tới mười lăm giây. Mấy lần trước chỉ tám, chín giây thôi.",
+  "Giọng đàn ông hay đàn bà vậy Nhịp?",
+  "Chị Lam, chị nhìn giờ chụp ở góc ảnh nè.",
+  "Tấm này em chụp tối qua, đúng lúc máy đo trong trạm kêu bốn mươi bảy.",
+  "Còn tấm này chụp sáng nay, đúng lúc tiếng ù lên ngoài bờ. Hai lần máy kêu, cả hai lần đèn trên đài quan sát đều sáng.",
+  "Thêm cái nắp ống kính chữ V ở bãi đá nữa. Ở làng này, chỉ có anh Viễn dùng ống kính kiểu đó.",
+  "Vậy mình làm gì hả chị?",
+  "Ngừng hát rồi mà tay vẫn rõ.",
+  "Mũi tên trên trang năm chỉ về hải đăng. Ở chân cầu thang có một cánh cửa sắt.",
+  "Lần thứ ba rồi chị.",
+  "Mai mình có hỏi anh Viễn không chị?",
+  "Anh Viễn dẫn Cục Lạ đi ngắm sao, chỉ cho cậu ấy từng chòm. Em không muốn nghĩ xấu về anh ấy."
+ ],
+ "duration": 58.1,
+ "wav_sha256": "d6cd9c59e18ad4a40d8761d46173d685a92f2fe330270171209190b2c66dddc6"
+}
