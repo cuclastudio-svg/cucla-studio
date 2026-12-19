@@ -69,7 +69,7 @@ def theme(out, start, inst, step, octv=1.0, g=1.0, p=.5, var=0):
 def cue(kind, s, seed=0):
     """Một đoạn nhạc cho một cảnh. kind: warm wonder mystery tension sad adventure comic end."""
     out = np.zeros((int((s + 4) * SR), 2)); r = np.random.default_rng(seed + 101); var = seed % 3
-    bar = {"warm": 2.86, "wonder": 3.2, "mystery": 4.8, "tension": 1.92, "sad": 4.4, "adventure": 2.2, "comic": 1.6, "end": 3.6}[kind]
+    bar = {"warm": 2.2, "wonder": 2.5, "mystery": 3.6, "tension": 1.6, "sad": 3.4, "adventure": 1.8, "comic": 1.4, "end": 2.8}[kind]
     prog = PROG["minor" if kind in ("sad", "mystery") else "dark" if kind == "tension" else "major"]
     nb = int(np.ceil(s / bar))
     for b in range(nb):
@@ -80,6 +80,8 @@ def cue(kind, s, seed=0):
         if kind == "warm":                                                                      # guitar rải
             for q in range(8):
                 n = ch[(0, 1, 2, 1, 0, 2, 1, 2)[q]]; place(out, pluck(F47 * n, 1.4, seed + q), t0 + q * bar / 8, .16, .35 + .3 * (q % 2))
+                if q % 2: place(out, shaker(.1, b * 8 + q), t0 + q * bar / 8, .05, .65)
+            place(out, bass(F47 * ch[0] / 4, .5), t0, .35)
         if kind == "adventure":
             for q in range(8):
                 place(out, pluck(F47 * ch[q % 3] * (2 if q % 4 == 3 else 1), .9, q), t0 + q * bar / 8, .17, .3 + .4 * (q % 2)); place(out, shaker(.12, b * 8 + q), t0 + q * bar / 8, .10 if q % 2 else .05, .6)
@@ -98,8 +100,8 @@ def cue(kind, s, seed=0):
             for q in range(6):
                 place(out, bell(F47 * ch[q % 3] * 2), t0 + q * bar / 6, .07, .2 + .6 * (q % 2))
     # giai điệu chủ đề, mỗi kiểu một nhạc cụ, vào sau 1 ô nhịp để có khoảng thở
-    lead = {"warm": (piano, .55, 1.0, .32), "wonder": (bell, .5, 2.0, .16), "sad": (lambda f: strings(f, 2.6, .5), .9, 1.0, .16),
-            "end": (piano, .7, 1.0, .36), "mystery": (piano, 1.1, .5, .22), "adventure": (lambda f: pluck(f, 1.2, 3), .35, 2.0, .2)}.get(kind)
+    lead = {"warm": (piano, .42, 1.0, .32), "wonder": (bell, .38, 2.0, .16), "sad": (lambda f: strings(f, 2.2, .4), .7, 1.0, .16),
+            "end": (piano, .55, 1.0, .36), "mystery": (piano, .8, .5, .22), "adventure": (lambda f: pluck(f, 1.0, 3), .3, 2.0, .2)}.get(kind)
     if lead and s > bar * 1.5:
         inst, step, oc, g = lead; tt = bar; k = 0
         while tt + 6 * step < s - 1.5:

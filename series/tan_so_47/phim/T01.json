@@ -79,5 +79,6 @@
   "ch": 1100,
   "flip": true,
   "title_side": "left"
- }
+ },
+ "tight": false
 }

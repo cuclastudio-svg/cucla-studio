@@ -77,5 +77,6 @@
   "cy": 1330,
   "ch": 1100
  },
- "look": false
+ "look": false,
+ "tight": false
 }

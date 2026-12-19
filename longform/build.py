@@ -53,7 +53,7 @@ def timeline(film, clips=None):
     for i, s in enumerate(film["shots"]):
         new = prev is not None and prev["scene"]["id"] != s["scene"]["id"]; lead = .25 if new or s["first"] else .12; s["lead"] = lead
         if s["text"]:
-            d = len(clips[i]) / 24000 if clips else max(.8, len(F.spoken(s["text"]).split()) / 3.0); s["speech"] = d; tail = .42 if s["who"] != "dan" else .55
+            d = len(clips[i]) / 24000 if clips else max(.8, len(F.spoken(s["text"]).split()) / 3.0); s["speech"] = d; tail = (.42 if s["who"] != "dan" else .55) * (.7 if film.get("tight") else 1)
             if s["text"].rstrip().endswith("..."):
                 tail += .35
             sec = lead + d + tail
@@ -365,6 +365,9 @@ def main():
         clips, missing = load_voices(film, ROOT / "voice-bank", work, not a.no_asr)
         if missing:
             print("CHỜ GIỌNG:", " ".join(missing), flush=True); sys.exit(3)
+    film["tight"] = meta.get("tight", True)
+    if clips and film["tight"]:                                     # gọn lời: bỏ lặng thừa trong file giọng (19/12/2026)
+        clips = {k: X.tighten(v) for k, v in clips.items()}
     film["music"] = meta.get("music", True); film["look"] = meta.get("look", True); film["hook"] = meta.get("hook"); film["next"] = meta.get("next", ""); timeline(film, clips); (work / "plan.json").write_text(json.dumps(film, ensure_ascii=False, indent=1)); print("PHIM", len(film["shots"]), "đoạn", round(film["frames"] / FPS / 60, 2), "phút", flush=True)
     if a.sheet:
         sheet(film, work / "sheet.jpg", clips)

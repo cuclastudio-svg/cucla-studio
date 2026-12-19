@@ -245,3 +245,22 @@ def _sting(kind):
 
 SFX["sting"] = lambda: _sting("reveal")
 SFX["pop"] = lambda: _sting("pop")
+
+
+def tighten(x24, gap=.26, edge=.06, db=-38.0):
+    """Gọn lời đọc (24 kHz): bỏ lặng đầu/cuối, nén khoảng nghỉ dài giữa các cụm còn ~gap giây. Không đổi cao độ, không cắt chữ."""
+    h = 240; n = len(x24) // h
+    if n < 4:
+        return x24
+    e = np.sqrt((x24[:n * h].reshape(n, h).astype(np.float64) ** 2).mean(1)); on = e > (np.abs(x24).max() + 1e-9) * 10 ** (db / 20)
+    idx = np.where(on)[0]
+    if not len(idx):
+        return x24
+    a, b = max(0, idx[0] - int(edge * 100)), min(n, idx[-1] + 1 + int(edge * 100)); keep = np.ones(n, bool); keep[:a] = keep[b:] = False
+    run = 0; g = int(gap * 100)
+    for i in range(a, b):
+        run = run + 1 if not on[i] else 0
+        if run > g:
+            keep[i] = False
+    m = np.repeat(keep, h); y = x24[:n * h][m]
+    return y
