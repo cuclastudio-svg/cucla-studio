@@ -22,5 +22,21 @@
  },
  "music": false,
  "next": "Sau tiếng gọi",
- "look": false
+ "look": false,
+ "thumb": {
+  "art": "thumb_t1",
+  "title": [
+   "AI GỌI",
+   "TÊN TÔI?"
+  ],
+  "accent": "#5EF0FF",
+  "ep": 1,
+  "pose": "surprise",
+  "cx": 1560,
+  "cy": 1330,
+  "ch": 1120,
+  "flip": true,
+  "title_side": "left",
+  "art_dx": -400
+ }
 }

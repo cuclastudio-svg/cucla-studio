@@ -137,5 +137,56 @@ def make(spec, path):
     cv2.imwrite(str(path), np.frombuffer(im.get_data(), np.uint8).reshape(H, W, 4)[..., :3], [cv2.IMWRITE_JPEG_QUALITY, 93])
 
 
+
+# ---------- Hệ ảnh bìa mới (19/12/2026): mỗi tập một cảnh riêng, chung một bố cục
+# "thumb": {"art": "thumb_t3", "title": ["CÙNG MỘT", "CHIẾC?"], "accent": "#FFC400", "ep": 3, "pose": "surprise"}
+def accent_title(c, lines, accent, x1=1880, top=120, width=1000, left=False):
+    """Chữ góc phải trên: dòng 1 trắng ngà, dòng 2 màu nhấn; viền đen dày + bóng đổ để đọc được ở cỡ nhỏ."""
+    ac = rgb(accent); y = top
+    for i, t in enumerate(lines):
+        k, w, h, _ = mask(t, 190 if i else 165, 'black', width); a, b = ink_rows(t, 190 if i else 165, width); x = 60 if left else x1 - w; yy = y - a
+        c.set_source_rgba(0, 0, 0, .45); c.mask_surface(k, x + 6, yy + 9)
+        c.set_source_rgb(*INK); [c.mask_surface(k, x + 6 * cos(q * pi / 8), yy + 6 * sin(q * pi / 8)) for q in range(16)]
+        g = ca.LinearGradient(0, yy + a, 0, yy + b); top_, bot = ((1, .98, .9), (.9, .82, .7)) if i == 0 else (tuple(min(1, v * 1.15 + .1) for v in ac), ac)
+        g.add_color_stop_rgb(0, *top_); g.add_color_stop_rgb(1, *bot); c.set_source(g); c.mask_surface(k, x, yy)
+        y += int((b - a) * 1.28)
+
+
+def badge(c, ep, accent):
+    """Nhãn bộ phim góc trái dưới: TẦN SỐ 47 · TẬP n."""
+    k, w, h, _ = mask(f"TẦN SỐ 47 · TẬP {ep}", 58, 'black', 900); a, b = ink_rows(f"TẦN SỐ 47 · TẬP {ep}", 58, 900)
+    x, y = 48, 1080 - 48 - (b - a) - 36
+    c.set_source_rgb(*INK); c.rectangle(x - 6, y - 6, w + 60, b - a + 48); c.fill(); c.set_source_rgb(*rgb(accent)); c.rectangle(x, y, w + 48, b - a + 36); c.fill()
+    c.set_source_rgb(*INK); c.mask_surface(k, x + 24, y + 18 - a)
+
+
+def make_art(spec, path):
+    import longform.thumb_art  # noqa: F401  (đăng ký tranh nền)
+    im = ca.ImageSurface(ca.FORMAT_RGB24, W, H); c = ca.Context(im); c.set_line_cap(1); c.set_line_join(1)
+    c.save(); c.translate(spec.get('art_dx', 0), 0); I.REG[spec['art']](c, 2.0, .6, spec['art']); c.restore()
+    v = ca.RadialGradient(1100, 560, 500, 1100, 560, 1250); v.add_color_stop_rgba(0, 0, 0, 0, 0); v.add_color_stop_rgba(1, 0, 0, 0, .6); c.set_source(v); c.paint()
+    ac = rgb(spec.get('accent', '#FFC400'))
+    gx = spec.get('cx', 400); g = ca.LinearGradient(gx, 0, gx + (900 if gx < 960 else -900), 0); g.add_color_stop_rgba(0, 0, 0, 0, .45); g.add_color_stop_rgba(1, 0, 0, 0, 0); c.set_source(g); c.paint()
+    I.glow(c, gx, 520, 620, ac, .35)
+    C.paint_lit(c, lambda: I.actor(c, 'cucla', spec.get('pose', 'surprise'), spec.get('cx', 400), spec.get('cy', 1500), spec.get('ch', 1450), spec.get('flip', False), shadow=False), .35)
+    if spec.get('dissolve'):
+        import random as _r
+        r = _r.Random(9)
+        for _ in range(90):
+            x, y = spec['cx'] - 380 + r.gauss(0, 120), 160 + r.random() * 700; s_ = 10 + r.random() * 34
+            c.save(); c.translate(x, y); c.rotate(r.random()); c.rectangle(-s_ / 2, -s_ / 2, s_, s_); c.restore(); c.set_source_rgba(1, 1, 1, .35 + .55 * r.random()); c.fill()
+    accent_title(c, spec['title'], spec.get('accent', '#FFC400'), left=spec.get('title_side') == 'left')
+    badge(c, spec.get('ep', 1), spec.get('accent', '#FFC400'))
+    b = L['brand']; wordmark.draw(c, b['x'], b['y'], b['width'], fixed_black=True)
+    cv2.imwrite(str(path), np.frombuffer(im.get_data(), np.uint8).reshape(H, W, 4)[..., :3], [cv2.IMWRITE_JPEG_QUALITY, 93])
+
+
+_old_make = make
+
+
+def make(spec, path):  # noqa: F811
+    return make_art(spec, path) if spec.get('art') else _old_make(spec, path)
+
+
 if __name__ == '__main__':
     make(json.loads(Path(sys.argv[1]).read_text(encoding='utf-8'))['thumb'], sys.argv[2])

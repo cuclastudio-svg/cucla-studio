@@ -23,16 +23,17 @@
  "music": false,
  "next": "Rãnh Vọng",
  "thumb": {
+  "art": "thumb_t3",
   "title": [
-   "MẤT TÍCH 30 NĂM",
-   "GIỜ MỚI HIỆN?"
+   "CÙNG MỘT",
+   "CHIẾC?"
   ],
-  "hero": "boat_far",
-  "at": [
-   1.0,
-   0.5
-  ],
-  "pose": "surprise"
+  "accent": "#FFC400",
+  "ep": 3,
+  "pose": "point",
+  "cx": 360,
+  "cy": 1330,
+  "ch": 1120
  },
  "hook": [
   "AI ĐANG GỌI",
