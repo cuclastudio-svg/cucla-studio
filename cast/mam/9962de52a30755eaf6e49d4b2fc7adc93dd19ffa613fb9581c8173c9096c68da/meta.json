@@ -1,0 +1,18 @@
+{
+ "key": "9962de52a30755eaf6e49d4b2fc7adc93dd19ffa613fb9581c8173c9096c68da",
+ "who": "mam",
+ "voice": "Gacrux",
+ "model": "gemini-3.8-flash-tts",
+ "style": "Speak natural Southern Vietnamese (Saigon accent). Act the line as real conversation in an animated mystery drama, never as narration or advertising. Keep exactly the same voice, age and accent in every line. Character: an elderly woman fish seller. Aged, slow, warm, slightly trembling voice of a Southern grandmother, with sadness behind her kindness.",
+ "lines": [
+  "Trời đất. Con sao vậy?",
+  "Lâu lắm rồi bà không hát bài này.",
+  "Hồi đó, chiều nào con Hạnh cũng ra đầu bến ngồi hát, đợi thuyền về. Cả xóm nghe quen tai.",
+  "Đoạn sau bà không biết. Con Hạnh chưa bao giờ hát đoạn cuối. Nó bảo để dành.",
+  "Bà ngồi đây thêm một lúc. Con nghỉ đi.",
+  "Cảm ơn gì. Tại con hát bài của con Hạnh, nên bà mới chịu hát lại đó.",
+  "Cái cửa đó... tụi con đừng có lại gần. Bà chỉ nói được vậy thôi."
+ ],
+ "duration": 38.6,
+ "wav_sha256": "00eea7f422c7ab3cbe724787601561cfd7c34be6928d042ab0863a4f4e1cf059"
+}
